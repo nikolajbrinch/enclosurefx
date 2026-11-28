@@ -2,6 +2,7 @@ package org.enclosurefx.physics.sealed.calculations;
 
 import java.util.ArrayList;
 import java.util.List;
+import org.enclosurefx.domain.filter.Filter;
 
 import org.enclosurefx.domain.quantity.Time;
 import org.enclosurefx.math.function.ValueEvaluator;
@@ -30,8 +31,12 @@ public final class SealedGroupDelayCalculator<T> {
       EffectiveSealedEnclosureValues<T> values,
       FrequencySweep sweep) {
 
-    var transferFunction =
-        transferFunctionCalculator.calculate(values, sweep);
+    return calculate(values, List.of(), sweep);
+  }
+
+  public GroupDelayResult calculate(
+      EffectiveSealedEnclosureValues<T> values, List<Filter> filters, FrequencySweep sweep) {
+    var transferFunction = transferFunctionCalculator.calculate(values, filters, sweep);
 
     return calculateGroupDelay(transferFunction);
   }
