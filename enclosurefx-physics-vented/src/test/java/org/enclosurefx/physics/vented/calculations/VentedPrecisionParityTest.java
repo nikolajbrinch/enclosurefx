@@ -19,6 +19,7 @@ import org.enclosurefx.math.function.DoubleEvaluator;
 import org.enclosurefx.math.function.ValueEvaluator;
 import org.enclosurefx.physics.EffectiveDriver;
 import org.enclosurefx.physics.FrequencySweep;
+import org.enclosurefx.physics.calculations.DriverExcitationCalculator;
 import org.enclosurefx.physics.calculations.FilterChainTransferFunctionCalculator;
 import org.enclosurefx.physics.calculations.FrequencySweepCalculator;
 import org.enclosurefx.physics.calculations.ThieleSmallResolver;
@@ -63,11 +64,15 @@ final class VentedPrecisionParityTest {
 
     var sweepCalculator = new FrequencySweepCalculator<>(evaluator);
     var filters = new FilterChainTransferFunctionCalculator<>(evaluator);
+    var smallSignalCalculator = new VentedDriverSmallSignalCalculator<>(evaluator);
     var enclosure = new VentedPhysicalTransferFunctionCalculator<>(
-        new VentedDriverSmallSignalCalculator<>(evaluator), sweepCalculator, evaluator);
+        smallSignalCalculator, sweepCalculator, evaluator);
     var system = new VentedSystemTransferFunctionCalculator<>(enclosure, filters, evaluator);
     var responseCalculator = new VentedFrequencyResponseCalculator<>(system, evaluator);
-    var splCalculator = new VentedSplCalculator<>(responseCalculator, evaluator);
+    var pressureCalculator = new VentedAcousticPressureCalculator<>(smallSignalCalculator, evaluator);
+    var excitationCalculator = new DriverExcitationCalculator<>(filters, evaluator);
+    var splCalculator = new VentedSplCalculator<>(
+        pressureCalculator, responseCalculator, sweepCalculator, excitationCalculator, evaluator);
     var delayCalculator = new VentedGroupDelayCalculator<>(system, evaluator);
 
     List<Double> response = new ArrayList<>();
