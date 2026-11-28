@@ -68,12 +68,13 @@ final class SealedPrecisionParityTest {
     var networkReference = new ArrayList<Double>();
     double mms = evaluator.toDouble(values.driver().mms());
     double cms = evaluator.toDouble(values.driver().cms());
-    double fs = evaluator.toDouble(values.driver().fs());
-    double qts = evaluator.toDouble(values.driver().qts());
+    double re = evaluator.toDouble(values.driver().re());
+    double le = evaluator.toDouble(values.driver().le());
+    double bl = evaluator.toDouble(values.driver().bl());
+    double rms = evaluator.toDouble(values.driver().rms());
     double cb = evaluator.toDouble(values.boxCompliance());
     double g = evaluator.toDouble(values.boxLeakageConductance());
     double rab = evaluator.toDouble(values.boxAbsorptionResistance());
-    double driverResistance = 2.0 * Math.PI * fs * mms / qts;
     for (var point : response) {
       frequencies.add(evaluator.toDouble(point.frequency().hertz()));
       decibels.add(evaluator.toDouble(point.magnitude().decibels()));
@@ -86,9 +87,12 @@ final class SealedPrecisionParityTest {
           + admittanceImaginary * admittanceImaginary;
       double boxReal = admittanceReal / admittanceMagnitudeSquared;
       double boxImaginary = -admittanceImaginary / admittanceMagnitudeSquared;
-      double mechanicalReal = driverResistance + boxReal;
+      double mechanicalReal = rms + boxReal;
       double mechanicalImaginary = omega * mms - 1.0 / (omega * cms) + boxImaginary;
-      double magnitude = omega * mms / Math.hypot(mechanicalReal, mechanicalImaginary);
+      // H = j*omega*Mms*Re / ((Re + j*omega*Le)*Zm + Bl^2).
+      double denominatorReal = re * mechanicalReal - omega * le * mechanicalImaginary + bl * bl;
+      double denominatorImaginary = re * mechanicalImaginary + omega * le * mechanicalReal;
+      double magnitude = omega * mms * re / Math.hypot(denominatorReal, denominatorImaginary);
       networkReference.add(20.0 * Math.log10(magnitude));
     }
     for (var point : groupDelay) {
