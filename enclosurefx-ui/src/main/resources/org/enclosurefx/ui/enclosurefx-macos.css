@@ -1,0 +1,56 @@
+/*
+ * macOS-specific visual overrides. Loaded after enclosurefx.css only on macOS.
+ * These colours approximate the standard macOS blue selection, rather than
+ * assuming the default JavaFX Modena accent matches the native appearance.
+ */
+.root {
+  /* Central Modena theme values: buttons, text selections, lists and focus rings. */
+  -fx-accent: #2d63b8;
+  -fx-focus-color: #2d63b8;
+  -fx-faint-focus-color: #2d63b833;
+  -fx-default-button: #2d63b8;
+  -fx-selection-bar: -fx-accent;
+  -fx-selection-bar-text: white;
+
+}
+
+/* Square swatch controls with the same visual treatment as Modena checkboxes.
+ * A Button remains a Button: it opens a palette and never toggles selection. */
+.design-swatch-button {
+  -fx-padding: 2;
+  -fx-background-color: #222222, #555555, #303030;
+  -fx-background-insets: 0, 1, 2;
+  -fx-background-radius: 5, 4, 3;
+  -fx-border-width: 0;
+}
+
+.design-swatch-button:hover {
+  -fx-background-color: #222222, #777777, #383838;
+}
+
+.design-swatch-button:focused {
+  -fx-background-color: -fx-focus-color, #555555, #303030;
+  -fx-background-insets: -1, 1, 2;
+}
+
+.design-line-preview-stroke {
+  -fx-stroke: white;
+}
+
+@media (prefers-color-scheme: light) {
+  .design-swatch-button {
+    -fx-background-color: #bcbcbc, #f7f7f7, #dddddd;
+  }
+
+  .design-swatch-button:hover {
+    -fx-background-color: #9b9b9b, #ffffff, #eaeaea;
+  }
+
+  .design-swatch-button:focused {
+    -fx-background-color: -fx-focus-color, #f7f7f7, #dddddd;
+  }
+
+  .design-line-preview-stroke {
+    -fx-stroke: #202020;
+  }
+}

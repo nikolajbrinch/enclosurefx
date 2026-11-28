@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns:fx="http://javafx.com/fxml"
+  maxWidth="450"
+  minWidth="260"
+  prefWidth="310"
+  spacing="8"
+  styleClass="side-panel"
+  fx:controller="org.enclosurefx.ui.design.DesignInspectorController"
+  fx:id="inspector">
+
+  <Label styleClass="section-header"
+    text="%design_design_inspector_panel_inspector"/>
+
+  <ScrollPane VBox.vgrow="ALWAYS" fitToWidth="true" hbarPolicy="NEVER">
+
+    <VBox spacing="4">
+
+      <!-- General -->
+      <fx:include fx:id="generalPane" source="GeneralPane.fxml"/>
+      <!-- Driver -->
+      <fx:include fx:id="driverPane" source="DriverPane.fxml"/>
+      <!-- Enclosure -->
+      <fx:include fx:id="enclosurePane" source="EnclosurePane.fxml"/>
+      <!-- Port -->
+      <fx:include fx:id="portPane" source="PortPane.fxml"/>
+      <!-- Losses -->
+      <fx:include fx:id="lossesPane" source="LossesPane.fxml"/>
+      <!-- Input / simulation -->
+      <fx:include fx:id="signalPane" source="SignalPane.fxml"/>
+      <!-- Filters -->
+      <fx:include fx:id="filterPane" source="FilterPane.fxml"/>
+    </VBox>
+  </ScrollPane>
+
+  <padding>
+    <Insets bottom="10" left="10" right="10" top="10"/>
+  </padding>
+
+</VBox>

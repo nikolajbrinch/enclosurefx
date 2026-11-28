@@ -1,0 +1,42 @@
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://maven.apache.org/POM/4.1.0"
+  xsi:schemaLocation="
+           http://maven.apache.org/POM/4.1.0
+           https://maven.apache.org/xsd/maven-4.1.0.xsd">
+
+  <artifactId>enclosurefx-physics</artifactId>
+
+  <dependencies>
+
+    <dependency>
+      <artifactId>enclosurefx-domain</artifactId>
+      <groupId>org.enclosurefx</groupId>
+      
+    </dependency>
+
+    <dependency>
+      <artifactId>enclosurefx-math</artifactId>
+      <groupId>org.enclosurefx</groupId>
+      
+    </dependency>
+
+    <dependency>
+      <artifactId>enclosurefx-test-support</artifactId>
+      <groupId>org.enclosurefx</groupId>
+      
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.enclosurefx</groupId>
+      <artifactId>enclosurefx-kernel</artifactId>
+      
+      <scope>compile</scope>
+    </dependency>
+
+  </dependencies>
+
+  <modelVersion>4.1.0</modelVersion>
+
+  <parent/>
+
+</project>

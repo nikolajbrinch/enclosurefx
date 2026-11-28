@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.SeparatorMenuItem?>
+<MenuBar xmlns:fx="http://javafx.com/fxml"
+  fx:controller="org.enclosurefx.ui.menu.MenuBarController"
+  fx:id="menuBar">
+
+  <menus>
+
+    <Menu text="%menu_file"
+      fx:id="fileMenu">
+
+      <items>
+
+        <MenuItem onAction="#newWorkspace"
+          text="%menu_new_workspace"
+          fx:id="newWorkspaceItem"/>
+
+        <MenuItem onAction="#openWorkspace"
+          text="%menu_open"
+          fx:id="openItem"/>
+
+        <Menu text="%menu_open_recent" fx:id="openRecentMenu">
+          <items>
+            <MenuItem text="%menu_clear_recent" disable="true"/>
+          </items>
+        </Menu>
+
+        <SeparatorMenuItem/>
+
+        <MenuItem onAction="#saveWorkspace"
+          text="%menu_save"
+          fx:id="saveItem"/>
+
+        <MenuItem onAction="#saveWorkspaceAs"
+          text="%menu_save_as"
+          fx:id="saveAsItem"/>
+
+        <MenuItem onAction="#closeWorkspace"
+          text="%menu_close"
+          fx:id="closeItem"/>
+
+        <SeparatorMenuItem/>
+
+        <MenuItem onAction="#showSettings"
+          text="%menu_settings"
+          fx:id="settingsItem"/>
+
+        <SeparatorMenuItem/>
+
+        <MenuItem onAction="#quit"
+          text="%menu_exit"
+          fx:id="exitItem"/>
+
+        <SeparatorMenuItem/>
+
+        <SeparatorMenuItem/>
+
+        <SeparatorMenuItem fx:id="settingsSeparator"/>
+
+        <SeparatorMenuItem fx:id="exitSeparator"/>
+
+      </items>
+    </Menu>
+
+    <Menu text="%menu_edit" fx:id="editMenu">
+      <items>
+        <MenuItem text="%menu_undo" fx:id="undoItem" disable="true" onAction="#undo"/>
+        <MenuItem text="%menu_redo" fx:id="redoItem" disable="true" onAction="#redo"/>
+      </items>
+    </Menu>
+
+    <Menu text="%menu_view"
+      fx:id="viewMenu"/>
+
+    <Menu text="%menu_workspace" fx:id="workspaceMenu" visible="false">
+      <items>
+        <MenuItem text="%menu_preferences" onAction="#showWorkspacePreferences"/>
+      </items>
+    </Menu>
+
+    <Menu text="%menu_tools"
+      fx:id="toolsMenu">
+
+      <items>
+        <MenuItem onAction="#showSettings"
+          text="%menu_options"
+          fx:id="optionsItem"/>
+      </items>
+
+    </Menu>
+
+    <Menu text="%menu_window"
+      fx:id="windowMenu"/>
+
+    <Menu text="%menu_help"
+      fx:id="helpMenu">
+
+      <items>
+        <MenuItem onAction="#showAbout"
+          text="%menu_about"
+          fx:id="aboutItem"/>
+      </items>
+
+    </Menu>
+
+  </menus>
+
+</MenuBar>

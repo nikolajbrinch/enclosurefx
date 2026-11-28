@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+  fx:controller="org.enclosurefx.ui.settings.UnitsPaneController"
+  spacing="16">
+
+  <Label text="%settings_units_pane_units" styleClass="settings-heading"/>
+  <VBox spacing="12" styleClass="settings-section">
+    <Label text="%settings_units_pane_measurement_system"/>
+    <RadioButton fx:id="metricMillimetres" text="%settings_units_pane_metric_millimeters"/>
+    <RadioButton fx:id="metricCentimetres" text="%settings_units_pane_metric_centimeters"/>
+    <RadioButton fx:id="imperial" text="%settings_units_pane_imperial"/>
+  </VBox>
+
+  <Separator/>
+
+  <VBox spacing="12">
+    <Label text="%settings_units_pane_units_used"/>
+    <GridPane hgap="24" vgap="10">
+      <Label text="%settings_units_pane_length" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+      <Label fx:id="lengthUnit" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+      <Label text="%settings_units_pane_area" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+      <Label fx:id="areaUnit" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+      <Label text="%settings_units_pane_port_volume" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+      <Label fx:id="portVolumeUnit" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+      <Label text="%settings_units_pane_enclosure_volume" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+      <Label fx:id="enclosureVolumeUnit" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+    </GridPane>
+  </VBox>
+</VBox>

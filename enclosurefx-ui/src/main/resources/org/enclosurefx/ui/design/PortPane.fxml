@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import org.enclosurefx.ui.units.QuantityField?>
+<TitledPane xmlns:fx="http://javafx.com/fxml"
+  fx:id="portPane"
+  expanded="true"
+  text="%design_port_pane_port"
+  fx:controller="org.enclosurefx.ui.design.PortPaneController">
+
+  <GridPane hgap="8" vgap="8">
+
+    <Label text="%design_port_pane_geometry"
+      GridPane.rowIndex="0"/>
+
+    <ComboBox fx:id="portGeometry"
+      maxWidth="Infinity"
+      GridPane.columnSpan="2"
+      GridPane.rowIndex="0"
+      GridPane.columnIndex="1"/>
+
+    <Label fx:id="portWidthLabel"
+      text="%design_port_pane_width"
+      GridPane.rowIndex="1"/>
+
+    <QuantityField fx:id="portWidth" unitRole="LENGTH" fractionDigits="6"
+      GridPane.rowIndex="1"
+      GridPane.columnIndex="1"/>
+
+    <Label fx:id="portWidthUnit"
+      text="mm"
+      GridPane.rowIndex="1"
+      GridPane.columnIndex="2"/>
+
+    <Label fx:id="portDiameterLabel"
+      text="%design_port_pane_diameter"
+      GridPane.rowIndex="1"/>
+
+    <QuantityField fx:id="portDiameter" unitRole="LENGTH" fractionDigits="6"
+      GridPane.rowIndex="1"
+      GridPane.columnIndex="1"/>
+
+    <Label fx:id="portDiameterUnit"
+      text="mm"
+      GridPane.rowIndex="1"
+      GridPane.columnIndex="2"/>
+
+    <Label fx:id="portHeightLabel"
+      text="%design_port_pane_height"
+      GridPane.rowIndex="2"/>
+
+    <QuantityField fx:id="portHeight" unitRole="LENGTH" fractionDigits="6"
+      GridPane.rowIndex="2"
+      GridPane.columnIndex="1"/>
+
+    <Label fx:id="portHeightUnit"
+      text="mm"
+      GridPane.rowIndex="2"
+      GridPane.columnIndex="2"/>
+
+    <Label text="%design_port_pane_length"
+      GridPane.rowIndex="3"/>
+
+    <QuantityField fx:id="portLength" unitRole="LENGTH" fractionDigits="2"
+      GridPane.rowIndex="3"
+      GridPane.columnIndex="1"/>
+
+    <Label fx:id="portLengthUnit" text="mm"
+      GridPane.rowIndex="3"
+      GridPane.columnIndex="2"/>
+
+    <Label text="%design_port_pane_area"
+      GridPane.rowIndex="4"/>
+
+    <QuantityField fx:id="portArea" unitRole="AREA" fractionDigits="2"
+      editable="false"
+      GridPane.rowIndex="4"
+      GridPane.columnIndex="1"/>
+
+    <Label fx:id="portAreaUnit" text="cm²"
+      GridPane.rowIndex="4"
+      GridPane.columnIndex="2"/>
+
+    <Label text="%design_port_pane_volume"
+      GridPane.rowIndex="5"/>
+
+    <QuantityField fx:id="portVolume" unitRole="SMALL_VOLUME" fractionDigits="2"
+      editable="false"
+      GridPane.rowIndex="5"
+      GridPane.columnIndex="1"/>
+
+    <Label fx:id="portVolumeUnit" text="cm³"
+      GridPane.rowIndex="5"
+      GridPane.columnIndex="2"/>
+
+    <Label text="%design_port_pane_inlet_termination"
+      GridPane.rowIndex="6"/>
+
+    <ComboBox fx:id="portInletTermination"
+      maxWidth="Infinity"
+      GridPane.columnSpan="2"
+      GridPane.rowIndex="6"
+      GridPane.columnIndex="1"/>
+
+    <Label text="%design_port_pane_inlet_end_correction"
+      GridPane.rowIndex="7"/>
+
+    <TextField fx:id="portInletEndCorrection"
+      GridPane.columnSpan="2"
+      GridPane.rowIndex="7"
+      GridPane.columnIndex="1"/>
+
+    <Label fx:id="portInletTerminationWallCountLabel"
+      text="%design_port_pane_inlet_wall_count"
+      GridPane.rowIndex="8"/>
+
+    <Spinner fx:id="portInletTerminationWallCount"
+      editable="true"
+      GridPane.columnSpan="2"
+      GridPane.rowIndex="8"
+      GridPane.columnIndex="1"/>
+
+    <Label fx:id="portInletFlaredRadiusLabel"
+      text="%design_port_pane_inlet_flare_radius"
+      GridPane.rowIndex="9"/>
+
+    <QuantityField fx:id="portInletFlaredRadius" unitRole="LENGTH" fractionDigits="6"
+      GridPane.rowIndex="9"
+      GridPane.columnIndex="1"/>
+
+    <Label fx:id="portInletFlaredUnit"
+      text="mm"
+      GridPane.rowIndex="9"
+      GridPane.columnIndex="2"/>
+
+    <Label text="%design_port_pane_outlet_termination"
+      GridPane.rowIndex="10"/>
+
+    <ComboBox fx:id="portOutletTermination"
+      maxWidth="Infinity"
+      GridPane.columnSpan="2"
+      GridPane.rowIndex="10"
+      GridPane.columnIndex="1"/>
+
+    <Label text="%design_port_pane_outlet_end_correction"
+      GridPane.rowIndex="11"/>
+
+    <TextField fx:id="portOutletEndCorrection"
+      GridPane.columnSpan="2"
+      GridPane.rowIndex="11"
+      GridPane.columnIndex="1"/>
+
+    <Label fx:id="portOutletFlaredRadiusLabel"
+      text="%design_port_pane_outlet_flare_radius"
+      GridPane.rowIndex="12"/>
+
+    <QuantityField fx:id="portOutletFlaredRadius" unitRole="LENGTH" fractionDigits="6"
+      GridPane.rowIndex="12"
+      GridPane.columnIndex="1"/>
+
+    <Label fx:id="portOutletFlaredUnit"
+      text="mm"
+      GridPane.rowIndex="12"
+      GridPane.columnIndex="2"/>
+
+    <columnConstraints>
+      <ColumnConstraints halignment="LEFT"
+        minWidth="70"/>
+      <ColumnConstraints fillWidth="true"
+        hgrow="ALWAYS"/>
+    </columnConstraints>
+
+  </GridPane>
+</TitledPane>

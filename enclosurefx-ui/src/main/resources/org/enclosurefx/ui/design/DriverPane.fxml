@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<TitledPane xmlns:fx="http://javafx.com/fxml"
+  expanded="true"
+  text="%design_driver_pane_drivers"
+  fx:controller="org.enclosurefx.ui.design.DriverPaneController">
+
+  <GridPane hgap="8" vgap="8">
+
+    <Label text="%design_driver_pane_driver"
+      GridPane.rowIndex="0"/>
+
+    <Label fx:id="driverLabel"
+      maxWidth="Infinity"
+      text="%design_driver_pane_no_driver_selected"
+      wrapText="true"
+      GridPane.rowIndex="0"
+      GridPane.columnIndex="1"/>
+
+    <Button text="..."
+      onAction="#selectDriver"
+      GridPane.rowIndex="0"
+      GridPane.columnIndex="2"/>
+
+    <Label text="%design_driver_pane_configuration"
+      GridPane.rowIndex="1"/>
+
+    <Label fx:id="driverConfigurationLabel"
+      maxWidth="Infinity"
+      text="%design_driver_pane_single"
+      wrapText="true"
+      GridPane.rowIndex="1"
+      GridPane.columnIndex="1"/>
+
+    <Button text="..."
+      onAction="#configureDriver"
+      GridPane.rowIndex="1"
+      GridPane.columnIndex="2"/>
+
+    <columnConstraints>
+      <ColumnConstraints halignment="LEFT"
+        minWidth="70"/>
+
+      <ColumnConstraints fillWidth="true"
+        hgrow="ALWAYS"/>
+    </columnConstraints>
+
+  </GridPane>
+
+</TitledPane>

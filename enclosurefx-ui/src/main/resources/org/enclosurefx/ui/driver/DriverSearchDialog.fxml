@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+  prefHeight="550"
+  prefWidth="900"
+  fx:controller="org.enclosurefx.ui.driver.DriverSearchController">
+
+  <bottom>
+    <VBox spacing="8">
+      <HBox alignment="CENTER_LEFT"
+        spacing="8">
+
+        <CheckBox selected="true"
+          text="%driver_driver_search_dialog_active_only"
+          fx:id="activeOnlyCheckBox"/>
+
+        <Label fx:id="driverCountLabel"/>
+
+      </HBox>
+
+      <HBox alignment="CENTER"
+        spacing="8">
+
+        <Button onAction="#newDriver"
+          text="%driver_driver_search_dialog_new"/>
+
+        <Button disable="true"
+          onAction="#duplicateDriver"
+          text="%driver_driver_search_dialog_duplicate"
+          fx:id="duplicateButton"/>
+
+        <Button disable="true"
+          onAction="#editDriver"
+          text="%driver_driver_search_dialog_edit"
+          fx:id="editButton"/>
+
+        <Button onAction="#cancel"
+          text="%driver_driver_search_dialog_cancel"/>
+
+        <Button defaultButton="true"
+          disable="true"
+          onAction="#select"
+          text="%driver_driver_search_dialog_select"
+          fx:id="selectButton"/>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+      </HBox>
+
+      <padding>
+        <Insets bottom="12" left="12" right="12" top="8"/>
+      </padding>
+
+    </VBox>
+  </bottom>
+
+  <center>
+    <TableView fx:id="driverTable">
+
+      <columns>
+        <TableColumn prefWidth="120"
+          text="%driver_driver_search_dialog_manufacturer"
+          fx:id="manufacturerColumn"/>
+
+        <TableColumn prefWidth="120"
+          text="%driver_driver_search_dialog_model"
+          fx:id="modelColumn"/>
+
+        <TableColumn prefWidth="80"
+          text="%driver_driver_search_dialog_size"
+          fx:id="sizeColumn"/>
+
+        <TableColumn prefWidth="80"
+          text="%driver_driver_search_dialog_power"
+          fx:id="powerColumn"/>
+
+        <TableColumn prefWidth="100"
+          text="%driver_driver_search_dialog_impedance"
+          fx:id="impedanceColumn"/>
+
+        <TableColumn prefWidth="100"
+          text="Fs"
+          fx:id="resonanceFrequencyColumn"/>
+
+        <TableColumn prefWidth="100"
+          text="Qts"
+          fx:id="qtsColumn"/>
+
+        <TableColumn prefWidth="100"
+          text="Vas"
+          fx:id="vasColumn"/>
+
+        <TableColumn prefWidth="100"
+          text="Xmax"
+          fx:id="xmaxColumn"/>
+      </columns>
+
+    </TableView>
+  </center>
+
+  <top>
+    <VBox spacing="8">
+      <TextField promptText="%driver_driver_search_dialog_search_manufacturer_or_model"
+        fx:id="searchField"/>
+
+      <padding>
+        <Insets bottom="12" left="12" right="12" top="12"/>
+      </padding>
+    </VBox>
+  </top>
+
+</BorderPane>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<TitledPane xmlns:fx="http://javafx.com/fxml"
+  expanded="true"
+  text="%design_losses_pane_losses"
+  fx:controller="org.enclosurefx.ui.design.LossesPaneController">
+
+  <GridPane hgap="8" vgap="8">
+
+    <Label GridPane.rowIndex="0" text="%losses_model"/>
+    <ComboBox fx:id="lossModeSelector"
+      maxWidth="Infinity"
+      GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+    <Label fx:id="qbLabel" GridPane.rowIndex="1" text="Qb"/>
+    <TextField fx:id="qbField" maxWidth="Infinity"
+      promptText="%losses_qb_prompt"
+      GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+    <Label fx:id="qbHint" wrapText="true" maxWidth="Infinity"
+      text="%losses_qb_required" GridPane.rowIndex="2"
+      GridPane.columnIndex="1" GridPane.columnSpan="2"/>
+
+    <Label fx:id="qaLabel" GridPane.rowIndex="2"
+      text="Qa"/>
+
+    <ComboBox fx:id="qaSelector"
+      maxWidth="Infinity"
+      GridPane.rowIndex="2"
+      GridPane.columnIndex="1"/>
+
+    <TextField fx:id="qaField"
+      maxWidth="40"
+      GridPane.rowIndex="2"
+      GridPane.columnIndex="2"/>
+
+    <Label fx:id="qlLabel" GridPane.rowIndex="3"
+      text="Ql"/>
+
+    <ComboBox fx:id="qlSelector"
+      maxWidth="Infinity"
+      GridPane.rowIndex="3"
+      GridPane.columnIndex="1"/>
+
+    <TextField fx:id="qlField"
+      maxWidth="40"
+      GridPane.rowIndex="3"
+      GridPane.columnIndex="2"/>
+
+    <Label fx:id="qpLabel"
+      GridPane.rowIndex="4"
+      text="Qp"/>
+
+    <ComboBox fx:id="qpSelector"
+      maxWidth="Infinity"
+      GridPane.rowIndex="4"
+      GridPane.columnIndex="1"/>
+
+    <TextField fx:id="qpField"
+      maxWidth="40"
+      GridPane.rowIndex="4"
+      GridPane.columnIndex="2"/>
+
+    <Label fx:id="derivedQbLabel" GridPane.rowIndex="5"
+      text="%losses_equivalent_qb"/>
+    <Label fx:id="derivedQbValue" GridPane.rowIndex="5"
+      GridPane.columnIndex="1"/>
+
+    <columnConstraints>
+      <ColumnConstraints halignment="LEFT"
+        minWidth="70"/>
+      <ColumnConstraints fillWidth="true"
+        hgrow="ALWAYS"/>
+    </columnConstraints>
+
+  </GridPane>
+
+</TitledPane>

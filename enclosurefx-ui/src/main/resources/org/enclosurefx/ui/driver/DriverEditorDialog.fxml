@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+  prefHeight="750"
+  prefWidth="720"
+  fx:controller="org.enclosurefx.ui.driver.DriverEditorDialogController">
+
+  <bottom>
+    <HBox alignment="CENTER_RIGHT" spacing="8">
+
+      <Button cancelButton="true"
+        onAction="#cancel"
+        text="%driver_driver_editor_dialog_cancel"/>
+
+      <Button defaultButton="true"
+        onAction="#ok"
+        text="%driver_driver_editor_dialog_save"/>
+
+      <padding>
+        <Insets bottom="12" left="12" right="12" top="12"/>
+      </padding>
+
+    </HBox>
+  </bottom>
+
+  <center>
+    <ScrollPane fitToWidth="true">
+      <content>
+        <VBox spacing="16">
+
+          <Label style="-fx-font-size: 18px; -fx-font-weight: bold;"
+            text="%driver_driver_editor_dialog_driver"/>
+
+          <GridPane hgap="10" vgap="8">
+
+            <Label GridPane.columnIndex="0" GridPane.rowIndex="0"
+              text="%driver_driver_editor_dialog_manufacturer"/>
+
+            <ComboBox fx:id="manufacturerField"
+              GridPane.columnIndex="1"
+              GridPane.columnSpan="2"
+              GridPane.rowIndex="0"
+              editable="true"
+              maxWidth="Infinity"/>
+
+            <Label GridPane.columnIndex="0" GridPane.rowIndex="1"
+              text="%driver_driver_editor_dialog_model"/>
+
+            <TextField fx:id="modelField"
+              GridPane.columnIndex="1"
+              GridPane.columnSpan="2"
+              GridPane.rowIndex="1"/>
+
+            <Label GridPane.columnIndex="0" GridPane.rowIndex="2"
+              text="%driver_driver_editor_dialog_nominal_size"/>
+
+            <HBox GridPane.columnIndex="1" GridPane.rowIndex="2"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="nominalDiameterField"
+                HBox.hgrow="ALWAYS"/>
+              <Label fx:id="nominalDiameterOriginLabel"
+                text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="2" GridPane.rowIndex="2"
+              text="inch"/>
+
+            <Label GridPane.columnIndex="0" GridPane.rowIndex="3"
+              text="%driver_driver_editor_dialog_nominal_impedance"/>
+
+            <HBox GridPane.columnIndex="1" GridPane.rowIndex="3"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="nominalImpedanceField"
+                HBox.hgrow="ALWAYS"/>
+              <Label fx:id="nominalImpedanceOriginLabel"
+                text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="2" GridPane.rowIndex="3"
+              text="Ω"/>
+
+            <CheckBox fx:id="activeCheckBox"
+              GridPane.columnIndex="1"
+              GridPane.rowIndex="4"
+              selected="true"
+              text="%driver_driver_editor_dialog_active"/>
+
+            <columnConstraints>
+              <ColumnConstraints minWidth="120"/>
+              <ColumnConstraints hgrow="ALWAYS"/>
+              <ColumnConstraints minWidth="60"/>
+            </columnConstraints>
+
+          </GridPane>
+
+          <Separator/>
+
+          <Label style="-fx-font-size: 16px; -fx-font-weight: bold;"
+            text="%driver_driver_editor_dialog_thiele_small_parameters"/>
+
+          <GridPane hgap="10" vgap="8">
+
+            <!-- Row 0: Fs / Qes -->
+
+            <Label GridPane.columnIndex="0" GridPane.rowIndex="0" text="Fs"/>
+
+            <HBox GridPane.columnIndex="1" GridPane.rowIndex="0"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="fsField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="fsOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="2" GridPane.rowIndex="0" text="Hz"/>
+            <Label GridPane.columnIndex="3" GridPane.rowIndex="0" text="Qes"/>
+
+            <HBox GridPane.columnIndex="4" GridPane.rowIndex="0"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="qesField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="qesOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <!-- Row 1: Qms / Qts -->
+
+            <Label GridPane.columnIndex="0" GridPane.rowIndex="1" text="Qms"/>
+
+            <HBox GridPane.columnIndex="1" GridPane.rowIndex="1"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="qmsField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="qmsOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="3" GridPane.rowIndex="1" text="Qts"/>
+
+            <HBox GridPane.columnIndex="4" GridPane.rowIndex="1"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="qtsField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="qtsOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <!-- Row 2: Vas / Re -->
+
+            <Label GridPane.columnIndex="0" GridPane.rowIndex="2" text="Vas"/>
+
+            <HBox GridPane.columnIndex="1" GridPane.rowIndex="2"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="vasField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="vasOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="2" GridPane.rowIndex="2" text="L"/>
+            <Label GridPane.columnIndex="3" GridPane.rowIndex="2" text="Re"/>
+
+            <HBox GridPane.columnIndex="4" GridPane.rowIndex="2"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="reField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="reOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="5" GridPane.rowIndex="2" text="Ω"/>
+
+            <!-- Row 3: Le / Sd -->
+
+            <Label GridPane.columnIndex="0" GridPane.rowIndex="3" text="Le"/>
+
+            <HBox GridPane.columnIndex="1" GridPane.rowIndex="3"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="leField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="leOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="2" GridPane.rowIndex="3" text="mH"/>
+            <Label GridPane.columnIndex="3" GridPane.rowIndex="3" text="Sd"/>
+
+            <HBox GridPane.columnIndex="4" GridPane.rowIndex="3"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="sdField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="sdOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="5" GridPane.rowIndex="3" text="cm²"/>
+
+            <!-- Row 4: Mms / Cms -->
+
+            <Label GridPane.columnIndex="0" GridPane.rowIndex="4" text="Mms"/>
+
+            <HBox GridPane.columnIndex="1" GridPane.rowIndex="4"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="mmsField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="mmsOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="2" GridPane.rowIndex="4" text="g"/>
+            <Label GridPane.columnIndex="3" GridPane.rowIndex="4" text="Cms"/>
+
+            <HBox GridPane.columnIndex="4" GridPane.rowIndex="4"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="cmsField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="cmsOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="5" GridPane.rowIndex="4" text="mm/N"/>
+
+            <!-- Row 5: Bl / Rms -->
+
+            <Label GridPane.columnIndex="0" GridPane.rowIndex="5" text="Bl"/>
+
+            <HBox GridPane.columnIndex="1" GridPane.rowIndex="5"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="blField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="blOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="2" GridPane.rowIndex="5" text="Tm"/>
+            <Label GridPane.columnIndex="3" GridPane.rowIndex="5" text="Rms"/>
+
+            <HBox GridPane.columnIndex="4" GridPane.rowIndex="5"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="rmsField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="rmsOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="5" GridPane.rowIndex="5" text="Ns/m"/>
+
+            <columnConstraints>
+              <ColumnConstraints minWidth="70"/>
+              <ColumnConstraints hgrow="ALWAYS"/>
+              <ColumnConstraints minWidth="55"/>
+              <ColumnConstraints minWidth="70"/>
+              <ColumnConstraints hgrow="ALWAYS"/>
+              <ColumnConstraints minWidth="55"/>
+            </columnConstraints>
+
+          </GridPane>
+
+          <Separator/>
+
+          <Label style="-fx-font-size: 16px; -fx-font-weight: bold;"
+            text="%driver_driver_editor_dialog_limits"/>
+
+          <GridPane hgap="10" vgap="8">
+
+            <Label GridPane.columnIndex="0" GridPane.rowIndex="0" text="Xmax"/>
+
+            <HBox GridPane.columnIndex="1" GridPane.rowIndex="0" alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="xmaxField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="xmaxOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="2" GridPane.rowIndex="0" text="mm"/>
+
+            <Label GridPane.columnIndex="0" GridPane.rowIndex="1" text="%driver_driver_editor_dialog_aes_power"/>
+
+            <HBox GridPane.columnIndex="1" GridPane.rowIndex="1"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="aesPowerField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="aesPowerOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="2" GridPane.rowIndex="1" text="W"/>
+
+            <Label GridPane.columnIndex="0" GridPane.rowIndex="2" text="%driver_driver_editor_dialog_program_power"/>
+
+            <HBox GridPane.columnIndex="1" GridPane.rowIndex="2"
+              alignment="TOP_LEFT" spacing="4">
+              <TextField fx:id="programPowerField" HBox.hgrow="ALWAYS"/>
+              <Label fx:id="programPowerOriginLabel" text="M" styleClass="parameter-origin"/>
+            </HBox>
+
+            <Label GridPane.columnIndex="2" GridPane.rowIndex="2" text="W"/>
+
+            <columnConstraints>
+              <ColumnConstraints minWidth="120"/>
+              <ColumnConstraints hgrow="ALWAYS"/>
+              <ColumnConstraints minWidth="60"/>
+            </columnConstraints>
+
+          </GridPane>
+
+          <padding>
+            <Insets bottom="16" left="16" right="16" top="16"/>
+          </padding>
+
+        </VBox>
+      </content>
+    </ScrollPane>
+  </center>
+
+</BorderPane>

@@ -1,0 +1,415 @@
+/* =========================================================
+   EnclosureFX — JavaFX Modena overrides
+   ========================================================= */
+
+/* Light appearance (default) */
+.root {
+  -fx-font-size: 11px;
+
+  -fx-base: #ececec;
+  -fx-background: #f4f4f4;
+  -fx-control-inner-background: #ffffff;
+
+  -fx-text-base-color: #202020;
+  -fx-text-background-color: #202020;
+  -fx-text-inner-color: #202020;
+
+  /* EnclosureFX-specific palette entries */
+  -enclosurefx-border: #c8c8c8;
+  -enclosurefx-sidebar: #e5e5e5;
+  -enclosurefx-footer: #ededed;
+}
+
+/* JavaFX 27 scene preferences control this media query.
+   SYSTEM inherits the platform color scheme. */
+@media (prefers-color-scheme: dark) {
+  .root {
+    -fx-base: #303030;
+    -fx-background: #242424;
+    -fx-control-inner-background: #383838;
+
+    -fx-text-base-color: #ededed;
+    -fx-text-background-color: #ededed;
+    -fx-text-inner-color: #ededed;
+
+    -enclosurefx-border: #4a4a4a;
+    -enclosurefx-sidebar: #2c2c2c;
+    -enclosurefx-footer: #2b2b2b;
+
+  }
+}
+
+/* =========================================================
+   Application and workspace
+   ========================================================= */
+
+.application-title {
+  -fx-font-size: 18px;
+  -fx-font-weight: bold;
+}
+
+.section-header {
+  -fx-font-size: 11px;
+  -fx-font-weight: bold;
+  -fx-opacity: 0.7;
+}
+
+.side-panel {
+  -fx-background-color: -fx-control-inner-background;
+}
+
+.text-field {
+  -fx-pref-column-count: 9;
+}
+
+.driver-inspector {
+  -fx-background-color: -fx-control-inner-background;
+}
+
+.driver-inspector > .viewport {
+  -fx-background-color: -fx-control-inner-background;
+}
+
+.driver-inspector .side-panel {
+  -fx-background-color: -fx-control-inner-background;
+}
+
+/* =========================================================
+   Graphs
+   ========================================================= */
+
+.graph-pane {
+  -fx-background-color: -fx-background;
+  -fx-border-color: -enclosurefx-border;
+  -fx-border-width: 1 0 0 1;
+}
+
+.graph-right {
+  -fx-border-width: 1 1 0 1;
+}
+
+.graph-bottom {
+  -fx-border-width: 1 0 1 1;
+}
+
+.graph-right.graph-bottom {
+  -fx-border-width: 1 1 1 1;
+}
+
+.graph-marker {
+  -fx-fill: -fx-accent;
+}
+
+.graph-marker-label {
+  -fx-font-size: 8px;
+  -fx-font-weight: normal;
+}
+
+.graph-marker-tooltip {
+  -fx-font-size: 10px;
+  -fx-font-weight: normal;
+}
+
+
+.chart-minor-grid-line {
+  -fx-stroke: -enclosurefx-border;
+  -fx-stroke-width: 0.5px;
+  -fx-opacity: 0.45;
+}
+
+
+/* =========================================================
+   Controls
+   ========================================================= */
+
+.icon-button {
+  -fx-padding: 0;
+  -fx-min-width: 16px;
+  -fx-pref-width: 16px;
+  -fx-max-width: 16px;
+
+  -fx-min-height: 16px;
+  -fx-pref-height: 16px;
+  -fx-max-height: 16px;
+}
+
+.filter-cell {
+  -fx-padding: 4px 4px;
+}
+
+.filter-unit {
+  -fx-pref-width: 72px;
+}
+
+/* Invalid numeric quantity input */
+.text-field:invalid {
+  -fx-border-color: #d9534f;
+  -fx-border-width: 1;
+}
+
+/* =========================================================
+   Settings dialog
+   ========================================================= */
+
+.settings-root {
+  -fx-background-color: -fx-background;
+}
+
+.settings-sidebar {
+  -fx-background-color: -enclosurefx-sidebar;
+  -fx-border-color: transparent -enclosurefx-border transparent transparent;
+  -fx-border-width: 0 1 0 0;
+}
+
+.settings-navigation {
+  -fx-background-color: transparent;
+  -fx-background-insets: 0;
+  -fx-padding: 8 0 0 0;
+}
+
+.settings-navigation .virtual-flow,
+.settings-navigation .clipped-container,
+.settings-navigation .sheet {
+  -fx-background-color: transparent;
+}
+
+/* Give the settings navigation a clearer hierarchy without changing text colours. */
+.settings-navigation .tree-cell {
+  -fx-font-weight: 600;
+  -fx-padding: 7 10 7 12;
+  -fx-background-radius: 5;
+}
+
+.settings-content {
+  -fx-background-color: -fx-background;
+}
+
+.settings-footer {
+  -fx-background-color: -enclosurefx-footer;
+  -fx-border-color: -enclosurefx-border transparent transparent transparent;
+  -fx-border-width: 1 0 0 0;
+}
+
+/* The settings search must be distinguishable from the sidebar in both themes.
+   Leave its text, prompt text and caret to Modena. */
+.settings-search {
+  -fx-background-color: -fx-control-inner-background;
+  -fx-background-insets: 0;
+  -fx-background-radius: 6;
+  -fx-border-color: -enclosurefx-border;
+  -fx-border-radius: 6;
+  -fx-border-width: 1;
+}
+
+.settings-search:focused {
+  -fx-border-color: -fx-focus-color;
+}
+
+/* Prompt text is less prominent than entered text, but readable on the
+   settings sidebar in both appearance modes. */
+.settings-search {
+  -fx-prompt-text-fill: #707070;
+}
+
+@media (prefers-color-scheme: dark) {
+  .settings-search {
+    -fx-prompt-text-fill: #9a9a9a;
+  }
+}
+
+/* Only navigation/list cell surfaces are customized. Empty cells stay
+   transparent; filled selected cells use the platform's selection colour.
+   Text nodes and labels continue to use Modena's theme defaults. */
+.settings-navigation .tree-cell,
+.design-list .list-cell {
+  -fx-background-color: transparent;
+}
+
+.settings-navigation .tree-cell:filled:selected,
+.design-list .list-cell:filled:selected {
+  -fx-background-color: -fx-selection-bar;
+}
+
+/* Modena paints a focus ring around the entire ListView and its focused cell.
+   The design list already shows the active design using the selected-row
+   colour; avoid a second blue outline when the list receives mouse focus. */
+.design-list:focused {
+  -fx-background-color: -fx-box-border, -fx-control-inner-background;
+  -fx-background-insets: 0, 1;
+}
+
+.design-list .list-cell:focused {
+  -fx-border-color: transparent;
+  -fx-border-width: 0;
+  -fx-background-insets: 0;
+}
+
+.design-list .list-cell:filled:selected:focused {
+  -fx-background-color: -fx-selection-bar;
+  -fx-background-insets: 0;
+}
+
+
+/* Shared settings sections: platform fonts and theme colours remain inherited. */
+.settings-section {
+  -fx-background-color: -enclosurefx-sidebar;
+  -fx-background-radius: 10;
+  -fx-padding: 16;
+}
+
+.settings-section-title {
+  -fx-font-weight: bold;
+}
+
+.settings-hint {
+  -fx-opacity: 0.75;
+}
+
+.settings-error {
+  -fx-text-fill: #d9534f;
+  -fx-font-size: 0.9em;
+}
+
+
+/* =========================================================
+   Charts — dark appearance
+   ========================================================= */
+
+@media (prefers-color-scheme: dark) {
+
+  .chart-plot-background {
+    -fx-background-color: #2d2d2d;
+  }
+
+  .chart-vertical-grid-lines,
+  .chart-horizontal-grid-lines {
+    -fx-stroke: #444444;
+    -fx-stroke-width: 0.5px;
+  }
+
+  .chart-vertical-zero-line,
+  .chart-horizontal-zero-line {
+    -fx-stroke: #606060;
+  }
+
+  .axis {
+    -fx-tick-label-fill: #c0c0c0;
+  }
+
+  .axis-label {
+    -fx-text-fill: #d0d0d0;
+  }
+
+  .axis-tick-mark,
+  .axis-minor-tick-mark {
+    -fx-stroke: #777777;
+  }
+
+}
+
+/* =========================================================
+   Driver search — section separator
+   ========================================================= */
+
+.table-row-cell.driver-section-start {
+  -fx-border-color: -fx-accent transparent transparent transparent;
+  -fx-border-width: 1 0 0 0;
+}
+
+.parameter-origin {
+  -fx-font-size: 8px;
+  -fx-font-weight: bold;
+  -fx-opacity: 0.7;
+  -fx-min-width: 10px;
+  -fx-alignment: top-left;
+}
+
+/* Compact, text-free selectors; only the swatch itself is visible. */
+.design-swatch-button {
+  -fx-background-color: transparent;
+  -fx-background-insets: 0;
+  -fx-border-color: transparent;
+  -fx-padding: 2;
+  -fx-content-display: graphic-only;
+  -fx-min-height: 16px;
+  -fx-pref-height: 16px;
+  -fx-max-height: 16px;
+}
+
+/* Colour selector matches the checkbox box; line selector shares its height. */
+.design-colour-button {
+  -fx-min-width: 16px;
+  -fx-pref-width: 16px;
+  -fx-max-width: 16px;
+}
+
+.design-line-button {
+  -fx-min-width: 24px;
+  -fx-pref-width: 24px;
+  -fx-max-width: 24px;
+}
+.design-swatch-button:hover {
+  -fx-background-color: -fx-selection-bar;
+  -fx-background-radius: 3;
+}
+.design-palette-popup {
+  -fx-background-color: -fx-control-inner-background;
+  -fx-border-color: -enclosurefx-border;
+  -fx-border-width: 1;
+  -fx-background-radius: 5;
+  -fx-border-radius: 5;
+  -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 7, 0, 0, 2);
+}
+.design-palette-choice {
+  -fx-background-color: transparent;
+  -fx-background-insets: 0;
+  -fx-border-color: transparent;
+  -fx-padding: 3;
+  -fx-min-width: 0;
+  -fx-min-height: 0;
+}
+.design-palette-choice:hover {
+  -fx-background-color: derive(-fx-control-inner-background, 18%);
+  -fx-background-radius: 3;
+}
+/* Selection is the stored palette slot, not whichever button has keyboard focus. */
+/* The colour popup is a compact ColorPicker-like 4x4 grid, not a
+   collection of full-sized controls. Spacing and outer padding live in the
+   GridPane; these styles govern only the individual swatches. */
+.design-colour-choice {
+  -fx-padding: 1;
+  -fx-background-color: transparent;
+  -fx-background-insets: 0;
+  -fx-background-radius: 2;
+  -fx-border-color: transparent;
+  -fx-border-width: 1;
+  -fx-border-radius: 2;
+  -fx-min-width: 17;
+  -fx-pref-width: 17;
+  -fx-max-width: 17;
+  -fx-min-height: 17;
+  -fx-pref-height: 17;
+  -fx-max-height: 17;
+}
+.design-colour-choice:hover {
+  -fx-border-color: -fx-text-base-color;
+  -fx-background-color: transparent;
+}
+.design-colour-choice:focused {
+  -fx-background-color: transparent;
+  -fx-background-insets: 0;
+}
+.design-colour-choice-selected {
+  -fx-border-color: -fx-accent;
+}
+.design-pattern-choice-selected {
+  -fx-border-color: -fx-accent;
+  -fx-border-width: 2;
+  -fx-border-radius: 3;
+}
+.design-pattern-choice {
+  -fx-min-width: 60;
+}
+.design-line-preview-stroke {
+  -fx-stroke: -fx-text-base-color;
+}

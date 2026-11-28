@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<project root="true" xmlns="http://maven.apache.org/POM/4.1.0">
+  <artifactId>enclosurefx</artifactId>
+
+  <groupId>org.enclosurefx</groupId>
+  <modelVersion>4.1.0</modelVersion>
+  <version>${revision}</version>
+
+  <packaging>pom</packaging>
+  <name>EnclosureFX</name>
+
+  <properties>
+    <!-- Neutral trunk default; releases supply -Drevision=<SemVer>. -->
+    <revision>0.0.0-SNAPSHOT</revision>
+    <enclosurefx.commit>local</enclosurefx.commit>
+    <enclosurefx.build>local</enclosurefx.build>
+    <javafx.version>27.0.1.1</javafx.version>
+    <javafx.mainClass>org.enclosurefx.app/org.enclosurefx.app.EnclosureFxApplication</javafx.mainClass>
+    <javafx.skip>true</javafx.skip>
+    <mapstruct.version>1.6.3</mapstruct.version>
+    <jackson.version>3.2.2</jackson.version>
+    <log4j.version>2.26.1</log4j.version>
+    <junit.version>6.1.3</junit.version>
+    <maven.compiler.release>27</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <toolchain.jdk.version>[27,28)</toolchain.jdk.version>
+  </properties>
+
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>tools.jackson</groupId>
+        <artifactId>jackson-bom</artifactId>
+        <version>3.3.0</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
+
+      <dependency>
+        <groupId>org.hsqldb</groupId>
+        <artifactId>hsqldb</artifactId>
+        <version>2.7.4</version>
+      </dependency>
+
+      <dependency>
+        <groupId>org.slf4j</groupId>
+        <artifactId>slf4j-api</artifactId>
+        <version>2.0.20</version>
+      </dependency>
+
+      <dependency>
+        <groupId>org.apache.logging.log4j</groupId>
+        <artifactId>log4j-api</artifactId>
+        <version>${log4j.version}</version>
+      </dependency>
+
+      <dependency>
+        <groupId>org.apache.logging.log4j</groupId>
+        <artifactId>log4j-core</artifactId>
+        <version>${log4j.version}</version>
+      </dependency>
+
+      <dependency>
+        <groupId>org.apache.logging.log4j</groupId>
+        <artifactId>log4j-slf4j2-impl</artifactId>
+        <version>${log4j.version}</version>
+      </dependency>
+
+      <dependency>
+        <artifactId>junit-jupiter</artifactId>
+        <groupId>org.junit.jupiter</groupId>
+        <version>${junit.version}</version>
+      </dependency>
+
+      <dependency>
+        <artifactId>javafx-controls</artifactId>
+        <groupId>org.openjfx</groupId>
+        <version>${javafx.version}</version>
+      </dependency>
+
+      <dependency>
+        <artifactId>javafx-fxml</artifactId>
+        <groupId>org.openjfx</groupId>
+        <version>${javafx.version}</version>
+      </dependency>
+
+      <dependency>
+        <groupId>de.jangassen</groupId>
+        <artifactId>nsmenufx</artifactId>
+        <version>3.1.0</version>
+      </dependency>
+
+      <dependency>
+        <artifactId>mapstruct</artifactId>
+        <groupId>org.mapstruct</groupId>
+        <version>${mapstruct.version}</version>
+      </dependency>
+
+      <dependency>
+        <groupId>org.jspecify</groupId>
+        <artifactId>jspecify</artifactId>
+        <version>1.0.1</version>
+      </dependency>
+
+    </dependencies>
+  </dependencyManagement>
+
+
+  <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-clean-plugin</artifactId>
+          <version>3.5.0</version>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-resources-plugin</artifactId>
+          <version>3.5.0</version>
+          <configuration>
+            <propertiesEncoding>UTF-8</propertiesEncoding>
+          </configuration>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-jar-plugin</artifactId>
+          <version>3.5.1</version>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-compiler-plugin</artifactId>
+          <version>3.16.0</version>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-surefire-plugin</artifactId>
+          <version>3.6.1</version>
+        </plugin>
+        <plugin>
+          <groupId>org.openjfx</groupId>
+          <artifactId>javafx-maven-plugin</artifactId>
+          <version>0.0.8</version>
+        </plugin>
+      </plugins>
+    </pluginManagement>
+
+    <plugins>
+      <plugin>
+        <artifactId>maven-toolchains-plugin</artifactId>
+        <executions>
+          <execution>
+            <goals>
+              <goal>select-jdk-toolchain</goal>
+            </goals>
+          </execution>
+        </executions>
+        <groupId>org.apache.maven.plugins</groupId>
+        <version>3.3.0</version>
+      </plugin>
+
+      <plugin>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <configuration>
+        </configuration>
+        <groupId>org.apache.maven.plugins</groupId>
+      </plugin>
+
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <configuration>
+          <useModulePath>false</useModulePath>
+        </configuration>
+      </plugin>
+
+      <plugin>
+        <groupId>org.openjfx</groupId>
+        <artifactId>javafx-maven-plugin</artifactId>
+        <configuration>
+          <mainClass>${javafx.mainClass}</mainClass>
+          <skip>${javafx.skip}</skip>
+        </configuration>
+      </plugin>
+
+    </plugins>
+  </build>
+
+  <subprojects>
+    <subproject>enclosurefx-math</subproject>
+    <subproject>enclosurefx-domain</subproject>
+    <subproject>enclosurefx-physics</subproject>
+    <subproject>enclosurefx-physics-sealed</subproject>
+    <subproject>enclosurefx-physics-vented</subproject>
+    <subproject>enclosurefx-validation</subproject>
+    <subproject>enclosurefx-application</subproject>
+    <subproject>enclosurefx-kernel</subproject>
+    <subproject>enclosurefx-workspace</subproject>
+    <subproject>enclosurefx-serialization</subproject>
+    <subproject>enclosurefx-persistence</subproject>
+    <subproject>enclosurefx-persistence-jdbc</subproject>
+    <subproject>enclosurefx-persistence-v1</subproject>
+    <subproject>enclosurefx-ui</subproject>
+    <subproject>enclosurefx-app</subproject>
+    <subproject>enclosurefx-test-support</subproject>
+  </subprojects>
+
+</project>

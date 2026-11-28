@@ -1,0 +1,193 @@
+package org.enclosurefx.physics.sealed.calculations;
+
+import java.util.ArrayList;
+
+import org.enclosurefx.math.ComplexValue;
+import org.enclosurefx.math.function.ValueEvaluator;
+import org.enclosurefx.physics.FrequencySweep;
+import org.enclosurefx.physics.calculations.FrequencySweepCalculator;
+import org.enclosurefx.physics.formulas.FormulaConstants;
+import org.enclosurefx.physics.sealed.EffectiveSealedEnclosureValues;
+import org.enclosurefx.physics.sealed.SealedTransferFunctionPoint;
+import org.enclosurefx.physics.sealed.SealedTransferFunctionResponse;
+
+public final class SealedTransferFunctionCalculator<T> {
+
+  private final FrequencySweepCalculator<T> sweepCalculator;
+  private final ValueEvaluator<T> evaluator;
+
+  public SealedTransferFunctionCalculator(
+      FrequencySweepCalculator<T> sweepCalculator,
+      ValueEvaluator<T> evaluator) {
+
+    this.sweepCalculator = sweepCalculator;
+    this.evaluator = evaluator;
+  }
+
+  public SealedTransferFunctionResponse calculate(
+      EffectiveSealedEnclosureValues<T> values,
+      FrequencySweep sweep) {
+
+    var driver = values.driver();
+
+    var twoPi =
+        evaluator.apply(FormulaConstants.TWO_PI);
+
+    var fs = driver.fs();
+    var qts = driver.qts();
+    var mass = driver.mms();
+    var driverCompliance = driver.cms();
+
+    var boxCompliance = values.boxCompliance();
+    var boxLossConductance = values.boxLossConductance();
+
+    var driverResistance =
+        evaluator.divide(
+            evaluator.multiply(
+                evaluator.multiply(
+                    twoPi,
+                    fs
+                ),
+                mass
+            ),
+            qts
+        );
+
+    var frequencies = sweepCalculator.calculate(sweep);
+
+    var points =
+        new ArrayList<SealedTransferFunctionPoint>(
+            frequencies.size()
+        );
+
+    for (var frequency : frequencies) {
+      var frequencyHz =
+          evaluator.apply(
+              frequency.hertz()
+          );
+
+      var omega =
+          evaluator.multiply(
+              twoPi,
+              frequencyHz
+          );
+
+      /*
+       * Box branch:
+       *
+       * Yb = G_loss + j*w*Cb
+       */
+      var boxSusceptance =
+          evaluator.multiply(
+              omega,
+              boxCompliance
+          );
+
+      var boxAdmittanceMagnitudeSquared =
+          evaluator.add(
+              evaluator.square(boxLossConductance),
+              evaluator.square(boxSusceptance)
+          );
+
+      /*
+       * Zb = 1 / Yb
+       */
+      var boxImpedanceReal =
+          evaluator.divide(
+              boxLossConductance,
+              boxAdmittanceMagnitudeSquared
+          );
+
+      var boxImpedanceImaginary =
+          evaluator.divide(
+              evaluator.negate(boxSusceptance),
+              boxAdmittanceMagnitudeSquared
+          );
+
+      /*
+       * Mechanical impedance:
+       *
+       * Zm =
+       *   Rdriver
+       *   + Zbox
+       *   + j(w*Mms - 1/(w*Cms))
+       */
+      var mechanicalReal =
+          evaluator.add(
+              driverResistance,
+              boxImpedanceReal
+          );
+
+      var complianceReactance =
+          evaluator.divide(
+              evaluator.one(),
+              evaluator.multiply(
+                  omega,
+                  driverCompliance
+              )
+          );
+
+      var mechanicalImaginary =
+          evaluator.add(
+              evaluator.subtract(
+                  evaluator.multiply(
+                      omega,
+                      mass
+                  ),
+                  complianceReactance
+              ),
+              boxImpedanceImaginary
+          );
+
+      var mechanicalMagnitudeSquared =
+          evaluator.add(
+              evaluator.square(mechanicalReal),
+              evaluator.square(mechanicalImaginary)
+          );
+
+      /*
+       * Numerator = j*w*Mms
+       */
+      var numeratorImaginary =
+          evaluator.multiply(
+              omega,
+              mass
+          );
+
+      /*
+       * (j*N) / (R + jX)
+       *
+       * = (N*X + j*N*R) / (R² + X²)
+       */
+      var responseReal =
+          evaluator.divide(
+              evaluator.multiply(
+                  numeratorImaginary,
+                  mechanicalImaginary
+              ),
+              mechanicalMagnitudeSquared
+          );
+
+      var responseImaginary =
+          evaluator.divide(
+              evaluator.multiply(
+                  numeratorImaginary,
+                  mechanicalReal
+              ),
+              mechanicalMagnitudeSquared
+          );
+
+      points.add(
+          new SealedTransferFunctionPoint(
+              frequency,
+              new ComplexValue(
+                  evaluator.toValue(responseReal),
+                  evaluator.toValue(responseImaginary)
+              )
+          )
+      );
+    }
+
+    return new SealedTransferFunctionResponse(points);
+  }
+}

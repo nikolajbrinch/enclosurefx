@@ -1,0 +1,424 @@
+package org.enclosurefx.ui.workspace;
+
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.IdentityHashMap;
+import java.util.Map;
+import java.util.Optional;
+import javafx.application.Platform;
+import javafx.event.Event;
+import java.util.ArrayList;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Parent;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
+import javafx.stage.WindowEvent;
+import org.enclosurefx.application.context.ApplicationContext;
+import org.enclosurefx.application.platform.ApplicationFiles;
+import org.enclosurefx.application.workspace.WorkspaceSession;
+import org.enclosurefx.ui.actions.ApplicationActions;
+import org.enclosurefx.ui.menu.MenuBarConfigurer;
+import org.enclosurefx.ui.actions.StageWindowActions;
+import org.enclosurefx.ui.actions.WorkspaceWindowActions;
+import org.enclosurefx.ui.actions.WorkspaceEditActions;
+import org.enclosurefx.ui.appearance.AppearanceManager;
+import org.enclosurefx.ui.platform.WorkspaceWindowBoundsListener;
+import org.enclosurefx.ui.platform.WorkspaceWindowBoundsResolver;
+import org.enclosurefx.ui.window.DialogWindowManager;
+import org.enclosurefx.ui.units.UnitManager;
+import org.enclosurefx.ui.i18n.Messages;
+import org.enclosurefx.workspace.Workspace;
+
+public final class WorkspaceWindowManager {
+
+  private final ApplicationActions applicationActions;
+  private final AppearanceManager appearanceManager;
+  private final UnitManager unitManager;
+  private final DialogWindowManager dialogWindowManager;
+  private final ApplicationContext applicationContext;
+  private final WorkspaceFileDialogs fileDialogs;
+  private final MenuBarConfigurer menuBarConfigurer;
+
+  private final Map<WorkspaceSession, Stage> windows = new IdentityHashMap<>();
+  private final Map<Stage, WorkspaceController> controllers = new IdentityHashMap<>();
+  private boolean quitting;
+  private final Map<Stage, WorkspaceWindowBoundsListener> boundsListeners = new IdentityHashMap<>();
+
+  public WorkspaceWindowManager(ApplicationContext applicationContext, WorkspaceFileDialogs fileDialogs,
+      ApplicationActions applicationActions, AppearanceManager appearanceManager, UnitManager unitManager, DialogWindowManager dialogWindowManager, MenuBarConfigurer menuBarConfigurer) {
+    this.applicationContext = applicationContext;
+    this.fileDialogs = fileDialogs;
+    this.applicationActions = applicationActions;
+    this.appearanceManager = appearanceManager;
+    this.unitManager = unitManager;
+    this.dialogWindowManager = dialogWindowManager;
+    this.menuBarConfigurer = menuBarConfigurer;
+    applicationContext.applicationSettingsService().addPreferencesListener(preferences ->
+        controllers.values().forEach(controller -> {
+          controller.setGraphPalettes(preferences);
+          controller.setCalculationPrecision(preferences.calculationPrecision());
+        }));
+  }
+
+  public void newWorkspace() {
+    showWorkspace(new Stage(), createWorkspaceSession());
+  }
+
+  public void newWorkspace(Stage stage) {
+    showWorkspace(stage, createWorkspaceSession());
+  }
+
+  /** Restore the most recent workspace only when explicitly enabled. */
+  public void startWorkspace(Stage stage) {
+    var settings = applicationContext.applicationSettingsService();
+    if (settings.preferences().openRecentWorkspaceOnStartup()) {
+      var recent = settings.recentWorkspaces();
+      if (!recent.isEmpty()) {
+        var path = normalize(recent.getFirst());
+        if (Files.isRegularFile(path)) {
+          try {
+            var workspace = applicationContext.getWorkspaceSerializer().read(path);
+            var session = WorkspaceSession.open(workspace, path);
+            showWorkspace(stage, session);
+            settings.addRecentWorkspace(path);
+            return;
+          } catch (RuntimeException exception) {
+            System.getLogger(WorkspaceWindowManager.class.getName()).log(
+                System.Logger.Level.WARNING,
+                "Could not restore recent workspace " + path + "; starting with an empty workspace",
+                exception);
+          }
+        }
+      }
+    }
+    newWorkspace(stage);
+  }
+
+  private WorkspaceSession createWorkspaceSession() {
+    return WorkspaceSession.create(Workspace.create("Untitled"));
+  }
+
+  public void openWorkspace(WorkspaceSession session) {
+    var owner = windows.get(session);
+
+    fileDialogs.openWorkspace(owner).ifPresent(this::openWorkspace);
+  }
+
+  public void openWorkspace(Path path) {
+    var normalizedPath = normalize(path);
+
+    var existing = findOpenWorkspace(normalizedPath);
+
+    if (existing.isPresent()) {
+      activateWorkspace(existing.get().getValue());
+      return;
+    }
+
+    var reusable = findReusableWorkspace();
+    var workspace = applicationContext.getWorkspaceSerializer().read(normalizedPath);
+    var session = WorkspaceSession.open(workspace, normalizedPath);
+
+    applicationContext.applicationSettingsService().addRecentWorkspace(normalizedPath);
+
+    if (reusable.isPresent()) {
+      replaceWorkspace(reusable.get(), session);
+      return;
+    }
+
+    showWorkspace(new Stage(), session);
+  }
+
+  private Optional<Map.Entry<WorkspaceSession, Stage>> findOpenWorkspace(Path path) {
+
+    return windows.entrySet().stream()
+        .filter(entry -> entry.getKey().path()
+            .map(openPath -> sameWorkspaceFile(openPath, path)).orElse(false))
+        .findFirst();
+  }
+
+  private Optional<Map.Entry<WorkspaceSession, Stage>> findReusableWorkspace() {
+
+    return windows.entrySet().stream().filter(entry -> entry.getKey().path().isEmpty()).filter(entry -> !entry.getKey().dirty())
+        .findFirst();
+  }
+
+  private void replaceWorkspace(Map.Entry<WorkspaceSession, Stage> entry, WorkspaceSession session) {
+    var stage = entry.getValue();
+
+    disposeWindow(entry.getKey(), stage);
+
+    showWorkspace(stage, session);
+  }
+
+  private Path normalize(Path path) {
+    return path.toAbsolutePath().normalize();
+  }
+
+  private boolean sameWorkspaceFile(Path first, Path second) {
+    var normalizedFirst = normalize(first);
+    var normalizedSecond = normalize(second);
+    if (normalizedFirst.equals(normalizedSecond)) {
+      return true;
+    }
+    try {
+      return Files.exists(normalizedFirst) && Files.exists(normalizedSecond)
+          && Files.isSameFile(normalizedFirst, normalizedSecond);
+    } catch (IOException exception) {
+      return false;
+    }
+  }
+
+  private void activateWorkspace(Stage stage) {
+    if (stage.isIconified()) {
+      stage.setIconified(false);
+    }
+    stage.toFront();
+    stage.requestFocus();
+  }
+
+  public void saveWorkspace(WorkspaceSession session) {
+    session.path().ifPresentOrElse(path -> saveWorkspace(session, path), () -> saveWorkspaceAs(session));
+  }
+
+  public void saveWorkspaceAs(WorkspaceSession session) {
+    var owner = windows.get(session);
+
+    fileDialogs.saveWorkspace(owner).ifPresent(path -> saveWorkspace(session, path));
+  }
+
+  private void saveWorkspace(WorkspaceSession session, Path path) {
+    var normalizedPath = normalize(path);
+
+    var existing = findOpenWorkspace(normalizedPath);
+    if (existing.isPresent() && existing.get().getKey() != session) {
+      fileDialogs.showWorkspaceAlreadyOpen(windows.get(session), workspaceTitle(existing.get().getKey()));
+      activateWorkspace(existing.get().getValue());
+      return;
+    }
+
+    // The file name is the document name. Save As rebinds this session to
+    // the newly named workspace without changing the existing file.
+    var name = ApplicationFiles.workspaceName(normalizedPath.getFileName().toString());
+    var savedWorkspace = session.workspace().name().equals(name)
+        ? session.workspace()
+        : session.workspace().withName(name);
+
+    applicationContext.getWorkspaceSerializer().write(normalizedPath, savedWorkspace);
+
+    session.markSaved(savedWorkspace, normalizedPath);
+
+    applicationContext.applicationSettingsService().addRecentWorkspace(normalizedPath);
+
+    updateTitle(session);
+  }
+
+  public void closeWorkspace(WorkspaceSession session) {
+    var stage = windows.get(session);
+
+    if (stage == null) {
+      return;
+    }
+
+    // Stage.close() directly hides the window and bypasses onCloseRequest.
+    // Dispatch the same close request as the native window close button so
+    // the existing save/discard/cancel handler can veto closing.
+    var request = new WindowEvent(stage, WindowEvent.WINDOW_CLOSE_REQUEST);
+    Event.fireEvent(stage, request);
+    if (!request.isConsumed()) {
+      stage.hide();
+    }
+  }
+
+  public void bringAllToFront() {
+    windows.values().forEach(Stage::toFront);
+  }
+
+  /**
+   * Application Quit is a two-phase operation. Ask about every dirty
+   * workspace before hiding any window; Cancel leaves all windows open.
+   * Do not call Platform.exit() until every document is resolved.
+   */
+  public void quit() {
+    if (quitting) {
+      return;
+    }
+    quitting = true;
+    try {
+      var open = new ArrayList<>(windows.entrySet());
+      // Resolve the focused document first, then prompt for any other dirty windows.
+      open.sort((a, b) -> Boolean.compare(b.getValue().isFocused(), a.getValue().isFocused()));
+      for (var entry : open) {
+        var controller = controllers.get(entry.getValue());
+        if (controller != null) {
+          controller.commitPendingEdits();
+        }
+        if (!canCloseWorkspace(entry.getKey())) {
+          return;
+        }
+      }
+      for (var entry : open) {
+        var stage = entry.getValue();
+        disposeWindow(entry.getKey(), stage);
+        stage.hide();
+      }
+      Platform.exit();
+    } finally {
+      quitting = false;
+    }
+  }
+
+  private void disposeWindow(WorkspaceSession session, Stage stage) {
+    disposeBoundsListener(stage);
+    var controller = controllers.remove(stage);
+    if (controller != null) {
+      controller.dispose();
+    }
+    var scene = stage.getScene();
+    if (scene != null) {
+      appearanceManager.unregister(scene);
+      unitManager.unregister(scene);
+    }
+    windows.remove(session);
+  }
+
+  private void showWorkspace(Stage stage, WorkspaceSession session) {
+    try {
+      var loader = new FXMLLoader(
+          WorkspaceWindowManager.class.getResource("/org/enclosurefx/ui/workspace/Workspace.fxml"),
+          Messages.bundle());
+
+      Parent root = loader.load();
+
+      WorkspaceController controller = loader.getController();
+
+      controller.setCalculationPrecision(applicationContext.applicationSettingsService().preferences().calculationPrecision());
+      controller.setWorkspaceSession(session);
+      controller.setGraphPalettes(applicationContext.applicationSettingsService().preferences());
+
+      var workspaceActions = new WorkspaceWindowActions(session, this, controller::commitPendingEdits);
+      var editActions = new WorkspaceEditActions(session, controller::refreshAfterHistoryNavigation);
+      var windowActions = new StageWindowActions(stage, this);
+
+      controller.configureMenuBar(workspaceActions, editActions, windowActions, applicationContext.applicationSettingsService(), applicationActions, dialogWindowManager, menuBarConfigurer);
+      controller.configureDesignActions(
+          applicationContext.driverService(),
+          dialogWindowManager,
+          stage
+      );
+      var scene = new Scene(root);
+
+      replaceScene(stage, scene);
+
+      stage.setScene(scene);
+
+      configureWindowBounds(stage, session);
+
+      windows.put(session, stage);
+      controllers.put(stage, controller);
+
+      updateTitle(session);
+
+      session.setOnDirtyChanged(() -> updateTitle(session));
+
+      stage.setOnCloseRequest(event -> {
+        controller.commitPendingEdits();
+        if (!canCloseWorkspace(session)) {
+          event.consume();
+          return;
+        }
+        disposeWindow(session, stage);
+        if (windows.isEmpty()) {
+          controller.setWorkspaceMenuOpen(false);
+        }
+      });
+
+      root.applyCss();
+      root.layout();
+
+      stage.show();
+
+    } catch (IOException e) {
+      throw new RuntimeException("Could not open workspace window", e);
+    }
+  }
+
+  private void configureWindowBounds(Stage stage, WorkspaceSession session) {
+    var bounds = WorkspaceWindowBoundsResolver.resolve(session.workspace().state().windowBounds());
+
+    stage.setX(bounds.x());
+    stage.setY(bounds.y());
+    stage.setWidth(bounds.width());
+    stage.setHeight(bounds.height());
+
+    var listener = new WorkspaceWindowBoundsListener(stage,
+        windowBounds -> session.execute(new org.enclosurefx.application.command.SetWindowBoundsCommand(windowBounds)));
+    listener.install();
+    boundsListeners.put(stage, listener);
+  }
+
+  private void disposeBoundsListener(Stage stage) {
+    var listener = boundsListeners.remove(stage);
+    if (listener != null) {
+      listener.uninstall();
+    }
+  }
+
+  private void updateTitle(WorkspaceSession session) {
+    var stage = windows.get(session);
+
+    if (stage == null) {
+      return;
+    }
+
+    var title = workspaceTitle(session);
+
+    if (session.dirty()) {
+      title += " *";
+    }
+
+    stage.setTitle(title + " — EnclosureFX");
+  }
+
+  private boolean canCloseWorkspace(WorkspaceSession session) {
+    if (!session.dirty()) {
+      return true;
+    }
+
+    var owner = windows.get(session);
+    // On macOS an owned dialog may otherwise appear over the previously active
+    // workspace when Quit iterates through multiple documents.
+    if (owner != null) {
+      activateWorkspace(owner);
+    }
+    var result = fileDialogs.confirmSaveChanges(owner, workspaceTitle(session));
+
+    return switch (result) {
+      case SAVE -> {
+        saveWorkspace(session);
+        yield !session.dirty();
+      }
+
+      case DISCARD -> true;
+      case CANCEL -> false;
+    };
+  }
+
+  private void replaceScene(Stage stage, Scene scene) {
+    var oldScene = stage.getScene();
+
+    if (oldScene != null) {
+      appearanceManager.unregister(oldScene);
+      unitManager.unregister(oldScene);
+    }
+
+    appearanceManager.register(scene);
+    unitManager.register(scene);
+    stage.setScene(scene);
+  }
+
+  private String workspaceTitle(WorkspaceSession session) {
+    return session.path().map(Path::getFileName).map(Path::toString).map(ApplicationFiles::workspaceName)
+        .orElse(session.workspace().name());
+  }
+}

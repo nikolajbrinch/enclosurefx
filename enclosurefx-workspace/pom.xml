@@ -1,0 +1,39 @@
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://maven.apache.org/POM/4.1.0"
+  xsi:schemaLocation="
+           http://maven.apache.org/POM/4.1.0
+           https://maven.apache.org/xsd/maven-4.1.0.xsd">
+  <modelVersion>4.1.0</modelVersion>
+
+  <parent/>
+
+  <artifactId>enclosurefx-workspace</artifactId>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.enclosurefx</groupId>
+      <artifactId>enclosurefx-test-support</artifactId>
+      
+      <scope>test</scope>
+    </dependency>
+
+    <dependency>
+      <artifactId>enclosurefx-domain</artifactId>
+      <groupId>org.enclosurefx</groupId>
+      
+    </dependency>
+    <dependency>
+      <groupId>tools.jackson.core</groupId>
+      <artifactId>jackson-databind</artifactId>
+      <scope>compile</scope>
+    </dependency>
+
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+
+
+</project>

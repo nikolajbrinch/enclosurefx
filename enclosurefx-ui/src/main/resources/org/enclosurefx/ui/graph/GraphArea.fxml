@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+  fx:controller="org.enclosurefx.ui.graph.GraphAreaController">
+
+  <center>
+    <StackPane fx:id="graphRoot">
+
+      <StackPane fx:id="graphContainer"/>
+
+      <StackPane fx:id="expandedGraphContainer"
+        managed="false"
+        visible="false"/>
+
+    </StackPane>
+  </center>
+</BorderPane>

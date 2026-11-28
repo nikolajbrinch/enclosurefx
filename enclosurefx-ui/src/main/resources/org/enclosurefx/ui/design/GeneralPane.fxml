@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<TitledPane xmlns:fx="http://javafx.com/fxml"
+  expanded="true"
+  text="%design_general_pane_general"
+  fx:controller="org.enclosurefx.ui.design.GeneralPaneController">
+
+  <GridPane hgap="8" vgap="8">
+
+    <Label GridPane.rowIndex="0"
+      text="%design_general_pane_name"/>
+
+    <TextField fx:id="designName"
+      GridPane.columnIndex="1"
+      GridPane.rowIndex="0"/>
+
+    <columnConstraints>
+      <ColumnConstraints halignment="LEFT"
+        minWidth="70"/>
+      <ColumnConstraints fillWidth="true"
+        hgrow="ALWAYS"/>
+    </columnConstraints>
+
+  </GridPane>
+
+</TitledPane>

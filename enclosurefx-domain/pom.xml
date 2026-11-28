@@ -1,0 +1,38 @@
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://maven.apache.org/POM/4.1.0"
+  xsi:schemaLocation="
+           http://maven.apache.org/POM/4.1.0
+           https://maven.apache.org/xsd/maven-4.1.0.xsd">
+
+  <artifactId>enclosurefx-domain</artifactId>
+
+  <dependencies>
+    <!-- Cannot depend on test-support: it already depends on math and domain. -->
+    <dependency>
+      <groupId>org.apache.logging.log4j</groupId>
+      <artifactId>log4j-core</artifactId>
+      <scope>test</scope>
+    </dependency>
+
+    <dependency>
+      <artifactId>enclosurefx-math</artifactId>
+      <groupId>org.enclosurefx</groupId>
+    </dependency>
+
+    <dependency>
+      <artifactId>junit-jupiter</artifactId>
+      <groupId>org.junit.jupiter</groupId>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.jspecify</groupId>
+      <artifactId>jspecify</artifactId>
+    </dependency>
+
+  </dependencies>
+
+  <modelVersion>4.1.0</modelVersion>
+
+  <parent/>
+
+</project>

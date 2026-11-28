@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns:fx="http://javafx.com/fxml"
+  fx:controller="org.enclosurefx.ui.settings.AppearancePaneController"
+  spacing="16">
+
+  <Label text="%settings_appearance_pane_appearance"
+    styleClass="settings-heading"/>
+
+  <Separator/>
+
+  <VBox spacing="12" styleClass="settings-section">
+    <RadioButton fx:id="systemAppearance"
+      text="%settings_appearance_pane_system_default"/>
+
+    <RadioButton fx:id="lightAppearance"
+      text="%settings_appearance_pane_light"/>
+
+    <RadioButton fx:id="darkAppearance"
+      text="%settings_appearance_pane_dark"/>
+  </VBox>
+
+</VBox>

@@ -1,0 +1,132 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Verify ${{ matrix.name }} · Liberica 27
+    runs-on: ${{ matrix.runner }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: Linux x64, runner: ubuntu-24.04, artifact: linux-x64 }
+          - { name: Windows x64, runner: windows-2025, artifact: windows-x64 }
+          - { name: macOS ARM64, runner: macos-26, artifact: macos-arm64 }
+          - { name: macOS x64, runner: macos-26-intel, artifact: macos-x64 }
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Set up BellSoft Liberica JDK
+        uses: actions/setup-java@v6
+        with:
+          distribution: liberica
+          java-version: '27.0.1.1+5'
+          java-package: jdk
+          cache: maven
+      - name: Show build environment
+        shell: bash
+        run: |
+          java -version
+          sh ./mvnw -version
+      - name: Test release version policy
+        if: runner.os == 'Linux'
+        shell: bash
+        run: python3 -m unittest discover -s scripts/release -p 'test_*.py'
+      - name: Clean verify with Maven Wrapper
+        shell: bash
+        run: sh scripts/enclosurefx.sh verify
+      - name: Smoke-test release version override across reactor
+        if: runner.os == 'Linux'
+        shell: bash
+        env:
+          ENCLOSUREFX_VERSION: 0.1.0-rc.1
+          ENCLOSUREFX_COMMIT: ci-smoke-test
+          ENCLOSUREFX_BUILD_ID: ci
+        run: sh scripts/enclosurefx.sh build
+      - name: Upload test reports
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: surefire-${{ matrix.artifact }}
+          path: '**/target/surefire-reports/*'
+          if-no-files-found: ignore
+          retention-days: 7
+
+  package:
+    name: Package ${{ matrix.name }} · Liberica 27
+    needs: verify
+    runs-on: ${{ matrix.runner }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: Linux x64, runner: ubuntu-24.04, artifact: linux-x64, macos: false }
+          - { name: Windows x64, runner: windows-2025, artifact: windows-x64, macos: false }
+          - { name: macOS ARM64, runner: macos-26, artifact: macos-arm64, macos: true }
+          - { name: macOS x64, runner: macos-26-intel, artifact: macos-x64, macos: true }
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Set up BellSoft Liberica JDK
+        uses: actions/setup-java@v6
+        with:
+          distribution: liberica
+          java-version: '27.0.1.1+5'
+          java-package: jdk
+          cache: maven
+      - name: Build runtime image
+        if: ${{ !matrix.macos }}
+        shell: bash
+        run: sh scripts/enclosurefx.sh jlink
+      - name: Build unsigned Windows MSI with graphs icon
+        if: ${{ matrix.artifact == 'windows-x64' }}
+        shell: bash
+        run: sh scripts/enclosurefx.sh msi
+      - name: Verify and upload Windows MSI
+        if: ${{ matrix.artifact == 'windows-x64' }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: enclosurefx-windows-x64-unsigned-msi
+          path: enclosurefx-app/target/dist/*.msi
+          if-no-files-found: error
+          retention-days: 14
+      - name: Build unsigned macOS DMG with native layered icon
+        if: ${{ matrix.macos }}
+        shell: bash
+        run: |
+          xcodebuild -version
+          xcrun --find actool
+          sh scripts/enclosurefx.sh dmg
+      - name: Archive runtime image
+        shell: bash
+        run: |
+          mkdir -p dist
+          tar -czf "dist/enclosurefx-${{ matrix.artifact }}.tar.gz" \
+            -C enclosurefx-app/target enclosurefx
+      - name: Upload runtime image
+        uses: actions/upload-artifact@v6
+        with:
+          name: enclosurefx-${{ matrix.artifact }}
+          path: dist/enclosurefx-${{ matrix.artifact }}.tar.gz
+          if-no-files-found: error
+          retention-days: 14
+      - name: Upload unsigned macOS DMG
+        if: ${{ matrix.macos }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: enclosurefx-${{ matrix.artifact }}-unsigned-dmg
+          path: enclosurefx-app/target/dist/*.dmg
+          if-no-files-found: error
+          retention-days: 14

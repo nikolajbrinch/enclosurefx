@@ -1,0 +1,51 @@
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://maven.apache.org/POM/4.1.0"
+  xsi:schemaLocation="
+           http://maven.apache.org/POM/4.1.0
+           https://maven.apache.org/xsd/maven-4.1.0.xsd">
+
+  <artifactId>enclosurefx-persistence-v1</artifactId>
+
+  <dependencies>
+    <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-persistence-jdbc</artifactId></dependency>
+    <dependency>
+      <artifactId>enclosurefx-persistence</artifactId>
+      <groupId>org.enclosurefx</groupId>
+      
+    </dependency>
+
+    <dependency>
+      <artifactId>enclosurefx-domain</artifactId>
+      <groupId>org.enclosurefx</groupId>
+      
+    </dependency>
+
+    <dependency>
+      <artifactId>enclosurefx-math</artifactId>
+      <groupId>org.enclosurefx</groupId>
+      
+    </dependency>
+
+    <dependency>
+      <groupId>tools.jackson.core</groupId>
+      <artifactId>jackson-databind</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>org.hsqldb</groupId>
+      <artifactId>hsqldb</artifactId>
+    </dependency>
+
+    <dependency>
+      <groupId>org.enclosurefx</groupId>
+      <artifactId>enclosurefx-test-support</artifactId>
+      
+      <scope>test</scope>
+    </dependency>
+
+  </dependencies>
+
+  <modelVersion>4.1.0</modelVersion>
+
+  <parent/>
+
+</project>

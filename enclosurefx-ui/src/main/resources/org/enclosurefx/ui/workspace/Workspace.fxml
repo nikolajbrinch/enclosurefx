@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+  fx:controller="org.enclosurefx.ui.workspace.WorkspaceController">
+
+  <center>
+    <fx:include source="../graph/GraphArea.fxml" fx:id="graphArea"/>
+  </center>
+
+  <left>
+    <fx:include source="../design/DesignSelectionPanel.fxml" fx:id="designSelectionPanel"/>
+  </left>
+
+  <right>
+    <fx:include source="../design/DesignInspectorPanel.fxml" fx:id="designInspector"/>
+  </right>
+
+  <top>
+    <fx:include source="../menu/MenuBar.fxml" fx:id="menuBar"/>
+  </top>
+
+</BorderPane>

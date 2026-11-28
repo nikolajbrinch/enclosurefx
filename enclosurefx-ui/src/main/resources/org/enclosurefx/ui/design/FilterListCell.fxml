@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<GridPane
+  xmlns:fx="http://javafx.com/fxml"
+  fx:controller="org.enclosurefx.ui.design.FilterListCellController"
+  styleClass="filter-cell"
+  hgap="8" vgap="4">
+
+  <columnConstraints>
+    <ColumnConstraints/>
+    <ColumnConstraints hgrow="ALWAYS"/>
+    <ColumnConstraints/>
+  </columnConstraints>
+
+  <CheckBox
+    fx:id="enabled"
+    GridPane.columnIndex="0"
+    GridPane.rowIndex="0"/>
+
+  <ComboBox
+    fx:id="filterType"
+    maxWidth="Infinity"
+    GridPane.columnIndex="1"
+    GridPane.rowIndex="0"
+    GridPane.columnSpan="4"/>
+
+  <HBox
+    spacing="8"
+    alignment="CENTER_LEFT"
+    GridPane.columnIndex="1"
+    GridPane.rowIndex="1">
+
+    <ComboBox fx:id="order"/>
+    <Label text="order" labelFor="$order"/>
+  </HBox>
+
+  <HBox
+    spacing="8"
+    alignment="CENTER_RIGHT"
+    GridPane.columnIndex="2"
+    GridPane.rowIndex="1">
+
+    <Spinner fx:id="cutoff" editable="true" styleClass="filter-unit"/>
+    <Label text="Hz" labelFor="$cutoff"/>
+  </HBox>
+
+</GridPane>

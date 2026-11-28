@@ -1,0 +1,59 @@
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://maven.apache.org/POM/4.1.0"
+  xsi:schemaLocation="
+           http://maven.apache.org/POM/4.1.0
+           https://maven.apache.org/xsd/maven-4.1.0.xsd">
+
+  <artifactId>enclosurefx-ui</artifactId>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.enclosurefx</groupId>
+      <artifactId>enclosurefx-test-support</artifactId>
+      
+      <scope>test</scope>
+    </dependency>
+
+
+    <dependency>
+      <artifactId>enclosurefx-application</artifactId>
+      <groupId>org.enclosurefx</groupId>
+      
+    </dependency>
+
+    <dependency>
+      <artifactId>javafx-fxml</artifactId>
+      <groupId>org.openjfx</groupId>
+    </dependency>
+
+    <dependency>
+      <artifactId>javafx-controls</artifactId>
+      <groupId>org.openjfx</groupId>
+    </dependency>
+
+    <dependency>
+      <groupId>de.jangassen</groupId>
+      <artifactId>nsmenufx</artifactId>
+    </dependency>
+
+    <dependency>
+      <groupId>org.enclosurefx</groupId>
+      <artifactId>enclosurefx-physics-vented</artifactId>
+      
+      <scope>compile</scope>
+    </dependency>
+
+    <dependency>
+      <groupId>org.enclosurefx</groupId>
+      <artifactId>enclosurefx-physics-sealed</artifactId>
+      
+      <scope>compile</scope>
+    </dependency>
+
+  </dependencies>
+
+  <modelVersion>4.1.0</modelVersion>
+
+  <parent/>
+
+</project>

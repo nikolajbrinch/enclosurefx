@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.enclosurefx.ui.settings.GeneralPaneController"
+      spacing="16">
+  <Label text="%settings_general_title" styleClass="settings-heading"/>
+  <Separator/>
+  <VBox spacing="12" styleClass="settings-section">
+    <Label text="%settings_general_startup" styleClass="settings-section-title"/>
+    <CheckBox fx:id="reopenRecentWorkspace"
+              text="%settings_general_open_recent_workspace"/>
+  </VBox>
+  <VBox spacing="12" styleClass="settings-section">
+    <Label text="%settings_general_precision" styleClass="settings-section-title"/>
+    <ComboBox fx:id="calculationPrecision" prefWidth="270"/>
+  </VBox>
+</VBox>

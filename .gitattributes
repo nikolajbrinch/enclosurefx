@@ -1,0 +1,26 @@
+# Normalize source and build files consistently across operating systems.
+# Git stores these files with LF line endings, including on Windows.
+*.java text eol=lf
+*.xml text eol=lf
+*.fxml text eol=lf
+*.properties text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+mvnw text eol=lf
+
+# Windows launcher uses native CRLF.
+mvnw.cmd text eol=crlf
+
+# Do not attempt text conversion on assets and archives.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.icns binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.jar binary

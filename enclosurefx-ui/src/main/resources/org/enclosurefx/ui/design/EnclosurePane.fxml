@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import org.enclosurefx.ui.units.QuantityField?>
+<TitledPane xmlns:fx="http://javafx.com/fxml"
+  expanded="true"
+  text="%design_enclosure_pane_enclosure"
+  fx:controller="org.enclosurefx.ui.design.EnclosurePaneController">
+
+  <GridPane hgap="8" vgap="8">
+
+    <Label text="%design_enclosure_pane_type"
+      GridPane.rowIndex="0"/>
+
+    <ComboBox fx:id="enclosureType"
+      maxWidth="Infinity"
+      GridPane.columnSpan="2"
+      GridPane.rowIndex="0"
+      GridPane.columnIndex="1"/>
+
+    <Label text="Vb"
+      GridPane.rowIndex="1"/>
+
+    <QuantityField fx:id="volumeField" unitRole="ENCLOSURE_VOLUME" fractionDigits="3"
+      GridPane.rowIndex="1"
+      GridPane.columnIndex="1"/>
+
+    <Label fx:id="volumeUnit" text="L"
+      GridPane.rowIndex="1"
+      GridPane.columnIndex="2"/>
+
+    <Label fx:id="tuningLabel"
+      text="Fb"
+      GridPane.rowIndex="2"/>
+
+    <TextField fx:id="tuningField"
+      GridPane.rowIndex="2"
+      GridPane.columnIndex="1"/>
+
+    <Label fx:id="tuningUnit"
+      text="Hz"
+      GridPane.rowIndex="2"
+      GridPane.columnIndex="2"/>
+
+    <columnConstraints>
+      <ColumnConstraints halignment="LEFT"
+        minWidth="70"/>
+      <ColumnConstraints fillWidth="true"
+        hgrow="ALWAYS"/>
+    </columnConstraints>
+
+  </GridPane>
+
+</TitledPane>
