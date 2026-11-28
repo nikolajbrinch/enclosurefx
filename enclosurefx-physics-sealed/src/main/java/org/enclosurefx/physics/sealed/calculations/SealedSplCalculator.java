@@ -1,6 +1,9 @@
 package org.enclosurefx.physics.sealed.calculations;
 
 import java.util.ArrayList;
+import java.util.List;
+import org.enclosurefx.domain.filter.Filter;
+import org.enclosurefx.physics.calculations.DriverExcitationCalculator;
 
 import org.enclosurefx.domain.quantity.Decibel;
 import org.enclosurefx.domain.quantity.Voltage;
@@ -18,17 +21,23 @@ public final class SealedSplCalculator<T> {
 
   private final SealedDriverSmallSignalCalculator<T> smallSignalCalculator;
   private final FrequencySweepCalculator<T> sweepCalculator;
+  private final DriverExcitationCalculator<T> excitationCalculator;
   private final ValueEvaluator<T> evaluator;
 
   public SealedSplCalculator(SealedDriverSmallSignalCalculator<T> smallSignalCalculator, FrequencySweepCalculator<T> sweepCalculator,
-      ValueEvaluator<T> evaluator) {
+      DriverExcitationCalculator<T> excitationCalculator, ValueEvaluator<T> evaluator) {
 
     this.smallSignalCalculator = smallSignalCalculator;
     this.sweepCalculator = sweepCalculator;
+    this.excitationCalculator = excitationCalculator;
     this.evaluator = evaluator;
   }
 
   public SplResult calculate(EffectiveSealedEnclosureValues<T> values, Voltage voltage, FrequencySweep sweep) {
+    return calculate(values, voltage, List.of(), sweep);
+  }
+
+  public SplResult calculate(EffectiveSealedEnclosureValues<T> values, Voltage voltage, List<Filter> filters, FrequencySweep sweep) {
 
     var driver = values.driver();
 
@@ -49,7 +58,8 @@ public final class SealedSplCalculator<T> {
     for (var frequency : frequencies) {
       var frequencyHz = evaluator.apply(frequency.hertz());
 
-      var state = smallSignalCalculator.calculate(values, frequency, voltage);
+      var excitation = excitationCalculator.calculate(voltage, filters, frequency);
+      var state = smallSignalCalculator.calculate(values, frequency, excitation);
 
       var velocity = state.value().velocity();
 
