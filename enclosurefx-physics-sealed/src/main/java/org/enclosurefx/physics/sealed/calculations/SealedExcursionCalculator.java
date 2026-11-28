@@ -1,6 +1,11 @@
 package org.enclosurefx.physics.sealed.calculations;
 
 import java.util.ArrayList;
+import java.util.List;
+import org.enclosurefx.domain.filter.Filter;
+import org.enclosurefx.domain.quantity.Length;
+import org.enclosurefx.math.Values;
+import org.enclosurefx.physics.calculations.DriverExcitationCalculator;
 
 import org.enclosurefx.domain.quantity.Voltage;
 import org.enclosurefx.physics.ExcursionResponse;
@@ -14,21 +19,30 @@ public final class SealedExcursionCalculator<T> {
 
   private final SealedDriverSmallSignalCalculator<T> smallSignalCalculator;
   private final FrequencySweepCalculator<T> sweepCalculator;
+  private final DriverExcitationCalculator<T> excitationCalculator;
 
-  public SealedExcursionCalculator(SealedDriverSmallSignalCalculator<T> smallSignalCalculator, FrequencySweepCalculator<T> sweepCalculator) {
+  public SealedExcursionCalculator(SealedDriverSmallSignalCalculator<T> smallSignalCalculator, FrequencySweepCalculator<T> sweepCalculator,
+      DriverExcitationCalculator<T> excitationCalculator) {
     this.smallSignalCalculator = smallSignalCalculator;
     this.sweepCalculator = sweepCalculator;
+    this.excitationCalculator = excitationCalculator;
   }
 
   public ExcursionResult calculate(EffectiveSealedEnclosureValues<T> values, Voltage voltage, FrequencySweep sweep) {
+    return calculate(values, voltage, List.of(), sweep);
+  }
+
+  public ExcursionResult calculate(EffectiveSealedEnclosureValues<T> values, Voltage voltage, List<Filter> filters, FrequencySweep sweep) {
     var frequencies = sweepCalculator.calculate(sweep);
 
     var points = new ArrayList<ExcursionResponsePoint>(frequencies.size());
 
     for (var frequency : frequencies) {
-      var state = smallSignalCalculator.calculate(values, frequency, voltage);
+      var excitation = excitationCalculator.calculate(voltage, filters, frequency);
+      var state = smallSignalCalculator.calculate(values, frequency, excitation);
+      var peak = Length.metres(state.value().excursion().metres().multiply(Values.decimal("2").sqrt()));
 
-      points.add(new ExcursionResponsePoint(frequency, state.value().excursion()));
+      points.add(new ExcursionResponsePoint(frequency, peak));
     }
 
     return new ExcursionResult(
