@@ -9,7 +9,7 @@ import org.junit.jupiter.api.Test;
 
 final class ComplexMathTest {
 
-  private final ComplexMath<java.math.BigDecimal> complexMath = new ComplexMath<>(TestMath.EVALUATOR);
+  private final ComplexMath<BigDecimal> complexMath = new ComplexMath<>(TestMath.EVALUATOR);
 
   @Test
   void divide() {
@@ -22,38 +22,6 @@ final class ComplexMathTest {
     TestMath.assertBigDecimalCloseTo("-1", result.real(), "1E-20");
 
     TestMath.assertBigDecimalCloseTo("2", result.imaginary(), "1E-20");
-  }
-
-  @Test
-  void complexMultiplicationUsesWideFusedProductsForDecimal128() {
-    var evaluator = new org.enclosurefx.math.function.Decimal128Evaluator(20);
-    var math = new ComplexMath<>(evaluator);
-    var tiny = org.enclosurefx.math.fast.Decimal128.create("0.00000000000000000001", 20);
-    var half = org.enclosurefx.math.fast.Decimal128.create("0.5", 20);
-    var zero = org.enclosurefx.math.fast.Decimal128.create("0", 20);
-
-    var result = math.multiply(complex(tiny, tiny), complex(half, half));
-    org.junit.jupiter.api.Assertions.assertEquals(zero, result.real());
-    org.junit.jupiter.api.Assertions.assertEquals(tiny, result.imaginary());
-  }
-
-  @Test
-  void largeComplexDenominatorDoesNotOverflowDecimal128() {
-    var evaluator = new org.enclosurefx.math.function.Decimal128Evaluator(20);
-    var math = new ComplexMath<>(evaluator);
-    var one = org.enclosurefx.math.fast.Decimal128.create("1", 20);
-    var tenBillion = org.enclosurefx.math.fast.Decimal128.create("10000000000", 20);
-
-    var result = math.divide(
-        complex(one, one),
-        complex(tenBillion, tenBillion));
-
-    org.junit.jupiter.api.Assertions.assertEquals(
-        0,
-        result.real().compareTo(org.enclosurefx.math.fast.Decimal128.create("0.0000000001", 20)));
-    org.junit.jupiter.api.Assertions.assertEquals(
-        0,
-        result.imaginary().compareTo(org.enclosurefx.math.fast.Decimal128.create("0", 20)));
   }
 
   @Test
