@@ -12,6 +12,8 @@ import org.enclosurefx.domain.quantity.Volume;
 import org.enclosurefx.math.Values;
 import org.enclosurefx.physics.FrequencySweep;
 import org.enclosurefx.physics.calculations.FrequencySweepCalculator;
+import org.enclosurefx.physics.calculations.DriverExcitationCalculator;
+import org.enclosurefx.physics.calculations.FilterChainTransferFunctionCalculator;
 import org.enclosurefx.physics.calculations.ThieleSmallResolver;
 import org.enclosurefx.test.TestDrivers;
 import org.junit.jupiter.api.Test;
@@ -36,7 +38,8 @@ class SealedExcursionConsistencyTest {
 
     var smallSignal = new SealedDriverSmallSignalCalculator<>(EVALUATOR);
     var calculator = new SealedExcursionCalculator<>(
-        smallSignal, new FrequencySweepCalculator<>(EVALUATOR));
+        smallSignal, new FrequencySweepCalculator<>(EVALUATOR),
+        new DriverExcitationCalculator<>(new FilterChainTransferFunctionCalculator<>(EVALUATOR), EVALUATOR));
     var frequency = Frequency.hertz("100");
     var voltage = Voltage.volts("2.83");
     var sweep = new FrequencySweep(frequency, frequency, 1);
