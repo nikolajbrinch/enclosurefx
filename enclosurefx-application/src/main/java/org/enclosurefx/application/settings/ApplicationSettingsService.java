@@ -17,6 +17,8 @@ public interface ApplicationSettingsService {
 
   void addRecentWorkspace(Path path);
 
+  void removeRecentWorkspace(Path path);
+
   void clearRecentWorkspaces();
 
   void addPreferencesListener(
