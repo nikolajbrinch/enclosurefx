@@ -55,6 +55,18 @@ public final class JavaFxWorkspaceFileDialogs implements WorkspaceFileDialogs {
   }
 
   @Override
+  public void showWorkspaceNotFound(Window owner, Path path) {
+    var alert = new Alert(Alert.AlertType.WARNING);
+    if (owner != null) {
+      alert.initOwner(owner);
+    }
+    alert.setTitle(Messages.get("workspace_missing_title"));
+    alert.setHeaderText(Messages.get("workspace_missing_header"));
+    alert.setContentText(Messages.get("workspace_missing_content", path));
+    alert.showAndWait();
+  }
+
+  @Override
   public SaveChangesResult confirmSaveChanges(Window owner, String workspaceName) {
     var alert = new Alert(Alert.AlertType.CONFIRMATION);
 

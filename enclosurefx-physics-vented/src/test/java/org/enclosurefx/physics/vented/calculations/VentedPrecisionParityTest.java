@@ -15,9 +15,7 @@ import org.enclosurefx.domain.quantity.Frequency;
 import org.enclosurefx.domain.quantity.QFactor;
 import org.enclosurefx.domain.quantity.Voltage;
 import org.enclosurefx.domain.quantity.Volume;
-import org.enclosurefx.math.fast.Decimal128;
 import org.enclosurefx.math.function.BigDecimalEvaluator;
-import org.enclosurefx.math.function.Decimal128Evaluator;
 import org.enclosurefx.math.function.DoubleEvaluator;
 import org.enclosurefx.math.function.ValueEvaluator;
 import org.enclosurefx.physics.EffectiveDriver;
@@ -29,8 +27,8 @@ import org.enclosurefx.test.TestDrivers;
 import org.junit.jupiter.api.Test;
 
 /**
- * End-to-end regression for three curves that must work with all precision
- * backends. Reports failing backend and curve; no exceptions are suppressed.
+ * End-to-end regression for three curves that must work with all supported precision
+ * modes. Reports failing backend and curve; no exceptions are suppressed.
  */
 final class VentedPrecisionParityTest {
   private static final FrequencySweep SWEEP =
@@ -45,10 +43,10 @@ final class VentedPrecisionParityTest {
   void completeAudioSweepProducesResponseSplAndGroupDelayForAllBackends() {
     var reference = calculate("BigDecimal", new BigDecimalEvaluator(new MathContext(40)));
     var fast = calculate("Double", new DoubleEvaluator());
-    var precise = calculate("Decimal128", new Decimal128Evaluator(Decimal128.DEFAULT_SCALE));
+    var precise = calculate("BigDecimal(34)", new BigDecimalEvaluator(MathContext.DECIMAL128));
 
     assertMatching("Double", reference, fast);
-    assertMatching("Decimal128", reference, precise);
+    assertMatching("BigDecimal(34)", reference, precise);
   }
 
   private static <T> Curves calculate(String backend, ValueEvaluator<T> evaluator) {

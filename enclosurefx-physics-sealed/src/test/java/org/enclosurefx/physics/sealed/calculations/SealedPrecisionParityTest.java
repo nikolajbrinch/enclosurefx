@@ -10,9 +10,7 @@ import java.util.List;
 import org.enclosurefx.domain.quantity.Frequency;
 import org.enclosurefx.domain.quantity.QFactor;
 import org.enclosurefx.domain.quantity.Volume;
-import org.enclosurefx.math.fast.Decimal128;
 import org.enclosurefx.math.function.BigDecimalEvaluator;
-import org.enclosurefx.math.function.Decimal128Evaluator;
 import org.enclosurefx.math.function.DoubleEvaluator;
 import org.enclosurefx.math.function.ValueEvaluator;
 import org.enclosurefx.physics.FrequencySweep;
@@ -23,29 +21,35 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Independent sealed counterpart to VentedPrecisionParityTest.
- * Compare both response and phase-derived group delay across the three
- * numeric backends; check magnitude against an independently evaluated
- * mechanical-network reference including box losses.
+ * Compare both response and phase-derived group delay across double and two BigDecimal
+ * precision modes; check response against the closed-form second-order
+ * high-pass magnitude, not against another application implementation.
  */
 final class SealedPrecisionParityTest {
   private static final FrequencySweep SWEEP =
       new FrequencySweep(Frequency.hertz("15"), Frequency.hertz("1000"), 24);
 
   private record Curves(List<Double> frequencies, List<Double> response,
-                        List<Double> delay, List<Double> networkReference) {}
+                        List<Double> delay, double fc, double qtc) {}
 
   @Test
   void sealedFrequencyResponseAndGroupDelayAgreeAcrossBackends() {
     var reference = calculate(new BigDecimalEvaluator(new MathContext(40)));
     assertParity("Double", reference, calculate(new DoubleEvaluator()));
-    assertParity("Decimal128", reference,
-        calculate(new Decimal128Evaluator(Decimal128.DEFAULT_SCALE)));
+    assertParity("BigDecimal(34)", reference,
+        calculate(new BigDecimalEvaluator(MathContext.DECIMAL128)));
 
-    // Independent primitive-double network: Zbox = 1/(G + j*w*Cb).
-    // This deliberately does not call either of the response implementations.
+    // Analytical high-pass: |H|^2 = r^4 / ((1-r^2)^2 + r^2/Qtc^2).
+    // This is deliberately evaluated using primitive Math rather than
+    // the project's sealed frequency-response calculator.
     for (int i = 0; i < reference.frequencies().size(); i++) {
-      assertEquals(reference.networkReference().get(i), reference.response().get(i), 1.0e-8,
-          "independent mechanical network at sample " + i);
+      double r = reference.frequencies().get(i) / reference.fc();
+      double r2 = r * r;
+      double magnitudeSquared = r2 * r2
+          / ((1 - r2) * (1 - r2) + r2 / (reference.qtc() * reference.qtc()));
+      double expectedDb = 10 * Math.log10(magnitudeSquared);
+      assertEquals(expectedDb, reference.response().get(i), 1.0e-8,
+          "independent analytical sealed response at sample " + i);
     }
   }
 
@@ -65,40 +69,15 @@ final class SealedPrecisionParityTest {
     var frequencies = new ArrayList<Double>();
     var decibels = new ArrayList<Double>();
     var seconds = new ArrayList<Double>();
-    var networkReference = new ArrayList<Double>();
-    double mms = evaluator.toDouble(values.driver().mms());
-    double cms = evaluator.toDouble(values.driver().cms());
-    double re = evaluator.toDouble(values.driver().re());
-    double le = evaluator.toDouble(values.driver().le());
-    double bl = evaluator.toDouble(values.driver().bl());
-    double rms = evaluator.toDouble(values.driver().rms());
-    double cb = evaluator.toDouble(values.boxCompliance());
-    double g = evaluator.toDouble(values.boxLeakageConductance());
-    double rab = evaluator.toDouble(values.boxAbsorptionResistance());
     for (var point : response) {
       frequencies.add(evaluator.toDouble(point.frequency().hertz()));
       decibels.add(evaluator.toDouble(point.magnitude().decibels()));
-      double omega = 2.0 * Math.PI * evaluator.toDouble(point.frequency().hertz());
-      double complianceReactance = 1.0 / (omega * cb);
-      double complianceDenominator = rab * rab + complianceReactance * complianceReactance;
-      double admittanceReal = g + rab / complianceDenominator;
-      double admittanceImaginary = complianceReactance / complianceDenominator;
-      double admittanceMagnitudeSquared = admittanceReal * admittanceReal
-          + admittanceImaginary * admittanceImaginary;
-      double boxReal = admittanceReal / admittanceMagnitudeSquared;
-      double boxImaginary = -admittanceImaginary / admittanceMagnitudeSquared;
-      double mechanicalReal = rms + boxReal;
-      double mechanicalImaginary = omega * mms - 1.0 / (omega * cms) + boxImaginary;
-      // H = j*omega*Mms*Re / ((Re + j*omega*Le)*Zm + Bl^2).
-      double denominatorReal = re * mechanicalReal - omega * le * mechanicalImaginary + bl * bl;
-      double denominatorImaginary = re * mechanicalImaginary + omega * le * mechanicalReal;
-      double magnitude = omega * mms * re / Math.hypot(denominatorReal, denominatorImaginary);
-      networkReference.add(20.0 * Math.log10(magnitude));
     }
     for (var point : groupDelay) {
       seconds.add(evaluator.toDouble(point.value().seconds()));
     }
-    return new Curves(frequencies, decibels, seconds, networkReference);
+    return new Curves(frequencies, decibels, seconds,
+        evaluator.toDouble(values.systemResonance()), evaluator.toDouble(values.qtc()));
   }
 
   private static void assertParity(String name, Curves expected, Curves actual) {

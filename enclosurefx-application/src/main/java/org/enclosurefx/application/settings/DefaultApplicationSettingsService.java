@@ -78,6 +78,15 @@ public final class DefaultApplicationSettingsService
   }
 
   @Override
+  public void removeRecentWorkspace(Path path) {
+    var normalized = path.toAbsolutePath().normalize();
+    var recent = new ArrayList<>(settings.state().recentWorkspaces());
+    if (recent.removeIf(entry -> entry.toAbsolutePath().normalize().equals(normalized))) {
+      updateState(new ApplicationState(recent));
+    }
+  }
+
+  @Override
   public void clearRecentWorkspaces() {
     updateState(new ApplicationState(List.of()));
   }
