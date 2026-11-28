@@ -5,6 +5,7 @@ import org.enclosurefx.domain.driver.ThieleSmallParameters;
 import org.enclosurefx.domain.parameter.ParameterValue;
 import org.enclosurefx.domain.quantity.Compliance;
 import org.enclosurefx.domain.quantity.Frequency;
+import org.enclosurefx.domain.quantity.Inductance;
 import org.enclosurefx.domain.quantity.QFactor;
 import org.enclosurefx.domain.quantity.Volume;
 import org.enclosurefx.math.Value;
@@ -44,7 +45,7 @@ public final class EffectiveSealedEnclosureValuesResolver<T> {
     var bl = effective.bl().optional();
     var rms = effective.rms().optional();
 
-    if (fs.isEmpty() || qes.isEmpty() || qms.isEmpty() || qts.isEmpty() || vas.isEmpty() || re.isEmpty() || le.isEmpty() || sd.isEmpty()
+    if (fs.isEmpty() || qes.isEmpty() || qms.isEmpty() || qts.isEmpty() || vas.isEmpty() || re.isEmpty() || sd.isEmpty()
         || mms.isEmpty() || cms.isEmpty() || bl.isEmpty() || rms.isEmpty()) {
       return Optional.empty();
     }
@@ -55,7 +56,8 @@ public final class EffectiveSealedEnclosureValuesResolver<T> {
     var qtsValue = qts.orElseThrow();
     var vasValue = vas.orElseThrow();
     var reValue = re.orElseThrow();
-    var leValue = le.orElseThrow();
+    // Unspecified inductance means an ideal voice coil (Le=0) for small-signal modelling.
+    var leValue = le.orElse(Inductance.henries("0"));
     var sdValue = sd.orElseThrow();
     var mmsValue = mms.orElseThrow();
     var cmsValue = cms.orElseThrow();
