@@ -34,6 +34,7 @@ public final class VentedAcousticPressureCalculator<T> {
 
     var driverVolumeVelocity = state.driverVolumeVelocity();
     var portVolumeVelocity = state.portVolumeVelocity();
+    var leakageVolumeVelocity = state.leakageVolumeVelocity();
 
     /*
      * The port volume velocity in the enclosure equivalent circuit
@@ -44,13 +45,15 @@ public final class VentedAcousticPressureCalculator<T> {
      *
      * Therefore:
      *
-     *   Uacoustic = Ud - Up
+     *   Uacoustic = Ud - Up - Uleak
      */
-    var acousticVolumeVelocity = VentedAcousticFormulas.acousticVolumeVelocity(complexMath,
+    var acousticVolumeVelocity = VentedAcousticFormulas.totalBoundaryVolumeVelocity(complexMath,
         complex(evaluator.apply(driverVolumeVelocity.real().cubicMetresPerSecond()),
             evaluator.apply(driverVolumeVelocity.imaginary().cubicMetresPerSecond())),
         complex(evaluator.apply(portVolumeVelocity.real().cubicMetresPerSecond()),
-            evaluator.apply(portVolumeVelocity.imaginary().cubicMetresPerSecond())));
+            evaluator.apply(portVolumeVelocity.imaginary().cubicMetresPerSecond())),
+        complex(evaluator.apply(leakageVolumeVelocity.real().cubicMetresPerSecond()),
+            evaluator.apply(leakageVolumeVelocity.imaginary().cubicMetresPerSecond())));
     var volumeVelocityReal = acousticVolumeVelocity.real();
     var volumeVelocityImaginary = acousticVolumeVelocity.imaginary();
 
@@ -63,11 +66,11 @@ public final class VentedAcousticPressureCalculator<T> {
     var omega = evaluator.multiply(twoPi, evaluator.apply(frequency.hertz()));
 
     /*
-     * Free-field monopole far-field pressure:
+     * Half-space monopole far-field pressure:
      *
      *                 j * omega * rho
      *   p(r, f) = ----------------------- U(f)
-     *                    4 * pi * r
+     *                    2 * pi * r
      *
      * where:
      *
@@ -86,12 +89,11 @@ public final class VentedAcousticPressureCalculator<T> {
      *
      *       omega * rho
      *   k = -----------
-     *        4*pi*r
+     *        2*pi*r
      */
     var airDensity = evaluator.apply(AcousticConstants.AIR_DENSITY.kilogramsPerCubicMetre());
     var distance = evaluator.apply(REFERENCE_DISTANCE.metres());
-    var fourPi = evaluator.multiply(evaluator.apply(org.enclosurefx.math.Values.decimal("2")), twoPi);
-    var pressureFactor = evaluator.divide(evaluator.multiply(omega, airDensity), evaluator.multiply(fourPi, distance));
+    var pressureFactor = evaluator.divide(evaluator.multiply(omega, airDensity), evaluator.multiply(twoPi, distance));
     var pressureReal = evaluator.negate(evaluator.multiply(pressureFactor, volumeVelocityImaginary));
     var pressureImaginary = evaluator.multiply(pressureFactor, volumeVelocityReal);
 
