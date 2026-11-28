@@ -12,6 +12,7 @@ import org.enclosurefx.domain.quantity.Mass;
 import org.enclosurefx.domain.quantity.MechanicalResistance;
 import org.enclosurefx.domain.quantity.QFactor;
 import org.enclosurefx.physics.MissingOnlyResolutionPolicy;
+import org.enclosurefx.physics.formulas.EnclosureFormulas;
 import org.enclosurefx.physics.ResolutionPolicy;
 import org.enclosurefx.physics.formulas.ThieleSmallFormulas;
 
@@ -46,7 +47,7 @@ public final class ThieleSmallResolver implements Function<ThieleSmallParameters
      * Cms and Mms can resolve each other
      * provided one of them is already known.
      */
-    var cms = resolveCms(source.cms(), source.fs(), source.mms());
+    var cms = resolveCms(source.cms(), source.fs(), source.mms(), source.vas(), source.sd());
     var mms = resolveMms(source.mms(), source.fs(), cms);
     var rms = resolveRms(source.rms(), source.fs(), mms, qms);
     var bl = resolveBl(source.bl(), source.fs(), mms, source.re(), qes);
@@ -100,7 +101,9 @@ public final class ThieleSmallResolver implements Function<ThieleSmallParameters
   }
 
   private ParameterValue<Compliance> resolveCms(ParameterValue<Compliance> current,
-      ParameterValue<org.enclosurefx.domain.quantity.Frequency> fs, ParameterValue<Mass> mms) {
+      ParameterValue<org.enclosurefx.domain.quantity.Frequency> fs, ParameterValue<Mass> mms,
+      ParameterValue<org.enclosurefx.domain.quantity.Volume> vas,
+      ParameterValue<org.enclosurefx.domain.quantity.Area> sd) {
     if (!policy.mayResolve(current)) {
       return current;
     }
@@ -108,11 +111,17 @@ public final class ThieleSmallResolver implements Function<ThieleSmallParameters
     var frequency = fs.optional();
     var mass = mms.optional();
 
-    if (frequency.isEmpty() || mass.isEmpty()) {
-      return current;
+    if (frequency.isPresent() && mass.isPresent()) {
+      return new CalculatedValue<>(ThieleSmallFormulas.cms(frequency.orElseThrow(), mass.orElseThrow()));
     }
 
-    return new CalculatedValue<>(ThieleSmallFormulas.cms(frequency.orElseThrow(), mass.orElseThrow()));
+    // Vas is the suspension's equivalent air compliance volume.
+    // If both Mms and Cms are missing, Vas and Sd can recover Cms.
+    if (vas.optional().isPresent() && sd.optional().isPresent()) {
+      return new CalculatedValue<>(EnclosureFormulas.boxCompliance(
+          vas.optional().orElseThrow(), sd.optional().orElseThrow()));
+    }
+    return current;
   }
 
   private ParameterValue<Mass> resolveMms(ParameterValue<Mass> current, ParameterValue<org.enclosurefx.domain.quantity.Frequency> fs,
