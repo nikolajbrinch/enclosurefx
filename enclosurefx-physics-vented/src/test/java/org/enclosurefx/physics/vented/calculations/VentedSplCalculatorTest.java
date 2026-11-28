@@ -35,7 +35,9 @@ class VentedSplCalculatorTest {
   private final FrequencySweepCalculator<BigDecimal> sweepCalculator = new FrequencySweepCalculator<>(EVALUATOR);
 
   private final VentedFrequencyResponseCalculator<BigDecimal> responseCalculator = new VentedFrequencyResponseCalculator<>(
-      new VentedSystemTransferFunctionCalculator<>(new VentedTransferFunctionCalculator<>(sweepCalculator, EVALUATOR),
+      new VentedSystemTransferFunctionCalculator<>(
+          new VentedPhysicalTransferFunctionCalculator<>(
+              new VentedDriverSmallSignalCalculator<>(EVALUATOR), sweepCalculator, EVALUATOR),
           new FilterChainTransferFunctionCalculator<>(EVALUATOR), EVALUATOR), EVALUATOR);
 
   private final VentedDriverSmallSignalCalculator<BigDecimal> smallSignalCalculator =
