@@ -16,6 +16,12 @@ final class PrecisionStrategiesTest {
     assertInstanceOf(BigDecimalEvaluator.class, new PrecisePrecisionStrategy().evaluator());
     assertInstanceOf(BigDecimalEvaluator.class, new UltraPrecisePrecisionStrategy().evaluator());
     assertNotNull(new PrecisePrecisionStrategy().evaluator().one());
+    var precise = new PrecisePrecisionStrategy().evaluator();
+    var ultra = new UltraPrecisePrecisionStrategy().evaluator();
+    org.junit.jupiter.api.Assertions.assertEquals(34,
+        precise.divide(precise.one(), precise.fromInt(7)).precision());
+    org.junit.jupiter.api.Assertions.assertEquals(40,
+        ultra.divide(ultra.one(), ultra.fromInt(7)).precision());
     assertNotNull(new UltraPrecisePrecisionStrategy().evaluator().one());
   }
 
