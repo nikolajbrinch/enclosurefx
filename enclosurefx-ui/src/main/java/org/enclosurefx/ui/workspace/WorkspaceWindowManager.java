@@ -76,7 +76,9 @@ public final class WorkspaceWindowManager {
       var recent = settings.recentWorkspaces();
       if (!recent.isEmpty()) {
         var path = normalize(recent.getFirst());
-        if (Files.isRegularFile(path)) {
+        if (Files.notExists(path)) {
+          settings.removeRecentWorkspace(path);
+        } else if (Files.isRegularFile(path)) {
           try {
             var workspace = applicationContext.getWorkspaceSerializer().read(path);
             var session = WorkspaceSession.open(workspace, path);
@@ -108,6 +110,11 @@ public final class WorkspaceWindowManager {
   public void openWorkspace(Path path) {
     var normalizedPath = normalize(path);
 
+    if (Files.notExists(normalizedPath)) {
+      missingWorkspace(normalizedPath);
+      return;
+    }
+
     var existing = findOpenWorkspace(normalizedPath);
 
     if (existing.isPresent()) {
@@ -116,7 +123,17 @@ public final class WorkspaceWindowManager {
     }
 
     var reusable = findReusableWorkspace();
-    var workspace = applicationContext.getWorkspaceSerializer().read(normalizedPath);
+    final Workspace workspace;
+    try {
+      workspace = applicationContext.getWorkspaceSerializer().read(normalizedPath);
+    } catch (RuntimeException exception) {
+      // The file may disappear after the preflight check.
+      if (Files.notExists(normalizedPath)) {
+        missingWorkspace(normalizedPath);
+        return;
+      }
+      throw exception;
+    }
     var session = WorkspaceSession.open(workspace, normalizedPath);
 
     applicationContext.applicationSettingsService().addRecentWorkspace(normalizedPath);
@@ -127,6 +144,12 @@ public final class WorkspaceWindowManager {
     }
 
     showWorkspace(new Stage(), session);
+  }
+
+  private void missingWorkspace(Path path) {
+    applicationContext.applicationSettingsService().removeRecentWorkspace(path);
+    var owner = windows.values().stream().findFirst().orElse(null);
+    fileDialogs.showWorkspaceNotFound(owner, path);
   }
 
   private Optional<Map.Entry<WorkspaceSession, Stage>> findOpenWorkspace(Path path) {
