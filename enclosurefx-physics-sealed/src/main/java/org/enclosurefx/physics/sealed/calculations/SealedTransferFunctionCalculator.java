@@ -53,7 +53,8 @@ public final class SealedTransferFunctionCalculator<T> {
     var driverCompliance = driver.cms();
 
     var boxCompliance = values.boxCompliance();
-    var boxLossConductance = values.boxLossConductance();
+    var absorptionResistance = values.boxAbsorptionResistance();
+    var leakageConductance = values.boxLeakageConductance();
 
     var driverResistance =
         evaluator.divide(
@@ -86,37 +87,19 @@ public final class SealedTransferFunctionCalculator<T> {
               frequencyHz
           );
 
-      /*
-       * Box branch:
-       *
-       * Yb = G_loss + j*w*Cb
-       */
-      var boxSusceptance =
-          evaluator.multiply(
-              omega,
-              boxCompliance
-          );
-
-      var boxAdmittanceMagnitudeSquared =
-          evaluator.add(
-              evaluator.square(boxLossConductance),
-              evaluator.square(boxSusceptance)
-          );
-
-      /*
-       * Zb = 1 / Yb
-       */
-      var boxImpedanceReal =
-          evaluator.divide(
-              boxLossConductance,
-              boxAdmittanceMagnitudeSquared
-          );
-
-      var boxImpedanceImaginary =
-          evaluator.divide(
-              evaluator.negate(boxSusceptance),
-              boxAdmittanceMagnitudeSquared
-          );
+      // Cb and Rab in series, with independent leakage Gl in parallel.
+      // Zc = Rab - j/(omega*Cb), Yb = Gl + 1/Zc, Zb = 1/Yb.
+      var boxComplianceReactance = evaluator.divide(evaluator.one(), evaluator.multiply(omega, boxCompliance));
+      var complianceImpedanceMagnitudeSquared = evaluator.add(
+          evaluator.square(absorptionResistance), evaluator.square(boxComplianceReactance));
+      var boxAdmittanceReal = evaluator.add(leakageConductance,
+          evaluator.divide(absorptionResistance, complianceImpedanceMagnitudeSquared));
+      var boxAdmittanceImaginary = evaluator.divide(boxComplianceReactance, complianceImpedanceMagnitudeSquared);
+      var boxAdmittanceMagnitudeSquared = evaluator.add(
+          evaluator.square(boxAdmittanceReal), evaluator.square(boxAdmittanceImaginary));
+      var boxImpedanceReal = evaluator.divide(boxAdmittanceReal, boxAdmittanceMagnitudeSquared);
+      var boxImpedanceImaginary = evaluator.negate(
+          evaluator.divide(boxAdmittanceImaginary, boxAdmittanceMagnitudeSquared));
 
       /*
        * Mechanical impedance:
