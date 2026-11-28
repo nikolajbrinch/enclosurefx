@@ -19,8 +19,8 @@ public record Port(
             missing()
         ),
         missing(),
-        new FlushTermination(),
-        new FreeTermination()
+        new FreeTermination(),
+        new FlushTermination()
     );
   }
 
@@ -28,8 +28,8 @@ public record Port(
     return new Port(
         new CircularPortGeometry(missing()),
         missing(),
-        new FlushTermination(),
-        new FreeTermination()
+        new FreeTermination(),
+        new FlushTermination()
     );
   }
 
