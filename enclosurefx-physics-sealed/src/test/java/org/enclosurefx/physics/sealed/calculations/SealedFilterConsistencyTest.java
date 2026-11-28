@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import java.math.BigDecimal;
 import java.util.List;
 import org.enclosurefx.domain.filter.ButterworthFilter;
+import org.enclosurefx.domain.filter.Filter;
 import org.enclosurefx.domain.filter.FilterOrder;
 import org.enclosurefx.domain.filter.FilterPass;
 import org.enclosurefx.domain.quantity.Frequency;
@@ -80,7 +81,7 @@ class SealedFilterConsistencyTest {
 
     var frequency = Frequency.hertz("100");
     var sweep = new FrequencySweep(frequency, frequency, 1);
-    var filters = List.of(new ButterworthFilter(
+    List<Filter> filters = List.of(new ButterworthFilter(
         FilterPass.LOW, FilterOrder.of(1), frequency));
 
     var responseDb = responseCalculator.calculate(values, filters, sweep)
