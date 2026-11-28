@@ -31,7 +31,8 @@ class SealedCombinedQbTest {
     var reference = resolver.resolve(source.parameters(), Volume.litres("30"),
         missing(), supplied(QFactor.of("7"))).orElseThrow();
 
-    assertBigDecimalCloseTo(reference.boxLossConductance(), actual.boxLossConductance(), TOLERANCE);
+    assertBigDecimalCloseTo(reference.boxLeakageConductance(), actual.boxLeakageConductance(), TOLERANCE);
+    assertBigDecimalCloseTo(reference.boxAbsorptionResistance(), actual.boxAbsorptionResistance(), TOLERANCE);
     assertBigDecimalCloseTo(reference.qtc(), actual.qtc(), TOLERANCE);
     assertBigDecimalCloseTo(reference.systemResonance(), actual.systemResonance(), TOLERANCE);
   }
