@@ -86,8 +86,8 @@ public final class SealedParallelCalculationsOrchestrator<T> implements Calculat
 
     var effective = values.orElseThrow();
     var voltage = design.signal().value().voltage().value();
-    var response = kernel.submit(context -> sealedFrequencyResponseCalculator.calculate(effective, FrequencySweeps.AUDIO));
-    var groupDelay = kernel.submit(context -> sealedGroupDelayCalculator.calculate(effective, FrequencySweeps.AUDIO));
+    var response = kernel.submit(context -> sealedFrequencyResponseCalculator.calculate(effective, filters, FrequencySweeps.AUDIO));
+    var groupDelay = kernel.submit(context -> sealedGroupDelayCalculator.calculate(effective, filters, FrequencySweeps.AUDIO));
     var impedance = kernel.submit(context -> sealedImpedanceCalculator.calculate(effective, voltage, FrequencySweeps.AUDIO));
     var current = kernel.submit(context -> sealedCurrentCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
     var power = kernel.submit(context -> sealedPowerCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
