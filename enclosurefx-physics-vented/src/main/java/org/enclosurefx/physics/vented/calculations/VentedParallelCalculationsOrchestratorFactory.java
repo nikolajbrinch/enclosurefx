@@ -34,7 +34,9 @@ public final class VentedParallelCalculationsOrchestratorFactory {
     var ventedPowerCalculator = new VentedPowerCalculator<T>(ventedSmallSignalCalculator, driverExcitationCalculator, sweepCalculator, evaluator);
     var ventedExcursionCalculator = new VentedExcursionCalculator<T>(ventedSmallSignalCalculator, driverExcitationCalculator,
         sweepCalculator, evaluator);
-    var ventedSplCalculator = new VentedSplCalculator<T>(ventedFrequencyResponseCalculator, evaluator);
+    var ventedAcousticPressureCalculator = new VentedAcousticPressureCalculator<T>(ventedSmallSignalCalculator, evaluator);
+    var ventedSplCalculator = new VentedSplCalculator<T>(ventedAcousticPressureCalculator,
+        ventedFrequencyResponseCalculator, sweepCalculator, driverExcitationCalculator, evaluator);
     var ventedGroupDelayCalculator = new VentedGroupDelayCalculator<T>(ventedSystemTransferFunctionCalculator, evaluator);
     var ventedPortVelocityCalculator = new VentedPortVelocityCalculator<T>(ventedSmallSignalCalculator, driverExcitationCalculator,
         sweepCalculator, evaluator);
