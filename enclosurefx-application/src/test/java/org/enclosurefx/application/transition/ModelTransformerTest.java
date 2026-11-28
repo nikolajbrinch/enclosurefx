@@ -128,9 +128,14 @@ class ModelTransformerTest {
     var d = design();
     var original = vented(d);
     // Legacy/imported state with both values calculated.
+    // Start with non-default terminations so both dropdown commands
+    // change the acoustic end correction (defaults are Free/Flush).
     var calculatedState = original
         .withTuning(calculated(Frequency.hertz("59")))
-        .withPort(original.port().withLength(calculated(Length.millimetres("150"))));
+        .withPort(original.port()
+            .withInletTermination(new FlushTermination())
+            .withOutletTermination(new FreeTermination())
+            .withLength(calculated(Length.millimetres("150"))));
     d = d.withLoudspeaker(d.loudspeaker().withEnclosure(calculatedState));
 
     d = transformer.transform(new UpdatePortInletTerminationCommand(d.id(), new FreeTermination()), d);

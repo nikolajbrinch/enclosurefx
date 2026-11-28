@@ -9,6 +9,7 @@ public record EffectiveSealedEnclosureValues<T>(
     T combinedCompliance,
     T systemResonance,
     T qtc,
-    T boxLossConductance
+    T boxAbsorptionResistance,
+    T boxLeakageConductance
 ) {
 }

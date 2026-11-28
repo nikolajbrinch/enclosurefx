@@ -14,7 +14,14 @@ public final class DriverCharacteristicFormulas {
 
   private static final Value FOUR_PI_SQUARED = FormulaConstants.TWO_PI.pow(2);
 
-  private static final Value REFERENCE_SPL_1W = Values.decimal("112.1");
+  // 1 W acoustic output radiated into half-space at 1 m.
+  // SPL = 10*log10(rho*c/(2*pi*r^2*p_ref^2)), with r = 1 m.
+  private static final Value REFERENCE_SPL_1W =
+      AcousticConstants.AIR_DENSITY.kilogramsPerCubicMetre()
+          .multiply(AcousticConstants.SPEED_OF_SOUND.metresPerSecond())
+          .divide(FormulaConstants.TWO_PI
+              .multiply(AcousticConstants.REFERENCE_SOUND_PRESSURE.pascals().pow(2)))
+          .log10().multiply(Values.of(10));
 
   private static final Value REFERENCE_VOLTAGE = Values.decimal("2.83");
 

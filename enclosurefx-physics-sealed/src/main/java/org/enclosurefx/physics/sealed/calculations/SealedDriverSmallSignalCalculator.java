@@ -1,5 +1,7 @@
 package org.enclosurefx.physics.sealed.calculations;
 
+import static org.enclosurefx.physics.math.Complex.complex;
+
 import org.enclosurefx.domain.quantity.ComplexQuantity;
 import org.enclosurefx.domain.quantity.Current;
 import org.enclosurefx.domain.quantity.Frequency;
@@ -8,6 +10,7 @@ import org.enclosurefx.domain.quantity.Resistance;
 import org.enclosurefx.domain.quantity.Velocity;
 import org.enclosurefx.domain.quantity.Voltage;
 import org.enclosurefx.math.function.ValueEvaluator;
+import org.enclosurefx.physics.calculations.DriverElectromechanicalCalculator;
 import org.enclosurefx.physics.formulas.FormulaConstants;
 import org.enclosurefx.physics.sealed.EffectiveSealedEnclosureValues;
 import org.enclosurefx.physics.sealed.SealedDriverSmallSignalPoint;
@@ -16,9 +19,11 @@ import org.enclosurefx.physics.sealed.SealedDriverSmallSignalState;
 public final class SealedDriverSmallSignalCalculator<T> {
 
   private final ValueEvaluator<T> evaluator;
+  private final DriverElectromechanicalCalculator<T> electromechanicalCalculator;
 
   public SealedDriverSmallSignalCalculator(ValueEvaluator<T> evaluator) {
     this.evaluator = evaluator;
+    this.electromechanicalCalculator = new DriverElectromechanicalCalculator<>(evaluator);
   }
 
   public SealedDriverSmallSignalPoint calculate(
@@ -38,201 +43,64 @@ public final class SealedDriverSmallSignalCalculator<T> {
       ComplexQuantity<Voltage> voltage) {
 
     var driver = values.driver();
-
-    var frequencyHz = evaluator.apply(frequency.hertz());
-    var twoPi = evaluator.apply(FormulaConstants.TWO_PI);
-
-    var voltageReal = evaluator.apply(voltage.real().volts());
-    var voltageImaginary = evaluator.apply(voltage.imaginary().volts());
-
-    var re = driver.re();
-    var le = driver.le();
-    var mms = driver.mms();
-    var cms = driver.cms();
-    var rms = driver.rms();
-    var bl = driver.bl();
-
-    var boxCompliance = values.boxCompliance();
-    var boxLossConductance = values.boxLossConductance();
-
-    var omega = evaluator.multiply(twoPi, frequencyHz);
+    var omega = evaluator.multiply(
+        evaluator.apply(FormulaConstants.TWO_PI), evaluator.apply(frequency.hertz()));
 
     /*
-     * ---------------------------------------------------------
-     * BOX BRANCH
-     * ---------------------------------------------------------
+     * Sealed enclosure network:
      *
-     * Yb = G_loss + j*w*Cb
+     * Zc = Rab - j/(omega*Cb)
+     * Ybox = Gl + 1/Zc
+     * Zbox = 1/Ybox
      *
-     * Zb = 1 / Yb
+     * Qa is the series absorption resistance Rab; Ql is the
+     * independent parallel leakage conductance Gl.
      */
-    var boxSusceptance = evaluator.multiply(
-        omega,
-        boxCompliance);
-
+    var complianceReactance = evaluator.divide(
+        evaluator.one(), evaluator.multiply(omega, values.boxCompliance()));
+    var complianceImpedanceMagnitudeSquared = evaluator.add(
+        evaluator.square(values.boxAbsorptionResistance()),
+        evaluator.square(complianceReactance));
+    var boxAdmittanceReal = evaluator.add(
+        values.boxLeakageConductance(),
+        evaluator.divide(values.boxAbsorptionResistance(), complianceImpedanceMagnitudeSquared));
+    var boxAdmittanceImaginary = evaluator.divide(
+        complianceReactance, complianceImpedanceMagnitudeSquared);
     var boxAdmittanceMagnitudeSquared = evaluator.add(
-        evaluator.square(boxLossConductance),
-        evaluator.square(boxSusceptance));
-
-    var boxImpedanceReal = evaluator.divide(
-        boxLossConductance,
-        boxAdmittanceMagnitudeSquared);
-
-    var boxImpedanceImaginary = evaluator.divide(
-        evaluator.negate(boxSusceptance),
-        boxAdmittanceMagnitudeSquared);
+        evaluator.square(boxAdmittanceReal), evaluator.square(boxAdmittanceImaginary));
+    var boxImpedance = complex(
+        evaluator.divide(boxAdmittanceReal, boxAdmittanceMagnitudeSquared),
+        evaluator.negate(evaluator.divide(boxAdmittanceImaginary, boxAdmittanceMagnitudeSquared)));
 
     /*
-     * ---------------------------------------------------------
-     * DRIVER MECHANICAL IMPEDANCE
-     * ---------------------------------------------------------
-     *
-     * Zm =
-     *     Rms
-     *   + j*w*Mms
-     *   + 1/(j*w*Cms)
-     *   + Zb
+     * Share the driver electromechanical calculation with vented:
+     * Zm, Ze, voice-coil current and driver velocity must follow
+     * the same physical equations in both enclosure models.
      */
-    var suspensionReactance = evaluator.divide(
-        evaluator.one(),
-        evaluator.multiply(omega, cms));
+    var state = electromechanicalCalculator.calculate(
+        omega, driver.re(), driver.le(), driver.mms(), driver.cms(),
+        driver.rms(), driver.bl(), boxImpedance,
+        complex(evaluator.apply(voltage.real().volts()),
+            evaluator.apply(voltage.imaginary().volts())));
 
-    var mechanicalReal = evaluator.add(
-        rms,
-        boxImpedanceReal);
-
-    var mechanicalImaginary = evaluator.add(
-        evaluator.subtract(
-            evaluator.multiply(omega, mms),
-            suspensionReactance),
-        boxImpedanceImaginary);
-
-    var mechanicalMagnitudeSquared = evaluator.add(
-        evaluator.square(mechanicalReal),
-        evaluator.square(mechanicalImaginary));
-
-    /*
-     * ---------------------------------------------------------
-     * MOTIONAL ELECTRICAL IMPEDANCE
-     * ---------------------------------------------------------
-     *
-     * Zmot = Bl² / Zm
-     */
-    var blSquared = evaluator.square(bl);
-
-    var motionalReal = evaluator.divide(
-        evaluator.multiply(blSquared, mechanicalReal),
-        mechanicalMagnitudeSquared);
-
-    var motionalImaginary = evaluator.divide(
-        evaluator.negate(
-            evaluator.multiply(blSquared, mechanicalImaginary)),
-        mechanicalMagnitudeSquared);
-
-    /*
-     * ---------------------------------------------------------
-     * TOTAL ELECTRICAL IMPEDANCE
-     * ---------------------------------------------------------
-     *
-     * Ze = Re + j*w*Le + Zmot
-     */
-    var impedanceReal = evaluator.add(
-        re,
-        motionalReal);
-
-    var impedanceImaginary = evaluator.add(
-        evaluator.multiply(omega, le),
-        motionalImaginary);
-
-    var impedanceMagnitudeSquared = evaluator.add(
-        evaluator.square(impedanceReal),
-        evaluator.square(impedanceImaginary));
-
-    /*
-     * ---------------------------------------------------------
-     * VOICE-COIL CURRENT
-     * ---------------------------------------------------------
-     *
-     * I = U / Ze
-     *
-     * (Ur + jUi) / (R + jX)
-     *
-     * Ir = (Ur*R + Ui*X) / |Ze|²
-     * Ii = (Ui*R - Ur*X) / |Ze|²
-     */
-    var currentReal = evaluator.divide(
-        evaluator.add(
-            evaluator.multiply(voltageReal, impedanceReal),
-            evaluator.multiply(voltageImaginary, impedanceImaginary)),
-        impedanceMagnitudeSquared);
-
-    var currentImaginary = evaluator.divide(
-        evaluator.subtract(
-            evaluator.multiply(voltageImaginary, impedanceReal),
-            evaluator.multiply(voltageReal, impedanceImaginary)),
-        impedanceMagnitudeSquared);
-
-    /*
-     * ---------------------------------------------------------
-     * ELECTROMAGNETIC FORCE
-     * ---------------------------------------------------------
-     *
-     * F = Bl * I
-     */
-    var forceReal = evaluator.multiply(
-        bl,
-        currentReal);
-
-    var forceImaginary = evaluator.multiply(
-        bl,
-        currentImaginary);
-
-    /*
-     * ---------------------------------------------------------
-     * DRIVER VELOCITY
-     * ---------------------------------------------------------
-     *
-     * v = F / Zm
-     */
-    var velocityReal = evaluator.divide(
-        evaluator.add(
-            evaluator.multiply(forceReal, mechanicalReal),
-            evaluator.multiply(forceImaginary, mechanicalImaginary)),
-        mechanicalMagnitudeSquared);
-
-    var velocityImaginary = evaluator.divide(
-        evaluator.subtract(
-            evaluator.multiply(forceImaginary, mechanicalReal),
-            evaluator.multiply(forceReal, mechanicalImaginary)),
-        mechanicalMagnitudeSquared);
-
-    /*
-     * ---------------------------------------------------------
-     * DRIVER EXCURSION
-     * ---------------------------------------------------------
-     *
-     * |x| = |v| / w
-     */
-    var velocityMagnitude = evaluator.hypot(
-        velocityReal,
-        velocityImaginary);
-
-    var excursionMetres = evaluator.divide(
-        velocityMagnitude,
-        omega);
+    var impedance = state.electricalImpedance();
+    var current = state.current();
+    var velocity = state.driverVelocity();
+    var excursion = evaluator.divide(
+        evaluator.hypot(velocity.real(), velocity.imaginary()), omega);
 
     return new SealedDriverSmallSignalPoint(
         frequency,
         new SealedDriverSmallSignalState(
             new ComplexQuantity<>(
-                Resistance.ohms(evaluator.toValue(impedanceReal)),
-                Resistance.ohms(evaluator.toValue(impedanceImaginary))),
+                Resistance.ohms(evaluator.toValue(impedance.real())),
+                Resistance.ohms(evaluator.toValue(impedance.imaginary()))),
             new ComplexQuantity<>(
-                Current.amperes(evaluator.toValue(currentReal)),
-                Current.amperes(evaluator.toValue(currentImaginary))),
+                Current.amperes(evaluator.toValue(current.real())),
+                Current.amperes(evaluator.toValue(current.imaginary()))),
             new ComplexQuantity<>(
-                Velocity.metresPerSecond(evaluator.toValue(velocityReal)),
-                Velocity.metresPerSecond(evaluator.toValue(velocityImaginary))),
-            Length.metres(evaluator.toValue(excursionMetres))));
+                Velocity.metresPerSecond(evaluator.toValue(velocity.real())),
+                Velocity.metresPerSecond(evaluator.toValue(velocity.imaginary()))),
+            Length.metres(evaluator.toValue(excursion))));
   }
 }

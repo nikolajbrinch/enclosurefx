@@ -5,6 +5,7 @@ import org.enclosurefx.domain.driver.ThieleSmallParameters;
 import org.enclosurefx.domain.parameter.ParameterValue;
 import org.enclosurefx.domain.quantity.Compliance;
 import org.enclosurefx.domain.quantity.Frequency;
+import org.enclosurefx.domain.quantity.Inductance;
 import org.enclosurefx.domain.quantity.QFactor;
 import org.enclosurefx.domain.quantity.Volume;
 import org.enclosurefx.math.Value;
@@ -44,7 +45,7 @@ public final class EffectiveSealedEnclosureValuesResolver<T> {
     var bl = effective.bl().optional();
     var rms = effective.rms().optional();
 
-    if (fs.isEmpty() || qes.isEmpty() || qms.isEmpty() || qts.isEmpty() || vas.isEmpty() || re.isEmpty() || le.isEmpty() || sd.isEmpty()
+    if (fs.isEmpty() || qes.isEmpty() || qms.isEmpty() || qts.isEmpty() || vas.isEmpty() || re.isEmpty() || sd.isEmpty()
         || mms.isEmpty() || cms.isEmpty() || bl.isEmpty() || rms.isEmpty()) {
       return Optional.empty();
     }
@@ -55,7 +56,8 @@ public final class EffectiveSealedEnclosureValuesResolver<T> {
     var qtsValue = qts.orElseThrow();
     var vasValue = vas.orElseThrow();
     var reValue = re.orElseThrow();
-    var leValue = le.orElseThrow();
+    // Unspecified inductance means an ideal voice coil (Le=0) for small-signal modelling.
+    var leValue = le.orElse(Inductance.henries("0"));
     var sdValue = sd.orElseThrow();
     var mmsValue = mms.orElseThrow();
     var cmsValue = cms.orElseThrow();
@@ -65,8 +67,9 @@ public final class EffectiveSealedEnclosureValuesResolver<T> {
     var boxCompliance = EnclosureFormulas.boxCompliance(enclosureVolume, sdValue);
     var combinedCompliance = EnclosureFormulas.combinedCompliance(cmsValue, boxCompliance);
     var systemResonance = SealedEnclosureFormulas.resonanceFrequency(mmsValue, combinedCompliance);
-    var boxLossConductance = lossConductance(qa, systemResonance, boxCompliance)
-        .add(lossConductance(ql, systemResonance, boxCompliance));
+    // In the physical network Qa dissipates in series with Cb; Ql leaks in parallel.
+    var boxAbsorptionResistance = absorptionResistance(qa, systemResonance, boxCompliance);
+    var boxLeakageConductance = lossConductance(ql, systemResonance, boxCompliance);
     var qtc = SealedEnclosureFormulas.effectiveQtc(qtsValue, vasValue, enclosureVolume, qa, ql);
     var driver = new EffectiveThieleSmallValues<>(evaluator.apply(fsValue.hertz()), evaluator.apply(qesValue.value()),
         evaluator.apply(qmsValue.value()), evaluator.apply(qtsValue.value()),
@@ -83,9 +86,20 @@ public final class EffectiveSealedEnclosureValuesResolver<T> {
             evaluator.apply(combinedCompliance.metresPerNewton()),
             evaluator.apply(systemResonance.hertz()),
             evaluator.apply(qtc.value()),
-            evaluator.apply(boxLossConductance)
+            evaluator.apply(boxAbsorptionResistance),
+            evaluator.apply(boxLeakageConductance)
         )
     );
+  }
+
+  private Value absorptionResistance(ParameterValue<QFactor> qa, Frequency referenceFrequency, Compliance boxCompliance) {
+    return qa.optional()
+        .map(q -> Values.decimal("1").divide(
+            org.enclosurefx.physics.formulas.FormulaConstants.TWO_PI
+                .multiply(referenceFrequency.hertz())
+                .multiply(boxCompliance.metresPerNewton())
+                .multiply(q.value())))
+        .orElse(Values.decimal("0"));
   }
 
   private Value lossConductance(ParameterValue<QFactor> lossQ, Frequency referenceFrequency, Compliance boxCompliance) {

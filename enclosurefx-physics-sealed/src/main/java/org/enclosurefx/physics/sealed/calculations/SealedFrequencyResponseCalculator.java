@@ -1,6 +1,8 @@
 package org.enclosurefx.physics.sealed.calculations;
 
 import java.util.ArrayList;
+import java.util.List;
+import org.enclosurefx.domain.filter.Filter;
 import org.enclosurefx.domain.quantity.Decibel;
 import org.enclosurefx.math.function.ValueEvaluator;
 import org.enclosurefx.physics.FrequencyResponse;
@@ -10,39 +12,41 @@ import org.enclosurefx.physics.FrequencySweep;
 import org.enclosurefx.physics.calculations.FrequencySweepCalculator;
 import org.enclosurefx.physics.sealed.EffectiveSealedEnclosureValues;
 
+/**
+ * Sealed magnitude response uses the same complex physical transfer as group delay.
+ * In particular, box losses must not be approximated independently via Qtc.
+ */
 public final class SealedFrequencyResponseCalculator<T> {
 
-  private final FrequencySweepCalculator<T> sweepCalculator;
+  private final SealedTransferFunctionCalculator<T> transferCalculator;
   private final ValueEvaluator<T> evaluator;
 
   public SealedFrequencyResponseCalculator(FrequencySweepCalculator<T> sweepCalculator, ValueEvaluator<T> evaluator) {
-    this.sweepCalculator = sweepCalculator;
-    this.evaluator = evaluator;
+    this(new SealedTransferFunctionCalculator<>(sweepCalculator, evaluator), evaluator);
+  }
+
+  public SealedFrequencyResponseCalculator(SealedTransferFunctionCalculator<T> transferCalculator,
+      ValueEvaluator<T> evaluator) {
+    this.transferCalculator = java.util.Objects.requireNonNull(transferCalculator);
+    this.evaluator = java.util.Objects.requireNonNull(evaluator);
   }
 
   public FrequencyResponseResult calculate(EffectiveSealedEnclosureValues<T> values, FrequencySweep sweep) {
-    var fcHz = values.systemResonance();
-    var qtc = values.qtc();
+    return calculate(values, List.of(), sweep);
+  }
 
-    var frequencies = sweepCalculator.calculate(sweep);
+  public FrequencyResponseResult calculate(EffectiveSealedEnclosureValues<T> values, List<Filter> filters, FrequencySweep sweep) {
+    var transfer = transferCalculator.calculate(values, filters, sweep);
+    var points = new ArrayList<FrequencyResponsePoint>(transfer.points().size());
 
-    var points = new ArrayList<FrequencyResponsePoint>(frequencies.size());
-
-    for (var frequency : frequencies) {
-      var frequencyHz = evaluator.apply(frequency.hertz());
-      var r = evaluator.divide(frequencyHz, fcHz);
-      var r2 = evaluator.square(r);
-      var r4 = evaluator.square(r2);
-      var qtcSquared = evaluator.square(qtc);
-      var oneMinusR2 = evaluator.subtract(evaluator.one(), r2);
-      var magnitudeSquared = evaluator.divide(r4, evaluator.add(evaluator.square(oneMinusR2), evaluator.divide(r2, qtcSquared)));
-      var magnitudeDb = evaluator.multiply(evaluator.ten(), evaluator.log10(magnitudeSquared));
-
-      points.add(new FrequencyResponsePoint(frequency, new Decibel(evaluator.toValue(magnitudeDb))));
+    for (var point : transfer.points()) {
+      var real = evaluator.apply(point.value().real());
+      var imaginary = evaluator.apply(point.value().imaginary());
+      var magnitudeSquared = evaluator.add(evaluator.square(real), evaluator.square(imaginary));
+      var decibels = evaluator.multiply(evaluator.ten(), evaluator.log10(magnitudeSquared));
+      points.add(new FrequencyResponsePoint(point.frequency(), new Decibel(evaluator.toValue(decibels))));
     }
 
-    return new FrequencyResponseResult(
-        new FrequencyResponse(points),
-        null);
+    return new FrequencyResponseResult(new FrequencyResponse(points), null);
   }
 }

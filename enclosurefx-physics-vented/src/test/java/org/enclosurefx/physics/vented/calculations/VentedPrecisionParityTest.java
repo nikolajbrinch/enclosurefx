@@ -4,7 +4,6 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.Assertions.fail;
 
-import java.math.BigDecimal;
 import java.math.MathContext;
 import java.util.ArrayList;
 import java.util.List;
@@ -64,7 +63,8 @@ final class VentedPrecisionParityTest {
 
     var sweepCalculator = new FrequencySweepCalculator<>(evaluator);
     var filters = new FilterChainTransferFunctionCalculator<>(evaluator);
-    var enclosure = new VentedTransferFunctionCalculator<>(sweepCalculator, evaluator);
+    var enclosure = new VentedPhysicalTransferFunctionCalculator<>(
+        new VentedDriverSmallSignalCalculator<>(evaluator), sweepCalculator, evaluator);
     var system = new VentedSystemTransferFunctionCalculator<>(enclosure, filters, evaluator);
     var responseCalculator = new VentedFrequencyResponseCalculator<>(system, evaluator);
     var splCalculator = new VentedSplCalculator<>(responseCalculator, evaluator);
