@@ -8,6 +8,12 @@ import java.math.BigDecimal;
 
 import java.util.List;
 import org.enclosurefx.domain.parameter.SuppliedValue;
+import org.enclosurefx.domain.filter.ButterworthFilter;
+import org.enclosurefx.domain.filter.Filter;
+import org.enclosurefx.domain.filter.FilterOrder;
+import org.enclosurefx.domain.filter.FilterPass;
+import org.enclosurefx.physics.calculations.DriverExcitationCalculator;
+import org.enclosurefx.physics.formulas.AcousticConstants;
 import org.enclosurefx.domain.quantity.Area;
 import org.enclosurefx.domain.quantity.Frequency;
 import org.enclosurefx.domain.quantity.QFactor;
@@ -29,10 +35,19 @@ class VentedSplCalculatorTest {
   private final FrequencySweepCalculator<BigDecimal> sweepCalculator = new FrequencySweepCalculator<>(EVALUATOR);
 
   private final VentedFrequencyResponseCalculator<BigDecimal> responseCalculator = new VentedFrequencyResponseCalculator<>(
-      new VentedSystemTransferFunctionCalculator<>(new VentedTransferFunctionCalculator<>(sweepCalculator, EVALUATOR),
+      new VentedSystemTransferFunctionCalculator<>(
+          new VentedPhysicalTransferFunctionCalculator<>(
+              new VentedDriverSmallSignalCalculator<>(EVALUATOR), sweepCalculator, EVALUATOR),
           new FilterChainTransferFunctionCalculator<>(EVALUATOR), EVALUATOR), EVALUATOR);
 
-  private final VentedSplCalculator<BigDecimal> calculator = new VentedSplCalculator<>(responseCalculator, EVALUATOR);
+  private final VentedDriverSmallSignalCalculator<BigDecimal> smallSignalCalculator =
+      new VentedDriverSmallSignalCalculator<>(EVALUATOR);
+  private final VentedAcousticPressureCalculator<BigDecimal> pressureCalculator =
+      new VentedAcousticPressureCalculator<>(smallSignalCalculator, EVALUATOR);
+  private final DriverExcitationCalculator<BigDecimal> excitationCalculator =
+      new DriverExcitationCalculator<>(new FilterChainTransferFunctionCalculator<>(EVALUATOR), EVALUATOR);
+  private final VentedSplCalculator<BigDecimal> calculator = new VentedSplCalculator<>(
+      pressureCalculator, responseCalculator, sweepCalculator, excitationCalculator, EVALUATOR);
 
   private final EffectiveVentedEnclosureValues<BigDecimal> values = createValues();
 
@@ -50,19 +65,37 @@ class VentedSplCalculatorTest {
   }
 
   @Test
-  void splIsVoltageSensitivityPlusFrequencyResponseAtReferenceVoltage() {
+  void splIsDerivedFromThePhysicalPressureAcrossTheSweep() {
     var sweep = new FrequencySweep(Frequency.hertz("20"), Frequency.hertz("200"), 12);
-    var frequencyResponseResult = responseCalculator.calculate(values, List.of(), sweep);
-    var splResponse = calculator.calculate(values, Voltage.volts("2.83"), List.of(), sweep);
-    var voltageSensitivity = values.driver().characteristics().voltageSensitivity();
-    assertEquals(frequencyResponseResult.response().points().size(), splResponse.response().points().size());
+    var voltage = Voltage.volts("2.83");
+    var splResponse = calculator.calculate(values, voltage, List.of(), sweep);
 
-    for (var i = 0; i < frequencyResponseResult.response().points().size(); i++) {
-      var responseDb = EVALUATOR.apply(frequencyResponseResult.response().points().get(i).magnitude().decibels());
-      var expectedSpl = EVALUATOR.add(voltageSensitivity, responseDb);
-      var actualSpl = splResponse.response().points().get(i).spl().decibels();
-      assertValueCloseTo(EVALUATOR.toValue(expectedSpl), actualSpl, TOLERANCE);
+    for (var point : splResponse.response().points()) {
+      var pressure = pressureCalculator.calculate(values, point.frequency(), voltage).value();
+      var real = EVALUATOR.apply(pressure.real().pascals());
+      var imaginary = EVALUATOR.apply(pressure.imaginary().pascals());
+      var magnitude = EVALUATOR.hypot(real, imaginary);
+      var expectedSpl = EVALUATOR.multiply(EVALUATOR.fromInt(20),
+          EVALUATOR.log10(EVALUATOR.divide(magnitude,
+              EVALUATOR.apply(AcousticConstants.REFERENCE_SOUND_PRESSURE.pascals()))));
+      assertValueCloseTo(EVALUATOR.toValue(expectedSpl), point.spl().decibels(), TOLERANCE);
     }
+  }
+
+  @Test
+  void filtersAttenuatePhysicalSplByThreeDecibelsAtCutoff() {
+    var frequency = Frequency.hertz("100");
+    var sweep = new FrequencySweep(frequency, frequency, 1);
+    List<Filter> filters = List.of(
+        new ButterworthFilter(FilterPass.LOW, FilterOrder.of(1), frequency));
+
+    var unfiltered = calculator.calculate(values, Voltage.volts("2.83"), List.of(), sweep)
+        .response().points().getFirst().spl().decibels();
+    var filtered = calculator.calculate(values, Voltage.volts("2.83"), filters, sweep)
+        .response().points().getFirst().spl().decibels();
+
+    assertEquals(-10.0 * Math.log10(2.0),
+        EVALUATOR.toDouble(filtered) - EVALUATOR.toDouble(unfiltered), 1.0e-8);
   }
 
   @Test
