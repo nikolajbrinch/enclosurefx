@@ -1,6 +1,10 @@
 package org.enclosurefx.physics.sealed.calculations;
 
 import java.util.ArrayList;
+import java.util.List;
+import org.enclosurefx.domain.filter.Filter;
+import org.enclosurefx.physics.calculations.FilterChainTransferFunctionCalculator;
+import org.enclosurefx.physics.math.ComplexMath;
 
 import org.enclosurefx.math.ComplexValue;
 import org.enclosurefx.math.function.ValueEvaluator;
@@ -15,6 +19,8 @@ public final class SealedTransferFunctionCalculator<T> {
 
   private final FrequencySweepCalculator<T> sweepCalculator;
   private final ValueEvaluator<T> evaluator;
+  private final FilterChainTransferFunctionCalculator<T> filterCalculator;
+  private final ComplexMath<T> complexMath;
 
   public SealedTransferFunctionCalculator(
       FrequencySweepCalculator<T> sweepCalculator,
@@ -22,11 +28,19 @@ public final class SealedTransferFunctionCalculator<T> {
 
     this.sweepCalculator = sweepCalculator;
     this.evaluator = evaluator;
+    this.filterCalculator = new FilterChainTransferFunctionCalculator<>(evaluator);
+    this.complexMath = new ComplexMath<>(evaluator);
   }
 
   public SealedTransferFunctionResponse calculate(
       EffectiveSealedEnclosureValues<T> values,
       FrequencySweep sweep) {
+
+    return calculate(values, List.of(), sweep);
+  }
+
+  public SealedTransferFunctionResponse calculate(
+      EffectiveSealedEnclosureValues<T> values, List<Filter> filters, FrequencySweep sweep) {
 
     var driver = values.driver();
 
@@ -177,15 +191,11 @@ public final class SealedTransferFunctionCalculator<T> {
               mechanicalMagnitudeSquared
           );
 
-      points.add(
-          new SealedTransferFunctionPoint(
-              frequency,
-              new ComplexValue(
-                  evaluator.toValue(responseReal),
-                  evaluator.toValue(responseImaginary)
-              )
-          )
-      );
+      var enclosureTransfer = new ComplexValue(evaluator.toValue(responseReal), evaluator.toValue(responseImaginary));
+      var filterTransfer = filterCalculator.calculate(filters, frequency);
+      var systemTransfer = complexMath.multiply(
+          complexMath.fromValue(enclosureTransfer), complexMath.fromValue(filterTransfer));
+      points.add(new SealedTransferFunctionPoint(frequency, complexMath.toValue(systemTransfer)));
     }
 
     return new SealedTransferFunctionResponse(points);
