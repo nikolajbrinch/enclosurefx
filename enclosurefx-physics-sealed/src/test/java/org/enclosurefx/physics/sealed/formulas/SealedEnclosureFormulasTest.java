@@ -2,6 +2,7 @@ package org.enclosurefx.physics.sealed.formulas;
 
 import static org.enclosurefx.test.TestMath.assertBigDecimalCloseTo;
 import static org.enclosurefx.test.TestMath.evaluate;
+import static org.enclosurefx.domain.parameter.Parameters.supplied;
 
 import org.enclosurefx.domain.quantity.Frequency;
 import org.enclosurefx.domain.quantity.QFactor;
@@ -96,4 +97,18 @@ class SealedEnclosureFormulasTest {
         "0.000000000000001"
     );
   }
+  @Test
+  void sealedEffectiveQtcWeightsLossesByBoxStiffnessFraction() {
+    // alpha=2, nominal Qtc=0.25*sqrt(3), Qa=5, Ql=10.
+    // 1/Qeff = 1/Qtc + (alpha/(alpha+1))*(1/Qa+1/Ql).
+    var qa = supplied(QFactor.of("5"));
+    var ql = supplied(QFactor.of("10"));
+    var actual = SealedEnclosureFormulas.effectiveQtc(
+        QFactor.of("0.25"), Volume.litres("48"), Volume.litres("24"), qa, ql);
+    double nominal = 0.25 * Math.sqrt(3.0);
+    double expected = 1.0 / (1.0 / nominal + (2.0 / 3.0) * (1.0 / 5.0 + 1.0 / 10.0));
+    org.junit.jupiter.api.Assertions.assertEquals(expected,
+        evaluate(actual.value()).doubleValue(), 1.0e-12);
+  }
+
 }

@@ -53,32 +53,29 @@ class VentedAcousticPressureCalculatorTest {
 
     var portVolumeVelocity =
         state.portVolumeVelocity();
+    var leakageVolumeVelocity = state.leakageVolumeVelocity();
 
     /*
      * Current acoustic reference convention:
      *
-     *   U = Ud - Up
+     *   U = Ud - Up - Uleak
      */
     var volumeVelocityReal =
         EVALUATOR.subtract(
-            EVALUATOR.apply(
-                driverVolumeVelocity.real()
-                    .cubicMetresPerSecond()),
-            EVALUATOR.apply(
-                portVolumeVelocity.real()
-                    .cubicMetresPerSecond()));
+            EVALUATOR.subtract(
+                EVALUATOR.apply(driverVolumeVelocity.real().cubicMetresPerSecond()),
+                EVALUATOR.apply(portVolumeVelocity.real().cubicMetresPerSecond())),
+            EVALUATOR.apply(leakageVolumeVelocity.real().cubicMetresPerSecond()));
 
     var volumeVelocityImaginary =
         EVALUATOR.subtract(
-            EVALUATOR.apply(
-                driverVolumeVelocity.imaginary()
-                    .cubicMetresPerSecond()),
-            EVALUATOR.apply(
-                portVolumeVelocity.imaginary()
-                    .cubicMetresPerSecond()));
+            EVALUATOR.subtract(
+                EVALUATOR.apply(driverVolumeVelocity.imaginary().cubicMetresPerSecond()),
+                EVALUATOR.apply(portVolumeVelocity.imaginary().cubicMetresPerSecond())),
+            EVALUATOR.apply(leakageVolumeVelocity.imaginary().cubicMetresPerSecond()));
 
     /*
-     * k = omega * rho / (4*pi*r)
+     * k = omega * rho / (2*pi*r)
      *
      * with r = 1 m.
      */
@@ -97,17 +94,12 @@ class VentedAcousticPressureCalculatorTest {
             AcousticConstants.AIR_DENSITY
                 .kilogramsPerCubicMetre());
 
-    var fourPi =
-        EVALUATOR.multiply(
-            EVALUATOR.two(),
-            twoPi);
-
     var pressureFactor =
         EVALUATOR.divide(
             EVALUATOR.multiply(
                 omega,
                 airDensity),
-            fourPi);
+            twoPi);
 
     /*
      * p = j * k * U

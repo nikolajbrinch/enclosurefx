@@ -4,6 +4,7 @@ import java.util.Optional;
 import org.enclosurefx.domain.parameter.ParameterValue;
 import org.enclosurefx.domain.quantity.Area;
 import org.enclosurefx.domain.quantity.Frequency;
+import org.enclosurefx.domain.quantity.Inductance;
 import org.enclosurefx.domain.quantity.QFactor;
 import org.enclosurefx.domain.quantity.Volume;
 import org.enclosurefx.math.Rational;
@@ -56,7 +57,7 @@ public final class EffectiveVentedEnclosureValuesResolver<T> {
 
     var voltageSensitivity = characteristics.voltageSensitivity().optional();
 
-    if (fs.isEmpty() || qes.isEmpty() || qms.isEmpty() || qts.isEmpty() || vas.isEmpty() || re.isEmpty() || le.isEmpty() || sd.isEmpty()
+    if (fs.isEmpty() || qes.isEmpty() || qms.isEmpty() || qts.isEmpty() || vas.isEmpty() || re.isEmpty() || sd.isEmpty()
         || mms.isEmpty() || cms.isEmpty() || bl.isEmpty() || rms.isEmpty() || referenceEfficiency.isEmpty() || sensitivity.isEmpty()
         || voltageSensitivity.isEmpty()) {
       return Optional.empty();
@@ -68,7 +69,8 @@ public final class EffectiveVentedEnclosureValuesResolver<T> {
     var qtsValue = qts.orElseThrow();
     var vasValue = vas.orElseThrow();
     var reValue = re.orElseThrow();
-    var leValue = le.orElseThrow();
+    // Unspecified inductance means an ideal voice coil (Le=0) for small-signal modelling.
+    var leValue = le.orElse(Inductance.henries("0"));
     var sdValue = sd.orElseThrow();
     var mmsValue = mms.orElseThrow();
     var cmsValue = cms.orElseThrow();

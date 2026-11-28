@@ -52,30 +52,26 @@ public final class SealedEnclosureFormulas {
         q.value().divide(FormulaConstants.TWO_PI.multiply(referenceFrequency.hertz()).multiply(compliance.metresPerNewton())));
   }
 
-  /*
-   * Simple analytical approximation.
+  /**
+   * Small-loss approximation for the equivalent closed-box Q near resonance.
    *
-   * Useful as a convenience formula, but it should not
-   * drive the high-fidelity small-signal model.
+   * The normalized damping contribution of either enclosure loss is reduced
+   * by the box stiffness fraction alpha/(1+alpha). The full network must be
+   * used for response and phase: a lossy box is not exactly second-order.
    */
-  public static QFactor effectiveQtc(QFactor qts, Volume vas, Volume enclosureVolume, ParameterValue<QFactor> qa,
-      ParameterValue<QFactor> ql) {
-    var qtc = qtc(qts, vas, enclosureVolume);
+  public static QFactor effectiveQtc(QFactor qts, Volume vas, Volume enclosureVolume,
+      ParameterValue<QFactor> qa, ParameterValue<QFactor> ql) {
+    var alpha = vas.cubicMetres().divide(enclosureVolume.cubicMetres());
+    var nominalQtc = qtc(qts, vas, enclosureVolume).value();
+    var boxStiffnessFraction = alpha.divide(alpha.add(1));
 
-    return effectiveQtc(qtc, qa, ql);
-  }
-
-  public static QFactor effectiveQtc(QFactor qtc, ParameterValue<QFactor> qa, ParameterValue<QFactor> ql) {
-    Value inverseQ = qtc.value().reciprocal();
-
+    Value inverseQ = nominalQtc.reciprocal();
     if (qa.optional().isPresent()) {
-      inverseQ = inverseQ.add(qa.optional().orElseThrow().value().reciprocal());
+      inverseQ = inverseQ.add(boxStiffnessFraction.divide(qa.optional().orElseThrow().value()));
     }
-
     if (ql.optional().isPresent()) {
-      inverseQ = inverseQ.add(ql.optional().orElseThrow().value().reciprocal());
+      inverseQ = inverseQ.add(boxStiffnessFraction.divide(ql.optional().orElseThrow().value()));
     }
-
     return new QFactor(inverseQ.reciprocal());
   }
 }

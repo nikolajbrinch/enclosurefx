@@ -23,13 +23,13 @@ public final class SealedParallelCalculationsOrchestratorFactory {
     var sweepCalculator = new FrequencySweepCalculator<T>(evaluator);
     var sealedValuesResolver = new EffectiveSealedEnclosureValuesResolver<T>(thieleSmallResolver, evaluator);
     var sealedSmallSignalCalculator = new SealedDriverSmallSignalCalculator<T>(evaluator);
-    var sealedFrequencyResponseCalculator = new SealedFrequencyResponseCalculator<T>(sweepCalculator, evaluator);
+    var sealedTransferFunctionCalculator = new SealedTransferFunctionCalculator<T>(sweepCalculator, evaluator);
+    var sealedFrequencyResponseCalculator = new SealedFrequencyResponseCalculator<T>(sealedTransferFunctionCalculator, evaluator);
     var sealedImpedanceCalculator = new SealedImpedanceCalculator<T>(sealedSmallSignalCalculator, sweepCalculator, evaluator);
     var sealedCurrentCalculator = new SealedCurrentCalculator<T>(sealedSmallSignalCalculator, driverExcitationCalculator, sweepCalculator, evaluator);
     var sealedPowerCalculator = new SealedPowerCalculator<T>(sealedSmallSignalCalculator, driverExcitationCalculator, sweepCalculator, evaluator);
-    var sealedExcursionCalculator = new SealedExcursionCalculator<T>(sealedSmallSignalCalculator, sweepCalculator);
-    var sealedSplCalculator = new SealedSplCalculator<T>(sealedSmallSignalCalculator, sweepCalculator, evaluator);
-    var sealedTransferFunctionCalculator = new SealedTransferFunctionCalculator<T>(sweepCalculator, evaluator);
+    var sealedExcursionCalculator = new SealedExcursionCalculator<T>(sealedSmallSignalCalculator, sweepCalculator, driverExcitationCalculator);
+    var sealedSplCalculator = new SealedSplCalculator<T>(sealedSmallSignalCalculator, sweepCalculator, driverExcitationCalculator, evaluator);
     var sealedGroupDelayCalculator = new SealedGroupDelayCalculator<T>(sealedTransferFunctionCalculator, evaluator);
 
     return new SealedParallelCalculationsOrchestrator<T>(kernel, effectiveDriverResolver, sealedValuesResolver,
