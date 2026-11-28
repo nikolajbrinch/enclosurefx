@@ -98,7 +98,7 @@ final class SealedPrecisionParityTest {
         evaluator);
 
     var response = new SealedFrequencyResponseCalculator<>(
-        sweep,
+        transfer,
         evaluator)
         .calculate(values, SWEEP)
         .response()
