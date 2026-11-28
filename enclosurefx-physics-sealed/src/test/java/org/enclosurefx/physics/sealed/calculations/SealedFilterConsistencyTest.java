@@ -18,6 +18,7 @@ import org.enclosurefx.physics.calculations.DriverExcitationCalculator;
 import org.enclosurefx.physics.calculations.FilterChainTransferFunctionCalculator;
 import org.enclosurefx.physics.calculations.FrequencySweepCalculator;
 import org.enclosurefx.physics.calculations.ThieleSmallResolver;
+import org.enclosurefx.physics.formulas.AcousticConstants;
 import org.enclosurefx.test.TestDrivers;
 import org.junit.jupiter.api.Test;
 
@@ -60,4 +61,49 @@ class SealedFilterConsistencyTest {
     assertEquals(-10.0 * Math.log10(2.0),
         EVALUATOR.toDouble(filteredSpl) - EVALUATOR.toDouble(unfilteredSpl), 1.0e-8);
   }
+  @Test
+  void sealedSplAndFrequencyResponseUseTheSamePhysicalTransfer() {
+    var values = new EffectiveSealedEnclosureValuesResolver<BigDecimal>(
+        new ThieleSmallResolver(), EVALUATOR)
+        .resolve(TestDrivers.eighteenSound10NW650Supplied().parameters(),
+            Volume.litres("30"), supplied(QFactor.of("70")), supplied(QFactor.of("20")))
+        .orElseThrow();
+
+    var sweepCalculator = new FrequencySweepCalculator<BigDecimal>(EVALUATOR);
+    var transfer = new SealedTransferFunctionCalculator<>(sweepCalculator, EVALUATOR);
+    var responseCalculator = new SealedFrequencyResponseCalculator<>(transfer, EVALUATOR);
+    var excitationCalculator = new DriverExcitationCalculator<>(
+        new FilterChainTransferFunctionCalculator<>(EVALUATOR), EVALUATOR);
+    var splCalculator = new SealedSplCalculator<>(
+        new SealedDriverSmallSignalCalculator<>(EVALUATOR),
+        sweepCalculator, excitationCalculator, EVALUATOR);
+
+    var frequency = Frequency.hertz("100");
+    var sweep = new FrequencySweep(frequency, frequency, 1);
+    var filters = List.of(new ButterworthFilter(
+        FilterPass.LOW, FilterOrder.of(1), frequency));
+
+    var responseDb = responseCalculator.calculate(values, filters, sweep)
+        .response().points().getFirst().magnitude().decibels();
+    var splDb = splCalculator.calculate(values, Voltage.volts("1"), filters, sweep)
+        .response().points().getFirst().spl().decibels();
+
+    // p(1m) = rho * omega * Sd * |v| / (2*pi)
+    // H = omega * Mms * Re * v / Bl at the 1 V reference.
+    // Thus p / |H| = rho * Sd * Bl / (2*pi * Mms * Re).
+    var driver = values.driver();
+    double rho = EVALUATOR.toDouble(AcousticConstants.AIR_DENSITY.kilogramsPerCubicMetre());
+    double pref = EVALUATOR.toDouble(AcousticConstants.REFERENCE_SOUND_PRESSURE.pascals());
+    double pressurePerTransfer = rho
+        * EVALUATOR.toDouble(driver.sd())
+        * EVALUATOR.toDouble(driver.bl())
+        / (2.0 * Math.PI
+            * EVALUATOR.toDouble(driver.mms())
+            * EVALUATOR.toDouble(driver.re()));
+    double expectedSpl = EVALUATOR.toDouble(responseDb)
+        + 20.0 * Math.log10(pressurePerTransfer / pref);
+
+    assertEquals(expectedSpl, EVALUATOR.toDouble(splDb), 1.0e-8);
+  }
+
 }
