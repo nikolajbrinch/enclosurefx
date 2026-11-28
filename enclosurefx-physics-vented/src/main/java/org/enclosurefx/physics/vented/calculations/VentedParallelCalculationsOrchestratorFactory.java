@@ -24,8 +24,9 @@ public final class VentedParallelCalculationsOrchestratorFactory {
     var driverExcitationCalculator = new DriverExcitationCalculator<T>(filterChainTransferFunctionCalculator, evaluator);
     var ventedValuesResolver = new EffectiveVentedEnclosureValuesResolver<T>(thieleSmallResolver, evaluator);
     var ventedSmallSignalCalculator = new VentedDriverSmallSignalCalculator<T>(evaluator);
-    var ventedTransferFunctionCalculator = new VentedTransferFunctionCalculator<T>(sweepCalculator, evaluator);
-    var ventedSystemTransferFunctionCalculator = new VentedSystemTransferFunctionCalculator<>(ventedTransferFunctionCalculator,
+    var ventedPhysicalTransferFunctionCalculator = new VentedPhysicalTransferFunctionCalculator<>(
+        ventedSmallSignalCalculator, sweepCalculator, evaluator);
+    var ventedSystemTransferFunctionCalculator = new VentedSystemTransferFunctionCalculator<>(ventedPhysicalTransferFunctionCalculator,
         filterChainTransferFunctionCalculator, evaluator);
     var ventedFrequencyResponseCalculator = new VentedFrequencyResponseCalculator<T>(ventedSystemTransferFunctionCalculator, evaluator);
     var ventedImpedanceCalculator = new VentedImpedanceCalculator<T>(ventedSmallSignalCalculator, sweepCalculator, evaluator);
