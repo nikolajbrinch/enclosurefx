@@ -30,6 +30,11 @@ public final class VentedAcousticPressureCalculator<T> {
   }
 
   public VentedAcousticPressurePoint calculate(EffectiveVentedEnclosureValues<T> values, Frequency frequency, Voltage voltage) {
+    return calculate(values, frequency, new ComplexQuantity<>(voltage, Voltage.volts("0")));
+  }
+
+  public VentedAcousticPressurePoint calculate(
+      EffectiveVentedEnclosureValues<T> values, Frequency frequency, ComplexQuantity<Voltage> voltage) {
     var state = smallSignalCalculator.calculate(values, frequency, voltage).value();
 
     var driverVolumeVelocity = state.driverVolumeVelocity();
