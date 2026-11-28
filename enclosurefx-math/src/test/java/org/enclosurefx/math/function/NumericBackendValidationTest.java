@@ -6,7 +6,6 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.math.MathContext;
 import java.math.RoundingMode;
 import org.enclosurefx.math.Values;
-import org.enclosurefx.math.fast.Decimal128;
 import org.junit.jupiter.api.Test;
 
 /**
@@ -18,7 +17,7 @@ final class NumericBackendValidationTest {
   @Test
   void standardFunctionsMatchIndependentReferences() {
     validate("Double", new DoubleEvaluator(), 1.0e-12);
-    validate("Decimal128", new Decimal128Evaluator(Decimal128.DEFAULT_SCALE), 1.0e-11);
+    validate("BigDecimal(34)", new BigDecimalEvaluator(MathContext.DECIMAL128), 1.0e-12);
     validate("BigDecimal", new BigDecimalEvaluator(new MathContext(40, RoundingMode.HALF_EVEN)), 1.0e-12);
   }
 

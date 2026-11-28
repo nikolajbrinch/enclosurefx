@@ -12,6 +12,8 @@ public interface WorkspaceFileDialogs {
 
   void showWorkspaceAlreadyOpen(Window owner, String workspaceName);
 
+  void showWorkspaceNotFound(Window owner, Path path);
+
   SaveChangesResult confirmSaveChanges(
       Window owner,
       String workspaceName
