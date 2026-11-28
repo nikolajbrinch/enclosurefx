@@ -10,9 +10,7 @@ import java.util.List;
 import org.enclosurefx.domain.quantity.Frequency;
 import org.enclosurefx.domain.quantity.QFactor;
 import org.enclosurefx.domain.quantity.Volume;
-import org.enclosurefx.math.fast.Decimal128;
 import org.enclosurefx.math.function.BigDecimalEvaluator;
-import org.enclosurefx.math.function.Decimal128Evaluator;
 import org.enclosurefx.math.function.DoubleEvaluator;
 import org.enclosurefx.math.function.ValueEvaluator;
 import org.enclosurefx.physics.FrequencySweep;
@@ -23,8 +21,8 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Independent sealed counterpart to VentedPrecisionParityTest.
- * Compare both response and phase-derived group delay across the three
- * numeric backends; check response against the closed-form second-order
+ * Compare both response and phase-derived group delay across double and two BigDecimal
+ * precision modes; check response against the closed-form second-order
  * high-pass magnitude, not against another application implementation.
  */
 final class SealedPrecisionParityTest {
@@ -38,8 +36,8 @@ final class SealedPrecisionParityTest {
   void sealedFrequencyResponseAndGroupDelayAgreeAcrossBackends() {
     var reference = calculate(new BigDecimalEvaluator(new MathContext(40)));
     assertParity("Double", reference, calculate(new DoubleEvaluator()));
-    assertParity("Decimal128", reference,
-        calculate(new Decimal128Evaluator(Decimal128.DEFAULT_SCALE)));
+    assertParity("BigDecimal(34)", reference,
+        calculate(new BigDecimalEvaluator(MathContext.DECIMAL128)));
 
     // Analytical high-pass: |H|^2 = r^4 / ((1-r^2)^2 + r^2/Qtc^2).
     // This is deliberately evaluated using primitive Math rather than
