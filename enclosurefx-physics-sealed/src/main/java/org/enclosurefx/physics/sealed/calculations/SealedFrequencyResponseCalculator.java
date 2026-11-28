@@ -22,8 +22,13 @@ public final class SealedFrequencyResponseCalculator<T> {
   private final ValueEvaluator<T> evaluator;
 
   public SealedFrequencyResponseCalculator(FrequencySweepCalculator<T> sweepCalculator, ValueEvaluator<T> evaluator) {
-    this.transferCalculator = new SealedTransferFunctionCalculator<>(sweepCalculator, evaluator);
-    this.evaluator = evaluator;
+    this(new SealedTransferFunctionCalculator<>(sweepCalculator, evaluator), evaluator);
+  }
+
+  public SealedFrequencyResponseCalculator(SealedTransferFunctionCalculator<T> transferCalculator,
+      ValueEvaluator<T> evaluator) {
+    this.transferCalculator = java.util.Objects.requireNonNull(transferCalculator);
+    this.evaluator = java.util.Objects.requireNonNull(evaluator);
   }
 
   public FrequencyResponseResult calculate(EffectiveSealedEnclosureValues<T> values, FrequencySweep sweep) {
