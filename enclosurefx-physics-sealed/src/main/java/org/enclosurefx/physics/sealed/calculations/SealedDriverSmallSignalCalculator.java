@@ -53,34 +53,24 @@ public final class SealedDriverSmallSignalCalculator<T> {
     var bl = driver.bl();
 
     var boxCompliance = values.boxCompliance();
-    var boxLossConductance = values.boxLossConductance();
+    var absorptionResistance = values.boxAbsorptionResistance();
+    var leakageConductance = values.boxLeakageConductance();
 
     var omega = evaluator.multiply(twoPi, frequencyHz);
 
-    /*
-     * ---------------------------------------------------------
-     * BOX BRANCH
-     * ---------------------------------------------------------
-     *
-     * Yb = G_loss + j*w*Cb
-     *
-     * Zb = 1 / Yb
-     */
-    var boxSusceptance = evaluator.multiply(
-        omega,
-        boxCompliance);
-
+    // Cb and Rab in series, with independent leakage Gl in parallel.
+    // Zc = Rab - j/(omega*Cb), Yb = Gl + 1/Zc, Zb = 1/Yb.
+    var complianceReactance = evaluator.divide(evaluator.one(), evaluator.multiply(omega, boxCompliance));
+    var complianceImpedanceMagnitudeSquared = evaluator.add(
+        evaluator.square(absorptionResistance), evaluator.square(complianceReactance));
+    var boxAdmittanceReal = evaluator.add(leakageConductance,
+        evaluator.divide(absorptionResistance, complianceImpedanceMagnitudeSquared));
+    var boxAdmittanceImaginary = evaluator.divide(complianceReactance, complianceImpedanceMagnitudeSquared);
     var boxAdmittanceMagnitudeSquared = evaluator.add(
-        evaluator.square(boxLossConductance),
-        evaluator.square(boxSusceptance));
-
-    var boxImpedanceReal = evaluator.divide(
-        boxLossConductance,
-        boxAdmittanceMagnitudeSquared);
-
-    var boxImpedanceImaginary = evaluator.divide(
-        evaluator.negate(boxSusceptance),
-        boxAdmittanceMagnitudeSquared);
+        evaluator.square(boxAdmittanceReal), evaluator.square(boxAdmittanceImaginary));
+    var boxImpedanceReal = evaluator.divide(boxAdmittanceReal, boxAdmittanceMagnitudeSquared);
+    var boxImpedanceImaginary = evaluator.negate(
+        evaluator.divide(boxAdmittanceImaginary, boxAdmittanceMagnitudeSquared));
 
     /*
      * ---------------------------------------------------------
