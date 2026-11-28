@@ -24,15 +24,15 @@ import org.junit.jupiter.api.Test;
 /**
  * Independent sealed counterpart to VentedPrecisionParityTest.
  * Compare both response and phase-derived group delay across the three
- * numeric backends; check response against the closed-form second-order
- * high-pass magnitude, not against another application implementation.
+ * numeric backends; check magnitude against an independently evaluated
+ * mechanical-network reference including box losses.
  */
 final class SealedPrecisionParityTest {
   private static final FrequencySweep SWEEP =
       new FrequencySweep(Frequency.hertz("15"), Frequency.hertz("1000"), 24);
 
   private record Curves(List<Double> frequencies, List<Double> response,
-                        List<Double> delay, double fc, double qtc) {}
+                        List<Double> delay, List<Double> networkReference) {}
 
   @Test
   void sealedFrequencyResponseAndGroupDelayAgreeAcrossBackends() {
@@ -41,17 +41,11 @@ final class SealedPrecisionParityTest {
     assertParity("Decimal128", reference,
         calculate(new Decimal128Evaluator(Decimal128.DEFAULT_SCALE)));
 
-    // Analytical high-pass: |H|^2 = r^4 / ((1-r^2)^2 + r^2/Qtc^2).
-    // This is deliberately evaluated using primitive Math rather than
-    // the project's sealed frequency-response calculator.
+    // Independent primitive-double network: Zbox = 1/(G + j*w*Cb).
+    // This deliberately does not call either of the response implementations.
     for (int i = 0; i < reference.frequencies().size(); i++) {
-      double r = reference.frequencies().get(i) / reference.fc();
-      double r2 = r * r;
-      double magnitudeSquared = r2 * r2
-          / ((1 - r2) * (1 - r2) + r2 / (reference.qtc() * reference.qtc()));
-      double expectedDb = 10 * Math.log10(magnitudeSquared);
-      assertEquals(expectedDb, reference.response().get(i), 1.0e-8,
-          "independent analytical sealed response at sample " + i);
+      assertEquals(reference.networkReference().get(i), reference.response().get(i), 1.0e-8,
+          "independent mechanical network at sample " + i);
     }
   }
 
@@ -71,15 +65,31 @@ final class SealedPrecisionParityTest {
     var frequencies = new ArrayList<Double>();
     var decibels = new ArrayList<Double>();
     var seconds = new ArrayList<Double>();
+    var networkReference = new ArrayList<Double>();
+    double mms = evaluator.toDouble(values.driver().mms());
+    double cms = evaluator.toDouble(values.driver().cms());
+    double fs = evaluator.toDouble(values.driver().fs());
+    double qts = evaluator.toDouble(values.driver().qts());
+    double cb = evaluator.toDouble(values.boxCompliance());
+    double g = evaluator.toDouble(values.boxLossConductance());
+    double driverResistance = 2.0 * Math.PI * fs * mms / qts;
     for (var point : response) {
       frequencies.add(evaluator.toDouble(point.frequency().hertz()));
       decibels.add(evaluator.toDouble(point.magnitude().decibels()));
+      double omega = 2.0 * Math.PI * evaluator.toDouble(point.frequency().hertz());
+      double susceptance = omega * cb;
+      double admittanceMagnitudeSquared = g * g + susceptance * susceptance;
+      double boxReal = g / admittanceMagnitudeSquared;
+      double boxImaginary = -susceptance / admittanceMagnitudeSquared;
+      double mechanicalReal = driverResistance + boxReal;
+      double mechanicalImaginary = omega * mms - 1.0 / (omega * cms) + boxImaginary;
+      double magnitude = omega * mms / Math.hypot(mechanicalReal, mechanicalImaginary);
+      networkReference.add(20.0 * Math.log10(magnitude));
     }
     for (var point : groupDelay) {
       seconds.add(evaluator.toDouble(point.value().seconds()));
     }
-    return new Curves(frequencies, decibels, seconds,
-        evaluator.toDouble(values.systemResonance()), evaluator.toDouble(values.qtc()));
+    return new Curves(frequencies, decibels, seconds, networkReference);
   }
 
   private static void assertParity(String name, Curves expected, Curves actual) {
