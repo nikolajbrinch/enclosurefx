@@ -40,6 +40,7 @@ Commands:
   image-run  Launch the previously generated runtime image
   dmg        Build jlink image and package an unsigned macOS DMG
   msi        Build jlink image and package an unsigned Windows MSI
+  linux-packages  Build jlink image and native Linux DEB and RPM packages
 
 Requires JDK 27 and the Maven Wrapper (./mvnw). All commands run from
 the repository root. No global Maven installation is required.
@@ -181,6 +182,60 @@ case "${1:-}" in
       --name "$APP_NAME" \
       --app-image "$APP" \
       --dest "./enclosurefx-app/target/dist"
+    ;;
+  linux-packages)
+    if [ "$(uname -s)" != "Linux" ]; then
+      echo "DEB and RPM packaging requires Linux." >&2
+      exit 1
+    fi
+    if [ -n "${JAVA_HOME:-}" ] && [ -x "$JAVA_HOME/bin/jpackage" ]; then
+      JPACKAGE="$JAVA_HOME/bin/jpackage"
+    elif command -v jpackage >/dev/null 2>&1; then
+      JPACKAGE=$(command -v jpackage)
+    else
+      echo "jpackage not found; use a Linux JDK 27 with jpackage." >&2
+      exit 1
+    fi
+    for tool in dpkg-deb rpmbuild; do
+      command -v "$tool" >/dev/null 2>&1 || {
+        echo "$tool is required for native Linux packaging." >&2
+        exit 1
+      }
+    done
+
+    sh "$0" jlink
+    bash "./scripts/build-icons.sh" graphs
+    ICON="./enclosurefx-app/target/generated-icons/graphs/linux-icon.png"
+    test -s "$ICON" || { echo "Missing Linux application icon: $ICON" >&2; exit 1; }
+
+    APP_NAME="EnclosureFX"
+    PACKAGE_NAME="enclosurefx"
+    if [ "${ENCLOSUREFX_CHANNEL:-stable}" = "preview" ]; then
+      APP_NAME="EnclosureFX Preview"
+      PACKAGE_NAME="enclosurefx-preview"
+    fi
+
+    DIST="./enclosurefx-app/target/dist"
+    mkdir -p "$DIST"
+    for package_type in deb rpm; do
+      "$JPACKAGE" \
+        --type "$package_type" \
+        --name "$APP_NAME" \
+        --linux-package-name "$PACKAGE_NAME" \
+        --linux-shortcut \
+        --linux-app-category "Science" \
+        --icon "$ICON" \
+        --app-version "$PACKAGE_VERSION" \
+        --runtime-image "./enclosurefx-app/target/enclosurefx" \
+        --module org.enclosurefx.app/org.enclosurefx.app.EnclosureFxApplication \
+        --java-options "--enable-native-access=javafx.graphics,com.sun.jna" \
+        --dest "$DIST"
+
+      if ! find "$DIST" -maxdepth 1 -type f -name "*.$package_type" -size +0c | grep -q .; then
+        echo "Linux $package_type package was not produced in $DIST" >&2
+        exit 1
+      fi
+    done
     ;;
   image-run)
     LAUNCHER="./enclosurefx-app/target/enclosurefx/bin/enclosurefx"

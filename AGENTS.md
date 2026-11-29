@@ -1,18 +1,8 @@
-EnclosureFX — Agent Instructions
+## EnclosureFX — Agent Instructions
 
-EnclosureFX is a Java/JavaFX desktop application for loudspeaker enclosure design, simulation, and analysis.
+Read [README.md](README.md) for the application, its capabilities and build instructions. Read [ADR-0002](docs/adr/0002-domain-and-calculation-boundaries.md) for durable domain and mathematical modelling decisions, [backlog.md](backlog.md) for current work, and relevant technical documentation and source before significant changes.
 
-The project grew out of the Ghettoblaster project, but EnclosureFX is a standalone application and should be treated as its own product.
-
-The long-term direction is an engineering tool in the general problem space of applications such as WinISD and VituixCAD, with a particular focus on loudspeaker enclosure modelling and an understandable, modern user interface.
-
-Project Context
-
-Before making significant architectural or domain-level changes, read:
-
-* ENCLOSUREFX_CONTEXT.md
-* relevant documentation under docs/
-* the existing implementation and tests
+Repository documentation is contextual rather than a substitute for inspecting the current implementation and tests.
 
 Do not assume that decisions from the original Ghettoblaster project automatically apply to EnclosureFX.
 
@@ -175,6 +165,8 @@ When discovering behavior that appears intentional but is undocumented, preserve
 
 Git and Scope
 
+**Obtain explicit user permission before repository changes, and agree on the exact branch first. Never edit `main` or `develop` directly, never merge, and never create/delete a branch or publish a release without specific approval. If an agreed branch disappears or changes, inspect history and ask before recreating or changing scope.**
+
 Keep changes focused on the requested task.
 
 Do not modify unrelated files simply to make them stylistically consistent.
@@ -205,7 +197,7 @@ Keep documentation close to the code and update it when significant behavior cha
 Use:
 
 * AGENTS.md for instructions about how agents should work in the repository
-* ENCLOSUREFX_CONTEXT.md for product history, goals, accumulated decisions, and broader context
+* docs/adr/ for recorded design decisions and rationale; backlog.md for current status
 * docs/ for detailed technical documentation
 
 Important engineering knowledge should eventually live in the repository rather than only in ChatGPT conversations.

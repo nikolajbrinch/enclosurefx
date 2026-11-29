@@ -2,8 +2,9 @@ name: Build
 
 on:
   push:
-    branches: [main]
+    branches: [develop]
   pull_request:
+    branches: [develop]
   workflow_dispatch:
 
 permissions:
@@ -15,15 +16,15 @@ concurrency:
 
 jobs:
   verify:
-    name: Verify ${{ matrix.name }} · Liberica 27
+    name: Verify ${{ matrix.name }}
     runs-on: ${{ matrix.runner }}
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { name: Linux x64, runner: ubuntu-24.04, artifact: linux-x64 }
+          - { name: Linux x64, runner: ubuntu-26.04, artifact: linux-x64 }
           - { name: Windows x64, runner: windows-2025, artifact: windows-x64 }
-          - { name: macOS ARM64, runner: macos-26, artifact: macos-arm64 }
+          - { name: macOS ARM64, runner: xcode-27, artifact: macos-arm64 }
           - { name: macOS x64, runner: macos-26-intel, artifact: macos-x64 }
     steps:
       - name: Checkout
@@ -55,8 +56,8 @@ jobs:
           ENCLOSUREFX_COMMIT: ci-smoke-test
           ENCLOSUREFX_BUILD_ID: ci
         run: sh scripts/enclosurefx.sh build
-      - name: Upload test reports
-        if: always()
+      - name: Upload test reports on failure
+        if: failure()
         uses: actions/upload-artifact@v6
         with:
           name: surefire-${{ matrix.artifact }}
@@ -64,15 +65,17 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
+  # DMG creation stays on macOS 26 until JDK 27 jpackage works with
+  # macOS 27's deprecated hdiutil detach behavior. Verification uses macOS 27.
   package:
-    name: Package ${{ matrix.name }} · Liberica 27
+    name: Package ${{ matrix.name }}
     needs: verify
     runs-on: ${{ matrix.runner }}
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { name: Linux x64, runner: ubuntu-24.04, artifact: linux-x64, macos: false }
+          - { name: Linux x64, runner: ubuntu-26.04, artifact: linux-x64, macos: false }
           - { name: Windows x64, runner: windows-2025, artifact: windows-x64, macos: false }
           - { name: macOS ARM64, runner: macos-26, artifact: macos-arm64, macos: true }
           - { name: macOS x64, runner: macos-26-intel, artifact: macos-x64, macos: true }
@@ -86,8 +89,45 @@ jobs:
           java-version: '27.0.1.1+5'
           java-package: jdk
           cache: maven
+      - name: Install native Linux packaging prerequisites
+        if: ${{ matrix.artifact == 'linux-x64' }}
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y rpm fakeroot
+      - name: Build Linux DEB and RPM packages
+        if: ${{ matrix.artifact == 'linux-x64' }}
+        shell: bash
+        run: sh scripts/enclosurefx.sh linux-packages
+      - name: Inspect native Linux packages
+        if: ${{ matrix.artifact == 'linux-x64' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          deb=(enclosurefx-app/target/dist/*.deb)
+          rpm=(enclosurefx-app/target/dist/*.rpm)
+          test "${#deb[@]}" -eq 1
+          test "${#rpm[@]}" -eq 1
+          test -s "${deb[0]}"
+          test -s "${rpm[0]}"
+          dpkg-deb --info "${deb[0]}"
+          rpm -qip "${rpm[0]}"
+          # Consume the full package listing: grep -q closes the pipe early,
+          # causing dpkg-deb/tar to fail under pipefail with a broken pipe.
+          dpkg-deb --contents "${deb[0]}" | grep 'enclosurefx' > /dev/null
+          rpm -qlp "${rpm[0]}" | grep 'enclosurefx' > /dev/null
+      - name: Upload native Linux installers
+        if: ${{ matrix.artifact == 'linux-x64' }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: enclosurefx-linux-x64-native-installers
+          path: |
+            enclosurefx-app/target/dist/*.deb
+            enclosurefx-app/target/dist/*.rpm
+          if-no-files-found: error
+          retention-days: 14
       - name: Build runtime image
-        if: ${{ !matrix.macos }}
+        if: ${{ matrix.artifact == 'windows-x64' }}
         shell: bash
         run: sh scripts/enclosurefx.sh jlink
       - name: Build unsigned Windows MSI with graphs icon
@@ -109,19 +149,6 @@ jobs:
           xcodebuild -version
           xcrun --find actool
           sh scripts/enclosurefx.sh dmg
-      - name: Archive runtime image
-        shell: bash
-        run: |
-          mkdir -p dist
-          tar -czf "dist/enclosurefx-${{ matrix.artifact }}.tar.gz" \
-            -C enclosurefx-app/target enclosurefx
-      - name: Upload runtime image
-        uses: actions/upload-artifact@v6
-        with:
-          name: enclosurefx-${{ matrix.artifact }}
-          path: dist/enclosurefx-${{ matrix.artifact }}.tar.gz
-          if-no-files-found: error
-          retention-days: 14
       - name: Upload unsigned macOS DMG
         if: ${{ matrix.macos }}
         uses: actions/upload-artifact@v6
@@ -130,3 +157,69 @@ jobs:
           path: enclosurefx-app/target/dist/*.dmg
           if-no-files-found: error
           retention-days: 14
+
+  # Experimental platform: not a release gate while JavaFX/native compatibility
+  # and installation on real ARM64 distributions remain unverified.
+  linux-arm64-experimental:
+    name: Experimental Linux ARM64
+    runs-on: ubuntu-26.04-arm
+    continue-on-error: true
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Set up BellSoft Liberica JDK
+        uses: actions/setup-java@v6
+        with:
+          distribution: liberica
+          java-version: '27.0.1.1+5'
+          java-package: jdk
+          cache: maven
+      - name: Confirm native ARM64 environment
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(uname -m)" = "aarch64"
+          java -XshowSettings:properties -version 2>&1 | grep 'os.arch = aarch64'
+          sh ./mvnw -version
+      - name: Verify Maven reactor on Linux ARM64
+        shell: bash
+        run: sh scripts/enclosurefx.sh verify
+      - name: Install Linux packaging prerequisites
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y rpm fakeroot
+      - name: Build native ARM64 DEB and RPM packages
+        shell: bash
+        run: sh scripts/enclosurefx.sh linux-packages
+      - name: Validate native architecture and package contents
+        shell: bash
+        run: |
+          set -euo pipefail
+          deb=(enclosurefx-app/target/dist/*.deb)
+          rpm=(enclosurefx-app/target/dist/*.rpm)
+          test "${#deb[@]}" -eq 1
+          test "${#rpm[@]}" -eq 1
+          test -s "${deb[0]}"
+          test -s "${rpm[0]}"
+          test "$(dpkg-deb --field "${deb[0]}" Architecture)" = "arm64"
+          test "$(rpm -qp --qf '%{ARCH}' "${rpm[0]}")" = "aarch64"
+          dpkg-deb --contents "${deb[0]}" | grep 'enclosurefx' > /dev/null
+          rpm -qlp "${rpm[0]}" | grep 'enclosurefx' > /dev/null
+      - name: Upload experimental Linux ARM64 installers
+        uses: actions/upload-artifact@v6
+        with:
+          name: enclosurefx-linux-arm64-experimental-installers
+          path: |
+            enclosurefx-app/target/dist/*.deb
+            enclosurefx-app/target/dist/*.rpm
+          if-no-files-found: error
+          retention-days: 7
+      - name: Upload ARM64 test reports on failure
+        if: failure()
+        uses: actions/upload-artifact@v6
+        with:
+          name: surefire-linux-arm64-experimental
+          path: '**/target/surefire-reports/*'
+          if-no-files-found: ignore
+          retention-days: 7
