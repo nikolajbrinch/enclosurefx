@@ -57,18 +57,19 @@ More detail: [command-line builds](docs/cli-build.md).
 
 ## Continuous integration and installers
 
-GitHub Actions runs tests and package builds on four currently configured targets:
+GitHub Actions runs the supported build matrix on four targets, plus a separate **non-blocking experimental** Linux ARM64 job:
 
 | Target | CI deliverable |
 | --- | --- |
 | Linux x64 | `.deb` and `.rpm` |
+| Linux ARM64 (experimental) | Attempts native `.deb` and `.rpm`; not a release deliverable |
 | Windows x64 | Unsigned `.msi` |
 | macOS ARM64 | Unsigned `.dmg` |
 | macOS x64 | Unsigned `.dmg` |
 
 CI uses `jlink` to bundle a runtime with each installer, so an installed application is not intended to depend on a separate system Java installation.
 
-**Build artifacts are development outputs, not signed or certified releases.** Creating a package does not prove installation, upgrades or uninstallation work on all distributions. Linux ARM64 and Windows ARM64 are tracked as future verification/packaging tasks; they are not currently supported CI targets.
+**Build artifacts are development outputs, not signed or certified releases.** Creating a package does not prove installation, upgrades or uninstallation work on all distributions. Linux ARM64 is being evaluated on a native ARM64 GitHub Actions runner. Its experimental job does **not** gate the normal build; Maven/JavaFX compatibility and real-machine installer tests remain unverified. Windows ARM64 is **not planned**.
 
 The [Build workflow](.github/workflows/build.yml) uploads the native installers for successful builds and Maven test reports on failure. Test execution is unchanged by the artifact-retention policy.
 
@@ -94,7 +95,7 @@ Modules are organised under `enclosurefx-*`. The executable application module i
 - [Development and versioning ADR](docs/adr/0001-development-versioning-and-release-strategy.md) — project decisions.
 - [Domain and calculation boundaries](docs/adr/0002-domain-and-calculation-boundaries.md) — durable modelling decisions and proposed composition direction.
 
-Near-term work includes native installer testing, end-to-end release verification, and investigation of additional ARM64 targets. Longer-term topics include measured DATS V3 driver/impedance import, more flexible low-frequency reference conventions, and optional semi-inductive Wright voice-coil modelling. See the backlog for the status of each item.
+Near-term work includes native installer testing, end-to-end release verification, and evaluation of experimental Linux ARM64. Longer-term topics include measured DATS V3 driver/impedance import, more flexible low-frequency reference conventions, and optional semi-inductive Wright voice-coil modelling. See the backlog for the status of each item.
 
 ## Releases and contributions
 
