@@ -65,6 +65,8 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
+  # DMG creation stays on macOS 26 until JDK 27 jpackage works with
+  # macOS 27's deprecated hdiutil detach behavior. Verification uses macOS 27.
   package:
     name: Package ${{ matrix.name }}
     needs: verify
@@ -75,7 +77,7 @@ jobs:
         include:
           - { name: Linux x64, runner: ubuntu-26.04, artifact: linux-x64, macos: false }
           - { name: Windows x64, runner: windows-2025, artifact: windows-x64, macos: false }
-          - { name: macOS ARM64, runner: xcode-27, artifact: macos-arm64, macos: true }
+          - { name: macOS ARM64, runner: macos-26, artifact: macos-arm64, macos: true }
           - { name: macOS x64, runner: macos-26-intel, artifact: macos-x64, macos: true }
     steps:
       - name: Checkout
