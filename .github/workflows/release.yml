@@ -12,78 +12,7 @@ on:
         description: "Optional full commit SHA already on main; empty = current main HEAD"
         type: string
         required: false
-      # Always assemble and validate the release candidate, even with publish=false.
-  # This is deliberately separate from the protected publishing job.
-  assemble:
-    name: Verify release manifest and checksums (no publication)
-    needs: [prepare, verify, package]
-    runs-on: ubuntu-26.04
-    steps:
-      - name: Download platform deliverables
-        uses: actions/download-artifact@v6
-        with:
-          pattern: release-deliverable-*
-          path: release
-          merge-multiple: true
-      - name: Verify exact five-file manifest and generate checksums
-        shell: bash
-        env:
-          VERSION: ${{ needs.prepare.outputs.version }}
-          SHA: ${{ needs.prepare.outputs.sha }}
-          CHANNEL: ${{ needs.prepare.outputs.channel }}
-          PACKAGE_VERSION: ${{ needs.prepare.outputs.package_version }}
-        run: |
-          set -euo pipefail
-          python3 - <<'PY'
-          import hashlib
-          import json
-          import os
-          from pathlib import Path
-
-          folder = Path("release")
-          version = os.environ["VERSION"]
-          expected = {
-              f"EnclosureFX-{version}-linux-x64.deb",
-              f"EnclosureFX-{version}-linux-x64.rpm",
-              f"EnclosureFX-{version}-windows-x64.msi",
-              f"EnclosureFX-{version}-macos-arm64.dmg",
-              f"EnclosureFX-{version}-macos-x64.dmg",
-          }
-          actual = {p.name for p in folder.iterdir() if p.is_file()}
-          if actual != expected:
-              raise SystemExit(f"Release manifest mismatch; missing={sorted(expected - actual)}, unexpected={sorted(actual - expected)}")
-          for name in sorted(expected):
-              if (folder / name).stat().st_size == 0:
-                  raise SystemExit(f"Empty release file: {name}")
-          checksums = []
-          for name in sorted(expected):
-              digest = hashlib.file_digest((folder / name).open("rb"), "sha256").hexdigest()
-              checksums.append(f"{digest}  {name}")
-          (folder / "SHA256SUMS.txt").write_text("\n".join(checksums) + "\n")
-          (folder / "build-info.json").write_text(json.dumps({
-              "product": "EnclosureFX",
-              "version": version,
-              "source_sha": os.environ["SHA"],
-              "channel": os.environ["CHANNEL"],
-              "package_version": os.environ["PACKAGE_VERSION"],
-              "github_run_id": os.environ["GITHUB_RUN_ID"],
-              "jdk": "BellSoft Liberica 27.0.1.1+5",
-              "maven": "repository Maven Wrapper",
-              "assets": sorted(expected),
-          }, indent=2, sort_keys=True) + "\n")
-          print("Verified five release installers and generated SHA256SUMS.txt and build-info.json")
-          PY
-          (cd release && sha256sum --check SHA256SUMS.txt)
-      - name: Upload verified release candidate
-        uses: actions/upload-artifact@v6
-        with:
-          name: release-candidate-verified
-          path: release/*
-          if-no-files-found: error
-          retention-days: 30
-          compression-level: 0
-
-  publish:
+      publish:
         description: "Publish to GitHub Releases after successful checks and environment approval"
         type: boolean
         default: false
@@ -287,6 +216,77 @@ jobs:
         uses: actions/upload-artifact@v6
         with:
           name: release-deliverable-${{ matrix.artifact }}
+          path: release/*
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 0
+
+  # Always assemble and validate the release candidate, even with publish=false.
+  # This is deliberately separate from the protected publishing job.
+  assemble:
+    name: Verify release manifest and checksums (no publication)
+    needs: [prepare, verify, package]
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Download platform deliverables
+        uses: actions/download-artifact@v6
+        with:
+          pattern: release-deliverable-*
+          path: release
+          merge-multiple: true
+      - name: Verify exact five-file manifest and generate checksums
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+          SHA: ${{ needs.prepare.outputs.sha }}
+          CHANNEL: ${{ needs.prepare.outputs.channel }}
+          PACKAGE_VERSION: ${{ needs.prepare.outputs.package_version }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+
+          folder = Path("release")
+          version = os.environ["VERSION"]
+          expected = {
+              f"EnclosureFX-{version}-linux-x64.deb",
+              f"EnclosureFX-{version}-linux-x64.rpm",
+              f"EnclosureFX-{version}-windows-x64.msi",
+              f"EnclosureFX-{version}-macos-arm64.dmg",
+              f"EnclosureFX-{version}-macos-x64.dmg",
+          }
+          actual = {p.name for p in folder.iterdir() if p.is_file()}
+          if actual != expected:
+              raise SystemExit(f"Release manifest mismatch; missing={sorted(expected - actual)}, unexpected={sorted(actual - expected)}")
+          for name in sorted(expected):
+              if (folder / name).stat().st_size == 0:
+                  raise SystemExit(f"Empty release file: {name}")
+          checksums = []
+          for name in sorted(expected):
+              digest = hashlib.file_digest((folder / name).open("rb"), "sha256").hexdigest()
+              checksums.append(f"{digest}  {name}")
+          (folder / "SHA256SUMS.txt").write_text("\n".join(checksums) + "\n")
+          (folder / "build-info.json").write_text(json.dumps({
+              "product": "EnclosureFX",
+              "version": version,
+              "source_sha": os.environ["SHA"],
+              "channel": os.environ["CHANNEL"],
+              "package_version": os.environ["PACKAGE_VERSION"],
+              "github_run_id": os.environ["GITHUB_RUN_ID"],
+              "jdk": "BellSoft Liberica 27.0.1.1+5",
+              "maven": "repository Maven Wrapper",
+              "assets": sorted(expected),
+          }, indent=2, sort_keys=True) + "\n")
+          print("Verified five release installers and generated SHA256SUMS.txt and build-info.json")
+          PY
+          (cd release && sha256sum --check SHA256SUMS.txt)
+      - name: Upload verified release candidate
+        uses: actions/upload-artifact@v6
+        with:
+          name: release-candidate-verified
           path: release/*
           if-no-files-found: error
           retention-days: 30
