@@ -56,8 +56,8 @@ jobs:
           ENCLOSUREFX_COMMIT: ci-smoke-test
           ENCLOSUREFX_BUILD_ID: ci
         run: sh scripts/enclosurefx.sh build
-      - name: Upload test reports
-        if: always()
+      - name: Upload test reports on failure
+        if: failure()
         uses: actions/upload-artifact@v6
         with:
           name: surefire-${{ matrix.artifact }}
@@ -147,19 +147,6 @@ jobs:
           xcodebuild -version
           xcrun --find actool
           sh scripts/enclosurefx.sh dmg
-      - name: Archive runtime image
-        shell: bash
-        run: |
-          mkdir -p dist
-          tar -czf "dist/enclosurefx-${{ matrix.artifact }}.tar.gz" \
-            -C enclosurefx-app/target enclosurefx
-      - name: Upload runtime image
-        uses: actions/upload-artifact@v6
-        with:
-          name: enclosurefx-${{ matrix.artifact }}
-          path: dist/enclosurefx-${{ matrix.artifact }}.tar.gz
-          if-no-files-found: error
-          retention-days: 14
       - name: Upload unsigned macOS DMG
         if: ${{ matrix.macos }}
         uses: actions/upload-artifact@v6
