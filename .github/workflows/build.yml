@@ -155,3 +155,69 @@ jobs:
           path: enclosurefx-app/target/dist/*.dmg
           if-no-files-found: error
           retention-days: 14
+
+  # Experimental platform: not a release gate while JavaFX/native compatibility
+  # and installation on real ARM64 distributions remain unverified.
+  linux-arm64-experimental:
+    name: Experimental Linux ARM64 · Liberica 27
+    runs-on: ubuntu-24.04-arm
+    continue-on-error: true
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Set up BellSoft Liberica JDK
+        uses: actions/setup-java@v6
+        with:
+          distribution: liberica
+          java-version: '27.0.1.1+5'
+          java-package: jdk
+          cache: maven
+      - name: Confirm native ARM64 environment
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(uname -m)" = "aarch64"
+          java -XshowSettings:properties -version 2>&1 | grep 'os.arch = aarch64'
+          sh ./mvnw -version
+      - name: Verify Maven reactor on Linux ARM64
+        shell: bash
+        run: sh scripts/enclosurefx.sh verify
+      - name: Install Linux packaging prerequisites
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y rpm fakeroot
+      - name: Build native ARM64 DEB and RPM packages
+        shell: bash
+        run: sh scripts/enclosurefx.sh linux-packages
+      - name: Validate native architecture and package contents
+        shell: bash
+        run: |
+          set -euo pipefail
+          deb=(enclosurefx-app/target/dist/*.deb)
+          rpm=(enclosurefx-app/target/dist/*.rpm)
+          test "${#deb[@]}" -eq 1
+          test "${#rpm[@]}" -eq 1
+          test -s "${deb[0]}"
+          test -s "${rpm[0]}"
+          test "$(dpkg-deb --field "${deb[0]}" Architecture)" = "arm64"
+          test "$(rpm -qp --qf '%{ARCH}' "${rpm[0]}")" = "aarch64"
+          dpkg-deb --contents "${deb[0]}" | grep 'enclosurefx' > /dev/null
+          rpm -qlp "${rpm[0]}" | grep 'enclosurefx' > /dev/null
+      - name: Upload experimental Linux ARM64 installers
+        uses: actions/upload-artifact@v6
+        with:
+          name: enclosurefx-linux-arm64-experimental-installers
+          path: |
+            enclosurefx-app/target/dist/*.deb
+            enclosurefx-app/target/dist/*.rpm
+          if-no-files-found: error
+          retention-days: 7
+      - name: Upload ARM64 test reports on failure
+        if: failure()
+        uses: actions/upload-artifact@v6
+        with:
+          name: surefire-linux-arm64-experimental
+          path: '**/target/surefire-reports/*'
+          if-no-files-found: ignore
+          retention-days: 7
