@@ -33,7 +33,10 @@ if [[ "$(uname -s)" == "Darwin" ]]; then
   command -v xcrun >/dev/null || { echo "xcrun is required for layered app icons" >&2; exit 1; }
   command -v iconutil >/dev/null || { echo "iconutil is required for the legacy .icns fallback" >&2; exit 1; }
 
-  XCODE_VERSION="$(xcodebuild -version | awk '/^Xcode / {print $2; exit}')"
+  # Capture the complete output before parsing. Closing a pipe early can cause
+  # xcodebuild to crash with NSFileHandleOperationException (broken pipe).
+  XCODE_VERSION_OUTPUT="$(xcodebuild -version)"
+  XCODE_VERSION="$(awk '/^Xcode / {print $2}' <<< "$XCODE_VERSION_OUTPUT")"
   XCODE_MAJOR="${XCODE_VERSION%%.*}"
   if [[ ! "$XCODE_MAJOR" =~ ^[0-9]+$ ]] || (( XCODE_MAJOR < 26 )); then
     echo "Layered icon compilation requires Xcode 26 or newer, found: $(xcodebuild -version)" >&2
