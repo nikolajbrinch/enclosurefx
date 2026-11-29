@@ -110,8 +110,10 @@ jobs:
           test -s "${rpm[0]}"
           dpkg-deb --info "${deb[0]}"
           rpm -qip "${rpm[0]}"
-          dpkg-deb --contents "${deb[0]}" | grep -q 'enclosurefx'
-          rpm -qlp "${rpm[0]}" | grep -q 'enclosurefx'
+          # Consume the full package listing: grep -q closes the pipe early,
+          # causing dpkg-deb/tar to fail under pipefail with a broken pipe.
+          dpkg-deb --contents "${deb[0]}" | grep 'enclosurefx' > /dev/null
+          rpm -qlp "${rpm[0]}" | grep 'enclosurefx' > /dev/null
       - name: Upload native Linux installers
         if: ${{ matrix.artifact == 'linux-x64' }}
         uses: actions/upload-artifact@v6
