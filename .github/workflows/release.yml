@@ -12,7 +12,78 @@ on:
         description: "Optional full commit SHA already on main; empty = current main HEAD"
         type: string
         required: false
-      publish:
+      # Always assemble and validate the release candidate, even with publish=false.
+  # This is deliberately separate from the protected publishing job.
+  assemble:
+    name: Verify release manifest and checksums (no publication)
+    needs: [prepare, verify, package]
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Download platform deliverables
+        uses: actions/download-artifact@v6
+        with:
+          pattern: release-deliverable-*
+          path: release
+          merge-multiple: true
+      - name: Verify exact five-file manifest and generate checksums
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+          SHA: ${{ needs.prepare.outputs.sha }}
+          CHANNEL: ${{ needs.prepare.outputs.channel }}
+          PACKAGE_VERSION: ${{ needs.prepare.outputs.package_version }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+
+          folder = Path("release")
+          version = os.environ["VERSION"]
+          expected = {
+              f"EnclosureFX-{version}-linux-x64.deb",
+              f"EnclosureFX-{version}-linux-x64.rpm",
+              f"EnclosureFX-{version}-windows-x64.msi",
+              f"EnclosureFX-{version}-macos-arm64.dmg",
+              f"EnclosureFX-{version}-macos-x64.dmg",
+          }
+          actual = {p.name for p in folder.iterdir() if p.is_file()}
+          if actual != expected:
+              raise SystemExit(f"Release manifest mismatch; missing={sorted(expected - actual)}, unexpected={sorted(actual - expected)}")
+          for name in sorted(expected):
+              if (folder / name).stat().st_size == 0:
+                  raise SystemExit(f"Empty release file: {name}")
+          checksums = []
+          for name in sorted(expected):
+              digest = hashlib.file_digest((folder / name).open("rb"), "sha256").hexdigest()
+              checksums.append(f"{digest}  {name}")
+          (folder / "SHA256SUMS.txt").write_text("\n".join(checksums) + "\n")
+          (folder / "build-info.json").write_text(json.dumps({
+              "product": "EnclosureFX",
+              "version": version,
+              "source_sha": os.environ["SHA"],
+              "channel": os.environ["CHANNEL"],
+              "package_version": os.environ["PACKAGE_VERSION"],
+              "github_run_id": os.environ["GITHUB_RUN_ID"],
+              "jdk": "BellSoft Liberica 27.0.1.1+5",
+              "maven": "repository Maven Wrapper",
+              "assets": sorted(expected),
+          }, indent=2, sort_keys=True) + "\n")
+          print("Verified five release installers and generated SHA256SUMS.txt and build-info.json")
+          PY
+          (cd release && sha256sum --check SHA256SUMS.txt)
+      - name: Upload verified release candidate
+        uses: actions/upload-artifact@v6
+        with:
+          name: release-candidate-verified
+          path: release/*
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 0
+
+  publish:
         description: "Publish to GitHub Releases after successful checks and environment approval"
         type: boolean
         default: false
@@ -27,7 +98,7 @@ concurrency:
 
 jobs:
   prepare:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     outputs:
       sha: ${{ steps.validate.outputs.sha }}
       version: ${{ steps.validate.outputs.version }}
@@ -86,9 +157,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: Linux x64, runner: ubuntu-24.04, artifact: linux-x64 }
+          - { name: Linux x64, runner: ubuntu-26.04, artifact: linux-x64 }
           - { name: Windows x64, runner: windows-2025, artifact: windows-x64 }
-          - { name: macOS ARM64, runner: macos-26, artifact: macos-arm64 }
+          - { name: macOS ARM64, runner: xcode-27, artifact: macos-arm64 }
           - { name: macOS x64, runner: macos-26-intel, artifact: macos-x64 }
     env:
       ENCLOSUREFX_VERSION: ${{ needs.prepare.outputs.version }}
@@ -109,8 +180,8 @@ jobs:
       - name: Verify all Maven modules
         shell: bash
         run: sh scripts/enclosurefx.sh verify
-      - name: Upload Surefire reports
-        if: always()
+      - name: Upload Surefire reports on failure
+        if: failure()
         uses: actions/upload-artifact@v6
         with:
           name: release-surefire-${{ matrix.artifact }}
@@ -126,7 +197,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: Linux x64, runner: ubuntu-24.04, artifact: linux-x64 }
+          - { name: Linux x64, runner: ubuntu-26.04, artifact: linux-x64 }
           - { name: Windows x64, runner: windows-2025, artifact: windows-x64 }
           - { name: macOS ARM64, runner: macos-26, artifact: macos-arm64 }
           - { name: macOS x64, runner: macos-26-intel, artifact: macos-x64 }
@@ -148,38 +219,70 @@ jobs:
           java-version: '27.0.1.1+5'
           java-package: jdk
           cache: maven
-      - name: Build platform installer or runtime
+      - name: Install native Linux packaging prerequisites
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y rpm fakeroot
+      - name: Build platform installers
         shell: bash
         run: |
           case "$RUNNER_OS" in
             Windows) sh scripts/enclosurefx.sh msi ;;
             macOS)  sh scripts/enclosurefx.sh dmg ;;
-            Linux)  sh scripts/enclosurefx.sh jlink ;;
+            Linux)  sh scripts/enclosurefx.sh linux-packages ;;
             *) exit 2 ;;
           esac
+      - name: Inspect native Linux installers
+        if: runner.os == 'Linux'
+        shell: bash
+        env:
+          PACKAGE_VERSION: ${{ needs.prepare.outputs.package_version }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          deb=(enclosurefx-app/target/dist/*.deb)
+          rpm=(enclosurefx-app/target/dist/*.rpm)
+          test "${#deb[@]}" -eq 1
+          test "${#rpm[@]}" -eq 1
+          test "$(dpkg-deb --field "${deb[0]}" Architecture)" = "amd64"
+          test "$(dpkg-deb --field "${deb[0]}" Version)" = "$PACKAGE_VERSION"
+          test "$(rpm -qp --qf '%{ARCH}' "${rpm[0]}")" = "x86_64"
+          test "$(rpm -qp --qf '%{VERSION}' "${rpm[0]}")" = "$PACKAGE_VERSION"
+          dpkg-deb --contents "${deb[0]}" | grep 'enclosurefx' > /dev/null
+          rpm -qlp "${rpm[0]}" | grep 'enclosurefx' > /dev/null
       - name: Collect named release files
         shell: bash
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
         run: |
           set -euo pipefail
+          shopt -s nullglob
           mkdir -p release
           case "$RUNNER_OS" in
-            Windows) 
-              for file in enclosurefx-app/target/dist/*.msi; do
-                test -s "$file"
-                cp "$file" "release/EnclosureFX-$VERSION-${{ matrix.artifact }}.msi"
-              done ;;
+            Windows)
+              files=(enclosurefx-app/target/dist/*.msi)
+              test "${#files[@]}" -eq 1
+              test -s "${files[0]}"
+              cp "${files[0]}" "release/EnclosureFX-$VERSION-${{ matrix.artifact }}.msi" ;;
             macOS)
-              for file in enclosurefx-app/target/dist/*.dmg; do
-                test -s "$file"
-                cp "$file" "release/EnclosureFX-$VERSION-${{ matrix.artifact }}.dmg"
-              done ;;
+              files=(enclosurefx-app/target/dist/*.dmg)
+              test "${#files[@]}" -eq 1
+              test -s "${files[0]}"
+              cp "${files[0]}" "release/EnclosureFX-$VERSION-${{ matrix.artifact }}.dmg" ;;
             Linux)
-              tar -czf "release/EnclosureFX-$VERSION-${{ matrix.artifact }}.tar.gz" \
-                -C enclosurefx-app/target enclosurefx ;;
+              deb=(enclosurefx-app/target/dist/*.deb)
+              rpm=(enclosurefx-app/target/dist/*.rpm)
+              test "${#deb[@]}" -eq 1
+              test "${#rpm[@]}" -eq 1
+              test -s "${deb[0]}"
+              test -s "${rpm[0]}"
+              cp "${deb[0]}" "release/EnclosureFX-$VERSION-${{ matrix.artifact }}.deb"
+              cp "${rpm[0]}" "release/EnclosureFX-$VERSION-${{ matrix.artifact }}.rpm" ;;
+            *) exit 2 ;;
           esac
-          test "$(find release -type f | wc -l)" -gt 0
+          test "$(find release -maxdepth 1 -type f | wc -l)" -gt 0
       - name: Upload release deliverable
         uses: actions/upload-artifact@v6
         with:
@@ -192,45 +295,25 @@ jobs:
   publish:
     name: Approve and publish GitHub Release
     if: ${{ inputs.publish }}
-    needs: [prepare, verify, package]
-    runs-on: ubuntu-24.04
+    needs: [prepare, assemble]
+    runs-on: ubuntu-26.04
     environment: release
     permissions:
       contents: write
       id-token: write
       attestations: write
     steps:
-      - name: Download verified installation artifacts
+      - name: Download verified release candidate
         uses: actions/download-artifact@v6
         with:
-          pattern: release-deliverable-*
+          name: release-candidate-verified
           path: release
-          merge-multiple: true
-      - name: Generate checksums and machine-readable provenance
+      - name: Recheck checksums and manifest before approval-based publishing
         shell: bash
-        env:
-          VERSION: ${{ needs.prepare.outputs.version }}
-          SHA: ${{ needs.prepare.outputs.sha }}
-          CHANNEL: ${{ needs.prepare.outputs.channel }}
-          PACKAGE_VERSION: ${{ needs.prepare.outputs.package_version }}
         run: |
           set -euo pipefail
-          test "$(find release -maxdepth 1 -type f | wc -l)" -eq 4
-          (cd release && sha256sum EnclosureFX-* > SHA256SUMS.txt)
-          python3 - <<'PY'
-          import json, os
-          from pathlib import Path
-          Path("release/build-info.json").write_text(json.dumps({
-              "product": "EnclosureFX",
-              "version": os.environ["VERSION"],
-              "source_sha": os.environ["SHA"],
-              "channel": os.environ["CHANNEL"],
-              "package_version": os.environ["PACKAGE_VERSION"],
-              "github_run_id": os.environ["GITHUB_RUN_ID"],
-              "jdk": "BellSoft Liberica 27.0.1.1+5",
-              "maven": "repository Maven Wrapper"
-          }, indent=2, sort_keys=True) + "\n")
-          PY
+          test "$(find release -maxdepth 1 -type f | wc -l)" -eq 7
+          (cd release && sha256sum --check SHA256SUMS.txt)
       - name: Attest the exact release files
         uses: actions/attest-build-provenance@v3
         with:
