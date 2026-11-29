@@ -55,6 +55,10 @@ For Maven directly, use `sh ./mvnw` on macOS/Linux or `mvnw.cmd` from Windows. T
 
 More detail: [command-line builds](docs/cli-build.md).
 
+## Develop Builds
+
+**[Download development installers](docs/develop-builds.md)** via the GitHub Actions artifact list. These are temporary unsigned CI artifacts, not published releases; GitHub login is normally needed to download them. Linux ARM64 builds are experimental.
+
 ## Continuous integration and installers
 
 GitHub Actions runs the supported build matrix on four targets, plus a separate **non-blocking experimental** Linux ARM64 job:
@@ -64,12 +68,12 @@ GitHub Actions runs the supported build matrix on four targets, plus a separate 
 | Linux x64 (Ubuntu 26.04) | `.deb` and `.rpm` |
 | Linux ARM64 (experimental, Ubuntu 26.04) | Attempts native `.deb` and `.rpm`; not a release deliverable |
 | Windows x64 (Windows Server 2025 runner) | Unsigned `.msi` |
-| macOS ARM64 (macOS 27 preview runner) | Unsigned `.dmg` |
+| macOS ARM64 (tested on macOS 27, packaged on macOS 26) | Unsigned `.dmg` |
 | macOS x64 (macOS 26) | Unsigned `.dmg` |
 
 CI uses `jlink` to bundle a runtime with each installer, so an installed application is not intended to depend on a separate system Java installation.
 
-**Build artifacts are development outputs, not signed or certified releases.** Creating a package does not prove installation, upgrades or uninstallation work on all distributions. Linux ARM64 is being evaluated on a native ARM64 GitHub Actions runner. Its experimental job does **not** gate the normal build; Maven/JavaFX compatibility and real-machine installer tests remain unverified. Windows ARM64 is **not planned**. GitHub does not currently offer a standard Windows 11 x64 runner, nor a macOS 27 Intel runner; CI therefore keeps Windows Server 2025 x64 and macOS 26 Intel. The macOS 27 ARM64 runner is in preview and requires CI verification.
+**Build artifacts are development outputs, not signed or certified releases.** Creating a package does not prove installation, upgrades or uninstallation work on all distributions. Linux ARM64 is being evaluated on a native ARM64 GitHub Actions runner. Its experimental job does **not** gate the normal build; Maven/JavaFX compatibility and real-machine installer tests remain unverified. Windows ARM64 is **not planned**. GitHub does not currently offer a standard Windows 11 x64 runner, nor a macOS 27 Intel runner; CI therefore keeps Windows Server 2025 x64 and macOS 26 Intel. The macOS 27 ARM64 runner is used for verification; DMG packaging remains on macOS 26 while the JDK's `jpackage`/`hdiutil` incompatibility is investigated.
 
 The [Build workflow](.github/workflows/build.yml) uploads the native installers for successful builds and Maven test reports on failure. Test execution is unchanged by the artifact-retention policy.
 
@@ -89,6 +93,7 @@ Modules are organised under `enclosurefx-*`. The executable application module i
 
 ## Roadmap and project documentation
 
+- [Develop Builds downloads](docs/develop-builds.md) — latest temporary CI installers and download instructions.
 - [Active backlog](backlog.md) — current work, known verification gaps and proposed features.
 - [Build instructions](docs/cli-build.md) — Maven, JavaFX, jlink and native packaging.
 - [Release process](docs/releasing.md) — manual version selection, prereleases, checksums and publishing gates.
