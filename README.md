@@ -92,7 +92,7 @@ Modules are organised under `enclosurefx-*`. The executable application module i
 - [Build instructions](docs/cli-build.md) — Maven, JavaFX, jlink and native packaging.
 - [Release process](docs/releasing.md) — manual version selection, prereleases, checksums and publishing gates.
 - [Development and versioning ADR](docs/adr/0001-development-versioning-and-release-strategy.md) — project decisions.
-- [Project context](ENCLOSUREFX_CONTEXT.md) — detailed architectural background and longer-term ideas.
+- [Domain and calculation boundaries](docs/adr/0002-domain-and-calculation-boundaries.md) — durable modelling decisions and proposed composition direction.
 
 Near-term work includes native installer testing, end-to-end release verification, and investigation of additional ARM64 targets. Longer-term topics include measured DATS V3 driver/impedance import, more flexible low-frequency reference conventions, and optional semi-inductive Wright voice-coil modelling. See the backlog for the status of each item.
 
