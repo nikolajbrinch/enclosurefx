@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   verify:
-    name: Verify ${{ matrix.name }} · Liberica 27
+    name: Verify ${{ matrix.name }}
     runs-on: ${{ matrix.runner }}
     strategy:
       fail-fast: false
@@ -66,7 +66,7 @@ jobs:
           retention-days: 7
 
   package:
-    name: Package ${{ matrix.name }} · Liberica 27
+    name: Package ${{ matrix.name }}
     needs: verify
     runs-on: ${{ matrix.runner }}
     strategy:
@@ -159,7 +159,7 @@ jobs:
   # Experimental platform: not a release gate while JavaFX/native compatibility
   # and installation on real ARM64 distributions remain unverified.
   linux-arm64-experimental:
-    name: Experimental Linux ARM64 · Liberica 27
+    name: Experimental Linux ARM64
     runs-on: ubuntu-26.04-arm
     continue-on-error: true
     steps:
