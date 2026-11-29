@@ -10,12 +10,14 @@
 
 | ID | Status | Hvad mangler |
 | --- | --- | --- |
-| **BUILD-CI-01** | **ACTIVE** | GitHub Actions på `build/github-actions-develop`. Kør alle fire JDK 27-platforme igennem og verificér Linux-runtime, Windows MSI, macOS ARM64/x64 DMG og artefakter. Den kendte kompileringsfejl efter ændringen af `VentedSplCalculator` er rettet i `VentedPrecisionParityTest` på CI-branchen (commit `732040b`), men **en samlet grøn CI-kørsel er ikke bekræftet**. |
+| **BUILD-CI-01** | **DONE (build workflow)** | [GitHub Actions run 46205163702](https://github.com/nikolajbrinch/enclosurefx/actions/runs/46205163702) på commit `218fa93`: alle fire verify-jobs og alle fire package-jobs grønne. Linux jlink-tarball, Windows MSI, macOS ARM64/x64 DMG. Dette lukker **ikke** Linux-native pakker eller release. |
+| **PKG-LINUX-01** | **TODO — TRIN 1** | Tilføj native Linux `.deb` og `.rpm` via `jpackage`, baseret på eksisterende jlink-runtime, med appikon, desktop integration, versionering og installerbar pakke. Build begge på egnede Linux-runnere med nødvendige native værktøjer; udgiv dem som CI-artifakter; kontrollér navn, indhold og ikke-tom fil. Installer/opgradér/afinstallér på relevante DEB-/RPM-distributioner før story er fuldt DONE. |
+| **RELEASE-01** | **TODO — TRIN 2** | Udvid manuel `.github/workflows/release.yml` til Linux DEB og RPM **ud over** Linux runtime, Windows MSI og to macOS DMG. Verificér artefaktnavne, SemVer og native-version for prereleases, exact expected artifact manifest, checksums/provenance, rettigheder og release approval. Prøv først en **ikke-publicerende** release-build på et berettiget commit. Sikkerhedsregel: release må kun vælge et commit, der allerede er på `main`; ingen automatisk merge. |
+| **RELEASE-TEST-01** | **TODO — TRIN 3** | Gennemfør en **rigtig manuel prerelease**, eksempelvis `0.1.0-alpha.1` (kun hvis tag/version er ledig), efter godkendelse af artefakter og brugerens særskilte godkendelse af offentlig publicering. Verificér publiceret GitHub Release, tag på det valgte main-commit, alle installerfiler, SHA-256 og attestation samt prøveinstallation/opgradering. **Blokeret indtil de nødvendige workflowændringer er på main gennem brugerens egen mergeproces.** |
 | **PHYS-REG-01** | **VERIFY** | Bekræft ren Maven-reactor build og test efter SPL-refaktoreringen og præcisionsparitet. Dette er testlukning af allerede mergede fysikændringer, **ikke** en ny fysikfeature. |
-| **PKG-03/04/06** | **VERIFY** | Tidligere brugertestet macOS-installation/jlink er ikke evidens for ny Windows MSI eller komplet cross-platform CI. Bekræft installerede artefakter, ressourcer, opstart samt ren maskine/upgrade. |
-| **RELEASE-01** | **VERIFY** | Manuel `.github/workflows/release.yml` findes med `main`-ancestry kontrol, versionsvalidering, fire platforme og valgfri publicering; verificér ikke-publicerende gennemløb, checksum/proveniens og permissions før release. Ingen automatisk publicering. |
+| **PKG-03/04/06** | **VERIFY** | CI bekræfter oprettelse af Windows MSI og macOS DMG på begge arkitekturer; installer-/upgrade-/clean-machine-test på faktiske distributionsmiljøer er særskilt udestående. |
 
-**Arbejdsorden:** afslut CI og pakning før nye fysikfeatures. Der ændres ikke på `main` eller `develop` under backlog-arbejdet.
+**Arbejdsorden:** 1) Linux DEB/RPM; 2) release-workflow inkl. sikker ikke-publicerende verifikation; 3) reel prerelease efter særskilt releasegodkendelse. Den eksisterende build-workflow er grøn; Linux-distribution og release er åbne opgaver. Der ændres ikke på `main` eller `develop` under backlog-arbejdet.
 
 ## 2. Afsluttede arbejder — ikke længere åbne stories
 
