@@ -61,15 +61,15 @@ GitHub Actions runs the supported build matrix on four targets, plus a separate 
 
 | Target | CI deliverable |
 | --- | --- |
-| Linux x64 | `.deb` and `.rpm` |
-| Linux ARM64 (experimental) | Attempts native `.deb` and `.rpm`; not a release deliverable |
-| Windows x64 | Unsigned `.msi` |
-| macOS ARM64 | Unsigned `.dmg` |
-| macOS x64 | Unsigned `.dmg` |
+| Linux x64 (Ubuntu 26.04) | `.deb` and `.rpm` |
+| Linux ARM64 (experimental, Ubuntu 26.04) | Attempts native `.deb` and `.rpm`; not a release deliverable |
+| Windows x64 (Windows Server 2025 runner) | Unsigned `.msi` |
+| macOS ARM64 (macOS 27 preview runner) | Unsigned `.dmg` |
+| macOS x64 (macOS 26) | Unsigned `.dmg` |
 
 CI uses `jlink` to bundle a runtime with each installer, so an installed application is not intended to depend on a separate system Java installation.
 
-**Build artifacts are development outputs, not signed or certified releases.** Creating a package does not prove installation, upgrades or uninstallation work on all distributions. Linux ARM64 is being evaluated on a native ARM64 GitHub Actions runner. Its experimental job does **not** gate the normal build; Maven/JavaFX compatibility and real-machine installer tests remain unverified. Windows ARM64 is **not planned**.
+**Build artifacts are development outputs, not signed or certified releases.** Creating a package does not prove installation, upgrades or uninstallation work on all distributions. Linux ARM64 is being evaluated on a native ARM64 GitHub Actions runner. Its experimental job does **not** gate the normal build; Maven/JavaFX compatibility and real-machine installer tests remain unverified. Windows ARM64 is **not planned**. GitHub does not currently offer a standard Windows 11 x64 runner, nor a macOS 27 Intel runner; CI therefore keeps Windows Server 2025 x64 and macOS 26 Intel. The macOS 27 ARM64 runner is in preview and requires CI verification.
 
 The [Build workflow](.github/workflows/build.yml) uploads the native installers for successful builds and Maven test reports on failure. Test execution is unchanged by the artifact-retention policy.
 
