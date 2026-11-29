@@ -87,8 +87,43 @@ jobs:
           java-version: '27.0.1.1+5'
           java-package: jdk
           cache: maven
+      - name: Install native Linux packaging prerequisites
+        if: ${{ matrix.artifact == 'linux-x64' }}
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y rpm fakeroot
+      - name: Build Linux DEB and RPM packages
+        if: ${{ matrix.artifact == 'linux-x64' }}
+        shell: bash
+        run: sh scripts/enclosurefx.sh linux-packages
+      - name: Inspect native Linux packages
+        if: ${{ matrix.artifact == 'linux-x64' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          deb=(enclosurefx-app/target/dist/*.deb)
+          rpm=(enclosurefx-app/target/dist/*.rpm)
+          test "${#deb[@]}" -eq 1
+          test "${#rpm[@]}" -eq 1
+          test -s "${deb[0]}"
+          test -s "${rpm[0]}"
+          dpkg-deb --info "${deb[0]}"
+          rpm -qip "${rpm[0]}"
+          dpkg-deb --contents "${deb[0]}" | grep -q 'enclosurefx'
+          rpm -qlp "${rpm[0]}" | grep -q 'enclosurefx'
+      - name: Upload native Linux installers
+        if: ${{ matrix.artifact == 'linux-x64' }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: enclosurefx-linux-x64-native-installers
+          path: |
+            enclosurefx-app/target/dist/*.deb
+            enclosurefx-app/target/dist/*.rpm
+          if-no-files-found: error
+          retention-days: 14
       - name: Build runtime image
-        if: ${{ !matrix.macos }}
+        if: ${{ matrix.artifact == 'windows-x64' }}
         shell: bash
         run: sh scripts/enclosurefx.sh jlink
       - name: Build unsigned Windows MSI with graphs icon
