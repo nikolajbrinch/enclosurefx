@@ -45,10 +45,10 @@ public final class ApplicationContext implements AutoCloseable {
   public void close() {
     // The application owns the kernel. A workspace must never close it.
     // Blocking shutdown behavior is addressed separately in EFX-DEF-008.
-    Throwable failure = null;
+    Exception failure = null;
     try {
       kernel.close();
-    } catch (Throwable e) {
+    } catch (Exception e) {
       failure = e;
     }
     try {
