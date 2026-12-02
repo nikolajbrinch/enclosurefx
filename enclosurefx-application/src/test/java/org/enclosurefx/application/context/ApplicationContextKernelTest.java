@@ -19,6 +19,7 @@ import org.enclosurefx.serialization.v1.WorkspaceSerializer;
 import org.enclosurefx.workspace.Workspace;
 import java.nio.file.Path;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Timeout;
 
 final class ApplicationContextKernelTest {
 
@@ -41,18 +42,20 @@ final class ApplicationContextKernelTest {
   }
 
   @Test
+  @Timeout(10)
   void cancellingOneWorkspaceExecutionDoesNotCancelAnotherOnSharedKernel() throws Exception {
     var executor = Executors.newFixedThreadPool(2);
     var kernel = new DefaultKernel(executor);
+    var releaseFirst = new CountDownLatch(1);
+    var releaseSecond = new CountDownLatch(1);
     try {
       var firstStarted = new CountDownLatch(1);
       var secondStarted = new CountDownLatch(1);
-      var releaseSecond = new CountDownLatch(1);
 
       // Model separate workspace-owned executions on a single application kernel.
       var first = kernel.submit(context -> {
         firstStarted.countDown();
-        new CountDownLatch(1).await();
+        releaseFirst.await();
         return "first";
       });
       var second = kernel.submit(context -> {
@@ -73,6 +76,9 @@ final class ApplicationContextKernelTest {
       assertTrue(first.isCancelled(), "First execution is cancelled");
       assertTrue(!second.isCancelled(), "Second workspace remains unaffected");
     } finally {
+      // Do not rely on cancellation interrupting a blocked worker before closing the pool.
+      releaseFirst.countDown();
+      releaseSecond.countDown();
       kernel.close();
     }
   }
