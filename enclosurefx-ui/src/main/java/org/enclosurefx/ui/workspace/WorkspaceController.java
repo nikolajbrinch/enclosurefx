@@ -492,7 +492,6 @@ public final class WorkspaceController {
       Output output,
       UnaryOperator<CalculatedDesign> updater) {
     calculationResults = calculationResults.completed(index, output, updater);
-    graphAreaController.setCalculationResults(calculationResults, false);
   }
 
   private <R> void subscribe(
@@ -531,8 +530,10 @@ public final class WorkspaceController {
                 designId, output, generation, precision, failure);
           }
           calculationResults = calculationResults.failed(resultIndex, output);
-          graphAreaController.setCalculationResults(calculationResults, false);
         },
-        graphRefresh);
+        () -> {
+          graphAreaController.setCalculationResults(calculationResults, false);
+          graphRefresh.run();
+        });
   }
 }
