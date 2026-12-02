@@ -25,7 +25,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-004 | P1 | OPEN / confirmed in code | Workspace save is not atomic |
 | EFX-DEF-005 | P1 | OPEN / confirmed in code | Save failures have no user-facing error handling |
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
-| EFX-DEF-007 | P2 | IMPLEMENTED / awaiting build and test verification | Executor ownership and capacity per workspace |
+| EFX-DEF-007 | P2 | IMPLEMENTED / REVIEWED — AWAITING CI | Executor ownership and capacity per workspace |
 | EFX-DEF-008 | P2 | OPEN / blocking call confirmed | Kernel shutdown may block JavaFX thread |
 | EFX-DEF-009 | P2 | OPEN / confirmed risk | JDBC transaction cleanup may mask original failure |
 | EFX-DEF-010 | P3 | OPEN / endpoint semantics to confirm | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
@@ -213,7 +213,7 @@ No fix to calculation or input semantics is required.
 ## EFX-DEF-007 — Executor ownership per workspace
 
 **Priority:** P2  
-**Status:** IMPLEMENTED on `fix/efx-def-007-executor-ownership` / awaiting build and test verification  
+**Status:** IMPLEMENTED / REVIEWED — AWAITING CI on `fix/efx-def-007-executor-ownership`  
 **Source:** Workspace initialization and `DefaultKernel.create()`  
 **Suggested branch:** `fix/efx-def-007-executor-ownership`
 
@@ -242,7 +242,7 @@ Use one application-owned kernel shared across workspaces, with workspace-local 
 
 ### Verification status
 
-Code and test changes have been committed on the dedicated fix branch. A reviewer reports the original `ApplicationContextKernelTest` passed with JDK 21 using a stub in place of JUnit; the new cancellation-isolation test has not yet been executed. Full JDK 27 build/CI and regression verification are still pending. The JavaFX wiring was reviewed statically, not tested end-to-end.
+Both tests in `ApplicationContextKernelTest` were executed by the reviewer with JDK 21 using a stub instead of JUnit; both passed in five consecutive runs. The isolation test subsequently gained `@Timeout(10)` and explicit latch release in `finally`; these latest test changes have not yet been rerun. Full JDK 27 build and CI verification remain pending. The JavaFX wiring was reviewed statically, not tested end-to-end. Status: IMPLEMENTED / REVIEWED — AWAITING CI.
 
 **Follow-up:** EFX-DEF-008 (shutdown responsiveness) and EFX-DEF-003 (queue/cancellation scheduling).
 
