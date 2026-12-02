@@ -21,7 +21,7 @@ class CalculationResultSetTest {
     var id = LoudspeakerDesignId.create();
     var old = CalculationResultSet.begin(List.of(new CalculationResultSet.DesignRef(id, "speaker")));
     var result = new org.enclosurefx.physics.PortVelocityResult(null, null);
-    old = old.withCalculation(0, calculation(execution(), length(), power(), power(), true));
+    old = old.withCalculation(0, calculation(execution(), length(), power(), power()));
     old = old.completed(0, CalculationResultSet.Output.PORT_VELOCITY,
         current -> current.withPortVelocityResult(result));
 
@@ -35,7 +35,7 @@ class CalculationResultSetTest {
         current.status(0, CalculationResultSet.Output.PORT_VELOCITY));
     assertEquals(CalculatedDesign.empty(), current.results().getFirst().calculatedDesign());
 
-    current = current.withCalculation(0, calculation(null, null, null, null, false));
+    current = current.withCalculation(0, calculation(null, null, null, null));
     assertEquals(CalculationResultSet.Status.UNAVAILABLE,
         current.status(0, CalculationResultSet.Output.PORT_VELOCITY));
     assertEquals(CalculationResultSet.Status.UNAVAILABLE,
@@ -64,7 +64,7 @@ class CalculationResultSetTest {
   void independentlyCompletedOutputsNeverRestoreUnavailableValues() {
     var state = CalculationResultSet.begin(List.of(
         new CalculationResultSet.DesignRef(LoudspeakerDesignId.create(), "speaker")))
-        .withCalculation(0, calculation(execution(), null, power(), null, true));
+        .withCalculation(0, calculation(execution(), null, power(), null));
 
     state = state.completed(0, CalculationResultSet.Output.PORT_VELOCITY,
         value -> value.withPortVelocityResult(new org.enclosurefx.physics.PortVelocityResult(null, null)));
@@ -82,7 +82,7 @@ class CalculationResultSetTest {
     var state = CalculationResultSet.begin(List.of(
         new CalculationResultSet.DesignRef(first, "one"),
         new CalculationResultSet.DesignRef(second, "two")));
-    state = state.withCalculation(0, calculation(null, length(), null, null, false));
+    state = state.withCalculation(0, calculation(null, length(), null, null));
     state = state.withCalculation(1, DesignCalculation.empty());
     assertEquals(first, state.results().get(0).designId());
     assertEquals(second, state.results().get(1).designId());
@@ -92,7 +92,7 @@ class CalculationResultSetTest {
 
   private static DesignCalculation calculation(
       Execution<org.enclosurefx.physics.PortVelocityResult> velocity,
-      Length xmax, Power aes, Power program, boolean withResponse) {
+      Length xmax, Power aes, Power program) {
     return new DesignCalculation(
         null, null, null, null, null, null, null, velocity,
         xmax, aes, program);
