@@ -26,6 +26,10 @@ final class DecimalInputParserTest {
     assertNumber("1,34.25", "134.25");
     assertNumber("1.234,56", "1234.56");
     assertNumber("1,234.56", "1234.56");
+    assertNumber("1.000", "1");
+    assertNumber("1,000", "1");
+    assertNumber("1.000.25", "1000.25");
+    assertNumber("1,000,25", "1000.25");
   }
 
   @Test
