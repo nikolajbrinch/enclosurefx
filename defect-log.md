@@ -25,7 +25,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-004 | P1 | IMPLEMENTED / AWAITING VERIFICATION | Workspace save is not atomic |
 | EFX-DEF-005 | P1 | OPEN / confirmed in code | Save failures have no user-facing error handling |
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
-| EFX-DEF-007 | P2 | IMPLEMENTED / REVIEWED — AWAITING CI | Executor ownership and capacity per workspace |
+| EFX-DEF-007 | P2 | MERGED / PR #9; review and JDK 21 stub tests reported | Executor ownership and capacity per workspace |
 | EFX-DEF-008 | P2 | OPEN / blocking call confirmed | Kernel shutdown may block JavaFX thread |
 | EFX-DEF-009 | P2 | OPEN / confirmed risk | JDBC transaction cleanup may mask original failure |
 | EFX-DEF-010 | P3 | OPEN / endpoint semantics to confirm | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
@@ -158,12 +158,14 @@ Serialize to a temporary file **in the target directory**, close it, then replac
 - `JacksonWorkspaceSerializer.write()` serializes to a temporary file in the destination directory and replaces the target only after serialization completes.
 - `AtomicFileWriter` uses `ATOMIC_MOVE` and `REPLACE_EXISTING`; unsupported atomic moves fail without a non-atomic fallback.
 - Any remaining temporary file is deleted after success or failure; cleanup errors are suppressed onto the primary failure.
+- When the destination exists, a symbolic link is resolved to its actual file so the link is retained. Dangling symbolic links fail safely.
+- Existing POSIX file permissions are copied to the replacement where supported. Other metadata (including macOS Finder tags, extended attributes and ACLs) is not promised to be preserved.
 - I/O and serialization failures from the serializer are wrapped in `WorkspaceSerializationException` with the original cause.
 - No changes to application settings persistence (EFX-DEF-005), save-error dialogs, or power-loss durability (`fsync`).
 
 ### Verification
 
-Added `AtomicFileWriterTest` for successful replacement, initial save, partial serialization failure, failed replacement, and unsupported atomic move. Added `JacksonWorkspaceSerializerAtomicSaveTest` for versioned/readable workspace roundtrips and replacement. **Tests and full JDK 27 CI have not yet been executed**; review and verification remain outstanding.
+Reviewer reports the original five `AtomicFileWriterTest` cases compiled and passed on JDK 21 using a stub in place of JUnit. The reviewer found two additional regressions, now addressed with new tests for POSIX permissions, symlink-target replacement and dangling links; those new tests have **not** been run. `JacksonWorkspaceSerializerAtomicSaveTest` was reviewed statically but not executed because Jackson was unavailable in the review environment. Full JDK 27 build/CI remains pending. Interrupted/crashed processes can leave a hidden temporary file; deliberate durability guarantees (`fsync` and parent-directory syncing) remain outside this fix.
 
 ---
 
@@ -225,7 +227,7 @@ No fix to calculation or input semantics is required.
 ## EFX-DEF-007 — Executor ownership per workspace
 
 **Priority:** P2  
-**Status:** IMPLEMENTED / REVIEWED — AWAITING CI on `fix/efx-def-007-executor-ownership`  
+**Status:** MERGED into `develop` via PR #9 (`ad0848f530909e0d0f8a405616d08027c6b39233`); review and JDK 21 stub tests reported  
 **Source:** Workspace initialization and `DefaultKernel.create()`  
 **Suggested branch:** `fix/efx-def-007-executor-ownership`
 
@@ -254,7 +256,7 @@ Use one application-owned kernel shared across workspaces, with workspace-local 
 
 ### Verification status
 
-Both tests in `ApplicationContextKernelTest` were executed by the reviewer with JDK 21 using a stub instead of JUnit; both passed in five consecutive runs. The isolation test subsequently gained `@Timeout(10)` and explicit latch release in `finally`; these latest test changes have not yet been rerun. Full JDK 27 build and CI verification remain pending. The JavaFX wiring was reviewed statically, not tested end-to-end. Status: IMPLEMENTED / REVIEWED — AWAITING CI.
+Both tests in `ApplicationContextKernelTest` were executed by the reviewer with JDK 21 using a stub instead of JUnit; both passed in five consecutive runs. The isolation test subsequently gained `@Timeout(10)` and explicit latch release in `finally`; no later test run was reported. PR #9 was merged into `develop` (merge commit `ad0848f530909e0d0f8a405616d08027c6b39233`). Full JDK 27 build/CI outcome has not been independently confirmed here. The JavaFX wiring was reviewed statically, not tested end-to-end.
 
 **Follow-up:** EFX-DEF-008 (shutdown responsiveness) and EFX-DEF-003 (queue/cancellation scheduling).
 
