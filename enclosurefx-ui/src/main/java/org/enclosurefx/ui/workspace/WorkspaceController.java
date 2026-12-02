@@ -518,7 +518,6 @@ public final class WorkspaceController {
               resultIndex,
               output,
               calculated -> updater.apply(calculated, result));
-          graphRefresh.run();
         },
         failure -> {
           if (failure instanceof CancellationException) {
@@ -533,7 +532,7 @@ public final class WorkspaceController {
           }
           calculationResults = calculationResults.failed(resultIndex, output);
           graphAreaController.setCalculationResults(calculationResults, false);
-          graphRefresh.run();
-        });
+        },
+        graphRefresh);
   }
 }
