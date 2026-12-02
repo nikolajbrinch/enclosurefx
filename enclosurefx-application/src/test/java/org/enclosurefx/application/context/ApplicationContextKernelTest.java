@@ -1,10 +1,13 @@
 package org.enclosurefx.application.context;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.lang.reflect.Proxy;
+import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.Executors;
+import java.util.concurrent.TimeUnit;
 import org.enclosurefx.application.services.DriverService;
 import org.enclosurefx.application.settings.ApplicationSettings;
 import org.enclosurefx.application.settings.ApplicationSettingsStore;
@@ -35,6 +38,43 @@ final class ApplicationContextKernelTest {
 
     assertTrue(executor.isShutdown(), "Application shutdown closes the shared executor");
     assertTrue(databaseClosed[0], "Application shutdown also closes the database");
+  }
+
+  @Test
+  void cancellingOneWorkspaceExecutionDoesNotCancelAnotherOnSharedKernel() throws Exception {
+    var executor = Executors.newFixedThreadPool(2);
+    var kernel = new DefaultKernel(executor);
+    try {
+      var firstStarted = new CountDownLatch(1);
+      var secondStarted = new CountDownLatch(1);
+      var releaseSecond = new CountDownLatch(1);
+
+      // Model separate workspace-owned executions on a single application kernel.
+      var first = kernel.submit(context -> {
+        firstStarted.countDown();
+        new CountDownLatch(1).await();
+        return "first";
+      });
+      var second = kernel.submit(context -> {
+        secondStarted.countDown();
+        if (!releaseSecond.await(5, TimeUnit.SECONDS)) {
+          throw new IllegalStateException("Second calculation did not finish in time");
+        }
+        return "second";
+      });
+
+      assertTrue(firstStarted.await(5, TimeUnit.SECONDS), "First task did not start");
+      assertTrue(secondStarted.await(5, TimeUnit.SECONDS), "Second task did not start");
+
+      assertTrue(first.cancel(), "First workspace should be able to cancel its work");
+      releaseSecond.countDown();
+
+      assertEquals("second", second.stage().toCompletableFuture().get(5, TimeUnit.SECONDS));
+      assertTrue(first.isCancelled(), "First execution is cancelled");
+      assertTrue(!second.isCancelled(), "Second workspace remains unaffected");
+    } finally {
+      kernel.close();
+    }
   }
 
   private static DriverService driverService() {
