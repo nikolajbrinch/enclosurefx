@@ -25,7 +25,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-004 | P1 | OPEN / confirmed in code | Workspace save is not atomic |
 | EFX-DEF-005 | P1 | OPEN / confirmed in code | Save failures have no user-facing error handling |
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
-| EFX-DEF-007 | P2 | OPEN / design concern | Executor ownership and capacity per workspace |
+| EFX-DEF-007 | P2 | IMPLEMENTED / awaiting build and test verification | Executor ownership and capacity per workspace |
 | EFX-DEF-008 | P2 | OPEN / blocking call confirmed | Kernel shutdown may block JavaFX thread |
 | EFX-DEF-009 | P2 | OPEN / confirmed risk | JDBC transaction cleanup may mask original failure |
 | EFX-DEF-010 | P3 | OPEN / endpoint semantics to confirm | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
@@ -213,7 +213,7 @@ No fix to calculation or input semantics is required.
 ## EFX-DEF-007 — Executor ownership per workspace
 
 **Priority:** P2  
-**Status:** OPEN / architecture concern  
+**Status:** IMPLEMENTED on `fix/efx-def-007-executor-ownership` / awaiting build and test verification  
 **Source:** Workspace initialization and `DefaultKernel.create()`  
 **Suggested branch:** `fix/efx-def-007-executor-ownership`
 
@@ -231,7 +231,21 @@ Review whether an application-scoped executor, shared scheduling budget or works
 - Multiple workspaces have bounded and predictable resource consumption.
 - Closing one workspace cannot cancel another's work.
 
-**Dependency:** EFX-DEF-003.
+### Implementation
+
+- `ApplicationContextFactory` constructs one `Kernel`, retained by the application-owned `ApplicationContext`.
+- `WorkspaceWindowManager` passes the shared kernel to each `WorkspaceController` before binding its workspace session.
+- Workspace disposal cancels that workspace's active calculations but no longer closes the shared kernel.
+- `ApplicationContext.close()` closes the kernel and database at application shutdown, attempting both closures even if the first fails.
+- Added `ApplicationContextKernelTest` to check kernel identity and application-owned executor shutdown.
+- Executor capacity, cancellation implementation and scheduling policies remain unchanged for EFX-DEF-003. The potentially blocking application shutdown remains in scope for EFX-DEF-008.
+
+### Verification status
+
+Code and test changes have been committed on the dedicated fix branch. JDK 27 build/CI and regression tests have **not** yet been executed or confirmed for this branch. Cross-workspace behavior requires verification before considering the defect resolved.
+
+**Follow-up:** EFX-DEF-008 (shutdown responsiveness) and EFX-DEF-003 (queue/cancellation scheduling).
+
 
 ---
 
