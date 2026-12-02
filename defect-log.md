@@ -140,32 +140,39 @@ First specify desired scheduling/backpressure behavior and reproduce saturation 
 
 ### Problem
 
-Jackson writes directly to the destination workspace file. Serialization, disk or process failure can truncate or corrupt the previous valid document.
+Jackson previously wrote directly to the destination workspace file. Serialization, disk or process failure could truncate or corrupt the previous valid document.
 
 ### Proposed fix
 
-Serialize to a temporary file **in the target directory**, close it, then replace the target with `Files.move(..., ATOMIC_MOVE, REPLACE_EXISTING)` when supported. Specify behavior for unsupported atomic moves (fail safely or an explicitly approved fallback); clean up temporary files after failures. Distinguish atomic replacement from power-loss durability: consider `fsync`/directory syncing separately where required. Settings persistence remains in EFX-DEF-005; the current package-private helper is internal to the serialization module, so reuse across modules will require an explicitly scoped follow-up.
+Serialize to a temporary file **in the target directory**, close it, then replace the target with `Files.move(..., ATOMIC_MOVE, REPLACE_EXISTING)`. Unsupported atomic moves fail safely with no non-atomic fallback. Settings persistence stays in EFX-DEF-005; the current package-private helper remains in the serialization module. Power-loss durability (`fsync`/directory syncing) is a separate concern.
 
 ### Acceptance criteria
 
 - Serialization failure preserves the original workspace.
 - Failed replacement preserves the previous document and cleans up temporary files.
 - Successful saves remain readable, correctly versioned documents.
-- Atomic-move unsupported behavior is explicit and tested with fault injection.
+- Unsupported atomic moves fail without fallback; fault-injection test.
+- Symlink destinations retain their links; dangling links fail.
+- Existing POSIX permissions and supported ACLs are preserved on a best-effort basis.
+- Metadata-copy failures are logged and do not independently fail the save.
+- Read-only DOS files refuse a normal save.
 
 ### Implementation
 
-- `JacksonWorkspaceSerializer.write()` serializes to a temporary file in the destination directory and replaces the target only after serialization completes.
-- `AtomicFileWriter` uses `ATOMIC_MOVE` and `REPLACE_EXISTING`; unsupported atomic moves fail without a non-atomic fallback.
-- Any remaining temporary file is deleted after success or failure; cleanup errors are suppressed onto the primary failure.
-- When the destination exists, a symbolic link is resolved to its actual file so the link is retained. Dangling symbolic links fail safely.
-- Existing POSIX file permissions are copied to the replacement where supported. Other metadata (including macOS Finder tags, extended attributes and ACLs) is not promised to be preserved.
-- I/O and serialization failures from the serializer are wrapped in `WorkspaceSerializationException` with the original cause.
-- No changes to application settings persistence (EFX-DEF-005), save-error dialogs, or power-loss durability (`fsync`).
+- `JacksonWorkspaceSerializer.write()` writes a temporary file before atomic replacement; serialization and I/O failures retain their causes in `WorkspaceSerializationException`.
+- `AtomicFileWriter` uses `ATOMIC_MOVE` and `REPLACE_EXISTING` and removes temporary files after success or failure. Cleanup exceptions are suppressed onto the primary failure.
+- Existing symbolic links are resolved to the real destination; dangling symbolic links fail safely.
+- New foundational `enclosurefx-platform` JPMS/Maven module owns `OperatingSystem` and `FileSystemCapabilities`. Application and UI import the same OS detector; duplicate application implementation was removed.
+- `FileSystemCapabilities.detect(path)` reports file-store type and support for POSIX, ACL, DOS and user-defined views via Java NIO; this is advisory, not proof that a particular metadata write will succeed.
+- `AtomicFileWriter` detects available views and attempts POSIX permissions and ACL preservation independently. Metadata failures are logged with Log4j as WARN without aborting the atomic save, and detected capability information is logged at DEBUG.
+- Existing DOS read-only files are explicitly rejected. Ownership, group changes, extended attributes/Finder tags, and full native Windows security metadata are not copied.
+- No changes to application settings persistence (EFX-DEF-005), save-error UI, or durability (`fsync`).
 
 ### Verification
 
-Reviewer reports the original five `AtomicFileWriterTest` cases compiled and passed on JDK 21 using a stub in place of JUnit. The reviewer found two additional regressions, now addressed with new tests for POSIX permissions, symlink-target replacement and dangling links; those new tests have **not** been run. `JacksonWorkspaceSerializerAtomicSaveTest` was reviewed statically but not executed because Jackson was unavailable in the review environment. Full JDK 27 build/CI remains pending. Interrupted/crashed processes can leave a hidden temporary file; deliberate durability guarantees (`fsync` and parent-directory syncing) remain outside this fix.
+The user reported that the existing test suite was green **before** the platform-capabilities and best-effort metadata changes described above. These latest changes have not yet been verified in a complete build/CI run. Existing regression tests cover atomic replacement, failures, POSIX permissions and symlinks. New tests cover capability discovery for existing/new files, metadata-copy failure without save failure, ACL preservation when supported, and DOS read-only behavior. Full JDK 27 CI and cross-platform Linux/macOS/Windows verification remain to be confirmed. SMB/NFS shares require separate manual testing because capability support does not guarantee metadata write access.
+
+Interrupted/crashed processes can leave a hidden temporary file; power-loss durability is not guaranteed. Metadata preservation is best effort and may result in different ACLs/permissions if copying is rejected.
 
 ---
 
