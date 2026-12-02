@@ -135,44 +135,40 @@ First specify desired scheduling/backpressure behavior and reproduce saturation 
 
 **Priority:** P1  
 **Status:** IMPLEMENTED / AWAITING VERIFICATION on `fix/efx-def-004-atomic-workspace-save`  
-**Source:** `enclosurefx-serialization/.../JacksonWorkspaceSerializer.java`, `write()`  
-**Suggested branch:** `fix/efx-def-004-atomic-workspace-save`
+**Source:** `enclosurefx-serialization/.../JacksonWorkspaceSerializer.java`, `write()`; `enclosurefx-platform/.../filesystem/AtomicFileWriter.java`  
+**Branch:** `fix/efx-def-004-atomic-workspace-save`
 
 ### Problem
 
 Jackson previously wrote directly to the destination workspace file. Serialization, disk or process failure could truncate or corrupt the previous valid document.
 
-### Proposed fix
+### Contract
 
-Serialize to a temporary file **in the target directory**, close it, then replace the target with `Files.move(..., ATOMIC_MOVE, REPLACE_EXISTING)`. Unsupported atomic moves fail safely with no non-atomic fallback. Settings persistence stays in EFX-DEF-005; the current package-private helper remains in the serialization module. Power-loss durability (`fsync`/directory syncing) is a separate concern.
-
-### Acceptance criteria
-
-- Serialization failure preserves the original workspace.
-- Failed replacement preserves the previous document and cleans up temporary files.
-- Successful saves remain readable, correctly versioned documents.
-- Unsupported atomic moves fail without fallback; fault-injection test.
-- Symlink destinations retain their links; dangling links fail.
-- Existing POSIX permissions and supported ACLs are preserved on a best-effort basis.
-- Metadata-copy failures are logged and do not independently fail the save.
-- Read-only DOS files refuse a normal save.
+- Serialize completely to a temporary file in the destination directory and replace with `Files.move(..., ATOMIC_MOVE, REPLACE_EXISTING)`. No non-atomic fallback.
+- Serialization and atomic-replacement errors preserve the old document and remove the temporary file when cleanup is possible.
+- Follow existing symlinks to their real target without replacing the link itself. Reject dangling symlinks.
+- Reject normal Save when the existing file is not writable; do not bypass file read-only permissions simply because the parent directory permits rename.
+- Copy supported POSIX permissions and ACL metadata on a best-effort basis. Metadata errors are logged and do not independently fail the save; each strategy is attempted separately.
+- Avoid rewriting ACL lists when original and temporary lists are already equal, to reduce changes to inherited ACL behavior.
+- Do not change settings persistence (EFX-DEF-005). Power-loss durability (`fsync`/directory syncing), native Windows ACL fidelity, and extended attributes remain separate concerns.
 
 ### Implementation
 
-- `JacksonWorkspaceSerializer.write()` writes a temporary file before atomic replacement; serialization and I/O failures retain their causes in `WorkspaceSerializationException`.
-- `AtomicFileWriter` uses `ATOMIC_MOVE` and `REPLACE_EXISTING` and removes temporary files after success or failure. Cleanup exceptions are suppressed onto the primary failure.
-- Existing symbolic links are resolved to the real destination; dangling symbolic links fail safely.
-- New foundational `enclosurefx-platform` JPMS/Maven module owns `OperatingSystem` and `FileSystemCapabilities`. Application and UI import the same OS detector; duplicate application implementation was removed.
-- `FileSystemCapabilities.detect(path)` reports file-store type and support for POSIX, ACL, DOS and user-defined views via Java NIO; this is advisory, not proof that a particular metadata write will succeed.
-- `AtomicFileWriter` detects available views and attempts POSIX permissions and ACL preservation independently. Metadata failures are logged with Log4j as WARN without aborting the atomic save, and detected capability information is logged at DEBUG.
-- Existing DOS read-only files are explicitly rejected. Ownership, group changes, extended attributes/Finder tags, and full native Windows security metadata are not copied.
-- No changes to application settings persistence (EFX-DEF-005), save-error UI, or durability (`fsync`).
+- `JacksonWorkspaceSerializer.write()` delegates to `org.enclosurefx.platform.filesystem.AtomicFileWriter`; serialization and I/O exceptions are wrapped in `WorkspaceSerializationException` with their original causes.
+- `enclosurefx-platform` contains the single `OperatingSystem` implementation, the reusable atomic writer and the `FileMetadata` interface.
+- `NioFileMetadata` implements `FileMetadata`. File-store capabilities and POSIX/ACL strategies are internal details, rather than a public capability record.
+- `verifyWritable` is strict: check effective writability plus POSIX read-only permissions and DOS read-only attributes where the provider exposes them. `copy` is best effort.
+- Metadata-copy warnings avoid repeated full stacktraces at WARN level; detailed failures are logged at DEBUG.
+- `AtomicFileWriter` lives in platform so application may reuse it for settings under DEF-005 without a serialization dependency.
+- Temporary-file cleanup suppresses a secondary cleanup exception onto the original failure. Crash interruption may leave a temporary file.
 
 ### Verification
 
-The user reported that the existing test suite was green **before** the platform-capabilities and best-effort metadata changes described above. These latest changes have not yet been verified in a complete build/CI run. Existing regression tests cover atomic replacement, failures, POSIX permissions and symlinks. New tests cover capability discovery for existing/new files, metadata-copy failure without save failure, ACL preservation when supported, and DOS read-only behavior. Full JDK 27 CI and cross-platform Linux/macOS/Windows verification remain to be confirmed. SMB/NFS shares require separate manual testing because capability support does not guarantee metadata write access.
+The reviewer ran the prior 11 `AtomicFileWriterTest` cases with JDK 21 and JUnit/Log4j stubs, both as root and as `nobody`: **10 passed, one ACL test skipped on Linux as expected**. The Linux DOS read-only test passed. These results predate the final refactoring of the writer and metadata API.
 
-Interrupted/crashed processes can leave a hidden temporary file; power-loss durability is not guaranteed. Metadata preservation is best effort and may result in different ACLs/permissions if copying is rejected.
+The tests now live in `enclosurefx-platform` and include an additional POSIX read-only regression test. **The moved/new tests and full JDK 27 build/CI have not yet been executed or confirmed.** Windows ACL behavior must be verified on Windows CI, and SMB/NFS behavior on an actual mounted share.
+
+Metadata preservation is not guaranteed if attribute operations fail; POSIX/ACL semantics may differ across providers. ACL-list comparison reduces but does not guarantee preservation of Windows inheritance semantics. Atomic replacement does not guarantee power-loss durability.
 
 ---
 
