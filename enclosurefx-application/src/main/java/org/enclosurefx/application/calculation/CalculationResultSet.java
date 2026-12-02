@@ -121,6 +121,44 @@ public final class CalculationResultSet {
         Map.copyOf(statuses)));
   }
 
+  /**
+   * Mark a pending output failed without publishing any result. Unavailable
+   * outputs remain unavailable; a completed output remains valid.
+   */
+  public CalculationResultSet failed(int index, Output output) {
+    Objects.requireNonNull(output);
+    var entry = entries.get(index);
+    if (entry.statuses().get(output) != Status.PENDING) {
+      return this;
+    }
+    var statuses = new EnumMap<>(entry.statuses());
+    statuses.put(output, Status.FAILED);
+    return replace(index, new Entry(
+        entry.id(), entry.name(), entry.value(), Map.copyOf(statuses)));
+  }
+
+  /**
+   * A synchronous calculator failure prevents all pending output executions
+   * from being submitted. Keep previously unavailable outputs unchanged.
+   */
+  public CalculationResultSet failedDesign(int index) {
+    var entry = entries.get(index);
+    var statuses = new EnumMap<>(entry.statuses());
+    for (var output : Output.values()) {
+      if (statuses.get(output) == Status.PENDING) {
+        statuses.put(output, Status.FAILED);
+      }
+    }
+    return replace(index, new Entry(
+        entry.id(), entry.name(), entry.value(), Map.copyOf(statuses)));
+  }
+
+  /** Whether at least one graphed design failed to calculate this output. */
+  public boolean hasFailure(Output output) {
+    Objects.requireNonNull(output);
+    return entries.stream().anyMatch(entry -> entry.statuses().get(output) == Status.FAILED);
+  }
+
   public Status status(int index, Output output) {
     return entries.get(index).statuses().get(Objects.requireNonNull(output));
   }

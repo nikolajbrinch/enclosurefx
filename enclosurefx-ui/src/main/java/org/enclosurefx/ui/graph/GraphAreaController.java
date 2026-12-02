@@ -13,7 +13,8 @@ import javafx.scene.layout.RowConstraints;
 import javafx.scene.layout.Priority;
 import javafx.scene.layout.StackPane;
 
-import org.enclosurefx.physics.CalculatedDesignResult;
+import org.enclosurefx.application.calculation.CalculationResultSet;
+import org.enclosurefx.application.calculation.CalculationResultSet.Output;
 import org.enclosurefx.workspace.graph.GraphType;
 import org.enclosurefx.workspace.graph.GraphPreferences;
 import org.enclosurefx.workspace.graph.GraphMatrix;
@@ -112,7 +113,7 @@ public final class GraphAreaController {
 
   private BiConsumer<Integer, GraphType> onGraphTypeCommit;
 
-  private List<CalculatedDesignResult> calculatedDesigns = List.of();
+  private CalculationResultSet calculationResults = CalculationResultSet.begin(List.of());
 
   @FXML
   private void initialize() {
@@ -357,18 +358,9 @@ public final class GraphAreaController {
     }
   }
 
-  public void setCalculatedDesigns(
-      List<CalculatedDesignResult> calculatedDesigns) {
-
-    setCalculatedDesigns(calculatedDesigns, true);
-  }
-
-  public void setCalculatedDesigns(
-      List<CalculatedDesignResult> calculatedDesigns,
-      boolean refresh) {
-
-    this.calculatedDesigns = List.copyOf(calculatedDesigns);
-
+  /** Bind the current results and their validity together, avoiding stale UI state. */
+  public void setCalculationResults(CalculationResultSet results, boolean refresh) {
+    calculationResults = Objects.requireNonNull(results);
     if (refresh) {
       refresh();
     }
@@ -401,6 +393,19 @@ public final class GraphAreaController {
     }
   }
 
+  private static Output outputFor(GraphType type) {
+    return switch (type) {
+      case RESPONSE -> Output.RESPONSE;
+      case IMPEDANCE -> Output.IMPEDANCE;
+      case CURRENT -> Output.CURRENT;
+      case POWER -> Output.POWER;
+      case EXCURSION -> Output.EXCURSION;
+      case SPL -> Output.SPL;
+      case GROUP_DELAY -> Output.GROUP_DELAY;
+      case PORT_VELOCITY -> Output.PORT_VELOCITY;
+    };
+  }
+
   private void refreshSlot(GraphSlot slot) {
     var binding = slot.binding();
 
@@ -410,6 +415,8 @@ public final class GraphAreaController {
 
     var graph = binding.graph();
     var pane = slot.pane();
+    pane.setCalculationFailed(calculationResults.hasFailure(outputFor(slot.type())));
+    var calculatedDesigns = calculationResults.results();
 
     if (calculatedDesigns.isEmpty()) {
       graph.clear();

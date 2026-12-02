@@ -1,6 +1,8 @@
 package org.enclosurefx.ui.workspace;
 
 import java.util.ArrayList;
+import java.util.concurrent.CancellationException;
+import java.util.concurrent.RejectedExecutionException;
 import java.util.List;
 import java.util.function.BiFunction;
 import java.util.function.UnaryOperator;
@@ -8,6 +10,9 @@ import java.util.function.UnaryOperator;
 import javafx.application.Platform;
 import javafx.fxml.FXML;
 import javafx.stage.Window;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
 
 import org.enclosurefx.application.settings.ApplicationSettingsService;
 import org.enclosurefx.application.settings.ApplicationPreferences;
@@ -60,6 +65,8 @@ import org.enclosurefx.workspace.graph.GraphMatrix;
 import org.enclosurefx.workspace.graph.GraphPreferences;
 
 public final class WorkspaceController {
+
+  private static final Logger LOG = LogManager.getLogger(WorkspaceController.class);
 
   @FXML
   private MenuBarController menuBarController;
@@ -201,7 +208,7 @@ public final class WorkspaceController {
     calculationPrecision = precision;
     calculator = PrecisionStrategies.create(precision, kernel);
     calculationResults = CalculationResultSet.begin(List.of());
-    graphAreaController.setCalculatedDesigns(calculationResults.results(), true);
+    graphAreaController.setCalculationResults(calculationResults, true);
     if (workspaceSession != null) {
       calculateDesigns();
     }
@@ -389,12 +396,21 @@ public final class WorkspaceController {
         .map(design -> new CalculationResultSet.DesignRef(
             design.id(), design.loudspeaker().name()))
         .toList());
-    graphAreaController.setCalculatedDesigns(calculationResults.results(), true);
+    graphAreaController.setCalculationResults(calculationResults, true);
 
     for (int index = 0; index < designs.size(); index++) {
       var design = designs.get(index);
 
-      var calculation = calculator.calculate(design);
+      DesignCalculation calculation;
+      try {
+        calculation = calculator.calculate(design);
+      } catch (RuntimeException failure) {
+        LOG.error("Calculation setup failed for design {} in generation {} (precision {})",
+            design.id(), generation, calculationPrecision, failure);
+        calculationResults = calculationResults.failedDesign(index);
+        // Continue processing other designs; failed outputs remain visible as errors.
+        continue;
+      }
       activeCalculations.add(calculation);
       var resultIndex = index;
 
@@ -468,9 +484,7 @@ public final class WorkspaceController {
     // Publish the synchronous driver limits once, after all designs have
     // registered their new calculations. Later async completions update
     // their individual graph types as before.
-    graphAreaController.setCalculatedDesigns(calculationResults.results(), false);
-    graphAreaController.refreshGraphType(GraphType.EXCURSION);
-    graphAreaController.refreshGraphType(GraphType.POWER);
+    graphAreaController.setCalculationResults(calculationResults, true);
   }
 
   private void updateCalculatedDesign(
@@ -478,7 +492,6 @@ public final class WorkspaceController {
       Output output,
       UnaryOperator<CalculatedDesign> updater) {
     calculationResults = calculationResults.completed(index, output, updater);
-    graphAreaController.setCalculatedDesigns(calculationResults.results(), false);
   }
 
   private <R> void subscribe(
@@ -493,18 +506,34 @@ public final class WorkspaceController {
       return;
     }
 
-    execution.stage().thenAccept(result ->
-        Platform.runLater(() -> {
-          if (!calculationGeneration.isCurrent(generation)) {
-            return;
-          }
-
+    var designId = calculationResults.results().get(resultIndex).designId();
+    var precision = calculationPrecision;
+    CalculationCompletions.subscribe(
+        execution.stage(),
+        () -> calculationGeneration.isCurrent(generation),
+        Platform::runLater,
+        result -> {
           updateCalculatedDesign(
               resultIndex,
               output,
               calculated -> updater.apply(calculated, result));
-
+        },
+        failure -> {
+          if (failure instanceof CancellationException) {
+            LOG.warn("Current calculation cancelled for design {} / {} in generation {} (precision {})",
+                designId, output, generation, precision);
+          } else if (failure instanceof RejectedExecutionException) {
+            LOG.error("Calculation rejected for design {} / {} in generation {} (precision {})",
+                designId, output, generation, precision, failure);
+          } else {
+            LOG.error("Calculation failed for design {} / {} in generation {} (precision {})",
+                designId, output, generation, precision, failure);
+          }
+          calculationResults = calculationResults.failed(resultIndex, output);
+        },
+        () -> {
+          graphAreaController.setCalculationResults(calculationResults, false);
           graphRefresh.run();
-        }));
+        });
   }
 }

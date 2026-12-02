@@ -28,6 +28,7 @@ public final class GraphPane extends VBox {
   private final MenuButton graphSelector;
   private final Button expandButton;
   private final Label metricsLabel;
+  private final Label calculationFailureLabel;
   private final StackPane toolbar;
 
   private GraphMetrics metrics;
@@ -61,7 +62,12 @@ public final class GraphPane extends VBox {
 
     toolbar.getStyleClass().add("graph-toolbar");
 
-    getChildren().add(toolbar);
+    calculationFailureLabel = new Label(Messages.get("graph_calculation_failed"));
+    calculationFailureLabel.getStyleClass().add("graph-calculation-error");
+    calculationFailureLabel.setVisible(false);
+    calculationFailureLabel.setManaged(false);
+
+    getChildren().addAll(toolbar, calculationFailureLabel);
 
     setPadding(new Insets(4, 4, 4, 4));
     getStyleClass().add("graph-pane");
@@ -138,6 +144,12 @@ public final class GraphPane extends VBox {
     metricsLabel.setText("");
     metricsLabel.setVisible(false);
     metricsLabel.setManaged(false);
+  }
+
+  /** Show a nonblocking warning when any design's calculation for this graph failed. */
+  public void setCalculationFailed(boolean failed) {
+    calculationFailureLabel.setVisible(failed);
+    calculationFailureLabel.setManaged(failed);
   }
 
   public void setExpanded(boolean expanded) {
