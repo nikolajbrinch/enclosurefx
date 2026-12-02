@@ -153,6 +153,12 @@ public final class CalculationResultSet {
         entry.id(), entry.name(), entry.value(), Map.copyOf(statuses)));
   }
 
+  /** Whether at least one graphed design failed to calculate this output. */
+  public boolean hasFailure(Output output) {
+    Objects.requireNonNull(output);
+    return entries.stream().anyMatch(entry -> entry.statuses().get(output) == Status.FAILED);
+  }
+
   public Status status(int index, Output output) {
     return entries.get(index).statuses().get(Objects.requireNonNull(output));
   }
