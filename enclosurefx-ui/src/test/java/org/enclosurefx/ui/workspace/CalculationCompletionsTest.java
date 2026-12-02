@@ -24,7 +24,7 @@ class CalculationCompletionsTest {
     var failures = new ArrayList<Throwable>();
 
     CalculationCompletions.subscribe(future, () -> true, callbacks::add,
-        published::add, failures::add);
+        published::add, failures::add, () -> {});
 
     future.complete("calculated");
     assertTrue(published.isEmpty());
@@ -42,7 +42,7 @@ class CalculationCompletionsTest {
     var cause = new IllegalStateException("calculation failed");
 
     CalculationCompletions.subscribe(future, () -> true, callbacks::add,
-        value -> { throw new AssertionError("must not publish"); }, failures::add);
+        value -> { throw new AssertionError("must not publish"); }, failures::add, () -> {});
     future.completeExceptionally(new CompletionException(cause));
     callbacks.remove().run();
 
@@ -57,7 +57,7 @@ class CalculationCompletionsTest {
     var failures = new ArrayList<Throwable>();
 
     CalculationCompletions.subscribe(future, current::get, callbacks::add,
-        value -> { throw new AssertionError("must not publish"); }, failures::add);
+        value -> { throw new AssertionError("must not publish"); }, failures::add, () -> {});
     future.cancel(false);
     current.set(false);
     callbacks.remove().run();
@@ -65,7 +65,7 @@ class CalculationCompletionsTest {
 
     var unexpected = new CompletableFuture<String>();
     CalculationCompletions.subscribe(unexpected, () -> true, callbacks::add,
-        value -> { throw new AssertionError("must not publish"); }, failures::add);
+        value -> { throw new AssertionError("must not publish"); }, failures::add, () -> {});
     unexpected.cancel(false);
     callbacks.remove().run();
     assertInstanceOf(CancellationException.class, failures.getFirst());
@@ -79,7 +79,7 @@ class CalculationCompletionsTest {
     var rejected = new RejectedExecutionException("queue full");
 
     CalculationCompletions.subscribe(future, () -> true, callbacks::add,
-        value -> { throw new AssertionError("must not publish"); }, failures::add);
+        value -> { throw new AssertionError("must not publish"); }, failures::add, () -> {});
     future.completeExceptionally(rejected);
     callbacks.remove().run();
 
@@ -94,7 +94,7 @@ class CalculationCompletionsTest {
     var problem = new IllegalArgumentException("invalid calculated output");
 
     CalculationCompletions.subscribe(future, () -> true, callbacks::add,
-        value -> { throw problem; }, failures::add);
+        value -> { throw problem; }, failures::add, () -> {});
     future.complete("value");
     callbacks.remove().run();
 
@@ -109,7 +109,7 @@ class CalculationCompletionsTest {
     var published = new ArrayList<String>();
 
     CalculationCompletions.subscribe(future, current::get, callbacks::add,
-        published::add, problem -> { throw new AssertionError(problem); });
+        published::add, problem -> { throw new AssertionError(problem); }, () -> {});
     future.complete("obsolete");
     current.set(false);
     callbacks.remove().run();
