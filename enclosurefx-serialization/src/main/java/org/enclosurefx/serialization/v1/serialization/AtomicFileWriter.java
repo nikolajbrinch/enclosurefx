@@ -3,6 +3,8 @@ package org.enclosurefx.serialization.v1.serialization;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.nio.file.LinkOption;
+import java.nio.file.attribute.PosixFileAttributeView;
 
 import static java.nio.file.StandardCopyOption.ATOMIC_MOVE;
 import static java.nio.file.StandardCopyOption.REPLACE_EXISTING;
@@ -37,12 +39,18 @@ final class AtomicFileWriter {
   /** Package-private seam for deterministic failed-replacement tests. */
   static void write(Path destination, ContentWriter writer, MoveOperation move) throws IOException {
     var absolute = destination.toAbsolutePath().normalize();
+    // Resolve existing links before replacing a file, keeping the link itself intact.
+    // A dangling link is an error, not a new destination to overwrite.
+    var target = Files.exists(absolute) || Files.isSymbolicLink(absolute)
+        ? absolute.toRealPath()
+        : absolute;
     var temporary = Files.createTempFile(
-        absolute.getParent(), "." + absolute.getFileName() + "-", ".tmp");
+        target.getParent(), "." + target.getFileName() + "-", ".tmp");
     Throwable failure = null;
     try {
       writer.write(temporary);
-      move.move(temporary, absolute);
+      preservePosixPermissions(target, temporary);
+      move.move(temporary, target);
     } catch (IOException | RuntimeException | Error e) {
       failure = e;
       throw e;
@@ -56,6 +64,17 @@ final class AtomicFileWriter {
           throw cleanupFailure;
         }
       }
+    }
+  }
+
+  private static void preservePosixPermissions(Path target, Path temporary) throws IOException {
+    if (!Files.exists(target, LinkOption.NOFOLLOW_LINKS)) {
+      return;
+    }
+    var originalView = Files.getFileAttributeView(target, PosixFileAttributeView.class);
+    var temporaryView = Files.getFileAttributeView(temporary, PosixFileAttributeView.class);
+    if (originalView != null && temporaryView != null) {
+      temporaryView.setPermissions(originalView.readAttributes().permissions());
     }
   }
 }
