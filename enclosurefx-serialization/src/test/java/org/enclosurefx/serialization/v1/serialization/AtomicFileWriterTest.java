@@ -10,6 +10,10 @@ import java.nio.file.AtomicMoveNotSupportedException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.attribute.PosixFilePermission;
+import java.nio.file.attribute.AclFileAttributeView;
+import java.nio.file.attribute.DosFileAttributeView;
+import static java.nio.file.StandardCopyOption.ATOMIC_MOVE;
+import static java.nio.file.StandardCopyOption.REPLACE_EXISTING;
 import java.util.Set;
 import org.junit.jupiter.api.Assumptions;
 import org.junit.jupiter.api.Test;
@@ -143,6 +147,51 @@ final class AtomicFileWriterTest {
     assertTrue(Files.isSymbolicLink(link));
     assertFalse(Files.exists(directory.resolve("missing.enclosurefx")));
     assertOnlyNamedFilesRemain("broken.enclosurefx");
+  }
+
+  @Test
+  void metadataFailureDoesNotPreventAtomicReplacement() throws Exception {
+    var destination = directory.resolve("project.enclosurefx");
+    Files.writeString(destination, "previous");
+
+    AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated"),
+        (source, target) -> Files.move(source, target, ATOMIC_MOVE, REPLACE_EXISTING),
+        (source, temp) -> { throw new IOException("permissions rejected by share"); });
+
+    assertEquals("updated", Files.readString(destination));
+    assertOnlyDestinationRemains(destination);
+  }
+
+  @Test
+  void preservesExistingAclWhenSupported() throws Exception {
+    var destination = directory.resolve("acl.enclosurefx");
+    Files.writeString(destination, "previous");
+    var view = Files.getFileAttributeView(destination, AclFileAttributeView.class);
+    Assumptions.assumeTrue(view != null, "ACL view is unavailable");
+    var acl = view.getAcl();
+
+    AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated"));
+
+    assertEquals("updated", Files.readString(destination));
+    assertEquals(acl, Files.getFileAttributeView(destination, AclFileAttributeView.class).getAcl());
+    assertOnlyDestinationRemains(destination);
+  }
+
+  @Test
+  void refusesExistingDosReadOnlyFile() throws Exception {
+    var destination = directory.resolve("readonly.enclosurefx");
+    Files.writeString(destination, "previous");
+    var view = Files.getFileAttributeView(destination, DosFileAttributeView.class);
+    Assumptions.assumeTrue(view != null, "DOS view is unavailable");
+    view.setReadOnly(true);
+    try {
+      assertThrows(java.nio.file.AccessDeniedException.class, () ->
+          AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated")));
+      assertEquals("previous", Files.readString(destination));
+      assertOnlyDestinationRemains(destination);
+    } finally {
+      view.setReadOnly(false);
+    }
   }
 
   private void assertOnlyNamedFilesRemain(String... filenames) throws IOException {
