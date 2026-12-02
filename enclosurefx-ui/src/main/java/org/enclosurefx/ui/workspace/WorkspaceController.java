@@ -244,6 +244,7 @@ public final class WorkspaceController {
   }
 
   public void setWorkspaceSession(WorkspaceSession workspaceSession) {
+    java.util.Objects.requireNonNull(calculator, "kernel not set");
     this.workspaceSession = workspaceSession;
 
     designSelectionPanelController.setWorkspaceSession(workspaceSession);
