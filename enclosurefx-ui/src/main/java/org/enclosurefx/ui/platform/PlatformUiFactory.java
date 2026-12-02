@@ -1,6 +1,6 @@
 package org.enclosurefx.ui.platform;
 
-import org.enclosurefx.application.platform.OperatingSystem;
+import org.enclosurefx.platform.OperatingSystem;
 import org.enclosurefx.ui.platform.macos.MacOsPlatformUi;
 
 public final class PlatformUiFactory {
