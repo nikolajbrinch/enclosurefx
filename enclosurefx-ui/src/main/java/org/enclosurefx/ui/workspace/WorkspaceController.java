@@ -24,7 +24,6 @@ import org.enclosurefx.kernel.Kernel;
 import org.enclosurefx.math.function.DoubleEvaluator;
 import org.enclosurefx.application.services.DriverService;
 import org.enclosurefx.physics.CalculatedDesign;
-import org.enclosurefx.physics.CalculatedDesignResult;
 import org.enclosurefx.physics.calculations.DesignCalculation;
 import org.enclosurefx.ui.actions.ApplicationActions;
 import org.enclosurefx.ui.actions.DefaultDesignActions;
@@ -82,7 +81,6 @@ public final class WorkspaceController {
 
   private WorkspaceSession workspaceSession;
 
-  private List<CalculatedDesignResult> calculatedDesigns = List.of();
   private CalculationResultSet calculationResults = CalculationResultSet.begin(List.of());
 
   private final CalculationGeneration calculationGeneration = new CalculationGeneration();
@@ -203,8 +201,7 @@ public final class WorkspaceController {
     calculationPrecision = precision;
     calculator = PrecisionStrategies.create(precision, kernel);
     calculationResults = CalculationResultSet.begin(List.of());
-    calculatedDesigns = calculationResults.results();
-    graphAreaController.setCalculatedDesigns(calculatedDesigns, true);
+    graphAreaController.setCalculatedDesigns(calculationResults.results(), true);
     if (workspaceSession != null) {
       calculateDesigns();
     }
@@ -392,8 +389,7 @@ public final class WorkspaceController {
         .map(design -> new CalculationResultSet.DesignRef(
             design.id(), design.loudspeaker().name()))
         .toList());
-    calculatedDesigns = calculationResults.results();
-    graphAreaController.setCalculatedDesigns(calculatedDesigns, true);
+    graphAreaController.setCalculatedDesigns(calculationResults.results(), true);
 
     for (int index = 0; index < designs.size(); index++) {
       var design = designs.get(index);
@@ -404,11 +400,6 @@ public final class WorkspaceController {
 
       // Include only limits from this calculation; absent values stay absent.
       calculationResults = calculationResults.withCalculation(resultIndex, calculation);
-      calculatedDesigns = calculationResults.results();
-      graphAreaController.setCalculatedDesigns(calculatedDesigns, false);
-      graphAreaController.refreshGraphType(GraphType.EXCURSION);
-      graphAreaController.refreshGraphType(GraphType.POWER);
-
       subscribe(
           generation,
           resultIndex,
@@ -473,6 +464,13 @@ public final class WorkspaceController {
           CalculatedDesign::withPortVelocityResult,
           () -> graphAreaController.refreshGraphType(GraphType.PORT_VELOCITY));
     }
+
+    // Publish the synchronous driver limits once, after all designs have
+    // registered their new calculations. Later async completions update
+    // their individual graph types as before.
+    graphAreaController.setCalculatedDesigns(calculationResults.results(), false);
+    graphAreaController.refreshGraphType(GraphType.EXCURSION);
+    graphAreaController.refreshGraphType(GraphType.POWER);
   }
 
   private void updateCalculatedDesign(
@@ -480,8 +478,7 @@ public final class WorkspaceController {
       Output output,
       UnaryOperator<CalculatedDesign> updater) {
     calculationResults = calculationResults.completed(index, output, updater);
-    calculatedDesigns = calculationResults.results();
-    graphAreaController.setCalculatedDesigns(calculatedDesigns, false);
+    graphAreaController.setCalculatedDesigns(calculationResults.results(), false);
   }
 
   private <R> void subscribe(
