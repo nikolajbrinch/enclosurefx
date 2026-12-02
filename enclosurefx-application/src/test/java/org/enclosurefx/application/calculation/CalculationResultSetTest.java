@@ -90,6 +90,43 @@ class CalculationResultSetTest {
     assertEquals(CalculationResultSet.Status.UNAVAILABLE, state.status(1, CalculationResultSet.Output.XMAX));
   }
 
+  @Test
+  void failedSetupOnlyMarksThatDesignFailedAndLeavesLaterDesignAvailable() {
+    var state = CalculationResultSet.begin(List.of(
+        new CalculationResultSet.DesignRef(LoudspeakerDesignId.create(), "first"),
+        new CalculationResultSet.DesignRef(LoudspeakerDesignId.create(), "second")));
+
+    state = state.failedDesign(0);
+    state = state.withCalculation(1, calculation(execution(), length(), null, null));
+    state = state.completed(1, CalculationResultSet.Output.PORT_VELOCITY,
+        current -> current.withPortVelocityResult(
+            new org.enclosurefx.physics.PortVelocityResult(null, null)));
+
+    assertEquals(CalculationResultSet.Status.FAILED,
+        state.status(0, CalculationResultSet.Output.PORT_VELOCITY));
+    assertEquals(CalculationResultSet.Status.VALID,
+        state.status(1, CalculationResultSet.Output.PORT_VELOCITY));
+    assertEquals(CalculationResultSet.Status.VALID,
+        state.status(1, CalculationResultSet.Output.XMAX));
+    assertEquals(CalculatedDesign.empty(), state.results().getFirst().calculatedDesign());
+  }
+
+  @Test
+  void asynchronousFailureCannotBecomeValidOrRetainPreviousCurve() {
+    var state = CalculationResultSet.begin(List.of(
+        new CalculationResultSet.DesignRef(LoudspeakerDesignId.create(), "speaker")))
+        .withCalculation(0, calculation(execution(), null, null, null));
+
+    state = state.failed(0, CalculationResultSet.Output.PORT_VELOCITY);
+    assertEquals(CalculationResultSet.Status.FAILED,
+        state.status(0, CalculationResultSet.Output.PORT_VELOCITY));
+    assertNull(state.results().getFirst().calculatedDesign().portVelocityResult());
+
+    var failed = state;
+    assertThrows(IllegalStateException.class, () ->
+        failed.completed(0, CalculationResultSet.Output.PORT_VELOCITY, value -> value));
+  }
+
   private static DesignCalculation calculation(
       Execution<org.enclosurefx.physics.PortVelocityResult> velocity,
       Length xmax, Power aes, Power program) {
