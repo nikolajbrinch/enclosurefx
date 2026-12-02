@@ -19,8 +19,8 @@ Track correctness, reliability and input-handling defects independently of new f
 
 | ID | Priority | Status | Defect |
 | --- | --- | --- | --- |
-| EFX-DEF-001 | P0 | MERGED / verification not recorded here | Stale calculation results displayed for changed designs |
-| EFX-DEF-002 | P0 | MERGED / verification not recorded here | Calculation failures are not handled or reported |
+| EFX-DEF-001 | P0 | MERGED / CI passed; review and local tests reported | Stale calculation results displayed for changed designs |
+| EFX-DEF-002 | P0 | MERGED / verification recorded (CI packaging caveat) | Calculation failures are not handled or reported |
 | EFX-DEF-003 | P1 | OPEN / configuration confirmed; load impact unverified | Executor saturation and incomplete cancellation |
 | EFX-DEF-004 | P1 | OPEN / confirmed in code | Workspace save is not atomic |
 | EFX-DEF-005 | P1 | OPEN / confirmed in code | Save failures have no user-facing error handling |
@@ -35,7 +35,7 @@ Track correctness, reliability and input-handling defects independently of new f
 ## EFX-DEF-001 — Stale calculation results
 
 **Priority:** P0  
-**Status:** MERGED (reported by project owner); verification evidence not recorded in this log  
+**Status:** MERGED / verification evidence recorded below  
 **Source:** `enclosurefx-ui/.../WorkspaceController.java`, `calculateDesigns()`, `updateCalculatedDesign()`; `CalculatedDesign.java`; `DesignCalculation.java`  
 **Suggested branch:** `fix/efx-def-001-stale-calculations`
 
@@ -61,12 +61,19 @@ When the new calculation is empty or a particular output is inapplicable, explic
 
 **Dependency:** Define the validity/error representation so EFX-DEF-002 can reuse it.
 
+### Merge and verification evidence
+
+- Merged to `develop` via [PR #6](https://github.com/nikolajbrinch/enclosurefx/pull/6), merge commit `f38989d3c2f469ed4d084b40183774c561f40fd0`.
+- GitHub Actions run `46949855762`: overall **success**; all listed verify and package jobs succeeded, including experimental Linux ARM64.
+- The project owner reports completed JDK 21 test runs and a manual code review. These are owner-reported checks; their command output is not embedded in this register.
+
+
 ---
 
 ## EFX-DEF-002 — Unhandled calculation failures
 
 **Priority:** P0  
-**Status:** MERGED (reported by project owner); verification evidence not recorded in this log  
+**Status:** MERGED / verification evidence recorded below  
 **Source:** `WorkspaceController.subscribe()` (uses `execution.stage().thenAccept(...)`); `calculateDesigns()`  
 **Suggested branch:** `fix/efx-def-002-calculation-failures`
 
@@ -86,6 +93,13 @@ Use an explicit completion handler (e.g. `whenComplete`) distinguishing success,
 - Tests cover failure, cancellation, rejection and normal completion.
 
 **Dependency:** EFX-DEF-001 result-state contract.
+
+### Merge and verification evidence
+
+- Merged to `develop` via [PR #7](https://github.com/nikolajbrinch/enclosurefx/pull/7), merge commit `ff048d144329c2ee727cb0bfc480bf05b9cfc9a4`.
+- GitHub Actions run `46967596439`: all five standard **verify** jobs succeeded (Windows x64, Linux x64, macOS x64, macOS ARM64, and experimental Linux ARM64). The overall workflow conclusion was **failure**; the macOS ARM64 packaging job was **cancelled**, while the other packaging jobs succeeded. Do not record this workflow as fully green.
+- The project owner reports completed JDK 21 test runs and a manual code review. These are owner-reported checks; their command output is not embedded in this register.
+
 
 ---
 
@@ -317,4 +331,4 @@ First specify whether `maximum` is an inclusive sample or only an upper limit. I
 | 9 | EFX-DEF-009 | Harden JDBC transaction lifecycle |
 | 10 | EFX-DEF-010 | Define frequency endpoint semantics |
 
-Open defects require implementation and regression testing on separately agreed branches. EFX-DEF-001 and EFX-DEF-002 are reported merged; their verification status is not established by this document. EFX-DEF-006 is closed by design decision. No merge or release publication is authorized by this document.
+Open defects require implementation and regression testing on separately agreed branches. EFX-DEF-001 and EFX-DEF-002 are merged, with recorded PR/CI evidence and owner-reported review and JDK 21 test runs; see their sections for details and the DEF-002 workflow caveat. EFX-DEF-006 is closed by design decision. No merge or release publication is authorized by this document.
