@@ -4,7 +4,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.function.BiFunction;
 import java.util.function.UnaryOperator;
-import java.util.stream.IntStream;
 
 import javafx.application.Platform;
 import javafx.fxml.FXML;
@@ -15,6 +14,8 @@ import org.enclosurefx.application.settings.ApplicationPreferences;
 import org.enclosurefx.application.settings.CalculationPrecision;
 import org.enclosurefx.application.calculation.CalculationGeneration;
 import org.enclosurefx.application.calculation.DesignCalculator;
+import org.enclosurefx.application.calculation.CalculationResultSet;
+import org.enclosurefx.application.calculation.CalculationResultSet.Output;
 import org.enclosurefx.application.calculation.PrecisionStrategies;
 import org.enclosurefx.application.workspace.WorkspaceSession;
 import org.enclosurefx.workspace.WorkspaceState;
@@ -82,6 +83,7 @@ public final class WorkspaceController {
   private WorkspaceSession workspaceSession;
 
   private List<CalculatedDesignResult> calculatedDesigns = List.of();
+  private CalculationResultSet calculationResults = CalculationResultSet.begin(List.of());
 
   private final CalculationGeneration calculationGeneration = new CalculationGeneration();
 
@@ -200,7 +202,8 @@ public final class WorkspaceController {
     cancelActiveCalculations();
     calculationPrecision = precision;
     calculator = PrecisionStrategies.create(precision, kernel);
-    calculatedDesigns = List.of();
+    calculationResults = CalculationResultSet.begin(List.of());
+    calculatedDesigns = calculationResults.results();
     graphAreaController.setCalculatedDesigns(calculatedDesigns, true);
     if (workspaceSession != null) {
       calculateDesigns();
@@ -376,38 +379,21 @@ public final class WorkspaceController {
     cancelActiveCalculations();
 
     var designs = designSelectionPanelController.graphedDesigns();
-    var previousResults = calculatedDesigns;
-
-    var graphSelectionChanged =
-        previousResults.size() != designs.size()
-            || !IntStream.range(0, designs.size())
-            .allMatch(index ->
-                previousResults.get(index).designId()
-                    .equals(designs.get(index).id()));
-
-    calculatedDesigns = designs.stream()
-        .map(design -> {
-          var name = design.loudspeaker().name();
-
-          return previousResults.stream()
-              .filter(result -> result.designId().equals(design.id()))
-              .findFirst()
-              .orElseGet(() ->
-                  new CalculatedDesignResult(
-                      design.id(), name,
-                      CalculatedDesign.empty()));
-        })
-        .toList();
-
     /*
-     * Keep existing graphs visible while calculations run.
+     * A new generation always begins without results from an old design
+     * configuration. Reusing the previous curves without a validity marker
+     * can silently display wrong engineering results when input is removed.
      *
-     * Refresh immediately only when the set of graphed
-     * designs changes.
+     * Until explicitly stale curves can be represented in the graph model,
+     * clear them immediately; asynchronous results will progressively fill
+     * only the current generation.
      */
-    graphAreaController.setCalculatedDesigns(
-        calculatedDesigns,
-        graphSelectionChanged);
+    calculationResults = CalculationResultSet.begin(designs.stream()
+        .map(design -> new CalculationResultSet.DesignRef(
+            design.id(), design.loudspeaker().name()))
+        .toList());
+    calculatedDesigns = calculationResults.results();
+    graphAreaController.setCalculatedDesigns(calculatedDesigns, true);
 
     for (int index = 0; index < designs.size(); index++) {
       var design = designs.get(index);
@@ -416,37 +402,18 @@ public final class WorkspaceController {
       activeCalculations.add(calculation);
       var resultIndex = index;
 
-      /*
-       * Xmax, AES Power and Program Power is available synchronously.
-       */
-      var xmax = calculation.xmax();
-
-      if (xmax != null) {
-        updateCalculatedDesign(
-            resultIndex,
-            current -> current.withXmax(xmax));
-      }
-
-      var aesPower = calculation.aesPower();
-
-      if (aesPower != null) {
-        updateCalculatedDesign(
-            resultIndex,
-            current -> current.withAesPower(aesPower));
-      }
-
-      var programPower = calculation.programPower();
-
-      if (programPower != null) {
-        updateCalculatedDesign(
-            resultIndex,
-            current -> current.withProgramPower(programPower));
-      }
+      // Include only limits from this calculation; absent values stay absent.
+      calculationResults = calculationResults.withCalculation(resultIndex, calculation);
+      calculatedDesigns = calculationResults.results();
+      graphAreaController.setCalculatedDesigns(calculatedDesigns, false);
+      graphAreaController.refreshGraphType(GraphType.EXCURSION);
+      graphAreaController.refreshGraphType(GraphType.POWER);
 
       subscribe(
           generation,
           resultIndex,
           calculation.frequencyResponse(),
+          Output.RESPONSE,
           CalculatedDesign::withFrequencyResult,
           () -> graphAreaController.refreshGraphType(GraphType.RESPONSE));
 
@@ -454,6 +421,7 @@ public final class WorkspaceController {
           generation,
           resultIndex,
           calculation.impedance(),
+          Output.IMPEDANCE,
           CalculatedDesign::withImpedanceResult,
           () -> graphAreaController.refreshGraphType(GraphType.IMPEDANCE));
 
@@ -461,6 +429,7 @@ public final class WorkspaceController {
           generation,
           resultIndex,
           calculation.current(),
+          Output.CURRENT,
           CalculatedDesign::withCurrentResult,
           () -> graphAreaController.refreshGraphType(GraphType.CURRENT));
 
@@ -468,6 +437,7 @@ public final class WorkspaceController {
           generation,
           resultIndex,
           calculation.power(),
+          Output.POWER,
           CalculatedDesign::withPowerResult,
           () -> graphAreaController.refreshGraphType(GraphType.POWER));
 
@@ -475,6 +445,7 @@ public final class WorkspaceController {
           generation,
           resultIndex,
           calculation.excursion(),
+          Output.EXCURSION,
           CalculatedDesign::withExcursionResult,
           () -> graphAreaController.refreshGraphType(GraphType.EXCURSION));
 
@@ -482,6 +453,7 @@ public final class WorkspaceController {
           generation,
           resultIndex,
           calculation.spl(),
+          Output.SPL,
           CalculatedDesign::withSplResult,
           () -> graphAreaController.refreshGraphType(GraphType.SPL));
 
@@ -489,6 +461,7 @@ public final class WorkspaceController {
           generation,
           resultIndex,
           calculation.groupDelay(),
+          Output.GROUP_DELAY,
           CalculatedDesign::withGroupDelayResult,
           () -> graphAreaController.refreshGraphType(GraphType.GROUP_DELAY));
 
@@ -496,6 +469,7 @@ public final class WorkspaceController {
           generation,
           resultIndex,
           calculation.portVelocity(),
+          Output.PORT_VELOCITY,
           CalculatedDesign::withPortVelocityResult,
           () -> graphAreaController.refreshGraphType(GraphType.PORT_VELOCITY));
     }
@@ -503,20 +477,10 @@ public final class WorkspaceController {
 
   private void updateCalculatedDesign(
       int index,
+      Output output,
       UnaryOperator<CalculatedDesign> updater) {
-
-    var updated = new ArrayList<>(calculatedDesigns);
-
-    var current = updated.get(index);
-
-    updated.set(
-        index,
-        new CalculatedDesignResult(
-            current.designId(), current.name(),
-            updater.apply(current.calculatedDesign())));
-
-    calculatedDesigns = List.copyOf(updated);
-
+    calculationResults = calculationResults.completed(index, output, updater);
+    calculatedDesigns = calculationResults.results();
     graphAreaController.setCalculatedDesigns(calculatedDesigns, false);
   }
 
@@ -524,6 +488,7 @@ public final class WorkspaceController {
       long generation,
       int resultIndex,
       Execution<R> execution,
+      Output output,
       BiFunction<CalculatedDesign, R, CalculatedDesign> updater,
       Runnable graphRefresh) {
 
@@ -539,6 +504,7 @@ public final class WorkspaceController {
 
           updateCalculatedDesign(
               resultIndex,
+              output,
               calculated -> updater.apply(calculated, result));
 
           graphRefresh.run();
