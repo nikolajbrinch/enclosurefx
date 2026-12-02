@@ -2,7 +2,7 @@ package org.enclosurefx.ui.workspace;
 
 import java.util.ArrayList;
 import java.util.concurrent.CancellationException;
-import java.util.concurrent.CompletionException;
+import java.util.concurrent.RejectedExecutionException;
 import java.util.List;
 import java.util.function.BiFunction;
 import java.util.function.UnaryOperator;
@@ -10,6 +10,8 @@ import java.util.function.UnaryOperator;
 import javafx.application.Platform;
 import javafx.fxml.FXML;
 import javafx.stage.Window;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 
 
 import org.enclosurefx.application.settings.ApplicationSettingsService;
@@ -64,7 +66,7 @@ import org.enclosurefx.workspace.graph.GraphPreferences;
 
 public final class WorkspaceController {
 
-  private static final System.Logger LOG = System.getLogger(WorkspaceController.class.getName());
+  private static final Logger LOG = LogManager.getLogger(WorkspaceController.class);
 
   @FXML
   private MenuBarController menuBarController;
@@ -403,9 +405,8 @@ public final class WorkspaceController {
       try {
         calculation = calculator.calculate(design);
       } catch (RuntimeException failure) {
-        LOG.log(System.Logger.Level.ERROR,
-            "Calculation setup failed for design " + design.id()
-                + " in generation " + generation, failure);
+        LOG.error("Calculation setup failed for design {} in generation {} (precision {})",
+            design.id(), generation, calculationPrecision, failure);
         calculationResults = calculationResults.failedDesign(index);
         // Continue processing other designs; failed outputs remain visible as errors.
         continue;
@@ -506,45 +507,33 @@ public final class WorkspaceController {
       return;
     }
 
-    execution.stage().whenComplete((result, error) ->
-        Platform.runLater(() -> {
-          // A superseded or disposed workspace must never publish callbacks.
-          if (!calculationGeneration.isCurrent(generation)) {
-            return;
-          }
-
-          if (error != null) {
-            var cause = unwrapCompletionFailure(error);
-            if (cause instanceof CancellationException) {
-              LOG.log(System.Logger.Level.WARNING,
-                  "Current calculation cancelled for design "
-                      + calculationResults.results().get(resultIndex).designId()
-                      + " / " + output);
-            } else {
-              LOG.log(System.Logger.Level.ERROR,
-                  "Calculation failed for design "
-                      + calculationResults.results().get(resultIndex).designId()
-                      + " / " + output + " in generation " + generation, cause);
-            }
-            calculationResults = calculationResults.failed(resultIndex, output);
-            graphAreaController.setCalculationResults(calculationResults, false);
-          } else {
-            updateCalculatedDesign(
-                resultIndex,
-                output,
-                calculated -> updater.apply(calculated, result));
-          }
+    var designId = calculationResults.results().get(resultIndex).designId();
+    var precision = calculationPrecision;
+    CalculationCompletions.subscribe(
+        execution.stage(),
+        () -> calculationGeneration.isCurrent(generation),
+        Platform::runLater,
+        result -> {
+          updateCalculatedDesign(
+              resultIndex,
+              output,
+              calculated -> updater.apply(calculated, result));
           graphRefresh.run();
-        }));
-  }
-
-  private static Throwable unwrapCompletionFailure(Throwable failure) {
-    var cause = failure;
-    while ((cause instanceof CompletionException
-        || cause instanceof java.util.concurrent.ExecutionException)
-        && cause.getCause() != null) {
-      cause = cause.getCause();
-    }
-    return cause;
+        },
+        failure -> {
+          if (failure instanceof CancellationException) {
+            LOG.warn("Current calculation cancelled for design {} / {} in generation {} (precision {})",
+                designId, output, generation, precision);
+          } else if (failure instanceof RejectedExecutionException) {
+            LOG.error("Calculation rejected for design {} / {} in generation {} (precision {})",
+                designId, output, generation, precision, failure);
+          } else {
+            LOG.error("Calculation failed for design {} / {} in generation {} (precision {})",
+                designId, output, generation, precision, failure);
+          }
+          calculationResults = calculationResults.failed(resultIndex, output);
+          graphAreaController.setCalculationResults(calculationResults, false);
+          graphRefresh.run();
+        });
   }
 }
