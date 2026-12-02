@@ -11,8 +11,6 @@ import javafx.application.Platform;
 import javafx.fxml.FXML;
 import javafx.stage.Window;
 
-import org.apache.logging.log4j.LogManager;
-import org.apache.logging.log4j.Logger;
 
 import org.enclosurefx.application.settings.ApplicationSettingsService;
 import org.enclosurefx.application.settings.ApplicationPreferences;
@@ -66,7 +64,7 @@ import org.enclosurefx.workspace.graph.GraphPreferences;
 
 public final class WorkspaceController {
 
-  private static final Logger LOG = LogManager.getLogger(WorkspaceController.class);
+  private static final System.Logger LOG = System.getLogger(WorkspaceController.class.getName());
 
   @FXML
   private MenuBarController menuBarController;
@@ -405,8 +403,9 @@ public final class WorkspaceController {
       try {
         calculation = calculator.calculate(design);
       } catch (RuntimeException failure) {
-        LOG.error("Calculation setup failed for design {} in generation {}",
-            design.id(), generation, failure);
+        LOG.log(System.Logger.Level.ERROR,
+            "Calculation setup failed for design " + design.id()
+                + " in generation " + generation, failure);
         calculationResults = calculationResults.failedDesign(index);
         // Continue processing other designs; failed outputs remain visible as errors.
         continue;
@@ -517,12 +516,15 @@ public final class WorkspaceController {
           if (error != null) {
             var cause = unwrapCompletionFailure(error);
             if (cause instanceof CancellationException) {
-              LOG.warn("Current calculation cancelled for design {} / {}",
-                  calculationResults.results().get(resultIndex).designId(), output);
+              LOG.log(System.Logger.Level.WARNING,
+                  "Current calculation cancelled for design "
+                      + calculationResults.results().get(resultIndex).designId()
+                      + " / " + output);
             } else {
-              LOG.error("Calculation failed for design {} / {} in generation {}",
-                  calculationResults.results().get(resultIndex).designId(), output,
-                  generation, cause);
+              LOG.log(System.Logger.Level.ERROR,
+                  "Calculation failed for design "
+                      + calculationResults.results().get(resultIndex).designId()
+                      + " / " + output + " in generation " + generation, cause);
             }
             calculationResults = calculationResults.failed(resultIndex, output);
             graphAreaController.setCalculationResults(calculationResults, false);
