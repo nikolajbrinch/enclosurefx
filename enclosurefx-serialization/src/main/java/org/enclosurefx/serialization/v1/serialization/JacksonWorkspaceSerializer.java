@@ -3,6 +3,7 @@ package org.enclosurefx.serialization.v1.serialization;
 import java.io.IOException;
 import java.nio.file.Path;
 import java.util.Objects;
+import org.enclosurefx.platform.filesystem.AtomicFileWriter;
 import org.enclosurefx.serialization.v1.WorkspaceSerializationException;
 import org.enclosurefx.serialization.v1.WorkspaceSerializer;
 import org.enclosurefx.workspace.Workspace;
