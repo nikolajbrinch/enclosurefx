@@ -314,6 +314,7 @@ public final class WorkspaceWindowManager {
       Parent root = loader.load();
 
       WorkspaceController controller = loader.getController();
+      controller.setKernel(applicationContext.kernel());
 
       controller.setCalculationPrecision(applicationContext.applicationSettingsService().preferences().calculationPrecision());
       controller.setWorkspaceSession(session);

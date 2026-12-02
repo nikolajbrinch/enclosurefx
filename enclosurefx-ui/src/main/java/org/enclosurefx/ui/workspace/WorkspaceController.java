@@ -96,10 +96,6 @@ public final class WorkspaceController {
   private void initialize() {
     var evaluator = new DoubleEvaluator();
 
-    kernel = Kernel.create();
-
-    calculator = PrecisionStrategies.create(calculationPrecision, kernel);
-
     graphAreaController.setGraphRegistry(createGraphRegistry(evaluator));
 
     /*
@@ -194,6 +190,15 @@ public final class WorkspaceController {
     return registry;
   }
 
+  /** Bind the shared kernel before assigning the workspace session. */
+  public void setKernel(Kernel kernel) {
+    if (this.kernel != null) {
+      throw new IllegalStateException("Kernel is already configured");
+    }
+    this.kernel = java.util.Objects.requireNonNull(kernel);
+    calculator = PrecisionStrategies.create(calculationPrecision, kernel);
+  }
+
   /**
    * Change numeric backend without changing the workspace model or undo history.
    * Previous asynchronous completions are ignored by their generation token.
@@ -239,6 +244,7 @@ public final class WorkspaceController {
   }
 
   public void setWorkspaceSession(WorkspaceSession workspaceSession) {
+    java.util.Objects.requireNonNull(calculator, "kernel not set");
     this.workspaceSession = workspaceSession;
 
     designSelectionPanelController.setWorkspaceSession(workspaceSession);
@@ -344,7 +350,7 @@ public final class WorkspaceController {
   public void dispose() {
     calculationGeneration.next();
     cancelActiveCalculations();
-    kernel.close();
+    // The application owns the shared kernel; other workspaces may still use it.
   }
 
   /*

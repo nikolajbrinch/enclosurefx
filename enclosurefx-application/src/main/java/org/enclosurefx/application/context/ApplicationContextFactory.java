@@ -6,6 +6,7 @@ import java.nio.file.Path;
 import java.sql.DriverManager;
 import java.util.zip.GZIPInputStream;
 import org.enclosurefx.application.services.DriverService;
+import org.enclosurefx.kernel.Kernel;
 import org.enclosurefx.application.platform.ApplicationPaths;
 import org.enclosurefx.application.settings.DefaultApplicationSettingsService;
 import org.enclosurefx.application.settings.FileApplicationSettingsStore;
@@ -45,7 +46,8 @@ public final class ApplicationContextFactory {
     };
     try {
       importBundledDriverCatalog(drivers);
-      return new ApplicationContext(drivers, database, workspaceSerializer, settings);
+      // One kernel per application, independent of workspace windows.
+      return new ApplicationContext(drivers, database, workspaceSerializer, settings, Kernel.create());
     } catch (Exception | Error failure) {
       try { database.close(); } catch (Exception closeFailure) { failure.addSuppressed(closeFailure); }
       throw failure;

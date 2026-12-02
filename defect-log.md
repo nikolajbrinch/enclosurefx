@@ -25,7 +25,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-004 | P1 | OPEN / confirmed in code | Workspace save is not atomic |
 | EFX-DEF-005 | P1 | OPEN / confirmed in code | Save failures have no user-facing error handling |
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
-| EFX-DEF-007 | P2 | OPEN / design concern | Executor ownership and capacity per workspace |
+| EFX-DEF-007 | P2 | IMPLEMENTED / REVIEWED — AWAITING CI | Executor ownership and capacity per workspace |
 | EFX-DEF-008 | P2 | OPEN / blocking call confirmed | Kernel shutdown may block JavaFX thread |
 | EFX-DEF-009 | P2 | OPEN / confirmed risk | JDBC transaction cleanup may mask original failure |
 | EFX-DEF-010 | P3 | OPEN / endpoint semantics to confirm | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
@@ -213,7 +213,7 @@ No fix to calculation or input semantics is required.
 ## EFX-DEF-007 — Executor ownership per workspace
 
 **Priority:** P2  
-**Status:** OPEN / architecture concern  
+**Status:** IMPLEMENTED / REVIEWED — AWAITING CI on `fix/efx-def-007-executor-ownership`  
 **Source:** Workspace initialization and `DefaultKernel.create()`  
 **Suggested branch:** `fix/efx-def-007-executor-ownership`
 
@@ -223,7 +223,7 @@ Each workspace can create a CPU-sized executor. Several open workspaces may comp
 
 ### Proposed fix
 
-Review whether an application-scoped executor, shared scheduling budget or workspace-scoped cancellation boundary provides clearer ownership and resource control. Avoid changes before the lifecycle and scheduling contract from EFX-DEF-003 is settled.
+Use one application-owned kernel shared across workspaces, with workspace-local execution cancellation and generation tracking. The original recommendation was to settle DEF-003's scheduling contract first; the project explicitly chose to establish ownership in DEF-007 before addressing scheduling in DEF-003. This is a deliberate change in sequencing, not an implicit resolution of scheduling concerns.
 
 ### Acceptance criteria
 
@@ -231,32 +231,46 @@ Review whether an application-scoped executor, shared scheduling budget or works
 - Multiple workspaces have bounded and predictable resource consumption.
 - Closing one workspace cannot cancel another's work.
 
-**Dependency:** EFX-DEF-003.
+### Implementation
+
+- `ApplicationContextFactory` constructs one `Kernel`, retained by the application-owned `ApplicationContext`.
+- `WorkspaceWindowManager` passes the shared kernel to each `WorkspaceController` before binding its workspace session.
+- Workspace disposal cancels that workspace's active calculations but no longer closes the shared kernel.
+- `ApplicationContext.close()` closes the kernel and database at application shutdown, attempting both closures even if the first fails.
+- Added `ApplicationContextKernelTest` to check kernel identity, application-owned executor shutdown and cancellation isolation between two independent executions on the shared kernel.
+- Executor capacity, cancellation implementation and scheduling policies remain unchanged for EFX-DEF-003. A shared pool of N workers and a single 32-task queue with `AbortPolicy` now serves all workspaces. This is bounded, but not yet fair or predictable under contention: heavy activity in one workspace can cause tasks from another to be rejected. DEF-002 ensures the rejection is observable rather than exposing stale valid results. Scheduling fairness and backpressure belong to DEF-003. The potentially blocking application shutdown remains in scope for EFX-DEF-008.
+
+### Verification status
+
+Both tests in `ApplicationContextKernelTest` were executed by the reviewer with JDK 21 using a stub instead of JUnit; both passed in five consecutive runs. The isolation test subsequently gained `@Timeout(10)` and explicit latch release in `finally`; these latest test changes have not yet been rerun. Full JDK 27 build and CI verification remain pending. The JavaFX wiring was reviewed statically, not tested end-to-end. Status: IMPLEMENTED / REVIEWED — AWAITING CI.
+
+**Follow-up:** EFX-DEF-008 (shutdown responsiveness) and EFX-DEF-003 (queue/cancellation scheduling).
+
 
 ---
 
-## EFX-DEF-008 — Blocking kernel shutdown on JavaFX thread
+## EFX-DEF-008 — Potentially blocking application kernel shutdown
 
 **Priority:** P2  
 **Status:** OPEN / blocking call confirmed; measured delay unknown  
-**Source:** `WorkspaceController.dispose()` calls `kernel.close()`; `DefaultKernel.close()` calls `executor.close()`  
+**Source:** `EnclosureFxApplication.stop()` closes `ApplicationContext`, which closes the shared kernel; `DefaultKernel.close()` calls `executor.close()`  
 **Suggested branch:** `fix/efx-def-008-nonblocking-shutdown`
 
 ### Problem
 
-`ExecutorService.close()` waits for termination. Slow or cancellation-insensitive computations can therefore freeze the JavaFX application thread while a workspace closes.
+After DEF-007, closing an individual workspace cancels only its own calculations and no longer shuts down the kernel. `ExecutorService.close()` can still wait for running tasks during application shutdown via `EnclosureFxApplication.stop()` and `ApplicationContext.close()`. Shutdown latency and termination semantics remain to be defined and tested.
 
 ### Proposed fix
 
-Separate immediate UI disposal and cancellation from any potentially blocking worker shutdown. Ensure shutdown follows the resource-ownership policy and cannot produce callbacks into disposed UI objects.
+Define application shutdown behavior for the shared kernel, including cancellation of outstanding calculations, bounded termination and any potentially blocking waits. Ensure that disposed workspaces receive no UI updates. Do not reintroduce per-workspace kernel shutdown.
 
 ### Acceptance criteria
 
-- Closing a workspace remains responsive while expensive work is running.
+- Closing a workspace never initiates shutdown of the shared kernel (covered by DEF-007).
 - No UI updates occur after disposal.
-- Shutdown behavior is deterministic in tests with a deliberately slow task.
+- Application shutdown behavior is responsive or explicitly bounded and documented, with a deterministic test using a deliberately slow task.
 
-**Dependency:** EFX-DEF-003; possibly EFX-DEF-007.
+**Dependency:** EFX-DEF-007 establishes application ownership; finish DEF-003 scheduling/cancellation decisions before finalizing shutdown policy.
 
 ---
 
