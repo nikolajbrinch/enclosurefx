@@ -1,6 +1,7 @@
 package org.enclosurefx.serialization.v1.serialization;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -8,6 +9,9 @@ import java.io.IOException;
 import java.nio.file.AtomicMoveNotSupportedException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.nio.file.attribute.PosixFilePermission;
+import java.util.Set;
+import org.junit.jupiter.api.Assumptions;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -83,6 +87,69 @@ final class AtomicFileWriterTest {
 
     assertEquals("previous", Files.readString(destination));
     assertOnlyDestinationRemains(destination);
+  }
+
+  @Test
+  void preservesPermissionsOfExistingFileOnPosixFileSystems() throws Exception {
+    var destination = directory.resolve("project.enclosurefx");
+    Files.writeString(destination, "previous");
+    Assumptions.assumeTrue(
+        Files.getFileAttributeView(destination,
+            java.nio.file.attribute.PosixFileAttributeView.class) != null,
+        "POSIX permissions not supported on this filesystem");
+    var originalPermissions = Set.of(
+        PosixFilePermission.OWNER_READ, PosixFilePermission.OWNER_WRITE,
+        PosixFilePermission.GROUP_READ, PosixFilePermission.OTHERS_READ);
+    Files.setPosixFilePermissions(destination, originalPermissions);
+
+    AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated"));
+
+    assertEquals("updated", Files.readString(destination));
+    assertEquals(originalPermissions, Files.getPosixFilePermissions(destination));
+    assertOnlyDestinationRemains(destination);
+  }
+
+  @Test
+  void savingThroughSymbolicLinkUpdatesTargetAndPreservesLink() throws Exception {
+    var target = directory.resolve("actual.enclosurefx");
+    var link = directory.resolve("alias.enclosurefx");
+    Files.writeString(target, "previous");
+    try {
+      Files.createSymbolicLink(link, target.getFileName());
+    } catch (UnsupportedOperationException | java.nio.file.FileSystemException e) {
+      Assumptions.abort("Symbolic links unsupported: " + e);
+    }
+
+    AtomicFileWriter.write(link, temp -> Files.writeString(temp, "updated"));
+
+    assertTrue(Files.isSymbolicLink(link), "Saving must not replace the symbolic link");
+    assertEquals("updated", Files.readString(target));
+    assertEquals("updated", Files.readString(link));
+    assertOnlyNamedFilesRemain("actual.enclosurefx", "alias.enclosurefx");
+  }
+
+  @Test
+  void danglingSymbolicLinkFailsWithoutReplacingTheLink() throws Exception {
+    var link = directory.resolve("broken.enclosurefx");
+    try {
+      Files.createSymbolicLink(link, Path.of("missing.enclosurefx"));
+    } catch (UnsupportedOperationException | java.nio.file.FileSystemException e) {
+      Assumptions.abort("Symbolic links unsupported: " + e);
+    }
+
+    assertThrows(IOException.class, () ->
+        AtomicFileWriter.write(link, temp -> Files.writeString(temp, "unexpected")));
+
+    assertTrue(Files.isSymbolicLink(link));
+    assertFalse(Files.exists(directory.resolve("missing.enclosurefx")));
+    assertOnlyNamedFilesRemain("broken.enclosurefx");
+  }
+
+  private void assertOnlyNamedFilesRemain(String... filenames) throws IOException {
+    try (var files = Files.list(directory)) {
+      assertEquals(Set.of(filenames),
+          files.map(path -> path.getFileName().toString()).collect(java.util.stream.Collectors.toSet()));
+    }
   }
 
   private void assertOnlyDestinationRemains(Path destination) throws IOException {
