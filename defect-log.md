@@ -22,7 +22,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-001 | P0 | MERGED / CI passed; review and local tests reported | Stale calculation results displayed for changed designs |
 | EFX-DEF-002 | P0 | MERGED / verification recorded (CI packaging caveat) | Calculation failures are not handled or reported |
 | EFX-DEF-003 | P1 | OPEN / configuration confirmed; load impact unverified | Executor saturation and incomplete cancellation |
-| EFX-DEF-004 | P1 | OPEN / confirmed in code | Workspace save is not atomic |
+| EFX-DEF-004 | P1 | IMPLEMENTED / AWAITING VERIFICATION | Workspace save is not atomic |
 | EFX-DEF-005 | P1 | OPEN / confirmed in code | Save failures have no user-facing error handling |
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
 | EFX-DEF-007 | P2 | IMPLEMENTED / REVIEWED — AWAITING CI | Executor ownership and capacity per workspace |
@@ -134,7 +134,7 @@ First specify desired scheduling/backpressure behavior and reproduce saturation 
 ## EFX-DEF-004 — Non-atomic workspace save
 
 **Priority:** P1  
-**Status:** OPEN / confirmed in code  
+**Status:** IMPLEMENTED / AWAITING VERIFICATION on `fix/efx-def-004-atomic-workspace-save`  
 **Source:** `enclosurefx-serialization/.../JacksonWorkspaceSerializer.java`, `write()`  
 **Suggested branch:** `fix/efx-def-004-atomic-workspace-save`
 
@@ -144,7 +144,7 @@ Jackson writes directly to the destination workspace file. Serialization, disk o
 
 ### Proposed fix
 
-Serialize to a temporary file **in the target directory**, close it, then replace the target with `Files.move(..., ATOMIC_MOVE, REPLACE_EXISTING)` when supported. Specify behavior for unsupported atomic moves (fail safely or an explicitly approved fallback); clean up temporary files after failures. Distinguish atomic replacement from power-loss durability: consider `fsync`/directory syncing separately where required. Apply the same approach to settings under EFX-DEF-005 or a specifically agreed follow-up, without broad unrelated refactoring.
+Serialize to a temporary file **in the target directory**, close it, then replace the target with `Files.move(..., ATOMIC_MOVE, REPLACE_EXISTING)` when supported. Specify behavior for unsupported atomic moves (fail safely or an explicitly approved fallback); clean up temporary files after failures. Distinguish atomic replacement from power-loss durability: consider `fsync`/directory syncing separately where required. Settings persistence remains in EFX-DEF-005; the current package-private helper is internal to the serialization module, so reuse across modules will require an explicitly scoped follow-up.
 
 ### Acceptance criteria
 
@@ -152,6 +152,18 @@ Serialize to a temporary file **in the target directory**, close it, then replac
 - Failed replacement preserves the previous document and cleans up temporary files.
 - Successful saves remain readable, correctly versioned documents.
 - Atomic-move unsupported behavior is explicit and tested with fault injection.
+
+### Implementation
+
+- `JacksonWorkspaceSerializer.write()` serializes to a temporary file in the destination directory and replaces the target only after serialization completes.
+- `AtomicFileWriter` uses `ATOMIC_MOVE` and `REPLACE_EXISTING`; unsupported atomic moves fail without a non-atomic fallback.
+- Any remaining temporary file is deleted after success or failure; cleanup errors are suppressed onto the primary failure.
+- I/O and serialization failures from the serializer are wrapped in `WorkspaceSerializationException` with the original cause.
+- No changes to application settings persistence (EFX-DEF-005), save-error dialogs, or power-loss durability (`fsync`).
+
+### Verification
+
+Added `AtomicFileWriterTest` for successful replacement, initial save, partial serialization failure, failed replacement, and unsupported atomic move. Added `JacksonWorkspaceSerializerAtomicSaveTest` for versioned/readable workspace roundtrips and replacement. **Tests and full JDK 27 CI have not yet been executed**; review and verification remain outstanding.
 
 ---
 
