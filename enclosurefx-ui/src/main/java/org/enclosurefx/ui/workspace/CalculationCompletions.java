@@ -4,7 +4,6 @@ import java.util.Objects;
 import java.util.concurrent.CompletionException;
 import java.util.concurrent.CompletionStage;
 import java.util.concurrent.ExecutionException;
-import java.util.function.BiConsumer;
 import java.util.function.BooleanSupplier;
 import java.util.function.Consumer;
 
@@ -23,13 +22,15 @@ final class CalculationCompletions {
       BooleanSupplier isCurrent,
       Consumer<Runnable> dispatch,
       Consumer<R> onSuccess,
-      Consumer<Throwable> onFailure) {
+      Consumer<Throwable> onFailure,
+      Runnable onSettled) {
 
     Objects.requireNonNull(stage);
     Objects.requireNonNull(isCurrent);
     Objects.requireNonNull(dispatch);
     Objects.requireNonNull(onSuccess);
     Objects.requireNonNull(onFailure);
+    Objects.requireNonNull(onSettled);
 
     stage.whenComplete((result, error) -> dispatch.accept(() -> {
       if (!isCurrent.getAsBoolean()) {
@@ -38,15 +39,17 @@ final class CalculationCompletions {
 
       if (error != null) {
         onFailure.accept(unwrap(error));
-        return;
+      } else {
+        try {
+          onSuccess.accept(result);
+        } catch (RuntimeException failure) {
+          // A failed result conversion must not leave the output pending.
+          onFailure.accept(failure);
+        }
       }
-
-      try {
-        onSuccess.accept(result);
-      } catch (RuntimeException failure) {
-        // A failed result conversion/publication must not leave the output pending.
-        onFailure.accept(failure);
-      }
+      // UI rendering runs after the state transition, not inside the
+      // calculation error handler. Rendering errors are not calculation errors.
+      onSettled.run();
     }));
   }
 
