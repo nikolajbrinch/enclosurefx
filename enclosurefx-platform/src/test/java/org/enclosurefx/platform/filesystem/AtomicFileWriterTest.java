@@ -122,35 +122,54 @@ final class AtomicFileWriterTest {
     var target = directory.resolve("actual.enclosurefx");
     var link = directory.resolve("alias.enclosurefx");
     Files.writeString(target, "previous");
-    try {
-      Files.createSymbolicLink(link, target.getFileName());
-    } catch (UnsupportedOperationException | java.nio.file.FileSystemException e) {
-      Assumptions.abort("Symbolic links unsupported: " + e);
+    if (tryCreateSymbolicLink(link, target.getFileName())) {
+      AtomicFileWriter.write(link, temp -> Files.writeString(temp, "updated"));
+
+      assertTrue(Files.isSymbolicLink(link), "Saving must not replace the symbolic link");
+      assertEquals("updated", Files.readString(target));
+      assertEquals("updated", Files.readString(link));
+      assertOnlyNamedFilesRemain("actual.enclosurefx", "alias.enclosurefx");
+    } else {
+      // Some Windows configurations forbid creating symbolic links. Confirm
+      // the failed setup left no alias and normal atomic writing still works.
+      assertFalse(Files.exists(link));
+      AtomicFileWriter.write(target, temp -> Files.writeString(temp, "updated"));
+      assertEquals("updated", Files.readString(target));
+      assertOnlyDestinationRemains(target);
     }
-
-    AtomicFileWriter.write(link, temp -> Files.writeString(temp, "updated"));
-
-    assertTrue(Files.isSymbolicLink(link), "Saving must not replace the symbolic link");
-    assertEquals("updated", Files.readString(target));
-    assertEquals("updated", Files.readString(link));
-    assertOnlyNamedFilesRemain("actual.enclosurefx", "alias.enclosurefx");
   }
 
   @Test
   void danglingSymbolicLinkFailsWithoutReplacingTheLink() throws Exception {
     var link = directory.resolve("broken.enclosurefx");
-    try {
-      Files.createSymbolicLink(link, Path.of("missing.enclosurefx"));
-    } catch (UnsupportedOperationException | java.nio.file.FileSystemException e) {
-      Assumptions.abort("Symbolic links unsupported: " + e);
+    if (tryCreateSymbolicLink(link, Path.of("missing.enclosurefx"))) {
+      assertThrows(IOException.class, () ->
+          AtomicFileWriter.write(link, temp -> Files.writeString(temp, "unexpected")));
+
+      assertTrue(Files.isSymbolicLink(link));
+      assertFalse(Files.exists(directory.resolve("missing.enclosurefx")));
+      assertOnlyNamedFilesRemain("broken.enclosurefx");
+    } else {
+      assertFalse(Files.exists(link));
+      assertFalse(Files.exists(directory.resolve("missing.enclosurefx")));
+      // The unsupported symlink configuration is valid; creation of a new,
+      // ordinary workspace must still succeed.
+      var destination = directory.resolve("regular.enclosurefx");
+      AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "created"));
+      assertEquals("created", Files.readString(destination));
+      assertOnlyDestinationRemains(destination);
     }
+  }
 
-    assertThrows(IOException.class, () ->
-        AtomicFileWriter.write(link, temp -> Files.writeString(temp, "unexpected")));
-
-    assertTrue(Files.isSymbolicLink(link));
-    assertFalse(Files.exists(directory.resolve("missing.enclosurefx")));
-    assertOnlyNamedFilesRemain("broken.enclosurefx");
+  private boolean tryCreateSymbolicLink(Path link, Path target) throws IOException {
+    try {
+      Files.createSymbolicLink(link, target);
+      return true;
+    } catch (UnsupportedOperationException | java.nio.file.FileSystemException e) {
+      // Permission restrictions and unsupported symlinks are environmental
+      // capabilities, not assertion failures. Other I/O failures still fail.
+      return false;
+    }
   }
 
   @Test
