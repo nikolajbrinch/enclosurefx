@@ -7,6 +7,9 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.nio.file.Path;
+import org.enclosurefx.platform.filesystem.FileConflictException;
+import org.enclosurefx.platform.filesystem.FileVersion;
+import java.io.IOException;
 import org.enclosurefx.application.command.AddDesignCommand;
 import org.enclosurefx.application.design.LoudspeakerDesignFactory;
 import org.enclosurefx.application.workspace.WorkspaceSession;
@@ -57,6 +60,35 @@ final class WorkspaceSaveOperationTest {
     assertFalse(session.dirty());
     assertEquals(newPath, session.path().orElseThrow());
     assertEquals("New", session.workspace().name());
+  }
+
+  @Test
+  void conditionalSaveConflictPreservesSessionAndSavepoint() throws IOException {
+    var oldPath = Path.of("old.enclosurefx");
+    var newPath = Path.of("new.enclosurefx");
+    var session = dirtySession(oldPath);
+    var before = session.workspace();
+    var version = FileVersion.capture(newPath);
+
+    var failure = new WorkspaceSerializationException("conflict",
+        new FileConflictException(newPath, "created by another process"));
+    assertSame(failure, assertThrows(WorkspaceSerializationException.class,
+        () -> WorkspaceSaveOperation.saveIfUnchanged(
+            session, newPath, before.withName("New"), new StubSerializer() {
+              @Override
+              public void write(Path path, Workspace workspace) {
+                throw new AssertionError("Must not use unconditional save");
+              }
+              @Override
+              public void writeIfUnchanged(Path path, Workspace workspace, FileVersion expected) {
+                assertSame(version, expected);
+                throw failure;
+              }
+            }, version)));
+
+    assertTrue(session.dirty());
+    assertEquals(oldPath, session.path().orElseThrow());
+    assertSame(before, session.workspace());
   }
 
   private abstract static class StubSerializer implements org.enclosurefx.serialization.v1.WorkspaceSerializer {
