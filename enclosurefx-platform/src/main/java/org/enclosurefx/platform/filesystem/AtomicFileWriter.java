@@ -4,6 +4,8 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.LinkOption;
 import java.nio.file.FileAlreadyExistsException;
+import java.nio.file.FileSystemException;
+import java.util.UUID;
 import java.util.Objects;
 import java.nio.file.Path;
 import org.apache.logging.log4j.LogManager;
@@ -46,7 +48,9 @@ public final class AtomicFileWriter {
   /**
    * Conditional workspace save. For a new file, a hard link to the fully written
    * temporary file provides an atomic create-if-absent without rename overwrite.
-   * Unsupported hard-link providers fail closed. For existing files, the
+   * When hard links are unavailable, a create-new reservation and atomic move
+   * provide a best-effort fallback (not an atomic compare-and-swap).
+   * For existing files, the
    * snapshot is rechecked immediately before the atomic replacement; Java NIO
    * has no portable compare-and-swap rename, so a final race remains possible.
    */
@@ -73,8 +77,9 @@ public final class AtomicFileWriter {
       FileMetadata.system().verifyWritable(target);
     }
 
-    var temporary = Files.createTempFile(
-        target.getParent(), "." + target.getFileName() + "-", ".tmp");
+    var temporary = expected.exists()
+        ? Files.createTempFile(target.getParent(), "." + target.getFileName() + "-", ".tmp")
+        : createDefaultPermissionTemp(target);
     Throwable failure = null;
     try {
       writer.write(temporary);
@@ -98,9 +103,13 @@ public final class AtomicFileWriter {
         } catch (FileAlreadyExistsException conflict) {
           throw new FileConflictException(absolute,
               "Another process created the destination", conflict);
-        } catch (UnsupportedOperationException unsupported) {
-          throw new IOException("Atomic no-clobber creation is unsupported: " + absolute,
-              unsupported);
+        } catch (UnsupportedOperationException | FileSystemException unsupported) {
+          // A file already existing is a conflict, not a reason to fall back.
+          if (unsupported instanceof FileAlreadyExistsException) {
+            throw new FileConflictException(absolute,
+                "Another process created the destination", unsupported);
+          }
+          reserveAndReplace(target, temporary, unsupported);
         }
       }
     } catch (IOException | RuntimeException | Error e) {
@@ -115,6 +124,60 @@ public final class AtomicFileWriter {
         } else {
           // A successfully linked destination is already complete and valid.
           throw cleanupFailure;
+        }
+      }
+    }
+  }
+
+  /** A create-new temporary file uses the provider's default permissions/umask. */
+  private static Path createDefaultPermissionTemp(Path destination) throws IOException {
+    for (int attempt = 0; attempt < 20; attempt++) {
+      var candidate = destination.resolveSibling(
+          "." + destination.getFileName() + "-" + UUID.randomUUID() + ".tmp");
+      try {
+        return Files.createFile(candidate);
+      } catch (FileAlreadyExistsException collision) {
+        // Try a different random name; never truncate someone else's file.
+      }
+    }
+    throw new IOException("Could not allocate a unique temporary file for " + destination);
+  }
+
+  /**
+   * Portable best-effort fallback for providers without hardlinks. The name
+   * reservation is atomic but the subsequent validation + move is NOT an
+   * atomic compare-and-swap. Never remove a reservation if it is no longer ours.
+   */
+  private static void reserveAndReplace(Path destination, Path temporary,
+      Exception hardLinkFailure) throws IOException {
+    final Path reservation;
+    try {
+      reservation = Files.createFile(destination);
+    } catch (FileAlreadyExistsException conflict) {
+      throw new FileConflictException(destination,
+          "Another process created the destination", conflict);
+    } catch (IOException | UnsupportedOperationException failure) {
+      failure.addSuppressed(hardLinkFailure);
+      throw failure;
+    }
+
+    var reserved = FileVersion.capture(reservation);
+    boolean replaced = false;
+    try {
+      if (!reserved.exists() || reserved.size() != 0) {
+        throw new FileConflictException(destination, "The reservation was modified");
+      }
+      reserved.verifyUnchanged(destination);
+      Files.move(temporary, destination, ATOMIC_MOVE, REPLACE_EXISTING);
+      replaced = true;
+    } finally {
+      if (!replaced) {
+        // Do not delete another process's file if the reservation changed.
+        try {
+          reserved.verifyUnchanged(destination);
+          Files.deleteIfExists(destination);
+        } catch (IOException cleanupFailure) {
+          LOG.warn("Could not safely remove save reservation {}", destination, cleanupFailure);
         }
       }
     }
