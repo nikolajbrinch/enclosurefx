@@ -14,6 +14,8 @@ import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 import javafx.stage.WindowEvent;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import org.enclosurefx.application.context.ApplicationContext;
 import org.enclosurefx.application.platform.ApplicationFiles;
 import org.enclosurefx.application.workspace.WorkspaceSession;
@@ -31,6 +33,8 @@ import org.enclosurefx.ui.i18n.Messages;
 import org.enclosurefx.workspace.Workspace;
 
 public final class WorkspaceWindowManager {
+
+  private static final Logger LOG = LogManager.getLogger(WorkspaceWindowManager.class);
 
   private final ApplicationActions applicationActions;
   private final AppearanceManager appearanceManager;
@@ -86,10 +90,8 @@ public final class WorkspaceWindowManager {
             settings.addRecentWorkspace(path);
             return;
           } catch (RuntimeException exception) {
-            System.getLogger(WorkspaceWindowManager.class.getName()).log(
-                System.Logger.Level.WARNING,
-                "Could not restore recent workspace " + path + "; starting with an empty workspace",
-                exception);
+            LOG.warn("Could not restore recent workspace {}; starting with an empty workspace",
+                path, exception);
           }
         }
       }
@@ -239,8 +241,7 @@ public final class WorkspaceWindowManager {
       WorkspaceSaveOperation.save(
           session, normalizedPath, savedWorkspace, applicationContext.getWorkspaceSerializer());
     } catch (RuntimeException failure) {
-      System.getLogger(WorkspaceWindowManager.class.getName()).log(
-          System.Logger.Level.WARNING, "Could not save workspace " + normalizedPath, failure);
+      LOG.warn("Could not save workspace {}", normalizedPath, failure);
       fileDialogs.showWorkspaceSaveError(windows.get(session), normalizedPath, failure);
       return false;
     }
@@ -251,8 +252,7 @@ public final class WorkspaceWindowManager {
     try {
       applicationContext.applicationSettingsService().addRecentWorkspace(normalizedPath);
     } catch (RuntimeException failure) {
-      System.getLogger(WorkspaceWindowManager.class.getName()).log(
-          System.Logger.Level.WARNING, "Could not update recent workspaces", failure);
+      LOG.warn("Could not update recent workspaces", failure);
     }
     return true;
   }
