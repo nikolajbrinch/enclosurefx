@@ -85,6 +85,34 @@ public final class JavaFxWorkspaceFileDialogs implements WorkspaceFileDialogs {
   }
 
   @Override
+  public boolean confirmWorkspaceOverwrite(Window owner, Path destination) {
+    var alert = new Alert(Alert.AlertType.CONFIRMATION);
+    if (owner != null) {
+      alert.initOwner(owner);
+    }
+    alert.setTitle(Messages.get("workspace_overwrite_title"));
+    alert.setHeaderText(Messages.get("workspace_overwrite_header", destination));
+    alert.setContentText(Messages.get("workspace_overwrite_content"));
+
+    var overwrite = new ButtonType(Messages.get("workspace_overwrite_confirm"), ButtonBar.ButtonData.YES);
+    var cancel = new ButtonType(Messages.get("workspace_save_changes_cancel"), ButtonBar.ButtonData.CANCEL_CLOSE);
+    alert.getButtonTypes().setAll(overwrite, cancel);
+    return alert.showAndWait().filter(overwrite::equals).isPresent();
+  }
+
+  @Override
+  public void showWorkspaceSaveConflict(Window owner, Path destination) {
+    var alert = new Alert(Alert.AlertType.WARNING);
+    if (owner != null) {
+      alert.initOwner(owner);
+    }
+    alert.setTitle(Messages.get("workspace_conflict_title"));
+    alert.setHeaderText(Messages.get("workspace_conflict_header", destination));
+    alert.setContentText(Messages.get("workspace_conflict_content"));
+    alert.showAndWait();
+  }
+
+  @Override
   public SaveChangesResult confirmSaveChanges(Window owner, String workspaceName) {
     var alert = new Alert(Alert.AlertType.CONFIRMATION);
 
