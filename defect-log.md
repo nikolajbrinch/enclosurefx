@@ -387,7 +387,23 @@ Define explicit new-file and authorized-overwrite semantics so a save cannot sil
 
 Do **not** implement background monitoring of changes to a file while a workspace is open (such as a “file changed on disk” notification). That is a separate feature; DEF-011 only covers the save-decision-to-write conflict window.
 
-**Dependencies:** EFX-DEF-004 (shared atomic writer) and EFX-DEF-005 (user-facing conflict/error handling). Implement immediately after EFX-DEF-005.
+**Dependencies:** EFX-DEF-004 (shared atomic writer) and EFX-DEF-005 (user-facing conflict/error handling).
+
+### Work on the DEF-011 branch
+
+- `FileVersion` captures the selected destination's identity, canonical target, size, modified time and SHA-256 contents, with an explicit recheck before replacement.
+- Opening a workspace records the observed disk version; ordinary Save compares against the version captured on open or after the last successful save, not a freshly captured version at Save time.
+- Save As inspects the chosen path and asks for explicit authorization to replace an existing file; a different/new file requires a new decision.
+- For an absent destination, `AtomicFileWriter.writeIfUnchanged` serializes to a temp file and uses `Files.createLink` to install a fully written file **only if the name is still absent**. No fallback to a clobbering rename when hard links are unsupported.
+- For an existing destination, the writer checks the expected version again immediately before `ATOMIC_MOVE` and returns a distinct `FileConflictException` on a detected conflict. The UI shows a localized conflict dialog, and the session retains its prior path and dirty/savepoint state when the conditional write throws.
+- Regression tests cover external modifications, competing file creation during serialization, matching timestamps with differing content, removed files, symlinks, and serializer conflict propagation.
+
+### Verification and limitations
+
+**Status: implementation in progress; Maven/JDK 27 CI and review have not yet been run on this branch.** Existing-file overwrite is **not fully race-free**: a different process can modify the file between the final version check and the atomic replacement; standard Java NIO does not provide a portable atomic compare-and-swap rename. This means the second acceptance criterion is only fulfilled for conflicts detected before the final check, not for adversarial concurrent modification in that last window. Do not mark DEF-011 complete without deciding the platform-specific or product-level guarantee.
+
+Hard-link creation may be rejected by some providers/shares (including SMB/NFS configurations), in which case a new-file save fails closed rather than taking an unsafe overwrite path. Such provider behaviour and Windows NTFS/POSIX capabilities require platform-specific tests. The code does not provide network-wide coordination between writers, lock remote processes, or guarantee power-loss durability. A filesystem error during the post-write version capture may leave successfully written content on disk without advancing the UI savepoint; this needs explicit review.
+
 
 ---
 
