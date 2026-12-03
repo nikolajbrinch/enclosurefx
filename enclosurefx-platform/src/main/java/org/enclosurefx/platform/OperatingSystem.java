@@ -1,4 +1,4 @@
-package org.enclosurefx.application.platform;
+package org.enclosurefx.platform;
 
 import java.util.Locale;
 

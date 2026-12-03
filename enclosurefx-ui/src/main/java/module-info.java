@@ -3,6 +3,7 @@ module org.enclosurefx.ui {
   requires javafx.controls;
   requires javafx.fxml;
   requires org.apache.logging.log4j;
+  requires org.enclosurefx.platform;
   requires org.enclosurefx.application;
   requires org.enclosurefx.physics.sealed;
   requires org.enclosurefx.physics.vented;

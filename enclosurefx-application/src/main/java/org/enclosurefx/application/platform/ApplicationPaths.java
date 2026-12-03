@@ -1,6 +1,7 @@
 package org.enclosurefx.application.platform;
 
 import java.nio.file.Path;
+import org.enclosurefx.platform.OperatingSystem;
 
 public final class ApplicationPaths {
 
