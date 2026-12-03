@@ -168,7 +168,7 @@ Jackson previously wrote directly to the destination workspace file. Serializati
 
 The reviewer ran the prior 11 `AtomicFileWriterTest` cases with JDK 21 and JUnit/Log4j stubs, both as root and as `nobody`: **10 passed, one ACL test skipped on Linux as expected**. The Linux DOS read-only test passed. These results predate the final refactoring of the writer and metadata API.
 
-The tests now live in `enclosurefx-platform` and include an additional POSIX read-only regression test. **The moved/new tests and full JDK 27 build/CI have not yet been executed or confirmed.** Windows ACL behavior must be verified on Windows CI, and SMB/NFS behavior on an actual mounted share.
+The tests now live in `enclosurefx-platform`, including the POSIX read-only regression. A JDK 27.0.1.1 macOS ARM64 Surefire report dated 2026-12-03 showed 12 tests run, 0 failures/errors and 2 skipped (ACL and DOS attribute views unavailable on that filesystem). **After that run**, the tests were refactored to assert behavior according to actual filesystem capabilities instead of skipping, with ACL and DOS support explicitly required on Windows NTFS. Symlink tests use capability-aware fallback when link creation is forbidden. **The revised tests have not yet been executed** on macOS, Linux or Windows. Full multi-module JDK 27 verification and Windows ACL behavior remain pending, as does SMB/NFS verification on actual shares.
 
 Metadata preservation is not guaranteed if attribute operations fail; POSIX/ACL semantics may differ across providers. ACL-list comparison reduces but does not guarantee preservation of Windows inheritance semantics. Atomic replacement does not guarantee power-loss durability.
 
