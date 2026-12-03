@@ -21,7 +21,6 @@ import org.enclosurefx.application.platform.ApplicationFiles;
 import org.enclosurefx.application.workspace.WorkspaceSession;
 import org.enclosurefx.platform.filesystem.FileConflictException;
 import org.enclosurefx.platform.filesystem.FileVersion;
-import org.enclosurefx.serialization.v1.WorkspaceSerializationException;
 import org.enclosurefx.ui.actions.ApplicationActions;
 import org.enclosurefx.ui.menu.MenuBarConfigurer;
 import org.enclosurefx.ui.actions.StageWindowActions;
@@ -255,12 +254,8 @@ public final class WorkspaceWindowManager {
             return false;
           }
 
-          // A native Save As chooser's overwrite prompt is not a versioned
-          // authorization: obtain explicit consent for the exact observed file.
-          if (selectedVersion.exists()
-              && !fileDialogs.confirmWorkspaceOverwrite(owner, destination)) {
-            return false;
-          }
+          // The native chooser already obtains overwrite confirmation. Capture
+          // the selected file version after it returns; no duplicate prompt.
           return saveWorkspace(session, destination, selectedVersion);
         })
         .orElse(false);
@@ -280,25 +275,43 @@ public final class WorkspaceWindowManager {
         ? session.workspace()
         : session.workspace().withName(name);
 
-    try {
-      if (expected == null) {
-        throw new IllegalStateException("No recorded disk version for " + normalizedPath);
+    var authorized = expected;
+    while (true) {
+      try {
+        if (authorized == null) {
+          throw new IllegalStateException("No recorded disk version for " + normalizedPath);
+        }
+        var version = WorkspaceSaveOperation.saveIfUnchanged(
+            session, normalizedPath, savedWorkspace, applicationContext.getWorkspaceSerializer(), authorized);
+        savedFileVersions.put(session, version);
+        break;
+      } catch (IOException | RuntimeException failure) {
+        LOG.warn("Could not save workspace {}", normalizedPath, failure);
+        if (!SaveConflictCause.containsConflict(failure)) {
+          fileDialogs.showWorkspaceSaveError(windows.get(session), normalizedPath, failure);
+          return false;
+        }
+        switch (fileDialogs.confirmWorkspaceSaveConflict(windows.get(session), normalizedPath)) {
+          case CANCEL -> {
+            return false;
+          }
+          case SAVE_AS -> {
+            return saveWorkspaceAsWithResult(session);
+          }
+          case OVERWRITE -> {
+            // The user explicitly authorizes the version on disk *now*.
+            // If it changes again during writing, the next attempt reports a
+            // fresh conflict instead of silently overriding it.
+            try {
+              authorized = FileVersion.capture(normalizedPath);
+            } catch (IOException inspectFailure) {
+              LOG.warn("Could not inspect conflicting workspace {}", normalizedPath, inspectFailure);
+              fileDialogs.showWorkspaceSaveError(windows.get(session), normalizedPath, inspectFailure);
+              return false;
+            }
+          }
+        }
       }
-      var version = WorkspaceSaveOperation.saveIfUnchanged(
-          session, normalizedPath, savedWorkspace, applicationContext.getWorkspaceSerializer(), expected);
-      savedFileVersions.put(session, version);
-    } catch (IOException | RuntimeException failure) {
-      LOG.warn("Could not save workspace {}", normalizedPath, failure);
-      var cause = failure;
-      while (cause.getCause() != null && cause.getCause() != cause) {
-        cause = cause.getCause();
-      }
-      if (cause instanceof FileConflictException) {
-        fileDialogs.showWorkspaceSaveConflict(windows.get(session), normalizedPath);
-      } else {
-        fileDialogs.showWorkspaceSaveError(windows.get(session), normalizedPath, failure);
-      }
-      return false;
     }
 
     updateTitle(session);
