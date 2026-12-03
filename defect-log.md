@@ -23,7 +23,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-002 | P0 | MERGED / verification recorded (CI packaging caveat) | Calculation failures are not handled or reported |
 | EFX-DEF-003 | P1 | OPEN / configuration confirmed; load impact unverified | Executor saturation and incomplete cancellation |
 | EFX-DEF-004 | P1 | IMPLEMENTED / AWAITING VERIFICATION | Workspace save is not atomic |
-| EFX-DEF-005 | P1 | OPEN / confirmed in code | Save failures have no user-facing error handling |
+| EFX-DEF-005 | P1 | IMPLEMENTED ON BRANCH / awaiting test run and review | Save failures and settings persistence |
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
 | EFX-DEF-007 | P2 | MERGED / PR #9; review and JDK 21 stub tests reported | Executor ownership and capacity per workspace |
 | EFX-DEF-008 | P2 | OPEN / blocking call confirmed | Kernel shutdown may block JavaFX thread |
@@ -181,7 +181,7 @@ Metadata preservation remains best effort and may fail on restricted shares. ACL
 ## EFX-DEF-005 — Save errors and settings persistence
 
 **Priority:** P1  
-**Status:** OPEN / confirmed in code  
+**Status:** IMPLEMENTED on `fix/efx-def-005-save-error-handling` / awaiting build and review  
 **Source:** `WorkspaceWindowManager.saveWorkspace()`, `canCloseWorkspace()`, `FileApplicationSettingsStore.save()`  
 **Suggested branch:** `fix/efx-def-005-save-error-handling`
 
@@ -202,6 +202,16 @@ Handle expected save failures at the application/UI boundary; show the filename 
 - Tests use a failing serializer/store rather than relying on JavaFX thread exceptions.
 
 **Dependency:** Prefer shared atomic-file-writing behavior from EFX-DEF-004.
+
+### Implementation
+
+- Save and Save As report write failures in a localized error dialog with the destination path and underlying reason.
+- A failed write does not update the session path, workspace name, or savepoint.
+- Close and Quit refuse to discard pending edits after a failed or incomplete save; the decision is isolated in `WorkspaceCloseOperation` for direct tests.
+- Settings persistence uses the shared `AtomicFileWriter`, retaining the previous settings file if writing fails.
+- Regression tests cover failed/successful Save As, close decisions (including SAVE, CANCEL, DISCARD and clean sessions), and atomic settings writes.
+
+**Verification:** Code changes committed on the feature branch only. Automated Maven tests have not been run in this environment; run them before review or merge.
 
 ---
 
