@@ -14,7 +14,7 @@ import org.enclosurefx.domain.driver.Driver;
 import org.enclosurefx.domain.loudspeaker.DriverId;
 import org.enclosurefx.persistence.v1.V1DatabaseInitializer;
 import org.enclosurefx.persistence.v1.repositories.V1RepositoryFactory;
-import org.enclosurefx.test.domain.TestDrivers;
+import org.enclosurefx.test.TestDrivers;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

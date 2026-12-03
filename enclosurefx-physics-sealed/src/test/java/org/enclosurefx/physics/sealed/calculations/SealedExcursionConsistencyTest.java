@@ -1,8 +1,8 @@
 package org.enclosurefx.physics.sealed.calculations;
 
 import static org.enclosurefx.domain.parameter.Parameters.supplied;
-import static org.enclosurefx.test.math.TestMath.EVALUATOR;
-import static org.enclosurefx.test.math.TestMath.assertValueCloseTo;
+import static org.enclosurefx.test.TestMath.EVALUATOR;
+import static org.enclosurefx.test.TestMath.assertValueCloseTo;
 
 import java.math.BigDecimal;
 import org.enclosurefx.domain.quantity.Frequency;
@@ -15,7 +15,7 @@ import org.enclosurefx.physics.calculations.FrequencySweepCalculator;
 import org.enclosurefx.physics.calculations.DriverExcitationCalculator;
 import org.enclosurefx.physics.calculations.FilterChainTransferFunctionCalculator;
 import org.enclosurefx.physics.calculations.ThieleSmallResolver;
-import org.enclosurefx.test.domain.TestDrivers;
+import org.enclosurefx.test.TestDrivers;
 import org.junit.jupiter.api.Test;
 
 /**

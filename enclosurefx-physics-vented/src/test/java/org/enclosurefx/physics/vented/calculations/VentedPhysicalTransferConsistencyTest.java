@@ -2,7 +2,7 @@ package org.enclosurefx.physics.vented.calculations;
 
 import static org.enclosurefx.domain.parameter.Parameters.missing;
 import static org.enclosurefx.domain.parameter.Parameters.supplied;
-import static org.enclosurefx.test.math.TestMath.EVALUATOR;
+import static org.enclosurefx.test.TestMath.EVALUATOR;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.enclosurefx.domain.quantity.Area;
@@ -13,7 +13,7 @@ import org.enclosurefx.physics.EffectiveDriver;
 import org.enclosurefx.physics.FrequencySweep;
 import org.enclosurefx.physics.calculations.FrequencySweepCalculator;
 import org.enclosurefx.physics.calculations.ThieleSmallResolver;
-import org.enclosurefx.test.domain.TestDrivers;
+import org.enclosurefx.test.TestDrivers;
 import org.junit.jupiter.api.Test;
 
 /** Regression: inductance attenuation must affect the physical vented response. */

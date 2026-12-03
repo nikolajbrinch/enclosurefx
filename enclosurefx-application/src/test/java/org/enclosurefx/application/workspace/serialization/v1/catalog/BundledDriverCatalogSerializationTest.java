@@ -9,7 +9,7 @@ import org.enclosurefx.domain.catalog.DriverSource;
 import org.enclosurefx.domain.loudspeaker.DriverId;
 import org.enclosurefx.serialization.v1.catalog.BundledDriverCatalogDocument;
 import org.enclosurefx.serialization.v1.catalog.DriverCatalogEntryDocumentMapper;
-import org.enclosurefx.test.domain.TestDrivers;
+import org.enclosurefx.test.TestDrivers;
 import org.enclosurefx.serialization.v1.serialization.ObjectMapperFactory;
 import org.enclosurefx.serialization.v1.driver.DriverDocumentMapperFactory;
 import org.junit.jupiter.api.Test;

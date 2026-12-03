@@ -10,10 +10,14 @@
   <artifactId>enclosurefx-serialization</artifactId>
 
   <dependencies>
-    <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-platform</artifactId></dependency>
     <dependency>
       <groupId>org.enclosurefx</groupId>
-      <artifactId>enclosurefx-test-support-core</artifactId>
+      <artifactId>enclosurefx-platform</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>org.enclosurefx</groupId>
+      <artifactId>enclosurefx-test-support</artifactId>
+      
       <scope>test</scope>
     </dependency>
     <dependency>

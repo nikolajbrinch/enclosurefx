@@ -5,10 +5,11 @@
   <dependencies>
     <dependency>
       <groupId>org.enclosurefx</groupId>
-      <artifactId>enclosurefx-test-support-core</artifactId>
+      <artifactId>enclosurefx-test-support</artifactId>
+      
       <scope>test</scope>
     </dependency>
-    
+    <dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId><scope>test</scope></dependency>
     <dependency><groupId>org.hsqldb</groupId><artifactId>hsqldb</artifactId><scope>test</scope></dependency>
   </dependencies>
 </project>

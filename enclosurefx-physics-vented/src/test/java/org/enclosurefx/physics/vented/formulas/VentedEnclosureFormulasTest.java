@@ -5,7 +5,7 @@ import org.enclosurefx.domain.quantity.Frequency;
 import org.enclosurefx.domain.quantity.QFactor;
 import org.enclosurefx.domain.quantity.Volume;
 import org.enclosurefx.math.Rational;
-import org.enclosurefx.test.math.TestMath;
+import org.enclosurefx.test.TestMath;
 import org.junit.jupiter.api.Test;
 
 class VentedEnclosureFormulasTest {

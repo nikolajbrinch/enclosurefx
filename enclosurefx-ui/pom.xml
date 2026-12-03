@@ -7,14 +7,18 @@
   <artifactId>enclosurefx-ui</artifactId>
 
   <dependencies>
-    <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-platform</artifactId></dependency>
+    <dependency>
+      <groupId>org.enclosurefx</groupId>
+      <artifactId>enclosurefx-platform</artifactId>
+    </dependency>
     <dependency>
       <groupId>org.apache.logging.log4j</groupId>
       <artifactId>log4j-api</artifactId>
     </dependency>
     <dependency>
       <groupId>org.enclosurefx</groupId>
-      <artifactId>enclosurefx-test-support-core</artifactId>
+      <artifactId>enclosurefx-test-support</artifactId>
+      
       <scope>test</scope>
     </dependency>
 

@@ -9,7 +9,8 @@
   <dependencies>
     <dependency>
       <groupId>org.enclosurefx</groupId>
-      <artifactId>enclosurefx-test-support-core</artifactId>
+      <artifactId>enclosurefx-test-support</artifactId>
+      
       <scope>test</scope>
     </dependency>
 
@@ -18,7 +19,11 @@
       <groupId>org.enclosurefx</groupId>
       
     </dependency>
-    
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <scope>test</scope>
+    </dependency>
   </dependencies>
 
   <modelVersion>4.1.0</modelVersion>

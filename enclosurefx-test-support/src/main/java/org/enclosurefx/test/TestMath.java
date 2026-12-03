@@ -1,4 +1,4 @@
-package org.enclosurefx.test.math;
+package org.enclosurefx.test;
 
 
 import static org.junit.jupiter.api.Assertions.assertTrue;

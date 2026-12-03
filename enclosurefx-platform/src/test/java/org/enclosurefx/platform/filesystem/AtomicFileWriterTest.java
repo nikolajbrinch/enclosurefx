@@ -12,6 +12,7 @@ import java.nio.file.Path;
 import java.nio.file.attribute.PosixFilePermission;
 import java.nio.file.attribute.PosixFileAttributeView;
 import java.util.Locale;
+import org.junit.jupiter.api.Assumptions;
 import java.nio.file.attribute.AclFileAttributeView;
 import java.nio.file.attribute.DosFileAttributeView;
 import static java.nio.file.StandardCopyOption.ATOMIC_MOVE;
@@ -98,22 +99,18 @@ final class AtomicFileWriterTest {
   void preservesPermissionsOfExistingFileOnPosixFileSystems() throws Exception {
     var destination = directory.resolve("project.enclosurefx");
     Files.writeString(destination, "previous");
-    var posix = Files.getFileAttributeView(destination, PosixFileAttributeView.class);
-    if (posix != null) {
-      var originalPermissions = Set.of(
-          PosixFilePermission.OWNER_READ, PosixFilePermission.OWNER_WRITE,
-          PosixFilePermission.GROUP_READ, PosixFilePermission.OTHERS_READ);
-      Files.setPosixFilePermissions(destination, originalPermissions);
+    Assumptions.assumeTrue(
+        Files.getFileAttributeView(destination, PosixFileAttributeView.class) != null,
+        "POSIX permissions unavailable on this filesystem");
+    var originalPermissions = Set.of(
+        PosixFilePermission.OWNER_READ, PosixFilePermission.OWNER_WRITE,
+        PosixFilePermission.GROUP_READ, PosixFilePermission.OTHERS_READ);
+    Files.setPosixFilePermissions(destination, originalPermissions);
 
-      AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated"));
+    AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated"));
 
-      assertEquals(originalPermissions, Files.getPosixFilePermissions(destination));
-    } else {
-      assertFalse(Files.getFileStore(destination)
-          .supportsFileAttributeView(PosixFileAttributeView.class));
-      AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated"));
-    }
     assertEquals("updated", Files.readString(destination));
+    assertEquals(originalPermissions, Files.getPosixFilePermissions(destination));
     assertOnlyDestinationRemains(destination);
   }
 
@@ -122,54 +119,35 @@ final class AtomicFileWriterTest {
     var target = directory.resolve("actual.enclosurefx");
     var link = directory.resolve("alias.enclosurefx");
     Files.writeString(target, "previous");
-    if (tryCreateSymbolicLink(link, target.getFileName())) {
-      AtomicFileWriter.write(link, temp -> Files.writeString(temp, "updated"));
-
-      assertTrue(Files.isSymbolicLink(link), "Saving must not replace the symbolic link");
-      assertEquals("updated", Files.readString(target));
-      assertEquals("updated", Files.readString(link));
-      assertOnlyNamedFilesRemain("actual.enclosurefx", "alias.enclosurefx");
-    } else {
-      // Some Windows configurations forbid creating symbolic links. Confirm
-      // the failed setup left no alias and normal atomic writing still works.
-      assertFalse(Files.exists(link));
-      AtomicFileWriter.write(target, temp -> Files.writeString(temp, "updated"));
-      assertEquals("updated", Files.readString(target));
-      assertOnlyDestinationRemains(target);
+    try {
+      Files.createSymbolicLink(link, target.getFileName());
+    } catch (UnsupportedOperationException | java.nio.file.FileSystemException e) {
+      Assumptions.abort("Symbolic links unsupported: " + e);
     }
+
+    AtomicFileWriter.write(link, temp -> Files.writeString(temp, "updated"));
+
+    assertTrue(Files.isSymbolicLink(link), "Saving must not replace the symbolic link");
+    assertEquals("updated", Files.readString(target));
+    assertEquals("updated", Files.readString(link));
+    assertOnlyNamedFilesRemain("actual.enclosurefx", "alias.enclosurefx");
   }
 
   @Test
   void danglingSymbolicLinkFailsWithoutReplacingTheLink() throws Exception {
     var link = directory.resolve("broken.enclosurefx");
-    if (tryCreateSymbolicLink(link, Path.of("missing.enclosurefx"))) {
-      assertThrows(IOException.class, () ->
-          AtomicFileWriter.write(link, temp -> Files.writeString(temp, "unexpected")));
-
-      assertTrue(Files.isSymbolicLink(link));
-      assertFalse(Files.exists(directory.resolve("missing.enclosurefx")));
-      assertOnlyNamedFilesRemain("broken.enclosurefx");
-    } else {
-      assertFalse(Files.exists(link));
-      assertFalse(Files.exists(directory.resolve("missing.enclosurefx")));
-      // The unsupported symlink configuration is valid; creation of a new,
-      // ordinary workspace must still succeed.
-      var destination = directory.resolve("regular.enclosurefx");
-      AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "created"));
-      assertEquals("created", Files.readString(destination));
-      assertOnlyDestinationRemains(destination);
-    }
-  }
-
-  private boolean tryCreateSymbolicLink(Path link, Path target) throws IOException {
     try {
-      Files.createSymbolicLink(link, target);
-      return true;
+      Files.createSymbolicLink(link, Path.of("missing.enclosurefx"));
     } catch (UnsupportedOperationException | java.nio.file.FileSystemException e) {
-      // Permission restrictions and unsupported symlinks are environmental
-      // capabilities, not assertion failures. Other I/O failures still fail.
-      return false;
+      Assumptions.abort("Symbolic links unsupported: " + e);
     }
+
+    assertThrows(IOException.class, () ->
+        AtomicFileWriter.write(link, temp -> Files.writeString(temp, "unexpected")));
+
+    assertTrue(Files.isSymbolicLink(link));
+    assertFalse(Files.exists(directory.resolve("missing.enclosurefx")));
+    assertOnlyNamedFilesRemain("broken.enclosurefx");
   }
 
   @Test
@@ -191,19 +169,14 @@ final class AtomicFileWriterTest {
     Files.writeString(destination, "previous");
     var view = Files.getFileAttributeView(destination, AclFileAttributeView.class);
     assertRequiredWindowsView(destination, AclFileAttributeView.class, view != null);
-    if (view != null) {
-      var acl = view.getAcl();
+    Assumptions.assumeTrue(view != null, "ACL view unavailable on this filesystem");
+    var acl = view.getAcl();
 
-      AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated"));
+    AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated"));
 
-      var replacementView = Files.getFileAttributeView(destination, AclFileAttributeView.class);
-      assertTrue(replacementView != null, "ACL support disappeared after replacement");
-      assertEquals(acl, replacementView.getAcl());
-    } else {
-      assertFalse(Files.getFileStore(destination)
-          .supportsFileAttributeView(AclFileAttributeView.class));
-      AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated"));
-    }
+    var replacement = Files.getFileAttributeView(destination, AclFileAttributeView.class);
+    assertTrue(replacement != null, "ACL support disappeared after replacement");
+    assertEquals(acl, replacement.getAcl());
     assertEquals("updated", Files.readString(destination));
     assertOnlyDestinationRemains(destination);
   }
@@ -214,22 +187,15 @@ final class AtomicFileWriterTest {
     Files.writeString(destination, "previous");
     var view = Files.getFileAttributeView(destination, DosFileAttributeView.class);
     assertRequiredWindowsView(destination, DosFileAttributeView.class, view != null);
-    if (view != null) {
-      view.setReadOnly(true);
-      try {
-        assertThrows(java.nio.file.AccessDeniedException.class, () ->
-            AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated")));
-        assertEquals("previous", Files.readString(destination));
-        assertOnlyDestinationRemains(destination);
-      } finally {
-        view.setReadOnly(false);
-      }
-    } else {
-      assertFalse(Files.getFileStore(destination)
-          .supportsFileAttributeView(DosFileAttributeView.class));
-      AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated"));
-      assertEquals("updated", Files.readString(destination));
+    Assumptions.assumeTrue(view != null, "DOS view unavailable on this filesystem");
+    view.setReadOnly(true);
+    try {
+      assertThrows(java.nio.file.AccessDeniedException.class, () ->
+          AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated")));
+      assertEquals("previous", Files.readString(destination));
       assertOnlyDestinationRemains(destination);
+    } finally {
+      view.setReadOnly(false);
     }
   }
 
@@ -237,27 +203,20 @@ final class AtomicFileWriterTest {
   void refusesExistingPosixReadOnlyFile() throws Exception {
     var destination = directory.resolve("posix-readonly.enclosurefx");
     Files.writeString(destination, "previous");
-    var posix = Files.getFileAttributeView(destination,
-        java.nio.file.attribute.PosixFileAttributeView.class);
-    if (posix != null) {
-      var original = Files.getPosixFilePermissions(destination);
-      try {
-        Files.setPosixFilePermissions(destination, Set.of(
-            PosixFilePermission.OWNER_READ, PosixFilePermission.GROUP_READ,
-            PosixFilePermission.OTHERS_READ));
-        assertThrows(java.nio.file.AccessDeniedException.class, () ->
-            AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated")));
-        assertEquals("previous", Files.readString(destination));
-        assertOnlyDestinationRemains(destination);
-      } finally {
-        Files.setPosixFilePermissions(destination, original);
-      }
-    } else {
-      assertFalse(Files.getFileStore(destination)
-          .supportsFileAttributeView(PosixFileAttributeView.class));
-      AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated"));
-      assertEquals("updated", Files.readString(destination));
+    Assumptions.assumeTrue(
+        Files.getFileAttributeView(destination, PosixFileAttributeView.class) != null,
+        "POSIX view unavailable on this filesystem");
+    var original = Files.getPosixFilePermissions(destination);
+    try {
+      Files.setPosixFilePermissions(destination, Set.of(
+          PosixFilePermission.OWNER_READ, PosixFilePermission.GROUP_READ,
+          PosixFilePermission.OTHERS_READ));
+      assertThrows(java.nio.file.AccessDeniedException.class, () ->
+          AtomicFileWriter.write(destination, temp -> Files.writeString(temp, "updated")));
+      assertEquals("previous", Files.readString(destination));
       assertOnlyDestinationRemains(destination);
+    } finally {
+      Files.setPosixFilePermissions(destination, original);
     }
   }
 

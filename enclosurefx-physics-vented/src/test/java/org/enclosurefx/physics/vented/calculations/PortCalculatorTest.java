@@ -1,7 +1,7 @@
 package org.enclosurefx.physics.vented.calculations;
 
 import static org.enclosurefx.domain.parameter.Parameters.supplied;
-import static org.enclosurefx.test.math.TestMath.EVALUATOR;
+import static org.enclosurefx.test.TestMath.EVALUATOR;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.enclosurefx.domain.port.FlushTermination;

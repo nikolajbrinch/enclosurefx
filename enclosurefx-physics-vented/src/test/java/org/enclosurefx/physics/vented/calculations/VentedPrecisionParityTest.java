@@ -23,7 +23,7 @@ import org.enclosurefx.physics.calculations.DriverExcitationCalculator;
 import org.enclosurefx.physics.calculations.FilterChainTransferFunctionCalculator;
 import org.enclosurefx.physics.calculations.FrequencySweepCalculator;
 import org.enclosurefx.physics.calculations.ThieleSmallResolver;
-import org.enclosurefx.test.domain.TestDrivers;
+import org.enclosurefx.test.TestDrivers;
 import org.junit.jupiter.api.Test;
 
 /**

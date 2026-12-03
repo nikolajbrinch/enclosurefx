@@ -11,7 +11,7 @@ import org.enclosurefx.domain.quantity.Frequency;
 import org.enclosurefx.domain.quantity.QFactor;
 import org.enclosurefx.domain.quantity.Resistance;
 import org.enclosurefx.domain.quantity.Volume;
-import org.enclosurefx.test.math.TestMath;
+import org.enclosurefx.test.TestMath;
 import org.enclosurefx.validation.ThieleSmallValidator;
 import org.enclosurefx.validation.ValidationSeverity;
 import org.junit.jupiter.api.Test;

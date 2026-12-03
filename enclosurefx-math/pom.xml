@@ -8,11 +8,16 @@
   <artifactId>enclosurefx-math</artifactId>
 
   <dependencies>
-    
+    <!-- Cannot depend on test-support: it already depends on math and domain. -->
+    <dependency>
+      <groupId>org.apache.logging.log4j</groupId>
+      <artifactId>log4j-core</artifactId>
+      <scope>test</scope>
+    </dependency>
 
     <dependency>
-      <groupId>org.enclosurefx</groupId>
-      <artifactId>enclosurefx-test-support-core</artifactId>
+      <artifactId>junit-jupiter</artifactId>
+      <groupId>org.junit.jupiter</groupId>
       <scope>test</scope>
     </dependency>
 

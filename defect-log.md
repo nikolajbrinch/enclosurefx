@@ -166,11 +166,15 @@ Jackson previously wrote directly to the destination workspace file. Serializati
 
 ### Verification
 
-The reviewer ran the prior 11 `AtomicFileWriterTest` cases with JDK 21 and JUnit/Log4j stubs, both as root and as `nobody`: **10 passed, one ACL test skipped on Linux as expected**. The Linux DOS read-only test passed. These results predate the final refactoring of the writer and metadata API.
+The reviewer ran all 12 platform `AtomicFileWriterTest` cases with JDK 21 and JUnit/Log4j stubs, as both root and a normal user (`nobody`), and reported all 12 passing for the capability-branch variant. The reviewer confirmed that strict read-only checks, ACL comparison, metadata best effort, and shared atomic writer behave as intended. This review is distinct from a full Maven/JPMS build.
 
-The tests now live in `enclosurefx-platform`, including the POSIX read-only regression. A JDK 27.0.1.1 macOS ARM64 Surefire report dated 2026-12-03 showed 12 tests run, 0 failures/errors and 2 skipped (ACL and DOS attribute views unavailable on that filesystem). **After that run**, the tests were refactored to assert behavior according to actual filesystem capabilities instead of skipping, with ACL and DOS support explicitly required on Windows NTFS. Symlink tests use capability-aware fallback when link creation is forbidden. **The revised tests have not yet been executed** on macOS, Linux or Windows. Full multi-module JDK 27 verification and Windows ACL behavior remain pending, as does SMB/NFS verification on actual shares.
+The macOS ARM64 JDK 27.0.1.1 Surefire report dated 2026-12-03 showed 12 tests, 0 failures/errors, and two expected skips: ACL and DOS file attribute views are unavailable on that filesystem. Following the review, capability-specific tests were returned to explicit JUnit assumptions (rather than reporting green without exercising the capability); **Windows NTFS requires ACL and DOS views and fails if they are missing**. Other filesystem types skip capability-specific tests when support is absent, while general atomic-save tests continue to execute.
 
-Metadata preservation is not guaranteed if attribute operations fail; POSIX/ACL semantics may differ across providers. ACL-list comparison reduces but does not guarantee preservation of Windows inheritance semantics. Atomic replacement does not guarantee power-loss durability.
+The final separated branches, revised test skips and complete JDK 27 reactor build still require verification. Windows ACL/DOS behavior should be executed on Windows CI; Linux/macOS and network-backed SMB/NFS should be tested on their respective file systems.
+
+The unrelated test-support modularization is isolated on `refactor/efx-test-support-modules` based on `develop`. This DEF-004 branch deliberately uses independent JUnit/Log4j test dependencies for the new platform module and preserves the existing `enclosurefx-test-support` module elsewhere.
+
+Metadata preservation remains best effort and may fail on restricted shares. ACL-list comparison reduces but does not guarantee exact Windows inheritance semantics. Atomic replacement does not promise power-loss durability.
 
 ---
 

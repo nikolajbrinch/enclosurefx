@@ -1,6 +1,6 @@
 package org.enclosurefx.physics;
 
-import static org.enclosurefx.test.math.TestMath.EVALUATOR;
+import static org.enclosurefx.test.TestMath.EVALUATOR;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -11,7 +11,7 @@ import org.enclosurefx.domain.parameter.SuppliedValue;
 import org.enclosurefx.domain.quantity.QFactor;
 import org.enclosurefx.math.Value;
 import org.enclosurefx.physics.calculations.ThieleSmallResolver;
-import org.enclosurefx.test.domain.TestDrivers;
+import org.enclosurefx.test.TestDrivers;
 import org.junit.jupiter.api.Test;
 
 class ThieleSmallParametersTest {

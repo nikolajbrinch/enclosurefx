@@ -3,7 +3,7 @@ package org.enclosurefx.physics.calculations;
 import static org.enclosurefx.physics.math.Complex.complex;
 
 import org.enclosurefx.math.Rational;
-import org.enclosurefx.test.math.TestMath;
+import org.enclosurefx.test.TestMath;
 import org.junit.jupiter.api.Test;
 
 class DriverElectromechanicalCalculatorTest {

@@ -2,7 +2,7 @@ package org.enclosurefx.physics.vented.calculations;
 
 import org.enclosurefx.math.Rational;
 import org.enclosurefx.physics.vented.formulas.VentedLossFormulas;
-import org.enclosurefx.test.math.TestMath;
+import org.enclosurefx.test.TestMath;
 import org.junit.jupiter.api.Test;
 
 class VentedLeakageNetworkTest {
