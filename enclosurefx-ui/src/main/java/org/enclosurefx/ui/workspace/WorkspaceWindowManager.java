@@ -14,6 +14,8 @@ import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 import javafx.stage.WindowEvent;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import org.enclosurefx.application.context.ApplicationContext;
 import org.enclosurefx.application.platform.ApplicationFiles;
 import org.enclosurefx.application.workspace.WorkspaceSession;
@@ -31,6 +33,8 @@ import org.enclosurefx.ui.i18n.Messages;
 import org.enclosurefx.workspace.Workspace;
 
 public final class WorkspaceWindowManager {
+
+  private static final Logger LOG = LogManager.getLogger(WorkspaceWindowManager.class);
 
   private final ApplicationActions applicationActions;
   private final AppearanceManager appearanceManager;
@@ -86,10 +90,8 @@ public final class WorkspaceWindowManager {
             settings.addRecentWorkspace(path);
             return;
           } catch (RuntimeException exception) {
-            System.getLogger(WorkspaceWindowManager.class.getName()).log(
-                System.Logger.Level.WARNING,
-                "Could not restore recent workspace " + path + "; starting with an empty workspace",
-                exception);
+            LOG.warn("Could not restore recent workspace {}; starting with an empty workspace",
+                path, exception);
           }
         }
       }
@@ -201,39 +203,58 @@ public final class WorkspaceWindowManager {
   }
 
   public void saveWorkspace(WorkspaceSession session) {
-    session.path().ifPresentOrElse(path -> saveWorkspace(session, path), () -> saveWorkspaceAs(session));
+    saveWorkspaceWithResult(session);
+  }
+
+  private boolean saveWorkspaceWithResult(WorkspaceSession session) {
+    return session.path()
+        .map(path -> saveWorkspace(session, path))
+        .orElseGet(() -> saveWorkspaceAsWithResult(session));
   }
 
   public void saveWorkspaceAs(WorkspaceSession session) {
-    var owner = windows.get(session);
-
-    fileDialogs.saveWorkspace(owner).ifPresent(path -> saveWorkspace(session, path));
+    saveWorkspaceAsWithResult(session);
   }
 
-  private void saveWorkspace(WorkspaceSession session, Path path) {
-    var normalizedPath = normalize(path);
+  private boolean saveWorkspaceAsWithResult(WorkspaceSession session) {
+    var owner = windows.get(session);
+    return fileDialogs.saveWorkspace(owner)
+        .map(path -> saveWorkspace(session, path))
+        .orElse(false);
+  }
 
+  private boolean saveWorkspace(WorkspaceSession session, Path path) {
+    var normalizedPath = normalize(path);
     var existing = findOpenWorkspace(normalizedPath);
     if (existing.isPresent() && existing.get().getKey() != session) {
       fileDialogs.showWorkspaceAlreadyOpen(windows.get(session), workspaceTitle(existing.get().getKey()));
       activateWorkspace(existing.get().getValue());
-      return;
+      return false;
     }
 
-    // The file name is the document name. Save As rebinds this session to
-    // the newly named workspace without changing the existing file.
     var name = ApplicationFiles.workspaceName(normalizedPath.getFileName().toString());
     var savedWorkspace = session.workspace().name().equals(name)
         ? session.workspace()
         : session.workspace().withName(name);
 
-    applicationContext.getWorkspaceSerializer().write(normalizedPath, savedWorkspace);
-
-    session.markSaved(savedWorkspace, normalizedPath);
-
-    applicationContext.applicationSettingsService().addRecentWorkspace(normalizedPath);
+    try {
+      WorkspaceSaveOperation.save(
+          session, normalizedPath, savedWorkspace, applicationContext.getWorkspaceSerializer());
+    } catch (RuntimeException failure) {
+      LOG.warn("Could not save workspace {}", normalizedPath, failure);
+      fileDialogs.showWorkspaceSaveError(windows.get(session), normalizedPath, failure);
+      return false;
+    }
 
     updateTitle(session);
+    // Saving succeeded even if updating the recent-files list fails. Never
+    // present that secondary settings failure as a failed workspace save.
+    try {
+      applicationContext.applicationSettingsService().addRecentWorkspace(normalizedPath);
+    } catch (RuntimeException failure) {
+      LOG.warn("Could not update recent workspaces", failure);
+    }
+    return true;
   }
 
   public void closeWorkspace(WorkspaceSession session) {
@@ -415,17 +436,10 @@ public final class WorkspaceWindowManager {
     if (owner != null) {
       activateWorkspace(owner);
     }
-    var result = fileDialogs.confirmSaveChanges(owner, workspaceTitle(session));
-
-    return switch (result) {
-      case SAVE -> {
-        saveWorkspace(session);
-        yield !session.dirty();
-      }
-
-      case DISCARD -> true;
-      case CANCEL -> false;
-    };
+    return WorkspaceCloseOperation.canClose(
+        session,
+        () -> fileDialogs.confirmSaveChanges(owner, workspaceTitle(session)),
+        () -> saveWorkspaceWithResult(session));
   }
 
   private void replaceScene(Stage stage, Scene scene) {

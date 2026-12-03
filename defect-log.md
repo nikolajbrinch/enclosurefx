@@ -22,8 +22,8 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-001 | P0 | MERGED / CI passed; review and local tests reported | Stale calculation results displayed for changed designs |
 | EFX-DEF-002 | P0 | MERGED / verification recorded (CI packaging caveat) | Calculation failures are not handled or reported |
 | EFX-DEF-003 | P1 | OPEN / configuration confirmed; load impact unverified | Executor saturation and incomplete cancellation |
-| EFX-DEF-004 | P1 | MERGED / PR #11; CI pending | Workspace save is not atomic |
-| EFX-DEF-005 | P1 | OPEN / confirmed in code | Save failures have no user-facing error handling |
+| EFX-DEF-004 | P1 | MERGED / PR #11; develop CI passed | Workspace save is not atomic |
+| EFX-DEF-005 | P1 | IMPLEMENTED ON BRANCH / awaiting test run and review | Save failures and settings persistence |
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
 | EFX-DEF-007 | P2 | MERGED / PR #9; review and JDK 21 stub tests reported | Executor ownership and capacity per workspace |
 | EFX-DEF-008 | P2 | OPEN / blocking call confirmed | Kernel shutdown may block JavaFX thread |
@@ -135,9 +135,9 @@ First specify desired scheduling/backpressure behavior and reproduce saturation 
 ## EFX-DEF-004 — Non-atomic workspace save
 
 **Priority:** P1  
-**Status:** MERGED / PR #11; post-merge CI pending  
+**Status:** MERGED into `develop` via [PR #11](https://github.com/nikolajbrinch/enclosurefx/pull/11) on 2026-12-03; subsequent `develop` CI passed  
 **Source:** `enclosurefx-serialization/.../JacksonWorkspaceSerializer.java`, `write()`; `enclosurefx-platform/.../filesystem/AtomicFileWriter.java`  
-**Branch:** `fix/efx-def-004-atomic-workspace-save` (merged into `develop` via [PR #11](https://github.com/nikolajbrinch/enclosurefx/pull/11), commit `a5b12e9c93b37c49a844e6079f1139d5e7d569ac`, 2026-12-03)
+**Branch:** `fix/efx-def-004-atomic-workspace-save` (merged; commit `a5b12e9c93b37c49a844e6079f1139d5e7d569ac`)
 
 ### Problem
 
@@ -164,22 +164,24 @@ Jackson previously wrote directly to the destination workspace file. Serializati
 - `AtomicFileWriter` lives in platform so application may reuse it for settings under DEF-005 without a serialization dependency.
 - Temporary-file cleanup suppresses a secondary cleanup exception onto the original failure. Crash interruption may leave a temporary file.
 
-### Merge and verification evidence
+### Verification
 
-- Merged into `develop` via [PR #11](https://github.com/nikolajbrinch/enclosurefx/pull/11) on 2026-12-03, merge commit `a5b12e9c93b37c49a844e6079f1139d5e7d569ac`.
-- Reviewer reported successful JDK 21 runs with JUnit/Log4j stubs, as root and as an ordinary user, and reviewed the read-only, POSIX/ACL, best-effort metadata, and rollback behaviors. These are reviewer-reported checks, not a full Maven/JPMS verify.
-- A macOS ARM64 JDK 27.0.1.1 Surefire report dated 2026-12-03 showed 12 tests, 0 failures, 0 errors, 2 expected skips (ACL and DOS attribute views unavailable). The capability-specific tests were subsequently restored to explicit JUnit assumptions; on Windows NTFS, missing ACL/DOS views are treated as test failures.
-- GitHub Actions run [47137457609](https://github.com/nikolajbrinch/enclosurefx/actions/runs/47137457609) was queued when last checked; **do not claim a green post-merge CI build until its conclusion is confirmed**. Cross-platform CI, particularly Windows ACL/DOS, and SMB/NFS network-share behavior remain to be verified.
-- The independent test-support modularization was merged first via PR #10. `enclosurefx-platform` now uses `enclosurefx-test-support-core` for tests; it does not depend on domain/math fixtures.
+The reviewer ran all 12 platform `AtomicFileWriterTest` cases with JDK 21 and JUnit/Log4j stubs, as both root and a normal user (`nobody`), and reported all 12 passing for the capability-branch variant. The reviewer confirmed that strict read-only checks, ACL comparison, metadata best effort, and shared atomic writer behave as intended. This review is distinct from a full Maven/JPMS build.
 
-Metadata preservation is best-effort and may fail on restricted shares. ACL-list comparison reduces but does not guarantee exact Windows inheritance semantics. Atomic replacement does not promise power-loss durability.
+The macOS ARM64 JDK 27.0.1.1 Surefire report dated 2026-12-03 showed 12 tests, 0 failures/errors, and two expected skips: ACL and DOS file attribute views are unavailable on that filesystem. Following the review, capability-specific tests were returned to explicit JUnit assumptions (rather than reporting green without exercising the capability); **Windows NTFS requires ACL and DOS views and fails if they are missing**. Other filesystem types skip capability-specific tests when support is absent, while general atomic-save tests continue to execute.
+
+GitHub Actions build for merge commit `a5b12e9c93b37c49a844e6079f1139d5e7d569ac` was cancelled, but the subsequent `develop` build [47139309693](https://github.com/nikolajbrinch/enclosurefx/actions/runs/47139309693) completed successfully at commit `1526bb1f2411a28090be395a73fa9ac7f007dd8c`, which includes DEF-004. Windows ACL/DOS and network-backed SMB/NFS filesystem-specific behavior still require targeted verification.
+
+The unrelated test-support modularization is isolated on `refactor/efx-test-support-modules` based on `develop`. This DEF-004 branch deliberately uses independent JUnit/Log4j test dependencies for the new platform module and preserves the existing `enclosurefx-test-support` module elsewhere.
+
+Metadata preservation remains best effort and may fail on restricted shares. ACL-list comparison reduces but does not guarantee exact Windows inheritance semantics. Atomic replacement does not promise power-loss durability.
 
 ---
 
 ## EFX-DEF-005 — Save errors and settings persistence
 
 **Priority:** P1  
-**Status:** OPEN / confirmed in code  
+**Status:** IMPLEMENTED on `fix/efx-def-005-save-error-handling` / awaiting build and review  
 **Source:** `WorkspaceWindowManager.saveWorkspace()`, `canCloseWorkspace()`, `FileApplicationSettingsStore.save()`  
 **Suggested branch:** `fix/efx-def-005-save-error-handling`
 
@@ -200,6 +202,16 @@ Handle expected save failures at the application/UI boundary; show the filename 
 - Tests use a failing serializer/store rather than relying on JavaFX thread exceptions.
 
 **Dependency:** Prefer shared atomic-file-writing behavior from EFX-DEF-004.
+
+### Implementation
+
+- Save and Save As report write failures in a localized error dialog with the destination path and underlying reason.
+- A failed write does not update the session path, workspace name, or savepoint.
+- Close and Quit refuse to discard pending edits after a failed or incomplete save; the decision is isolated in `WorkspaceCloseOperation` for direct tests.
+- Settings persistence uses the shared `AtomicFileWriter`, retaining the previous settings file if writing fails.
+- Regression tests cover failed/successful Save As, close decisions (including SAVE, CANCEL, DISCARD and clean sessions), and atomic settings writes.
+
+**Verification:** Code changes committed on the feature branch only. Automated Maven tests have not been run in this environment; run them before review or merge.
 
 ---
 
