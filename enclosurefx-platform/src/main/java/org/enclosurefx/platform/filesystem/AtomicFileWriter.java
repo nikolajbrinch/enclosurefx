@@ -33,6 +33,11 @@ public final class AtomicFileWriter {
   }
 
   @FunctionalInterface
+  interface LinkOperation {
+    void create(Path link, Path existing) throws IOException;
+  }
+
+  @FunctionalInterface
   interface MetadataOperation {
     void copy(Path source, Path temporary) throws IOException;
   }
@@ -57,7 +62,8 @@ public final class AtomicFileWriter {
   public static void writeIfUnchanged(Path destination, FileVersion expected,
       ContentWriter writer) throws IOException {
     Objects.requireNonNull(expected);
-    writeConditional(destination, writer, expected, FileMetadata.system()::copy);
+    writeConditional(destination, writer, expected, FileMetadata.system()::copy,
+        Files::createLink);
   }
 
   static void write(Path destination, ContentWriter writer, MoveOperation move) throws IOException {
@@ -68,8 +74,8 @@ public final class AtomicFileWriter {
    * Test seam for failed metadata transfers. In production the FileMetadata
    * implementation already logs and suppresses each individual copy failure.
    */
-  private static void writeConditional(Path destination, ContentWriter writer,
-      FileVersion expected, MetadataOperation metadata) throws IOException {
+  static void writeConditional(Path destination, ContentWriter writer,
+      FileVersion expected, MetadataOperation metadata, LinkOperation link) throws IOException {
     var absolute = Objects.requireNonNull(destination).toAbsolutePath().normalize();
     expected.verifyUnchanged(absolute);
     var target = expected.exists() ? expected.realPath() : absolute;
@@ -77,9 +83,8 @@ public final class AtomicFileWriter {
       FileMetadata.system().verifyWritable(target);
     }
 
-    var temporary = expected.exists()
-        ? Files.createTempFile(target.getParent(), "." + target.getFileName() + "-", ".tmp")
-        : createDefaultPermissionTemp(target);
+    var temporary = Files.createTempFile(
+        target.getParent(), "." + target.getFileName() + "-", ".tmp");
     Throwable failure = null;
     try {
       writer.write(temporary);
@@ -98,8 +103,11 @@ public final class AtomicFileWriter {
         // destination immediately refers to a fully serialized file; createLink
         // never replaces a competing file. Do not fall back to an unsafe move.
         expected.verifyUnchanged(absolute);
+        // A newly created document should inherit standard file permissions,
+        // not the restricted 0600 permissions of Files.createTempFile.
+        copyDefaultPermissions(temporary);
         try {
-          Files.createLink(target, temporary);
+          link.create(target, temporary);
         } catch (FileAlreadyExistsException conflict) {
           throw new FileConflictException(absolute,
               "Another process created the destination", conflict);
@@ -129,7 +137,25 @@ public final class AtomicFileWriter {
     }
   }
 
-  /** A create-new temporary file uses the provider's default permissions/umask. */
+  /**
+   * Match normal Files.createFile permissions without exposing the partially
+   * written temporary document. The probe file is empty and removed before the
+   * destination is installed. Other attribute views keep provider defaults.
+   */
+  private static void copyDefaultPermissions(Path temporary) throws IOException {
+    if (Files.getFileAttributeView(temporary,
+        java.nio.file.attribute.PosixFileAttributeView.class) == null) {
+      return;
+    }
+    Path probe = createDefaultPermissionTemp(temporary);
+    try {
+      var permissions = Files.getPosixFilePermissions(probe);
+      Files.setPosixFilePermissions(temporary, permissions);
+    } finally {
+      Files.deleteIfExists(probe);
+    }
+  }
+
   private static Path createDefaultPermissionTemp(Path destination) throws IOException {
     for (int attempt = 0; attempt < 20; attempt++) {
       var candidate = destination.resolveSibling(
@@ -137,22 +163,21 @@ public final class AtomicFileWriter {
       try {
         return Files.createFile(candidate);
       } catch (FileAlreadyExistsException collision) {
-        // Try a different random name; never truncate someone else's file.
+        // Retry with a new random name; never truncate someone else's file.
       }
     }
     throw new IOException("Could not allocate a unique temporary file for " + destination);
   }
 
   /**
-   * Portable best-effort fallback for providers without hardlinks. The name
-   * reservation is atomic but the subsequent validation + move is NOT an
-   * atomic compare-and-swap. Never remove a reservation if it is no longer ours.
+   * Best-effort fallback for providers without hardlinks: an atomic name
+   * reservation followed by version verification and atomic replacement.
+   * Neither the reservation check nor cleanup is an atomic compare-and-swap.
    */
   private static void reserveAndReplace(Path destination, Path temporary,
       Exception hardLinkFailure) throws IOException {
-    final Path reservation;
     try {
-      reservation = Files.createFile(destination);
+      Files.createFile(destination);
     } catch (FileAlreadyExistsException conflict) {
       throw new FileConflictException(destination,
           "Another process created the destination", conflict);
@@ -161,20 +186,22 @@ public final class AtomicFileWriter {
       throw failure;
     }
 
-    var reserved = FileVersion.capture(reservation);
+    FileVersion reservation = null;
     boolean replaced = false;
     try {
-      if (!reserved.exists() || reserved.size() != 0) {
+      reservation = FileVersion.capture(destination);
+      if (!reservation.exists() || reservation.size() != 0) {
         throw new FileConflictException(destination, "The reservation was modified");
       }
-      reserved.verifyUnchanged(destination);
+      reservation.verifyUnchanged(destination);
       Files.move(temporary, destination, ATOMIC_MOVE, REPLACE_EXISTING);
       replaced = true;
     } finally {
-      if (!replaced) {
-        // Do not delete another process's file if the reservation changed.
+      if (!replaced && reservation != null && reservation.entryKey() != null) {
+        // Never delete a replacement with a different identity. Providers
+        // without file keys cannot support provably safe cleanup.
         try {
-          reserved.verifyUnchanged(destination);
+          reservation.verifyUnchanged(destination);
           Files.deleteIfExists(destination);
         } catch (IOException cleanupFailure) {
           LOG.warn("Could not safely remove save reservation {}", destination, cleanupFailure);
