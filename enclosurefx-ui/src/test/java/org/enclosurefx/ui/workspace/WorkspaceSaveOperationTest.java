@@ -16,8 +16,12 @@ import org.enclosurefx.application.workspace.WorkspaceSession;
 import org.enclosurefx.serialization.v1.WorkspaceSerializationException;
 import org.enclosurefx.workspace.Workspace;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.io.TempDir;
 
 final class WorkspaceSaveOperationTest {
+
+  @TempDir
+  Path directory;
 
   @Test
   void failedSaveAsKeepsPreviousPathAndDirtyWorkspace() {
@@ -64,8 +68,8 @@ final class WorkspaceSaveOperationTest {
 
   @Test
   void conditionalSaveConflictPreservesSessionAndSavepoint() throws IOException {
-    var oldPath = Path.of("old.enclosurefx");
-    var newPath = Path.of("new.enclosurefx");
+    var oldPath = directory.resolve("old.enclosurefx");
+    var newPath = directory.resolve("new.enclosurefx");
     var session = dirtySession(oldPath);
     var before = session.workspace();
     var version = FileVersion.capture(newPath);
