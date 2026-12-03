@@ -7,7 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 
 import org.enclosurefx.domain.driver.Driver;
 import org.enclosurefx.domain.driver.LoudspeakerDriver;
-import org.enclosurefx.test.TestMath;
+import org.enclosurefx.test.math.TestMath;
 import org.junit.jupiter.api.Test;
 
 class DriverMapperTest {

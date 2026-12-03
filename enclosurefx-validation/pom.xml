@@ -32,9 +32,13 @@
     </dependency>
 
     <dependency>
-      <artifactId>enclosurefx-test-support</artifactId>
       <groupId>org.enclosurefx</groupId>
-      
+      <artifactId>enclosurefx-test-support-core</artifactId>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.enclosurefx</groupId>
+      <artifactId>enclosurefx-test-support-math</artifactId>
       <scope>test</scope>
     </dependency>
 

@@ -1,4 +1,4 @@
-package org.enclosurefx.test;
+package org.enclosurefx.test.domain;
 
 import org.enclosurefx.domain.driver.Driver;
 import org.enclosurefx.domain.driver.DriverCharacteristics;

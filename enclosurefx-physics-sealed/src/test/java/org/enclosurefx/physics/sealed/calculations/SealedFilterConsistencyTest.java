@@ -1,7 +1,7 @@
 package org.enclosurefx.physics.sealed.calculations;
 
 import static org.enclosurefx.domain.parameter.Parameters.supplied;
-import static org.enclosurefx.test.TestMath.EVALUATOR;
+import static org.enclosurefx.test.math.TestMath.EVALUATOR;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import java.math.BigDecimal;
@@ -20,7 +20,7 @@ import org.enclosurefx.physics.calculations.FilterChainTransferFunctionCalculato
 import org.enclosurefx.physics.calculations.FrequencySweepCalculator;
 import org.enclosurefx.physics.calculations.ThieleSmallResolver;
 import org.enclosurefx.physics.formulas.AcousticConstants;
-import org.enclosurefx.test.TestDrivers;
+import org.enclosurefx.test.domain.TestDrivers;
 import org.junit.jupiter.api.Test;
 
 /** Regression: sealed SPL and peak excursion must use the same filtered RMS excitation. */

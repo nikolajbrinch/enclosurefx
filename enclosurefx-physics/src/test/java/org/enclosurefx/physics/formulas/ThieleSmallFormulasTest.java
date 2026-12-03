@@ -1,7 +1,7 @@
 package org.enclosurefx.physics.formulas;
 
-import static org.enclosurefx.test.TestMath.assertBigDecimalCloseTo;
-import static org.enclosurefx.test.TestMath.evaluate;
+import static org.enclosurefx.test.math.TestMath.assertBigDecimalCloseTo;
+import static org.enclosurefx.test.math.TestMath.evaluate;
 
 import org.enclosurefx.domain.quantity.Compliance;
 import org.enclosurefx.domain.quantity.Frequency;

@@ -2,7 +2,7 @@ package org.enclosurefx.physics.calculations;
 
 import static org.enclosurefx.domain.parameter.Parameters.missing;
 import static org.enclosurefx.domain.parameter.Parameters.supplied;
-import static org.enclosurefx.test.TestMath.assertBigDecimalCloseTo;
+import static org.enclosurefx.test.math.TestMath.assertBigDecimalCloseTo;
 
 import org.enclosurefx.domain.driver.ThieleSmallParameters;
 import org.enclosurefx.domain.quantity.Area;
