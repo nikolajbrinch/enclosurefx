@@ -29,7 +29,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-008 | P2 | OPEN / blocking call confirmed | Kernel shutdown may block JavaFX thread |
 | EFX-DEF-009 | P2 | OPEN / confirmed risk | JDBC transaction cleanup may mask original failure |
 | EFX-DEF-010 | P3 | OPEN / endpoint semantics to confirm | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
-| EFX-DEF-011 | P1 | OPEN / overwrite race identified; runtime reproduction pending | Save can overwrite a file created or changed after the user's save decision |
+| EFX-DEF-011 | P1 | IN PROGRESS / conditional-write design and tests pending | Save can overwrite a file created or changed after the user's save decision |
 
 ---
 
@@ -359,9 +359,9 @@ First specify whether `maximum` is an inclusive sample or only an upper limit. I
 ## EFX-DEF-011 — Save may overwrite a file created or changed after the user's decision
 
 **Priority:** P1  
-**Status:** OPEN / race identified; runtime reproduction pending  
+**Status:** IN PROGRESS on `fix/efx-def-011-save-overwrite-conflict` — not yet test-verified  
 **Source:** `WorkspaceWindowManager.saveWorkspaceAs()`, `WorkspaceWindowManager.saveWorkspace()`, `JavaFxWorkspaceFileDialogs.saveWorkspace()`, `AtomicFileWriter.write()`  
-**Suggested branch:** To be agreed separately before implementation
+**Branch:** `fix/efx-def-011-save-overwrite-conflict` (created from `develop` at `9181281e366621547b9fd150fe1f3d3b4b4befe7`)
 
 ### Problem
 
