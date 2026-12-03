@@ -1,7 +1,7 @@
 package org.enclosurefx.physics.vented.calculations;
 
-import static org.enclosurefx.test.TestMath.EVALUATOR;
-import static org.enclosurefx.test.TestMath.assertBigDecimalCloseTo;
+import static org.enclosurefx.test.math.TestMath.EVALUATOR;
+import static org.enclosurefx.test.math.TestMath.assertBigDecimalCloseTo;
 
 import java.math.BigDecimal;
 
@@ -15,7 +15,7 @@ import org.enclosurefx.math.function.ValueEvaluator;
 import org.enclosurefx.physics.EffectiveDriver;
 import org.enclosurefx.physics.calculations.ThieleSmallResolver;
 import org.enclosurefx.physics.vented.EffectiveVentedEnclosureValues;
-import org.enclosurefx.test.TestDrivers;
+import org.enclosurefx.test.domain.TestDrivers;
 import org.junit.jupiter.api.Test;
 
 class EffectiveVentedEnclosureValuesResolverTest {

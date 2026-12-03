@@ -2,7 +2,7 @@ package org.enclosurefx.physics.math;
 
 import java.util.List;
 import org.enclosurefx.math.Rational;
-import org.enclosurefx.test.TestMath;
+import org.enclosurefx.test.math.TestMath;
 import org.junit.jupiter.api.Test;
 
 class PloynomialMathTest {
