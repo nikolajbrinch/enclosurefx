@@ -4,7 +4,7 @@ import static org.enclosurefx.physics.math.Complex.complex;
 
 import java.math.BigDecimal;
 import org.enclosurefx.math.Rational;
-import org.enclosurefx.test.TestMath;
+import org.enclosurefx.test.math.TestMath;
 import org.junit.jupiter.api.Test;
 
 final class ComplexMathTest {

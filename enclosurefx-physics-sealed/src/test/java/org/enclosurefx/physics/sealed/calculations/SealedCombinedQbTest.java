@@ -2,8 +2,8 @@ package org.enclosurefx.physics.sealed.calculations;
 
 import static org.enclosurefx.domain.parameter.Parameters.missing;
 import static org.enclosurefx.domain.parameter.Parameters.supplied;
-import static org.enclosurefx.test.TestMath.EVALUATOR;
-import static org.enclosurefx.test.TestMath.assertBigDecimalCloseTo;
+import static org.enclosurefx.test.math.TestMath.EVALUATOR;
+import static org.enclosurefx.test.math.TestMath.assertBigDecimalCloseTo;
 
 import java.math.BigDecimal;
 import org.enclosurefx.domain.enclosure.EnclosureLossMode;
@@ -11,7 +11,7 @@ import org.enclosurefx.domain.enclosure.EnclosureLosses;
 import org.enclosurefx.domain.quantity.QFactor;
 import org.enclosurefx.domain.quantity.Volume;
 import org.enclosurefx.physics.calculations.ThieleSmallResolver;
-import org.enclosurefx.test.TestDrivers;
+import org.enclosurefx.test.domain.TestDrivers;
 import org.junit.jupiter.api.Test;
 
 class SealedCombinedQbTest {
