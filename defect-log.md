@@ -29,6 +29,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-008 | P2 | OPEN / blocking call confirmed | Kernel shutdown may block JavaFX thread |
 | EFX-DEF-009 | P2 | OPEN / confirmed risk | JDBC transaction cleanup may mask original failure |
 | EFX-DEF-010 | P3 | OPEN / endpoint semantics to confirm | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
+| EFX-DEF-011 | P1 | OPEN / overwrite race identified; runtime reproduction pending | Save can overwrite a file created or changed after the user's save decision |
 
 ---
 
@@ -151,6 +152,7 @@ Jackson previously wrote directly to the destination workspace file. Serializati
 - Copy supported POSIX permissions and ACL metadata on a best-effort basis. Metadata errors are logged and do not independently fail the save; each strategy is attempted separately.
 - Avoid rewriting ACL lists when original and temporary lists are already equal, to reduce changes to inherited ACL behavior.
 - Do not change settings persistence (EFX-DEF-005). Power-loss durability (`fsync`/directory syncing), native Windows ACL fidelity, and extended attributes remain separate concerns.
+- **Out of scope (EFX-DEF-011):** A file may be created or replaced after the user selects or confirms a Save/Save As destination but before the atomic replacement. The atomic move does not make the entire save-decision-to-write sequence atomic. Detecting these overwrite conflicts belongs to DEF-011; this limitation is consciously accepted for DEF-004.
 
 ### Implementation
 
@@ -340,6 +342,41 @@ First specify whether `maximum` is an inclusive sample or only an upper limit. I
 
 ---
 
+## EFX-DEF-011 — Save may overwrite a file created or changed after the user's decision
+
+**Priority:** P1  
+**Status:** OPEN / race identified; runtime reproduction pending  
+**Source:** `WorkspaceWindowManager.saveWorkspaceAs()`, `WorkspaceWindowManager.saveWorkspace()`, `JavaFxWorkspaceFileDialogs.saveWorkspace()`, `AtomicFileWriter.write()`  
+**Suggested branch:** To be agreed separately before implementation
+
+### Problem
+
+The native Save As dialog may confirm that a chosen name is available, or obtain approval to overwrite an existing file, but another process can create or replace the destination before EnclosureFX performs its atomic move. Likewise, between a user's decision to save and the actual replacement, the file may no longer be the file for which overwrite was authorized.
+
+The temporary-file-and-atomic-rename approach from DEF-004 prevents partially written workspace documents, but it does not make destination selection, overwrite authorization and replacement one indivisible operation. A check with `Files.exists()` followed by a move has a time-of-check-to-time-of-use (TOCTOU) race. `ATOMIC_MOVE` also does not portably guarantee no-clobber semantics for an already existing destination.
+
+This is a distinct data-loss risk and is **not classified as a DEF-004 regression**. DEF-004 deliberately leaves overwrite races outside its scope.
+
+### Proposed fix
+
+Define explicit new-file and authorized-overwrite semantics so a save cannot silently replace a different or newly created file after the user's decision. Investigate which conditional-create/replace primitives and identity checks can actually guarantee this on supported local and network file systems; do not treat a preflight existence check as an atomic guarantee. Report a detected conflict at the application/UI boundary and let the user decide how to proceed without silently discarding either file.
+
+### Acceptance criteria
+
+- If the Save As destination was absent when the user chose it but appears before writing, it is not silently overwritten.
+- If an authorized overwrite target is replaced or materially changes before the actual write, the application detects or safely prevents an unauthorized replacement under its documented platform guarantees.
+- Any conflict leaves the workspace unsaved/dirty, preserves its previous path, and offers a clear user-facing choice (for example retry, Save As, or explicit overwrite).
+- Regression tests simulate destination creation/replacement between decision and commit, including the limits of the selected filesystem primitives.
+- Platform/provider limitations and behavior on SMB/NFS are documented explicitly rather than claimed to be fully race-free without evidence.
+
+### Scope exclusion
+
+Do **not** implement background monitoring of changes to a file while a workspace is open (such as a “file changed on disk” notification). That is a separate feature; DEF-011 only covers the save-decision-to-write conflict window.
+
+**Dependencies:** EFX-DEF-004 (shared atomic writer) and EFX-DEF-005 (user-facing conflict/error handling). Implement immediately after EFX-DEF-005.
+
+---
+
 ## Engineering observations — not recorded as defects
 
 - **Calculation precision:** Limited significant digits in measured T/S data do not by themselves justify removing generic `<T>`, BigDecimal or other evaluators. Measurement uncertainty and numerical evaluation error are distinct.
@@ -354,11 +391,12 @@ First specify whether `maximum` is an inclusive sample or only an upper limit. I
 | 1 | EFX-DEF-001 | Establish result validity |
 | 2 | EFX-DEF-002 | Surface calculation failures |
 | — | EFX-DEF-006 | Closed as BY DESIGN; no parser behavior change |
-| 4 | EFX-DEF-004 | Protect workspace files |
+| 4 | EFX-DEF-004 | Protect workspace files; TOCTOU overwrite races deferred to DEF-011 |
 | 5 | EFX-DEF-005 | Report save errors; protect settings |
-| 6 | EFX-DEF-003 | Improve scheduling and cancellation |
-| 7 | EFX-DEF-008 | Avoid blocking shutdown |
-| 8 | EFX-DEF-007 | Reconsider executor ownership |
+| 6 | EFX-DEF-011 | Prevent unapproved overwrite between save decision and write |
+| 7 | EFX-DEF-003 | Improve scheduling and cancellation |
+| 8 | EFX-DEF-008 | Avoid blocking shutdown |
+| — | EFX-DEF-007 | Already merged via PR #9; no further implementation planned here |
 | 9 | EFX-DEF-009 | Harden JDBC transaction lifecycle |
 | 10 | EFX-DEF-010 | Define frequency endpoint semantics |
 
