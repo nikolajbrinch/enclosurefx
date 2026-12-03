@@ -16,6 +16,11 @@ public interface WorkspaceFileDialogs {
 
   void showWorkspaceSaveError(Window owner, Path path, Throwable cause);
 
+  /** Authorization for overwriting the destination as currently observed. */
+  boolean confirmWorkspaceOverwrite(Window owner, Path destination);
+
+  void showWorkspaceSaveConflict(Window owner, Path destination);
+
   SaveChangesResult confirmSaveChanges(
       Window owner,
       String workspaceName
