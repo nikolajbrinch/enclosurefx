@@ -16,10 +16,8 @@ public interface WorkspaceFileDialogs {
 
   void showWorkspaceSaveError(Window owner, Path path, Throwable cause);
 
-  /** Authorization for overwriting the destination as currently observed. */
-  boolean confirmWorkspaceOverwrite(Window owner, Path destination);
-
-  void showWorkspaceSaveConflict(Window owner, Path destination);
+  /** The native Save As chooser already confirms replacement; do not prompt twice. */
+  SaveConflictChoice confirmWorkspaceSaveConflict(Window owner, Path destination);
 
   SaveChangesResult confirmSaveChanges(
       Window owner,
