@@ -4,6 +4,7 @@ import java.io.IOException;
 import java.nio.file.Path;
 import java.util.Objects;
 import org.enclosurefx.platform.filesystem.AtomicFileWriter;
+import org.enclosurefx.platform.filesystem.FileVersion;
 import org.enclosurefx.serialization.v1.WorkspaceSerializationException;
 import org.enclosurefx.serialization.v1.WorkspaceSerializer;
 import org.enclosurefx.workspace.Workspace;
@@ -48,6 +49,22 @@ public final class JacksonWorkspaceSerializer
     } catch (IOException | RuntimeException failure) {
       throw new WorkspaceSerializationException(
           "Could not atomically save workspace to " + path, failure);
+    }
+  }
+
+  @Override
+  public void writeIfUnchanged(Path path, Workspace workspace, FileVersion expected) {
+    var document = v1Mapper.toDocument(workspace);
+    var tree = objectMapper.valueToTree(document);
+    var serialized = new SerializedWorkspace(FORMAT, CURRENT_VERSION, tree);
+
+    try {
+      AtomicFileWriter.writeIfUnchanged(path, expected,
+          temporary -> objectMapper.writerWithDefaultPrettyPrinter()
+              .writeValue(temporary.toFile(), serialized));
+    } catch (IOException | RuntimeException failure) {
+      throw new WorkspaceSerializationException(
+          "Could not safely save workspace to " + path, failure);
     }
   }
 
