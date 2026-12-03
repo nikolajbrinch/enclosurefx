@@ -14,6 +14,8 @@ public interface WorkspaceFileDialogs {
 
   void showWorkspaceNotFound(Window owner, Path path);
 
+  void showWorkspaceSaveError(Window owner, Path path, Throwable cause);
+
   SaveChangesResult confirmSaveChanges(
       Window owner,
       String workspaceName
