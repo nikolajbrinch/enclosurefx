@@ -1,12 +1,12 @@
 package org.enclosurefx.physics.calculations;
 
 import static org.enclosurefx.domain.parameter.Parameters.missing;
-import static org.enclosurefx.test.TestMath.EVALUATOR;
+import static org.enclosurefx.test.math.TestMath.EVALUATOR;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.enclosurefx.physics.formulas.AcousticConstants;
 import org.enclosurefx.physics.formulas.FormulaConstants;
-import org.enclosurefx.test.TestDrivers;
+import org.enclosurefx.test.domain.TestDrivers;
 import org.junit.jupiter.api.Test;
 
 /** Regression for a driver with Vas, Sd and Fs but neither Cms nor Mms. */

@@ -1,7 +1,7 @@
 package org.enclosurefx.physics.vented.calculations;
 
-import static org.enclosurefx.test.TestMath.EVALUATOR;
-import static org.enclosurefx.test.TestMath.assertValueCloseTo;
+import static org.enclosurefx.test.math.TestMath.EVALUATOR;
+import static org.enclosurefx.test.math.TestMath.assertValueCloseTo;
 
 import java.math.BigDecimal;
 
@@ -17,7 +17,7 @@ import org.enclosurefx.physics.FrequencySweep;
 import org.enclosurefx.physics.calculations.FrequencySweepCalculator;
 import org.enclosurefx.physics.calculations.ThieleSmallResolver;
 import org.enclosurefx.physics.vented.EffectiveVentedEnclosureValues;
-import org.enclosurefx.test.TestDrivers;
+import org.enclosurefx.test.domain.TestDrivers;
 import org.junit.jupiter.api.Test;
 
 class VentedImpedanceCalculatorTest {

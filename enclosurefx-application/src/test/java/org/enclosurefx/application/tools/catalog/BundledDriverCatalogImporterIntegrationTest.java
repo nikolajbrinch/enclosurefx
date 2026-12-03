@@ -19,7 +19,7 @@ import org.enclosurefx.persistence.v1.repositories.V1RepositoryFactory;
 import org.enclosurefx.serialization.v1.catalog.BundledDriverCatalogDocument;
 import org.enclosurefx.serialization.v1.catalog.DriverCatalogEntryMapperFactory;
 import org.enclosurefx.serialization.v1.serialization.ObjectMapperFactory;
-import org.enclosurefx.test.TestDrivers;
+import org.enclosurefx.test.domain.TestDrivers;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

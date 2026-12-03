@@ -1,7 +1,7 @@
 package org.enclosurefx.physics.calculations;
 
-import static org.enclosurefx.test.TestMath.EVALUATOR;
-import static org.enclosurefx.test.TestMath.assertValueCloseTo;
+import static org.enclosurefx.test.math.TestMath.EVALUATOR;
+import static org.enclosurefx.test.math.TestMath.assertValueCloseTo;
 
 import java.math.BigDecimal;
 import java.util.List;

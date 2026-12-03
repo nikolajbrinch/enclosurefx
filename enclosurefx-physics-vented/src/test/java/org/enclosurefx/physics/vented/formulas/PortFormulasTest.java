@@ -1,7 +1,7 @@
 package org.enclosurefx.physics.vented.formulas;
 
-import static org.enclosurefx.test.TestMath.assertBigDecimalCloseTo;
-import static org.enclosurefx.test.TestMath.evaluate;
+import static org.enclosurefx.test.math.TestMath.assertBigDecimalCloseTo;
+import static org.enclosurefx.test.math.TestMath.evaluate;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.enclosurefx.domain.port.EndCorrectionCoefficient;
