@@ -436,16 +436,10 @@ public final class WorkspaceWindowManager {
     if (owner != null) {
       activateWorkspace(owner);
     }
-    var result = fileDialogs.confirmSaveChanges(owner, workspaceTitle(session));
-
-    return switch (result) {
-      case SAVE -> {
-        yield saveWorkspaceWithResult(session) && !session.dirty();
-      }
-
-      case DISCARD -> true;
-      case CANCEL -> false;
-    };
+    return WorkspaceCloseOperation.canClose(
+        session,
+        () -> fileDialogs.confirmSaveChanges(owner, workspaceTitle(session)),
+        () -> saveWorkspaceWithResult(session));
   }
 
   private void replaceScene(Stage stage, Scene scene) {
