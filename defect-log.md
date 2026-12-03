@@ -22,7 +22,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-001 | P0 | MERGED / CI passed; review and local tests reported | Stale calculation results displayed for changed designs |
 | EFX-DEF-002 | P0 | MERGED / verification recorded (CI packaging caveat) | Calculation failures are not handled or reported |
 | EFX-DEF-003 | P1 | OPEN / configuration confirmed; load impact unverified | Executor saturation and incomplete cancellation |
-| EFX-DEF-004 | P1 | IMPLEMENTED / AWAITING VERIFICATION | Workspace save is not atomic |
+| EFX-DEF-004 | P1 | MERGED / PR #11; develop CI passed | Workspace save is not atomic |
 | EFX-DEF-005 | P1 | IMPLEMENTED ON BRANCH / awaiting test run and review | Save failures and settings persistence |
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
 | EFX-DEF-007 | P2 | MERGED / PR #9; review and JDK 21 stub tests reported | Executor ownership and capacity per workspace |
@@ -135,9 +135,9 @@ First specify desired scheduling/backpressure behavior and reproduce saturation 
 ## EFX-DEF-004 — Non-atomic workspace save
 
 **Priority:** P1  
-**Status:** IMPLEMENTED / AWAITING VERIFICATION on `fix/efx-def-004-atomic-workspace-save`  
+**Status:** MERGED into `develop` via [PR #11](https://github.com/nikolajbrinch/enclosurefx/pull/11) on 2026-12-03; subsequent `develop` CI passed  
 **Source:** `enclosurefx-serialization/.../JacksonWorkspaceSerializer.java`, `write()`; `enclosurefx-platform/.../filesystem/AtomicFileWriter.java`  
-**Branch:** `fix/efx-def-004-atomic-workspace-save`
+**Branch:** `fix/efx-def-004-atomic-workspace-save` (merged; commit `a5b12e9c93b37c49a844e6079f1139d5e7d569ac`)
 
 ### Problem
 
@@ -170,7 +170,7 @@ The reviewer ran all 12 platform `AtomicFileWriterTest` cases with JDK 21 and JU
 
 The macOS ARM64 JDK 27.0.1.1 Surefire report dated 2026-12-03 showed 12 tests, 0 failures/errors, and two expected skips: ACL and DOS file attribute views are unavailable on that filesystem. Following the review, capability-specific tests were returned to explicit JUnit assumptions (rather than reporting green without exercising the capability); **Windows NTFS requires ACL and DOS views and fails if they are missing**. Other filesystem types skip capability-specific tests when support is absent, while general atomic-save tests continue to execute.
 
-The final separated branches, revised test skips and complete JDK 27 reactor build still require verification. Windows ACL/DOS behavior should be executed on Windows CI; Linux/macOS and network-backed SMB/NFS should be tested on their respective file systems.
+GitHub Actions build for merge commit `a5b12e9c93b37c49a844e6079f1139d5e7d569ac` was cancelled, but the subsequent `develop` build [47139309693](https://github.com/nikolajbrinch/enclosurefx/actions/runs/47139309693) completed successfully at commit `1526bb1f2411a28090be395a73fa9ac7f007dd8c`, which includes DEF-004. Windows ACL/DOS and network-backed SMB/NFS filesystem-specific behavior still require targeted verification.
 
 The unrelated test-support modularization is isolated on `refactor/efx-test-support-modules` based on `develop`. This DEF-004 branch deliberately uses independent JUnit/Log4j test dependencies for the new platform module and preserves the existing `enclosurefx-test-support` module elsewhere.
 
