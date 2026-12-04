@@ -5,6 +5,7 @@ import java.util.concurrent.CancellationException;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.CompletionException;
 import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Future;
 import java.util.concurrent.RejectedExecutionException;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
@@ -35,7 +36,7 @@ public final class DefaultKernel implements Kernel {
   @Override
   public <T> Execution<T> submit(KernelTask<T> task) {
     var result = new CompletableFuture<T>();
-    var execution = new DeferredExecution<T>(result);
+    var execution = new DeferredExecution<T>(result, this::evictCancelledTask);
 
     schedule(execution, result, context -> task.execute(context));
 
@@ -92,6 +93,18 @@ public final class DefaultKernel implements Kernel {
   @Override
   public void close() {
     executor.close();
+  }
+
+  /**
+   * Future.cancel() prevents execution but does not remove a FutureTask from
+   * ThreadPoolExecutor's work queue. Evict cancelled queued work so superseded
+   * generations cannot continue consuming bounded scheduling capacity.
+   * Other ExecutorService implementations retain their own cancellation policy.
+   */
+  private void evictCancelledTask(Future<?> future) {
+    if (executor instanceof ThreadPoolExecutor pool && future instanceof Runnable queued) {
+      pool.remove(queued);
+    }
   }
 
   private <T> void schedule(DeferredExecution<T> execution, CompletableFuture<T> result, KernelTask<T> task) {
