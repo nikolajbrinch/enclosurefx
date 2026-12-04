@@ -8,6 +8,8 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.concurrent.ArrayBlockingQueue;
 import java.util.concurrent.CompletionException;
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.CompletionStage;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.RejectedExecutionException;
 import java.util.concurrent.ThreadPoolExecutor;
@@ -142,6 +144,46 @@ final class DefaultKernelSchedulingTest {
       assertEquals("running", running.stage().toCompletableFuture().get(5, TimeUnit.SECONDS));
       assertTrue(pool.getQueue().isEmpty());
       assertTrue(waiting.isCancelled());
+    } finally {
+      release.countDown();
+      kernel.close();
+    }
+  }
+
+  @Test
+  @Timeout(10)
+  void cancellingQueuedDependentTaskReleasesCapacity() throws Exception {
+    var pool = constrainedPool();
+    var kernel = new DefaultKernel(pool);
+    var started = new CountDownLatch(1);
+    var release = new CountDownLatch(1);
+    var trigger = new CompletableFuture<String>();
+    try {
+      kernel.submit(context -> {
+        started.countDown();
+        release.await();
+        return "running";
+      });
+      assertTrue(started.await(5, TimeUnit.SECONDS));
+
+      Execution<String> dependency = new Execution<>() {
+        @Override public CompletionStage<String> stage() { return trigger; }
+        @Override public boolean cancel() { return trigger.cancel(false); }
+        @Override public boolean isCancelled() { return trigger.isCancelled(); }
+        @Override public boolean isDone() { return trigger.isDone(); }
+      };
+      var dependent = kernel.submit(dependency, (context, value) -> "dependent");
+      trigger.complete("ready");
+      assertEquals(1, pool.getQueue().size(), "Completed dependency must schedule its task");
+
+      assertTrue(dependent.cancel());
+      assertTrue(pool.getQueue().isEmpty(),
+          "Cancellation of a queued dependent task must reclaim capacity");
+
+      var replacement = kernel.submit(context -> "replacement");
+      release.countDown();
+      assertEquals("replacement", replacement.stage().toCompletableFuture()
+          .get(5, TimeUnit.SECONDS));
     } finally {
       release.countDown();
       kernel.close();
