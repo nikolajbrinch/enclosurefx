@@ -73,7 +73,7 @@ final class DefaultKernelSchedulingTest {
       for (int i = 0; i < 100; i++) {
         var superseded = kernel.submit(context -> {
           executed.incrementAndGet();
-          return iValue();
+          return "stale";
         });
         assertTrue(superseded.cancel());
         assertTrue(pool.getQueue().isEmpty(),
@@ -154,7 +154,4 @@ final class DefaultKernelSchedulingTest {
         new ThreadPoolExecutor.AbortPolicy());
   }
 
-  private static String iValue() {
-    return "stale";
-  }
 }
