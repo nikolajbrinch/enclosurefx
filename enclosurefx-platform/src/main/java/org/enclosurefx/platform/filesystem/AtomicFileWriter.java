@@ -186,28 +186,16 @@ public final class AtomicFileWriter {
       throw failure;
     }
 
-    FileVersion reservation = null;
-    boolean replaced = false;
-    try {
-      reservation = FileVersion.capture(destination);
-      if (!reservation.exists() || reservation.size() != 0) {
-        throw new FileConflictException(destination, "The reservation was modified");
-      }
-      reservation.verifyUnchanged(destination);
-      Files.move(temporary, destination, ATOMIC_MOVE, REPLACE_EXISTING);
-      replaced = true;
-    } finally {
-      if (!replaced && reservation != null && reservation.entryKey() != null) {
-        // Never delete a replacement with a different identity. Providers
-        // without file keys cannot support provably safe cleanup.
-        try {
-          reservation.verifyUnchanged(destination);
-          Files.deleteIfExists(destination);
-        } catch (IOException cleanupFailure) {
-          LOG.warn("Could not safely remove save reservation {}", destination, cleanupFailure);
-        }
-      }
+    // The reserved file is intentionally left in place if any later step fails.
+    // A check-then-delete cleanup cannot guarantee ownership: another process
+    // could replace the reservation after our last check, and deleting it would
+    // reintroduce the data-loss defect. Users can choose a different name.
+    var reservation = FileVersion.capture(destination);
+    if (!reservation.exists() || reservation.size() != 0) {
+      throw new FileConflictException(destination, "The reservation was modified");
     }
+    reservation.verifyUnchanged(destination);
+    Files.move(temporary, destination, ATOMIC_MOVE, REPLACE_EXISTING);
   }
 
   static void write(Path destination, ContentWriter writer, MoveOperation move,
