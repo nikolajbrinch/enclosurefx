@@ -28,14 +28,4 @@ final class WorkspaceSaveOperation {
     return written;
   }
 
-  static void save(WorkspaceSession session, Path destination,
-      Workspace savedWorkspace, WorkspaceSerializer serializer) {
-    Objects.requireNonNull(session);
-    Objects.requireNonNull(destination);
-    Objects.requireNonNull(savedWorkspace);
-    Objects.requireNonNull(serializer);
-
-    serializer.write(destination, savedWorkspace);
-    session.markSaved(savedWorkspace, destination);
-  }
 }
