@@ -42,6 +42,11 @@ public final class AtomicFileWriter {
     void copy(Path source, Path temporary) throws IOException;
   }
 
+  @FunctionalInterface
+  interface PermissionOperation {
+    void apply(Path temporary) throws IOException;
+  }
+
   private AtomicFileWriter() {
   }
 
@@ -76,6 +81,14 @@ public final class AtomicFileWriter {
    */
   static void writeConditional(Path destination, ContentWriter writer,
       FileVersion expected, MetadataOperation metadata, LinkOperation link) throws IOException {
+    writeConditional(destination, writer, expected, metadata, link,
+        AtomicFileWriter::copyDefaultPermissions);
+  }
+
+  /** Test seam for a provider that advertises POSIX permissions but rejects them. */
+  static void writeConditional(Path destination, ContentWriter writer,
+      FileVersion expected, MetadataOperation metadata, LinkOperation link,
+      PermissionOperation permissions) throws IOException {
     var absolute = Objects.requireNonNull(destination).toAbsolutePath().normalize();
     expected.verifyUnchanged(absolute);
     var target = expected.exists() ? expected.realPath() : absolute;
@@ -105,7 +118,12 @@ public final class AtomicFileWriter {
         expected.verifyUnchanged(absolute);
         // A newly created document should inherit standard file permissions,
         // not the restricted 0600 permissions of Files.createTempFile.
-        copyDefaultPermissions(temporary);
+        try {
+          permissions.apply(temporary);
+        } catch (IOException | UnsupportedOperationException | SecurityException e) {
+          LOG.warn("Could not apply default file permissions for {}: {}", target, e.toString());
+          LOG.debug("Default file permissions failure for {}", target, e);
+        }
         try {
           link.create(target, temporary);
         } catch (FileAlreadyExistsException conflict) {
