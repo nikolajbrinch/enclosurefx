@@ -10,6 +10,7 @@ import javafx.stage.FileChooser;
 import javafx.stage.Modality;
 import javafx.stage.Window;
 import org.enclosurefx.ui.workspace.SaveChangesResult;
+import org.enclosurefx.ui.workspace.SaveConflictChoice;
 import org.enclosurefx.ui.i18n.Messages;
 import org.enclosurefx.ui.workspace.WorkspaceFileDialogs;
 
@@ -82,6 +83,30 @@ public final class JavaFxWorkspaceFileDialogs implements WorkspaceFileDialogs {
     alert.setContentText(Messages.get("workspace_save_error_content",
         reason == null || reason.isBlank() ? detail.getClass().getSimpleName() : reason));
     alert.showAndWait();
+  }
+
+  @Override
+  public SaveConflictChoice confirmWorkspaceSaveConflict(Window owner, Path destination) {
+    var alert = new Alert(Alert.AlertType.WARNING);
+    if (owner != null) {
+      alert.initOwner(owner);
+    }
+    alert.setTitle(Messages.get("workspace_conflict_title"));
+    alert.setHeaderText(Messages.get("workspace_conflict_header", destination));
+    alert.setContentText(Messages.get("workspace_conflict_choice_content"));
+
+    var overwrite = new ButtonType(Messages.get("workspace_conflict_overwrite"), ButtonBar.ButtonData.YES);
+    var saveAs = new ButtonType(Messages.get("workspace_conflict_save_as"), ButtonBar.ButtonData.NO);
+    var cancel = new ButtonType(Messages.get("workspace_save_changes_cancel"), ButtonBar.ButtonData.CANCEL_CLOSE);
+    alert.getButtonTypes().setAll(overwrite, saveAs, cancel);
+    var choice = alert.showAndWait();
+    if (choice.isPresent() && choice.get() == overwrite) {
+      return SaveConflictChoice.OVERWRITE;
+    }
+    if (choice.isPresent() && choice.get() == saveAs) {
+      return SaveConflictChoice.SAVE_AS;
+    }
+    return SaveConflictChoice.CANCEL;
   }
 
   @Override

@@ -29,7 +29,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-008 | P2 | OPEN / blocking call confirmed | Kernel shutdown may block JavaFX thread |
 | EFX-DEF-009 | P2 | OPEN / confirmed risk | JDBC transaction cleanup may mask original failure |
 | EFX-DEF-010 | P3 | OPEN / endpoint semantics to confirm | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
-| EFX-DEF-011 | P1 | OPEN / overwrite race identified; runtime reproduction pending | Save can overwrite a file created or changed after the user's save decision |
+| EFX-DEF-011 | P1 | IMPLEMENTED / reviewed; owner reports all tests green; PR pending | Save can overwrite a file created or changed after the user's save decision |
 
 ---
 
@@ -359,9 +359,9 @@ First specify whether `maximum` is an inclusive sample or only an upper limit. I
 ## EFX-DEF-011 — Save may overwrite a file created or changed after the user's decision
 
 **Priority:** P1  
-**Status:** OPEN / race identified; runtime reproduction pending  
+**Status:** IMPLEMENTED / reviewed; owner confirms all tests green; pending PR and merge on `fix/efx-def-011-save-overwrite-conflict`  
 **Source:** `WorkspaceWindowManager.saveWorkspaceAs()`, `WorkspaceWindowManager.saveWorkspace()`, `JavaFxWorkspaceFileDialogs.saveWorkspace()`, `AtomicFileWriter.write()`  
-**Suggested branch:** To be agreed separately before implementation
+**Branch:** `fix/efx-def-011-save-overwrite-conflict` (created from `develop` at `9181281e366621547b9fd150fe1f3d3b4b4befe7`)
 
 ### Problem
 
@@ -387,7 +387,25 @@ Define explicit new-file and authorized-overwrite semantics so a save cannot sil
 
 Do **not** implement background monitoring of changes to a file while a workspace is open (such as a “file changed on disk” notification). That is a separate feature; DEF-011 only covers the save-decision-to-write conflict window.
 
-**Dependencies:** EFX-DEF-004 (shared atomic writer) and EFX-DEF-005 (user-facing conflict/error handling). Implement immediately after EFX-DEF-005.
+**Dependencies:** EFX-DEF-004 (shared atomic writer) and EFX-DEF-005 (user-facing conflict/error handling).
+
+### Work on the DEF-011 branch
+
+- `FileVersion` captures the selected destination's identity, canonical target, size, modified time and SHA-256 contents, with an explicit recheck before replacement.
+- Opening a workspace records the observed disk version; ordinary Save compares against the version captured on open or after the last successful save, not a freshly captured version at Save time.
+- Save As captures the selected path after the native file chooser returns. The operating system's native overwrite confirmation is used without a duplicate application prompt; the captured version is rechecked when writing. Native chooser semantics are platform-dependent and do not constitute an atomic authorization.
+- For an absent destination, `AtomicFileWriter.writeIfUnchanged` first attempts `Files.createLink` (no-clobber, complete file), and falls back when hardlinks are rejected with `UnsupportedOperationException` or `FileSystemException` (including typical exFAT/FAT32/SMB errors): reserve the name with `Files.createFile`, recheck the empty reservation, then use `ATOMIC_MOVE` for replacement. No unconditional overwriting of a competing file is intentional; the fallback has an explicitly documented residual TOCTOU window and a transient empty destination.
+- For an existing destination, the writer checks the expected version again immediately before `ATOMIC_MOVE` and returns a distinct `FileConflictException` on a detected conflict. The UI finds that exception **anywhere in the cause chain** and offers explicit **Overwrite Anyway / Save As / Cancel** choices; Overwrite recaptures the current version and retries conditionally. Cancel leaves path/savepoint/dirty state intact. This is intentionally a separate confirmation from native Save As overwrite selection, so normal Save As does not produce two successive confirmations.
+- New-file saves attempt to apply normal filesystem default POSIX permissions instead of inheriting `createTempFile` mode 0600; this is **best-effort**, consistent with DEF-004: rejected or unsupported permission metadata is logged with Log4j and the completed save continues with the temporary file's existing permissions (typically 0600). Regression tests compare supported permissions with ordinary `Files.createFile` permissions and inject permission-copy failure both with hardlinks and with the reservation fallback. Regression tests cover external modifications, competing file creation during serialization, unsupported-hardlink fallback, matching timestamps with differing content, removed files, symlinks, nested conflict exception causes, and serializer conflict propagation. The unused `WorkspaceSaveOperation.save()` path was removed; the unconditional public `WorkspaceSerializer.write()` API remains for non-UI callers and is explicitly documented as legacy (UI always calls `writeIfUnchanged`).
+
+### Verification and limitations
+
+**Verification reported by reviewer:** 28 isolated tests passed on JDK 21 with JUnit/Log4j stubs, run as both root and `nobody` with `umask 022`; the Linux ACL-specific test was skipped as expected. This includes `rejectedDefaultPermissionsDoNotPreventNewFileSave` and `unsupportedDefaultPermissionsDoNotPreventHardlinkFallback`, both with only the destination file remaining afterward. This is reviewer-reported verification, not a full Maven/JPMS test run. The owner subsequently confirmed that **all tests are green**, superseding the earlier pending-tests status. The exact CI workflow/run ID and JDK version for that confirmation have not been independently recorded here.
+
+**Status: implementation reviewed and accepted for PR; owner reports all tests green (CI run/version evidence not yet linked).** Existing-file overwrite is **not fully race-free**: a different process can modify the file between the final version check and the atomic replacement; standard Java NIO does not provide a portable atomic compare-and-swap rename. This means the second acceptance criterion is only fulfilled for conflicts detected before the final check, not for adversarial concurrent modification in that last window. Do not mark DEF-011 complete without deciding the platform-specific or product-level guarantee.
+
+Hard-link creation may be rejected by providers/shares (including FAT32/exFAT and SMB/NFS configurations). An atomic create-new reservation is the compatibility fallback; it can temporarily expose an empty file, and it cannot guarantee atomic no-clobber replacement after the reservation. A failed reservation fallback deliberately leaves the empty reservation in place rather than risk deleting a concurrent writer's replacement; the user must resolve that file. This is a known limitation until an ownership-safe cleanup mechanism is available. Provider behaviour and Windows NTFS/POSIX capabilities still require platform-specific tests. The native Save As chooser's overwrite prompt is treated as the one expected initial confirmation; native UI behaviour must be checked on macOS and Windows. **Known Save As race:** a path that was absent when the user chose it can become occupied before `FileVersion.capture()`; if the capture observes that new file as an existing destination, the subsequent conditional replacement may overwrite it without another explicit confirmation. Removing the duplicate confirmation leaves this millisecond-scale authorization gap; do not claim the chooser-to-capture interval is race-free. The code does not provide network-wide coordination between writers, lock remote processes, or guarantee power-loss durability. **Reviewed and accepted post-write capture limitation:** if `FileVersion.capture()` fails after a successful write (for example because a sync client immediately changes the file), `markSaved` is not called, and the workspace stays dirty with its previous path and recorded version. A save error/conflict may be shown despite content having been written; the next Save may conflict with the application's own saved file, and explicit Overwrite Anyway can recover. This conservatively protects against discarding changes and is accepted as safe, although potentially confusing, without adding special-case UI behavior.
+
 
 ---
 

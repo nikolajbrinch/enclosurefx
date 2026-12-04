@@ -3,6 +3,8 @@ package org.enclosurefx.ui.workspace;
 import java.nio.file.Path;
 import java.util.Objects;
 import org.enclosurefx.application.workspace.WorkspaceSession;
+import org.enclosurefx.platform.filesystem.FileVersion;
+import java.io.IOException;
 import org.enclosurefx.serialization.v1.WorkspaceSerializer;
 import org.enclosurefx.workspace.Workspace;
 
@@ -10,14 +12,20 @@ import org.enclosurefx.workspace.Workspace;
 final class WorkspaceSaveOperation {
   private WorkspaceSaveOperation() {}
 
-  static void save(WorkspaceSession session, Path destination,
-      Workspace savedWorkspace, WorkspaceSerializer serializer) {
+  /** Conditional save: preserve the session state unless the entire write and verification succeed. */
+  static FileVersion saveIfUnchanged(WorkspaceSession session, Path destination,
+      Workspace savedWorkspace, WorkspaceSerializer serializer, FileVersion expected)
+      throws IOException {
     Objects.requireNonNull(session);
     Objects.requireNonNull(destination);
     Objects.requireNonNull(savedWorkspace);
     Objects.requireNonNull(serializer);
+    Objects.requireNonNull(expected);
 
-    serializer.write(destination, savedWorkspace);
+    serializer.writeIfUnchanged(destination, savedWorkspace, expected);
+    var written = FileVersion.capture(destination);
     session.markSaved(savedWorkspace, destination);
+    return written;
   }
+
 }

@@ -19,6 +19,8 @@ import org.apache.logging.log4j.Logger;
 import org.enclosurefx.application.context.ApplicationContext;
 import org.enclosurefx.application.platform.ApplicationFiles;
 import org.enclosurefx.application.workspace.WorkspaceSession;
+import org.enclosurefx.platform.filesystem.FileConflictException;
+import org.enclosurefx.platform.filesystem.FileVersion;
 import org.enclosurefx.ui.actions.ApplicationActions;
 import org.enclosurefx.ui.menu.MenuBarConfigurer;
 import org.enclosurefx.ui.actions.StageWindowActions;
@@ -45,6 +47,8 @@ public final class WorkspaceWindowManager {
   private final MenuBarConfigurer menuBarConfigurer;
 
   private final Map<WorkspaceSession, Stage> windows = new IdentityHashMap<>();
+  // The disk version authorized when opened or last saved, not the current version at Save time.
+  private final Map<WorkspaceSession, FileVersion> savedFileVersions = new IdentityHashMap<>();
   private final Map<Stage, WorkspaceController> controllers = new IdentityHashMap<>();
   private boolean quitting;
   private final Map<Stage, WorkspaceWindowBoundsListener> boundsListeners = new IdentityHashMap<>();
@@ -84,12 +88,13 @@ public final class WorkspaceWindowManager {
           settings.removeRecentWorkspace(path);
         } else if (Files.isRegularFile(path)) {
           try {
-            var workspace = applicationContext.getWorkspaceSerializer().read(path);
-            var session = WorkspaceSession.open(workspace, path);
+            var opened = readWorkspaceAtVersion(path);
+            var session = WorkspaceSession.open(opened.workspace(), path);
+            savedFileVersions.put(session, opened.version());
             showWorkspace(stage, session);
             settings.addRecentWorkspace(path);
             return;
-          } catch (RuntimeException exception) {
+          } catch (IOException | RuntimeException exception) {
             LOG.warn("Could not restore recent workspace {}; starting with an empty workspace",
                 path, exception);
           }
@@ -125,18 +130,19 @@ public final class WorkspaceWindowManager {
     }
 
     var reusable = findReusableWorkspace();
-    final Workspace workspace;
+    final OpenedWorkspace opened;
     try {
-      workspace = applicationContext.getWorkspaceSerializer().read(normalizedPath);
-    } catch (RuntimeException exception) {
+      opened = readWorkspaceAtVersion(normalizedPath);
+    } catch (IOException | RuntimeException exception) {
       // The file may disappear after the preflight check.
       if (Files.notExists(normalizedPath)) {
         missingWorkspace(normalizedPath);
         return;
       }
-      throw exception;
+      throw new IllegalStateException("Could not read stable workspace " + normalizedPath, exception);
     }
-    var session = WorkspaceSession.open(workspace, normalizedPath);
+    var session = WorkspaceSession.open(opened.workspace(), normalizedPath);
+    savedFileVersions.put(session, opened.version());
 
     applicationContext.applicationSettingsService().addRecentWorkspace(normalizedPath);
 
@@ -146,6 +152,18 @@ public final class WorkspaceWindowManager {
     }
 
     showWorkspace(new Stage(), session);
+  }
+
+  private record OpenedWorkspace(Workspace workspace, FileVersion version) {}
+
+  private OpenedWorkspace readWorkspaceAtVersion(Path path) throws IOException {
+    var before = FileVersion.capture(path);
+    if (!before.exists()) {
+      throw new FileConflictException(path, "The selected workspace no longer exists");
+    }
+    var workspace = applicationContext.getWorkspaceSerializer().read(path);
+    before.verifyUnchanged(path);
+    return new OpenedWorkspace(workspace, before);
   }
 
   private void missingWorkspace(Path path) {
@@ -208,7 +226,7 @@ public final class WorkspaceWindowManager {
 
   private boolean saveWorkspaceWithResult(WorkspaceSession session) {
     return session.path()
-        .map(path -> saveWorkspace(session, path))
+        .map(path -> saveWorkspace(session, path, savedFileVersions.get(session)))
         .orElseGet(() -> saveWorkspaceAsWithResult(session));
   }
 
@@ -219,11 +237,31 @@ public final class WorkspaceWindowManager {
   private boolean saveWorkspaceAsWithResult(WorkspaceSession session) {
     var owner = windows.get(session);
     return fileDialogs.saveWorkspace(owner)
-        .map(path -> saveWorkspace(session, path))
+        .map(path -> {
+          var destination = normalize(path);
+          // Save As to this session's own path is still an ordinary save: the
+          // expected version must come from the original opening/last save.
+          if (session.path().map(open -> sameWorkspaceFile(open, destination)).orElse(false)) {
+            return saveWorkspace(session, destination, savedFileVersions.get(session));
+          }
+
+          final FileVersion selectedVersion;
+          try {
+            selectedVersion = FileVersion.capture(destination);
+          } catch (IOException failure) {
+            LOG.warn("Could not inspect Save As destination {}", destination, failure);
+            fileDialogs.showWorkspaceSaveError(owner, destination, failure);
+            return false;
+          }
+
+          // The native chooser already obtains overwrite confirmation. Capture
+          // the selected file version after it returns; no duplicate prompt.
+          return saveWorkspace(session, destination, selectedVersion);
+        })
         .orElse(false);
   }
 
-  private boolean saveWorkspace(WorkspaceSession session, Path path) {
+  private boolean saveWorkspace(WorkspaceSession session, Path path, FileVersion expected) {
     var normalizedPath = normalize(path);
     var existing = findOpenWorkspace(normalizedPath);
     if (existing.isPresent() && existing.get().getKey() != session) {
@@ -237,13 +275,43 @@ public final class WorkspaceWindowManager {
         ? session.workspace()
         : session.workspace().withName(name);
 
-    try {
-      WorkspaceSaveOperation.save(
-          session, normalizedPath, savedWorkspace, applicationContext.getWorkspaceSerializer());
-    } catch (RuntimeException failure) {
-      LOG.warn("Could not save workspace {}", normalizedPath, failure);
-      fileDialogs.showWorkspaceSaveError(windows.get(session), normalizedPath, failure);
-      return false;
+    var authorized = expected;
+    while (true) {
+      try {
+        if (authorized == null) {
+          throw new IllegalStateException("No recorded disk version for " + normalizedPath);
+        }
+        var version = WorkspaceSaveOperation.saveIfUnchanged(
+            session, normalizedPath, savedWorkspace, applicationContext.getWorkspaceSerializer(), authorized);
+        savedFileVersions.put(session, version);
+        break;
+      } catch (IOException | RuntimeException failure) {
+        LOG.warn("Could not save workspace {}", normalizedPath, failure);
+        if (!SaveConflictCause.containsConflict(failure)) {
+          fileDialogs.showWorkspaceSaveError(windows.get(session), normalizedPath, failure);
+          return false;
+        }
+        switch (fileDialogs.confirmWorkspaceSaveConflict(windows.get(session), normalizedPath)) {
+          case CANCEL -> {
+            return false;
+          }
+          case SAVE_AS -> {
+            return saveWorkspaceAsWithResult(session);
+          }
+          case OVERWRITE -> {
+            // The user explicitly authorizes the version on disk *now*.
+            // If it changes again during writing, the next attempt reports a
+            // fresh conflict instead of silently overriding it.
+            try {
+              authorized = FileVersion.capture(normalizedPath);
+            } catch (IOException inspectFailure) {
+              LOG.warn("Could not inspect conflicting workspace {}", normalizedPath, inspectFailure);
+              fileDialogs.showWorkspaceSaveError(windows.get(session), normalizedPath, inspectFailure);
+              return false;
+            }
+          }
+        }
+      }
     }
 
     updateTitle(session);
@@ -313,6 +381,7 @@ public final class WorkspaceWindowManager {
   }
 
   private void disposeWindow(WorkspaceSession session, Stage stage) {
+    savedFileVersions.remove(session);
     disposeBoundsListener(stage);
     var controller = controllers.remove(stage);
     if (controller != null) {
