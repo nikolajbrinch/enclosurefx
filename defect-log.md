@@ -21,15 +21,15 @@ Track correctness, reliability and input-handling defects independently of new f
 | --- | --- | --- | --- |
 | EFX-DEF-001 | P0 | MERGED / CI passed; review and local tests reported | Stale calculation results displayed for changed designs |
 | EFX-DEF-002 | P0 | MERGED / verification recorded (CI packaging caveat) | Calculation failures are not handled or reported |
-| EFX-DEF-003 | P1 | OPEN / configuration confirmed; load impact unverified | Executor saturation and incomplete cancellation |
+| EFX-DEF-003 | P1 | IN PROGRESS / bounded queue cancellation fix on branch; tests pending | Executor saturation and incomplete cancellation |
 | EFX-DEF-004 | P1 | MERGED / PR #11; develop CI passed | Workspace save is not atomic |
-| EFX-DEF-005 | P1 | IMPLEMENTED ON BRANCH / awaiting test run and review | Save failures and settings persistence |
+| EFX-DEF-005 | P1 | MERGED / PR #13; owner reports tests green | Save failures and settings persistence |
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
 | EFX-DEF-007 | P2 | MERGED / PR #9; review and JDK 21 stub tests reported | Executor ownership and capacity per workspace |
 | EFX-DEF-008 | P2 | OPEN / blocking call confirmed | Kernel shutdown may block JavaFX thread |
 | EFX-DEF-009 | P2 | OPEN / confirmed risk | JDBC transaction cleanup may mask original failure |
 | EFX-DEF-010 | P3 | OPEN / endpoint semantics to confirm | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
-| EFX-DEF-011 | P1 | IMPLEMENTED / reviewed; owner reports all tests green; PR pending | Save can overwrite a file created or changed after the user's save decision |
+| EFX-DEF-011 | P1 | MERGED / PR #14; owner reports tests green | Save can overwrite a file created or changed after the user's save decision |
 
 ---
 
@@ -107,9 +107,9 @@ Use an explicit completion handler (e.g. `whenComplete`) distinguishing success,
 ## EFX-DEF-003 — Executor queue saturation and cancellation
 
 **Priority:** P1  
-**Status:** OPEN / configuration confirmed; load behavior needs reproduction  
+**Status:** IN PROGRESS / bounded cancellation and regression tests implemented; not yet build-verified  
 **Source:** `enclosurefx-kernel/.../DefaultKernel.java`, `DeferredExecution.java`  
-**Suggested branch:** `fix/efx-def-003-kernel-scheduling`
+**Branch:** `fix/efx-def-003-kernel-scheduling` (created from `develop` at `fe1b7a78912ae9ed93b3f78e9df506bbe5acff93`)
 
 ### Problem
 
@@ -129,6 +129,19 @@ First specify desired scheduling/backpressure behavior and reproduce saturation 
 - Queue/resource consumption and shutdown remain bounded and predictable.
 
 **Dependency:** EFX-DEF-001/002 for visible result state and errors.
+
+### Branch implementation and verification
+
+- `DeferredExecution` receives a cancelled-future eviction callback. Its `cancel()` and late `attach()` paths cancel the `Future` and ask the owning executor to remove it from its bounded work queue.
+- `DefaultKernel` performs eviction only when the injected executor is a `ThreadPoolExecutor`; other `ExecutorService` implementations retain their own cancellation policy. This also applies to dependent executions after they become queued.
+- The worker count, bounded queue of 32 and `AbortPolicy` remain unchanged; rejection still completes the returned stage exceptionally for the UI's DEF-002 failure handling.
+- Added deterministic single-worker/one-slot tests covering queued cancellation, repeated superseding, rejection at saturation, cancellation before dependency completion, and cancellation of already queued dependent tasks.
+- **Tests written but not run:** JDK 27 Maven/CI and actual repeated UI recalculation remain to be verified. No claim has been made that all expensive physics loops cooperatively check cancellation or that rejected tasks can never occur when live work legitimately exceeds bounded capacity. The extent of observed user impact remains unmeasured.
+
+### Related merged-defect status reconciliation
+
+- **EFX-DEF-005:** [PR #13](https://github.com/nikolajbrinch/enclosurefx/pull/13) merged into `develop` at `9181281e366621547b9fd150fe1f3d3b4b4befe7`. The owner reported green tests; do not retain the old "implemented on branch" status.
+- **EFX-DEF-011:** [PR #14](https://github.com/nikolajbrinch/enclosurefx/pull/14) merged into `develop` at `fe1b7a78912ae9ed93b3f78e9df506bbe5acff93`. The owner reported green tests; accepted filesystem and TOCTOU caveats remain documented in its own section.
 
 ---
 
