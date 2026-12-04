@@ -46,7 +46,7 @@ public final class DefaultKernel implements Kernel {
   @Override
   public <A, T> Execution<T> submit(Execution<A> dependency, ContextFunction<A, T> task) {
     var result = new CompletableFuture<T>();
-    var execution = new DeferredExecution<T>(result);
+    var execution = new DeferredExecution<T>(result, this::evictCancelledTask);
 
     dependency.stage().whenComplete((value, error) -> {
       if (error != null) {
@@ -67,7 +67,7 @@ public final class DefaultKernel implements Kernel {
   @Override
   public <A, B, T> Execution<T> submit(Execution<A> first, Execution<B> second, ContextBiFunction<A, B, T> task) {
     var result = new CompletableFuture<T>();
-    var execution = new DeferredExecution<T>(result);
+    var execution = new DeferredExecution<T>(result, this::evictCancelledTask);
 
     first.stage().thenCombine(second.stage(), Pair::new).whenComplete((values, error) -> {
       if (error != null) {
