@@ -169,6 +169,38 @@ final class ConditionalAtomicFileWriterTest {
   }
 
   @Test
+  void rejectedDefaultPermissionsDoNotPreventNewFileSave() throws Exception {
+    var destination = directory.resolve("permissions-rejected.enclosurefx");
+    var expected = FileVersion.capture(destination);
+
+    AtomicFileWriter.writeConditional(destination,
+        temporary -> Files.writeString(temporary, "complete workspace"), expected,
+        (source, temporary) -> {},
+        Files::createLink,
+        temporary -> { throw new java.nio.file.AccessDeniedException(temporary.toString()); });
+
+    assertEquals("complete workspace", Files.readString(destination));
+    assertOnlyFiles("permissions-rejected.enclosurefx");
+  }
+
+  @Test
+  void unsupportedDefaultPermissionsDoNotPreventHardlinkFallback() throws Exception {
+    var destination = directory.resolve("usb-permissions.enclosurefx");
+    var expected = FileVersion.capture(destination);
+
+    AtomicFileWriter.writeConditional(destination,
+        temporary -> Files.writeString(temporary, "complete workspace"), expected,
+        (source, temporary) -> {},
+        (link, source) -> {
+          throw new FileSystemException(link.toString(), source.toString(), "Operation not permitted");
+        },
+        temporary -> { throw new UnsupportedOperationException("POSIX attributes unavailable"); });
+
+    assertEquals("complete workspace", Files.readString(destination));
+    assertOnlyFiles("usb-permissions.enclosurefx");
+  }
+
+  @Test
   void newFilesUseNormalPosixPermissionsWhenSupported() throws Exception {
     var destination = directory.resolve("permissions.enclosurefx");
     var expected = FileVersion.capture(destination);
