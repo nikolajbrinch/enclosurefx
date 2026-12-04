@@ -194,7 +194,7 @@ Metadata preservation remains best effort and may fail on restricted shares. ACL
 ## EFX-DEF-005 — Save errors and settings persistence
 
 **Priority:** P1  
-**Status:** IMPLEMENTED on `fix/efx-def-005-save-error-handling` / awaiting build and review  
+**Status:** MERGED into `develop` via [PR #13](https://github.com/nikolajbrinch/enclosurefx/pull/13), merge commit `9181281e366621547b9fd150fe1f3d3b4b4befe7`; owner reports green tests  
 **Source:** `WorkspaceWindowManager.saveWorkspace()`, `canCloseWorkspace()`, `FileApplicationSettingsStore.save()`  
 **Suggested branch:** `fix/efx-def-005-save-error-handling`
 
@@ -224,7 +224,7 @@ Handle expected save failures at the application/UI boundary; show the filename 
 - Settings persistence uses the shared `AtomicFileWriter`, retaining the previous settings file if writing fails.
 - Regression tests cover failed/successful Save As, close decisions (including SAVE, CANCEL, DISCARD and clean sessions), and atomic settings writes.
 
-**Verification:** Code changes committed on the feature branch only. Automated Maven tests have not been run in this environment; run them before review or merge.
+**Verification:** Implemented, reviewed, and merged via PR #13. The owner confirmed green tests; detailed run output is not recorded here.
 
 ---
 
@@ -372,7 +372,7 @@ First specify whether `maximum` is an inclusive sample or only an upper limit. I
 ## EFX-DEF-011 — Save may overwrite a file created or changed after the user's decision
 
 **Priority:** P1  
-**Status:** IMPLEMENTED / reviewed; owner confirms all tests green; pending PR and merge on `fix/efx-def-011-save-overwrite-conflict`  
+**Status:** MERGED into `develop` via [PR #14](https://github.com/nikolajbrinch/enclosurefx/pull/14), merge commit `fe1b7a78912ae9ed93b3f78e9df506bbe5acff93`; owner confirms green tests  
 **Source:** `WorkspaceWindowManager.saveWorkspaceAs()`, `WorkspaceWindowManager.saveWorkspace()`, `JavaFxWorkspaceFileDialogs.saveWorkspace()`, `AtomicFileWriter.write()`  
 **Branch:** `fix/efx-def-011-save-overwrite-conflict` (created from `develop` at `9181281e366621547b9fd150fe1f3d3b4b4befe7`)
 
@@ -415,7 +415,7 @@ Do **not** implement background monitoring of changes to a file while a workspac
 
 **Verification reported by reviewer:** 28 isolated tests passed on JDK 21 with JUnit/Log4j stubs, run as both root and `nobody` with `umask 022`; the Linux ACL-specific test was skipped as expected. This includes `rejectedDefaultPermissionsDoNotPreventNewFileSave` and `unsupportedDefaultPermissionsDoNotPreventHardlinkFallback`, both with only the destination file remaining afterward. This is reviewer-reported verification, not a full Maven/JPMS test run. The owner subsequently confirmed that **all tests are green**, superseding the earlier pending-tests status. The exact CI workflow/run ID and JDK version for that confirmation have not been independently recorded here.
 
-**Status: implementation reviewed and accepted for PR; owner reports all tests green (CI run/version evidence not yet linked).** Existing-file overwrite is **not fully race-free**: a different process can modify the file between the final version check and the atomic replacement; standard Java NIO does not provide a portable atomic compare-and-swap rename. This means the second acceptance criterion is only fulfilled for conflicts detected before the final check, not for adversarial concurrent modification in that last window. Do not mark DEF-011 complete without deciding the platform-specific or product-level guarantee.
+**Status: implementation reviewed, owner-reported green tests, merged via PR #14 (CI run/version evidence not linked).** Existing-file overwrite is **not fully race-free**: a different process can modify the file between the final version check and the atomic replacement; standard Java NIO does not provide a portable atomic compare-and-swap rename. This means the second acceptance criterion is only fulfilled for conflicts detected before the final check, not for adversarial concurrent modification in that last window. Do not mark DEF-011 complete without deciding the platform-specific or product-level guarantee.
 
 Hard-link creation may be rejected by providers/shares (including FAT32/exFAT and SMB/NFS configurations). An atomic create-new reservation is the compatibility fallback; it can temporarily expose an empty file, and it cannot guarantee atomic no-clobber replacement after the reservation. A failed reservation fallback deliberately leaves the empty reservation in place rather than risk deleting a concurrent writer's replacement; the user must resolve that file. This is a known limitation until an ownership-safe cleanup mechanism is available. Provider behaviour and Windows NTFS/POSIX capabilities still require platform-specific tests. The native Save As chooser's overwrite prompt is treated as the one expected initial confirmation; native UI behaviour must be checked on macOS and Windows. **Known Save As race:** a path that was absent when the user chose it can become occupied before `FileVersion.capture()`; if the capture observes that new file as an existing destination, the subsequent conditional replacement may overwrite it without another explicit confirmation. Removing the duplicate confirmation leaves this millisecond-scale authorization gap; do not claim the chooser-to-capture interval is race-free. The code does not provide network-wide coordination between writers, lock remote processes, or guarantee power-loss durability. **Reviewed and accepted post-write capture limitation:** if `FileVersion.capture()` fails after a successful write (for example because a sync client immediately changes the file), `markSaved` is not called, and the workspace stays dirty with its previous path and recorded version. A save error/conflict may be shown despite content having been written; the next Save may conflict with the application's own saved file, and explicit Overwrite Anyway can recover. This conservatively protects against discarding changes and is accepted as safe, although potentially confusing, without adding special-case UI behavior.
 
