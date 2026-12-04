@@ -6,6 +6,8 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.nio.file.Files;
+import java.nio.file.FileSystemException;
+import java.nio.file.attribute.PosixFileAttributeView;
 import java.nio.file.Path;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
@@ -129,6 +131,60 @@ final class ConditionalAtomicFileWriterTest {
     assertTrue(Files.isSymbolicLink(link));
     assertEquals("workspace", Files.readString(actual));
     assertOnlyFiles("actual.enclosurefx", "alias.enclosurefx");
+  }
+
+  @Test
+  void fallsBackToAtomicReservationWhenProviderRejectsHardlinks() throws Exception {
+    var destination = directory.resolve("usb.enclosurefx");
+    var expected = FileVersion.capture(destination);
+
+    AtomicFileWriter.writeConditional(destination,
+        temporary -> Files.writeString(temporary, "complete workspace"), expected,
+        (source, temporary) -> {},
+        (link, source) -> {
+          throw new FileSystemException(link.toString(), source.toString(), "Operation not permitted");
+        });
+
+    assertEquals("complete workspace", Files.readString(destination));
+    assertOnlyFiles("usb.enclosurefx");
+  }
+
+  @Test
+  void reservationFallbackPreservesCompetingFile() throws Exception {
+    var destination = directory.resolve("usb.enclosurefx");
+    var expected = FileVersion.capture(destination);
+
+    assertThrows(FileConflictException.class, () ->
+        AtomicFileWriter.writeConditional(destination,
+            temporary -> {
+              Files.writeString(temporary, "our data");
+              Files.writeString(destination, "external data");
+            }, expected, (source, temporary) -> {},
+            (link, source) -> {
+              throw new FileSystemException(link.toString(), source.toString(), "Operation not permitted");
+            }));
+
+    assertEquals("external data", Files.readString(destination));
+    assertOnlyFiles("usb.enclosurefx");
+  }
+
+  @Test
+  void newFilesUseNormalPosixPermissionsWhenSupported() throws Exception {
+    var destination = directory.resolve("permissions.enclosurefx");
+    var expected = FileVersion.capture(destination);
+    var probe = directory.resolve("normal-file");
+    Files.createFile(probe);
+    try {
+      org.junit.jupiter.api.Assumptions.assumeTrue(
+          Files.getFileAttributeView(probe, PosixFileAttributeView.class) != null);
+      var defaultPermissions = Files.getPosixFilePermissions(probe);
+      AtomicFileWriter.writeIfUnchanged(destination, expected,
+          temporary -> Files.writeString(temporary, "workspace"));
+      assertEquals(defaultPermissions, Files.getPosixFilePermissions(destination));
+    } finally {
+      Files.deleteIfExists(probe);
+    }
+    assertOnlyFiles("permissions.enclosurefx");
   }
 
   private void assertOnlyFiles(String... names) throws Exception {
