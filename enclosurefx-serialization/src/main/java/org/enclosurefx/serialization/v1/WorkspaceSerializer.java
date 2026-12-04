@@ -6,6 +6,10 @@ import org.enclosurefx.workspace.Workspace;
 
 public interface WorkspaceSerializer {
 
+  /**
+   * Legacy unconditional persistence API, retained for non-UI callers.
+   * The workspace UI must use writeIfUnchanged to avoid silent lost updates.
+   */
   void write(Path path, Workspace workspace) throws WorkspaceSerializationException;
 
   /**
