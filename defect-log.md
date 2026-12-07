@@ -107,7 +107,7 @@ Use an explicit completion handler (e.g. `whenComplete`) distinguishing success,
 ## EFX-DEF-003 — Executor queue saturation and cancellation
 
 **Priority:** P1  
-**Status:** IN PROGRESS / bounded cancellation and regression tests implemented; not yet build-verified  
+**Status:** IMPLEMENTED / reviewed; kernel tests green and full-calculation benchmark measured on JDK 27; pending PR  
 **Source:** `enclosurefx-kernel/.../DefaultKernel.java`, `DeferredExecution.java`  
 **Branch:** `fix/efx-def-003-kernel-scheduling` (created from `develop` at `fe1b7a78912ae9ed93b3f78e9df506bbe5acff93`)
 
@@ -128,7 +128,7 @@ First specify desired scheduling/backpressure behavior and reproduce saturation 
 - Rejection and failure are observable.
 - Queue/resource consumption and shutdown remain bounded and predictable.
 
-**Dependency:** EFX-DEF-001/002 for visible result state and errors.
+**Dependencies:** EFX-DEF-001/002 for visible result state and errors. **EFX-DEF-008** separately owns application/kernel shutdown behavior, including the risk of blocking the JavaFX thread; successful queue eviction in DEF-003 does not establish nonblocking shutdown.
 
 ### Branch implementation and verification
 
@@ -138,8 +138,16 @@ First specify desired scheduling/backpressure behavior and reproduce saturation 
 - Added deterministic single-worker/one-slot tests covering queued cancellation, repeated superseding, rejection at saturation, cancellation before dependency completion, and cancellation of already queued dependent tasks.
 - **Kernel tests:** Owner reported the test suite green; reviewer independently reported all five `DefaultKernelSchedulingTest` cases passing on JDK 21 with JUnit stubs, repeated five times without failures. These reports do not establish end-to-end vented calculation latency.
 - **Opt-in full-calculation benchmark:** Added `VentedCalculationPerformanceBenchmark` in the vented physics test module. It runs the actual production orchestrator, all eight audio curves for a 10NW650 30 L / 60 Hz fixture at Precise (34 digits) and Ultra (40 digits), with five warmups and twenty measured recalculations per mode. It checks all eight outputs and prints median, p95 and maximum wall-clock time, processor count and JDK. It deliberately has no timing-based assertion and is excluded from default Surefire patterns (class name ends in `Benchmark`, not `Test`).
-- **Run on Mac with JDK 27:** `mvn -pl enclosurefx-physics-vented -am -Dtest=VentedCalculationPerformanceBenchmark -Dsurefire.failIfNoSpecifiedTests=false test`. Record both modes' median/p95/max, machine/JDK and any failure before deciding whether cancellation inside running physics calculations merits a separate defect.
-- **Scope:** DEF-003 concerns cancellation of queued tasks and bounded queue pressure; cooperative interruption inside running physics loops is explicitly excluded unless a full calculation benchmark shows a consequential latency. Blocking application shutdown is tracked separately in **EFX-DEF-008**. Measured end-to-end numbers have **not** yet been supplied, and this new benchmark has **not** yet been executed.
+- **Executed on Mac with JDK 27:** `mvn -pl enclosurefx-physics-vented -am -Dtest=VentedCalculationPerformanceBenchmark -Dsurefire.failIfNoSpecifiedTests=false test`. User-supplied Surefire output: **Tests run: 1, Failures: 0, Errors: 0, Skipped: 0**. Host reported **10 available processors** and **JDK 27.0.1.1+5**. Each precision used five warmups and twenty measured complete recalculations, covering all eight curves.
+
+  | Full vented calculation | Median | P95 | Maximum observed |
+  | --- | ---: | ---: | ---: |
+  | Precise (34 digits) | 73.00 ms | 85.06 ms | 90.85 ms |
+  | Ultra (40 digits) | 83.94 ms | 89.07 ms | 89.21 ms |
+
+  These are measured samples on this Mac, **not an absolute upper bound** on all designs, hardware, concurrent workloads, or future physics models.
+- **Decision:** Deliberately **do not implement cancellation of already running physics calculations** for DEF-003. The measured complete calculation finishes in approximately 70–90 ms (maximum observed **90.85 ms**) on the measured Mac; extending cancellation through physics modules would add substantial complexity without a demonstrated benefit. **Revisit this decision** if new calculation types, denser frequency sweeps, additional concurrent work, or other changes make individual calculations substantially slower. Superseded results remain protected by the generation checks from DEF-001/002.
+- **Separate dependency:** Application shutdown and potential blocking of the JavaFX thread remain within **EFX-DEF-008**, not DEF-003. Queued cancellation does not guarantee prompt termination of a running calculation.
 
 ### Related merged-defect status reconciliation
 
