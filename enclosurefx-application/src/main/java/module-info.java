@@ -1,4 +1,5 @@
 module org.enclosurefx.application {
+  requires org.enclosurefx.platform;
   requires org.enclosurefx.domain;
   requires org.enclosurefx.workspace;
   requires org.enclosurefx.physics;

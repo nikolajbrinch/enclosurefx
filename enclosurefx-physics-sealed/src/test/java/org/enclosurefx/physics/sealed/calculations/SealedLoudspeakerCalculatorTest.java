@@ -4,8 +4,8 @@ import static org.enclosurefx.domain.loudspeaker.DriverConfigurations.parallel;
 import static org.enclosurefx.domain.loudspeaker.DriverConfigurations.series;
 import static org.enclosurefx.domain.loudspeaker.DriverConfigurations.single;
 import static org.enclosurefx.domain.parameter.Parameters.supplied;
-import static org.enclosurefx.test.TestMath.assertBigDecimalCloseTo;
-import static org.enclosurefx.test.TestMath.evaluate;
+import static org.enclosurefx.test.math.TestMath.assertBigDecimalCloseTo;
+import static org.enclosurefx.test.math.TestMath.evaluate;
 
 import org.enclosurefx.domain.enclosure.EnclosureLosses;
 import org.enclosurefx.domain.enclosure.SealedEnclosure;
@@ -16,7 +16,7 @@ import org.enclosurefx.domain.quantity.QFactor;
 import org.enclosurefx.domain.quantity.Volume;
 import org.enclosurefx.physics.calculations.DriverCharacteristicsResolver;
 import org.enclosurefx.physics.calculations.EffectiveDriverResolver;
-import org.enclosurefx.test.TestDrivers;
+import org.enclosurefx.test.domain.TestDrivers;
 import org.junit.jupiter.api.Test;
 
 class SealedLoudspeakerCalculatorTest {

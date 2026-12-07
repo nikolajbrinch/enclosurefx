@@ -1,6 +1,6 @@
 package org.enclosurefx.physics.vented.formulas;
 
-import static org.enclosurefx.test.TestMath.assertValueCloseTo;
+import static org.enclosurefx.test.math.TestMath.assertValueCloseTo;
 
 import org.enclosurefx.math.Rational;
 import org.junit.jupiter.api.Test;

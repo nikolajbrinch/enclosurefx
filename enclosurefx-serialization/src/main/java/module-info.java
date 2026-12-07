@@ -1,4 +1,5 @@
 module org.enclosurefx.serialization {
+  requires org.enclosurefx.platform;
   requires org.enclosurefx.workspace;
   requires org.enclosurefx.domain;
   requires org.jspecify;
