@@ -21,15 +21,15 @@ Track correctness, reliability and input-handling defects independently of new f
 | --- | --- | --- | --- |
 | EFX-DEF-001 | P0 | MERGED / CI passed; review and local tests reported | Stale calculation results displayed for changed designs |
 | EFX-DEF-002 | P0 | MERGED / verification recorded (CI packaging caveat) | Calculation failures are not handled or reported |
-| EFX-DEF-003 | P1 | OPEN / configuration confirmed; load impact unverified | Executor saturation and incomplete cancellation |
+| EFX-DEF-003 | P1 | IN PROGRESS / bounded queue cancellation fix on branch; tests pending | Executor saturation and incomplete cancellation |
 | EFX-DEF-004 | P1 | MERGED / PR #11; develop CI passed | Workspace save is not atomic |
-| EFX-DEF-005 | P1 | IMPLEMENTED ON BRANCH / awaiting test run and review | Save failures and settings persistence |
+| EFX-DEF-005 | P1 | MERGED / PR #13; owner reports tests green | Save failures and settings persistence |
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
 | EFX-DEF-007 | P2 | MERGED / PR #9; review and JDK 21 stub tests reported | Executor ownership and capacity per workspace |
 | EFX-DEF-008 | P2 | OPEN / blocking call confirmed | Kernel shutdown may block JavaFX thread |
 | EFX-DEF-009 | P2 | OPEN / confirmed risk | JDBC transaction cleanup may mask original failure |
 | EFX-DEF-010 | P3 | OPEN / endpoint semantics to confirm | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
-| EFX-DEF-011 | P1 | IMPLEMENTED / reviewed; owner reports all tests green; PR pending | Save can overwrite a file created or changed after the user's save decision |
+| EFX-DEF-011 | P1 | MERGED / PR #14; owner reports tests green | Save can overwrite a file created or changed after the user's save decision |
 
 ---
 
@@ -107,9 +107,9 @@ Use an explicit completion handler (e.g. `whenComplete`) distinguishing success,
 ## EFX-DEF-003 — Executor queue saturation and cancellation
 
 **Priority:** P1  
-**Status:** OPEN / configuration confirmed; load behavior needs reproduction  
+**Status:** IMPLEMENTED / reviewed; kernel tests green and full-calculation benchmark measured on JDK 27; pending PR  
 **Source:** `enclosurefx-kernel/.../DefaultKernel.java`, `DeferredExecution.java`  
-**Suggested branch:** `fix/efx-def-003-kernel-scheduling`
+**Branch:** `fix/efx-def-003-kernel-scheduling` (created from `develop` at `fe1b7a78912ae9ed93b3f78e9df506bbe5acff93`)
 
 ### Problem
 
@@ -128,7 +128,31 @@ First specify desired scheduling/backpressure behavior and reproduce saturation 
 - Rejection and failure are observable.
 - Queue/resource consumption and shutdown remain bounded and predictable.
 
-**Dependency:** EFX-DEF-001/002 for visible result state and errors.
+**Dependencies:** EFX-DEF-001/002 for visible result state and errors. **EFX-DEF-008** separately owns application/kernel shutdown behavior, including the risk of blocking the JavaFX thread; successful queue eviction in DEF-003 does not establish nonblocking shutdown.
+
+### Branch implementation and verification
+
+- `DeferredExecution` receives a cancelled-future eviction callback. Its `cancel()` and late `attach()` paths cancel the `Future` and ask the owning executor to remove it from its bounded work queue.
+- `DefaultKernel` performs eviction only when the injected executor is a `ThreadPoolExecutor`; other `ExecutorService` implementations retain their own cancellation policy. This also applies to dependent executions after they become queued.
+- The worker count, bounded queue of 32 and `AbortPolicy` remain unchanged; rejection still completes the returned stage exceptionally for the UI's DEF-002 failure handling.
+- Added deterministic single-worker/one-slot tests covering queued cancellation, repeated superseding, rejection at saturation, cancellation before dependency completion, and cancellation of already queued dependent tasks.
+- **Kernel tests:** Owner reported the test suite green; reviewer independently reported all five `DefaultKernelSchedulingTest` cases passing on JDK 21 with JUnit stubs, repeated five times without failures. These reports do not establish end-to-end vented calculation latency.
+- **Opt-in full-calculation benchmark:** Added `VentedCalculationPerformanceBenchmark` in the vented physics test module. It runs the actual production orchestrator, all eight audio curves for a 10NW650 30 L / 60 Hz fixture at Precise (34 digits) and Ultra (40 digits), with five warmups and twenty measured recalculations per mode. It checks all eight outputs and prints median, p95 and maximum wall-clock time, processor count and JDK. It deliberately has no timing-based assertion and is excluded from default Surefire patterns (class name ends in `Benchmark`, not `Test`).
+- **Executed on Mac with JDK 27:** `mvn -pl enclosurefx-physics-vented -am -Dtest=VentedCalculationPerformanceBenchmark -Dsurefire.failIfNoSpecifiedTests=false test`. User-supplied Surefire output: **Tests run: 1, Failures: 0, Errors: 0, Skipped: 0**. Host reported **10 available processors** and **JDK 27.0.1.1+5**. Each precision used five warmups and twenty measured complete recalculations, covering all eight curves.
+
+  | Full vented calculation | Median | P95 | Maximum observed |
+  | --- | ---: | ---: | ---: |
+  | Precise (34 digits) | 73.00 ms | 85.06 ms | 90.85 ms |
+  | Ultra (40 digits) | 83.94 ms | 89.07 ms | 89.21 ms |
+
+  These are measured samples on this Mac, **not an absolute upper bound** on all designs, hardware, concurrent workloads, or future physics models.
+- **Decision:** Deliberately **do not implement cancellation of already running physics calculations** for DEF-003. The measured complete calculation finishes in approximately 70–90 ms (maximum observed **90.85 ms**) on the measured Mac; extending cancellation through physics modules would add substantial complexity without a demonstrated benefit. **Revisit this decision** if new calculation types, denser frequency sweeps, additional concurrent work, or other changes make individual calculations substantially slower. Superseded results remain protected by the generation checks from DEF-001/002.
+- **Separate dependency:** Application shutdown and potential blocking of the JavaFX thread remain within **EFX-DEF-008**, not DEF-003. Queued cancellation does not guarantee prompt termination of a running calculation.
+
+### Related merged-defect status reconciliation
+
+- **EFX-DEF-005:** [PR #13](https://github.com/nikolajbrinch/enclosurefx/pull/13) merged into `develop` at `9181281e366621547b9fd150fe1f3d3b4b4befe7`. The owner reported green tests; do not retain the old "implemented on branch" status.
+- **EFX-DEF-011:** [PR #14](https://github.com/nikolajbrinch/enclosurefx/pull/14) merged into `develop` at `fe1b7a78912ae9ed93b3f78e9df506bbe5acff93`. The owner reported green tests; accepted filesystem and TOCTOU caveats remain documented in its own section.
 
 ---
 
@@ -181,7 +205,7 @@ Metadata preservation remains best effort and may fail on restricted shares. ACL
 ## EFX-DEF-005 — Save errors and settings persistence
 
 **Priority:** P1  
-**Status:** IMPLEMENTED on `fix/efx-def-005-save-error-handling` / awaiting build and review  
+**Status:** MERGED into `develop` via [PR #13](https://github.com/nikolajbrinch/enclosurefx/pull/13), merge commit `9181281e366621547b9fd150fe1f3d3b4b4befe7`; owner reports green tests  
 **Source:** `WorkspaceWindowManager.saveWorkspace()`, `canCloseWorkspace()`, `FileApplicationSettingsStore.save()`  
 **Suggested branch:** `fix/efx-def-005-save-error-handling`
 
@@ -211,7 +235,7 @@ Handle expected save failures at the application/UI boundary; show the filename 
 - Settings persistence uses the shared `AtomicFileWriter`, retaining the previous settings file if writing fails.
 - Regression tests cover failed/successful Save As, close decisions (including SAVE, CANCEL, DISCARD and clean sessions), and atomic settings writes.
 
-**Verification:** Code changes committed on the feature branch only. Automated Maven tests have not been run in this environment; run them before review or merge.
+**Verification:** Implemented, reviewed, and merged via PR #13. The owner confirmed green tests; detailed run output is not recorded here.
 
 ---
 
@@ -359,7 +383,7 @@ First specify whether `maximum` is an inclusive sample or only an upper limit. I
 ## EFX-DEF-011 — Save may overwrite a file created or changed after the user's decision
 
 **Priority:** P1  
-**Status:** IMPLEMENTED / reviewed; owner confirms all tests green; pending PR and merge on `fix/efx-def-011-save-overwrite-conflict`  
+**Status:** MERGED into `develop` via [PR #14](https://github.com/nikolajbrinch/enclosurefx/pull/14), merge commit `fe1b7a78912ae9ed93b3f78e9df506bbe5acff93`; owner confirms green tests  
 **Source:** `WorkspaceWindowManager.saveWorkspaceAs()`, `WorkspaceWindowManager.saveWorkspace()`, `JavaFxWorkspaceFileDialogs.saveWorkspace()`, `AtomicFileWriter.write()`  
 **Branch:** `fix/efx-def-011-save-overwrite-conflict` (created from `develop` at `9181281e366621547b9fd150fe1f3d3b4b4befe7`)
 
@@ -402,7 +426,7 @@ Do **not** implement background monitoring of changes to a file while a workspac
 
 **Verification reported by reviewer:** 28 isolated tests passed on JDK 21 with JUnit/Log4j stubs, run as both root and `nobody` with `umask 022`; the Linux ACL-specific test was skipped as expected. This includes `rejectedDefaultPermissionsDoNotPreventNewFileSave` and `unsupportedDefaultPermissionsDoNotPreventHardlinkFallback`, both with only the destination file remaining afterward. This is reviewer-reported verification, not a full Maven/JPMS test run. The owner subsequently confirmed that **all tests are green**, superseding the earlier pending-tests status. The exact CI workflow/run ID and JDK version for that confirmation have not been independently recorded here.
 
-**Status: implementation reviewed and accepted for PR; owner reports all tests green (CI run/version evidence not yet linked).** Existing-file overwrite is **not fully race-free**: a different process can modify the file between the final version check and the atomic replacement; standard Java NIO does not provide a portable atomic compare-and-swap rename. This means the second acceptance criterion is only fulfilled for conflicts detected before the final check, not for adversarial concurrent modification in that last window. Do not mark DEF-011 complete without deciding the platform-specific or product-level guarantee.
+**Status: implementation reviewed, owner-reported green tests, merged via PR #14 (CI run/version evidence not linked).** Existing-file overwrite is **not fully race-free**: a different process can modify the file between the final version check and the atomic replacement; standard Java NIO does not provide a portable atomic compare-and-swap rename. This means the second acceptance criterion is only fulfilled for conflicts detected before the final check, not for adversarial concurrent modification in that last window. Do not mark DEF-011 complete without deciding the platform-specific or product-level guarantee.
 
 Hard-link creation may be rejected by providers/shares (including FAT32/exFAT and SMB/NFS configurations). An atomic create-new reservation is the compatibility fallback; it can temporarily expose an empty file, and it cannot guarantee atomic no-clobber replacement after the reservation. A failed reservation fallback deliberately leaves the empty reservation in place rather than risk deleting a concurrent writer's replacement; the user must resolve that file. This is a known limitation until an ownership-safe cleanup mechanism is available. Provider behaviour and Windows NTFS/POSIX capabilities still require platform-specific tests. The native Save As chooser's overwrite prompt is treated as the one expected initial confirmation; native UI behaviour must be checked on macOS and Windows. **Known Save As race:** a path that was absent when the user chose it can become occupied before `FileVersion.capture()`; if the capture observes that new file as an existing destination, the subsequent conditional replacement may overwrite it without another explicit confirmation. Removing the duplicate confirmation leaves this millisecond-scale authorization gap; do not claim the chooser-to-capture interval is race-free. The code does not provide network-wide coordination between writers, lock remote processes, or guarantee power-loss durability. **Reviewed and accepted post-write capture limitation:** if `FileVersion.capture()` fails after a successful write (for example because a sync client immediately changes the file), `markSaved` is not called, and the workspace stays dirty with its previous path and recorded version. A save error/conflict may be shown despite content having been written; the next Save may conflict with the application's own saved file, and explicit Overwrite Anyway can recover. This conservatively protects against discarding changes and is accepted as safe, although potentially confusing, without adding special-case UI behavior.
 

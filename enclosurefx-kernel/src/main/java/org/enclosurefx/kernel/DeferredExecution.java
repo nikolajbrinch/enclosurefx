@@ -5,10 +5,12 @@ import java.util.concurrent.CompletionStage;
 import java.util.concurrent.Future;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicReference;
+import java.util.function.Consumer;
 
 final class DeferredExecution<T> implements Execution<T> {
 
   private final CompletableFuture<T> result;
+  private final Consumer<Future<?>> onCancel;
 
   private final AtomicReference<Future<?>> task =
       new AtomicReference<>();
@@ -16,10 +18,9 @@ final class DeferredExecution<T> implements Execution<T> {
   private final AtomicBoolean cancelled =
       new AtomicBoolean();
 
-  DeferredExecution(
-      CompletableFuture<T> result
-  ) {
+  DeferredExecution(CompletableFuture<T> result, Consumer<Future<?>> onCancel) {
     this.result = result;
+    this.onCancel = onCancel;
   }
 
   void attach(Future<?> future) {
@@ -30,7 +31,7 @@ final class DeferredExecution<T> implements Execution<T> {
     }
 
     if (cancelled.get()) {
-      future.cancel(true);
+      cancelTask(future);
     }
   }
 
@@ -50,10 +51,15 @@ final class DeferredExecution<T> implements Execution<T> {
     var future = task.get();
 
     if (future != null) {
-      future.cancel(true);
+      cancelTask(future);
     }
 
     return true;
+  }
+
+  private void cancelTask(Future<?> future) {
+    future.cancel(true);
+    onCancel.accept(future);
   }
 
   @Override
