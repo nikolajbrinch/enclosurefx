@@ -21,12 +21,12 @@ Track correctness, reliability and input-handling defects independently of new f
 | --- | --- | --- | --- |
 | EFX-DEF-001 | P0 | MERGED / CI passed; review and local tests reported | Stale calculation results displayed for changed designs |
 | EFX-DEF-002 | P0 | MERGED / verification recorded (CI packaging caveat) | Calculation failures are not handled or reported |
-| EFX-DEF-003 | P1 | IN PROGRESS / bounded queue cancellation fix on branch; tests pending | Executor saturation and incomplete cancellation |
+| EFX-DEF-003 | P1 | MERGED / PR #15; tests and JDK 27 benchmark passed | Executor saturation and incomplete cancellation |
 | EFX-DEF-004 | P1 | MERGED / PR #11; develop CI passed | Workspace save is not atomic |
 | EFX-DEF-005 | P1 | MERGED / PR #13; owner reports tests green | Save failures and settings persistence |
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
 | EFX-DEF-007 | P2 | MERGED / PR #9; review and JDK 21 stub tests reported | Executor ownership and capacity per workspace |
-| EFX-DEF-008 | P2 | OPEN / blocking call confirmed | Kernel shutdown may block JavaFX thread |
+| EFX-DEF-008 | P2 | CLOSED / NOT A DEFECT — BY DESIGN; synchronous shutdown hardened, tests pending | Kernel shutdown may block JavaFX thread |
 | EFX-DEF-009 | P2 | OPEN / confirmed risk | JDBC transaction cleanup may mask original failure |
 | EFX-DEF-010 | P3 | OPEN / endpoint semantics to confirm | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
 | EFX-DEF-011 | P1 | MERGED / PR #14; owner reports tests green | Save can overwrite a file created or changed after the user's save decision |
@@ -107,7 +107,7 @@ Use an explicit completion handler (e.g. `whenComplete`) distinguishing success,
 ## EFX-DEF-003 — Executor queue saturation and cancellation
 
 **Priority:** P1  
-**Status:** IMPLEMENTED / reviewed; kernel tests green and full-calculation benchmark measured on JDK 27; pending PR  
+**Status:** MERGED via [PR #15](https://github.com/nikolajbrinch/enclosurefx/pull/15) into `develop` at `70db03322e5831e87df1a08b02921aec1194f2e0`; kernel tests and JDK 27 benchmark passed  
 **Source:** `enclosurefx-kernel/.../DefaultKernel.java`, `DeferredExecution.java`  
 **Branch:** `fix/efx-def-003-kernel-scheduling` (created from `develop` at `fe1b7a78912ae9ed93b3f78e9df506bbe5acff93`)
 
@@ -309,25 +309,29 @@ Both tests in `ApplicationContextKernelTest` were executed by the reviewer with 
 ## EFX-DEF-008 — Potentially blocking application kernel shutdown
 
 **Priority:** P2  
-**Status:** OPEN / blocking call confirmed; measured delay unknown  
-**Source:** `EnclosureFxApplication.stop()` closes `ApplicationContext`, which closes the shared kernel; `DefaultKernel.close()` calls `executor.close()`  
-**Suggested branch:** `fix/efx-def-008-nonblocking-shutdown`
+**Status:** CLOSED / NOT A DEFECT — BY DESIGN; synchronous shutdown hardening implemented on branch, JDK 27 tests pending  
+**Source:** `EnclosureFxApplication.stop()`, `ApplicationShutdown.close()`, `ApplicationContext.close()`  
+**Branch:** `fix/efx-def-008-shutdown-hardening` (created from `develop` at `70db03322e5831e87df1a08b02921aec1194f2e0`)
 
-### Problem
+### Decision and rationale
 
-After DEF-007, closing an individual workspace cancels only its own calculations and no longer shuts down the kernel. `ExecutorService.close()` can still wait for running tasks during application shutdown via `EnclosureFxApplication.stop()` and `ApplicationContext.close()`. Shutdown latency and termination semantics remain to be defined and tested.
+The potential application-exit wait is deliberate, not a demonstrated user-facing defect:
 
-### Proposed fix
+- **EFX-DEF-007** already removed the actual window-close problem: closing an individual workspace cancels only its own calculations and never closes the shared kernel.
+- The JavaFX **`Application.stop()`** callback runs during application shutdown, after normal workspace closure and as the UI is going away. An ordinary outstanding calculation does not justify a separate shutdown thread.
+- EFX-DEF-003 measured all eight vented curves at **Precise (34): median 73.00 ms, p95 85.06 ms, max 90.85 ms** and **Ultra (40): median 83.94 ms, p95 89.07 ms, max 89.21 ms**, on the owner's Mac reporting 10 processors and JDK 27.0.1.1+5 (20 measured runs per mode). **Approximately 91 ms is a maximum observed in this benchmark, not a hard latency bound**: other designs, future calculations, denser sweeps or non-cooperative tasks may run longer.
+- **Synchronous kernel-then-database shutdown** preserves the ordering guarantee: on a successful return from `ApplicationContext.close()`, its database shutdown has completed. Moving shutdown to a background thread would weaken that boundary without a demonstrated benefit.
 
-Define application shutdown behavior for the shared kernel, including cancellation of outstanding calculations, bounded termination and any potentially blocking waits. Ensure that disposed workspaces receive no UI updates. Do not reintroduce per-workspace kernel shutdown.
+### Narrow hardening included with this closure
 
-### Acceptance criteria
+- Keep `ApplicationContext.close()` synchronous. Make it `synchronized` and idempotent with a `closed` flag, set before cleanup. A concurrent second caller blocks until the first exits and does not close either resource twice.
+- If the first close attempt fails, the first caller receives the failure. A later call returns without retrying partially closed resources. This is an **at-most-once close attempt**, not a guarantee of successful cleanup after an error.
+- Keep the original kernel-then-database order and attempt database closure even if kernel closure throws. JavaFX `stop()` invokes a small synchronous `ApplicationShutdown` helper, which logs a runtime shutdown failure via Log4j rather than throwing it through the JavaFX lifecycle.
+- Tests added for two concurrent close callers blocked on a slow database close, one-time cleanup, failed-close/no-retry behavior, and error handling through the JavaFX-independent shutdown boundary.
+- **Verification status:** Code and tests are committed on the feature branch only. JDK 27 Maven tests and CI are **not yet run or verified**; no PR or merge has been performed.
 
-- Closing a workspace never initiates shutdown of the shared kernel (covered by DEF-007).
-- No UI updates occur after disposal.
-- Application shutdown behavior is responsive or explicitly bounded and documented, with a deterministic test using a deliberately slow task.
+**Dependencies:** EFX-DEF-007 provides application-level ownership of the shared kernel; EFX-DEF-003 provides queue cancellation and the measured vented latency context.
 
-**Dependency:** EFX-DEF-007 establishes application ownership; finish DEF-003 scheduling/cancellation decisions before finalizing shutdown policy.
 
 ---
 
