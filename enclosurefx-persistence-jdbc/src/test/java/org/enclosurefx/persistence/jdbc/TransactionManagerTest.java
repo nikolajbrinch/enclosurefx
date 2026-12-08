@@ -56,33 +56,71 @@ final class TransactionManagerTest {
   }
 
   @Test
-  void restorationFailureAfterCommitIsExplicitlyReportedAsPostCommitFailure() {
+  void restoreFailureAfterCommitReturnsResultWithoutRollback() {
     var jdbc = new ConnectionFixture();
     jdbc.restoreFailure = new SQLException("restore");
     var transactions = new TransactionManager(jdbc.dataSource());
 
-    var failure = assertThrows(JdbcException.class,
-        () -> transactions.inTransaction(() -> "committed work"));
+    assertEquals("committed work", transactions.inTransaction(() -> "committed work"));
+    assertEquals(1, jdbc.commits.get());
+    assertFalse(jdbc.events.contains("rollback"), "Committed work must not be rolled back");
+    assertTrue(jdbc.events.contains("setAutoCommit(true)"));
+    assertThreadLocalCleared(transactions, jdbc);
+  }
 
-    assertEquals("Transaction committed but auto-commit restoration failed", failure.getMessage());
-    assertSame(jdbc.restoreFailure, failure.getCause());
+  @Test
+  void closeFailureAfterCommitReturnsResultWithoutRollback() {
+    var jdbc = new ConnectionFixture();
+    jdbc.closeFailure = new SQLException("close");
+    var transactions = new TransactionManager(jdbc.dataSource());
+
+    assertEquals("committed work", transactions.inTransaction(() -> "committed work"));
     assertEquals(1, jdbc.commits.get());
     assertFalse(jdbc.events.contains("rollback"), "Committed work must not be rolled back");
     assertThreadLocalCleared(transactions, jdbc);
   }
 
   @Test
-  void connectionCloseFailureAfterCommitIsExplicitlyReportedAsPostCommitFailure() {
+  void simultaneousRestoreAndCloseFailuresAfterCommitReturnResult() {
     var jdbc = new ConnectionFixture();
+    jdbc.restoreFailure = new SQLException("restore");
     jdbc.closeFailure = new SQLException("close");
     var transactions = new TransactionManager(jdbc.dataSource());
 
-    var failure = assertThrows(JdbcException.class,
-        () -> transactions.inTransaction(() -> "committed work"));
-
-    assertEquals("Transaction committed but JDBC connection close failed", failure.getMessage());
-    assertSame(jdbc.closeFailure, failure.getCause());
+    assertEquals("committed work", transactions.inTransaction(() -> "committed work"));
     assertEquals(1, jdbc.commits.get());
+    assertFalse(jdbc.events.contains("rollback"));
+    assertEquals(List.of("getAutoCommit", "setAutoCommit(false)", "commit",
+        "setAutoCommit(true)", "close"), jdbc.events);
+    assertThreadLocalCleared(transactions, jdbc);
+  }
+
+  @Test
+  void checkedWorkFailurePreservesPrimaryAndSuppressedFailures() {
+    var jdbc = new ConnectionFixture();
+    jdbc.rollbackFailure = new SQLException("rollback");
+    jdbc.restoreFailure = new SQLException("restore");
+    var transactions = new TransactionManager(jdbc.dataSource());
+    var primary = new Exception("checked work");
+
+    var failure = assertThrows(JdbcException.class,
+        () -> transactions.inTransaction(() -> { throw primary; }));
+    assertSame(primary, failure.getCause());
+    assertEquals(List.of("rollback", "restore"), messages(primary.getSuppressed()));
+    assertThreadLocalCleared(transactions, jdbc);
+  }
+
+  @Test
+  void closeFailureDuringWorkFailureDoesNotMaskPrimary() {
+    var jdbc = new ConnectionFixture();
+    jdbc.closeFailure = new SQLException("close");
+    var transactions = new TransactionManager(jdbc.dataSource());
+    var primary = new IllegalArgumentException("work");
+
+    var failure = assertThrows(IllegalArgumentException.class,
+        () -> transactions.inTransaction(() -> { throw primary; }));
+    assertSame(primary, failure);
+    assertEquals(List.of("close"), messages(failure.getSuppressed()));
     assertThreadLocalCleared(transactions, jdbc);
   }
 
