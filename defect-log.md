@@ -27,7 +27,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
 | EFX-DEF-007 | P2 | MERGED / PR #9; review and JDK 21 stub tests reported | Executor ownership and capacity per workspace |
 | EFX-DEF-008 | P2 | CLOSED / NOT A DEFECT — BY DESIGN; synchronous shutdown hardened, tests pending | Kernel shutdown may block JavaFX thread |
-| EFX-DEF-009 | P2 | OPEN / confirmed risk | JDBC transaction cleanup may mask original failure |
+| EFX-DEF-009 | P2 | IMPLEMENTED ON BRANCH / regression tests added; JDK 27 verification pending | JDBC transaction cleanup may mask original failure |
 | EFX-DEF-010 | P3 | OPEN / endpoint semantics to confirm | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
 | EFX-DEF-011 | P1 | MERGED / PR #14; owner reports tests green | Save can overwrite a file created or changed after the user's save decision |
 
@@ -338,9 +338,9 @@ The potential application-exit wait is deliberate, not a demonstrated user-facin
 ## EFX-DEF-009 — JDBC transaction cleanup may mask failures
 
 **Priority:** P2  
-**Status:** OPEN / confirmed risk  
+**Status:** IMPLEMENTED ON BRANCH / regression tests added; JDK 27 verification and review pending  
 **Source:** `enclosurefx-persistence-jdbc/.../TransactionManager.java`, `inTransaction()`  
-**Suggested branch:** `fix/efx-def-009-transaction-cleanup`
+**Branch:** `fix/efx-def-009-transaction-cleanup` (created from `develop` at `c35bc84dd9c6d46bed784ec66d6265fcfb9c6e86`)
 
 ### Problem
 
@@ -357,6 +357,22 @@ Preserve the primary failure and attach rollback/cleanup exceptions as suppresse
 - ThreadLocal cleanup occurs in every path.
 - A successfully committed transaction followed by cleanup error has documented reporting semantics.
 - Tests inject failures in work, commit, rollback and auto-commit restoration.
+
+### Implementation and failure semantics
+
+- A work or commit failure remains the primary failure, with any rollback and `setAutoCommit(original)` errors attached as suppressed exceptions. For checked work/commit failures the original exception remains the cause of `JdbcException`; unchecked failures and `Error` are rethrown unchanged.
+- `ThreadLocal` transaction state is removed **before** attempting to restore the connection's original auto-commit state, even when restoration fails.
+- A successful `commit()` is tracked separately. If auto-commit restoration or `Connection.close()` then fails, a `JdbcException` states explicitly that the **transaction was committed** but cleanup failed. No rollback is attempted after a successful commit.
+- `try-with-resources` retains connection-close failures as suppressed exceptions when work or commit handling already threw. Connections remain owned by the `DataSource` caller and closed once; this implementation does not assume a pool-specific connection implementation.
+- Regression tests inject work failures (checked and unchecked), commit failure, rollback failure, restore failure and connection-close failure, including combinations; they also check nested transaction behavior and that subsequent operations obtain a fresh connection.
+- **Verification:** Changes are committed to the agreed branch only. JDK 27 Maven tests and CI have **not** been executed or confirmed; do not mark as merged or verified yet.
+
+Run from repository root without installing modules:
+
+```bash
+mvn -pl enclosurefx-persistence-jdbc -am test
+```
+
 
 ---
 
