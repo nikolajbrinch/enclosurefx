@@ -13,6 +13,7 @@ public final class ApplicationContext implements AutoCloseable {
   private final AutoCloseable database;
   private final WorkspaceSerializer workspaceSerializer;
   private final ApplicationSettingsService applicationSettingsService;
+  private boolean closed;
 
   public ApplicationContext(DriverService driverService, AutoCloseable database,
       WorkspaceSerializer workspaceSerializer, ApplicationSettingsService applicationSettingsService,
@@ -41,10 +42,22 @@ public final class ApplicationContext implements AutoCloseable {
     return applicationSettingsService;
   }
 
+  /**
+   * Synchronously close the application-owned kernel before its database.
+   * Concurrent callers wait for the first close attempt to finish, so a
+   * returning call never races with an in-progress database shutdown.
+   *
+   * Resources are closed at most once. If the first attempt fails, that
+   * caller receives the failure; subsequent calls return without retrying
+   * either resource, even if the first attempt did not complete successfully.
+   */
   @Override
-  public void close() {
-    // The application owns the kernel. A workspace must never close it.
-    // Blocking shutdown behavior is addressed separately in EFX-DEF-008.
+  public synchronized void close() {
+    if (closed) {
+      return;
+    }
+    closed = true;
+
     Exception failure = null;
     try {
       kernel.close();

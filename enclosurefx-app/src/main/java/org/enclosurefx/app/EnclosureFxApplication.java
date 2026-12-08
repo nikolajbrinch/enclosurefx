@@ -37,6 +37,6 @@ public final class EnclosureFxApplication
 
   @Override
   public void stop() {
-    applicationContext.close();
+    ApplicationShutdown.close(applicationContext);
   }
 }
