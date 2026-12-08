@@ -25,34 +25,62 @@ public final class TransactionManager {
         throw new JdbcException("Transaction work failed", failure);
       }
     }
+    boolean committed = false;
     try (var connection = dataSource.getConnection()) {
       boolean originalAutoCommit = connection.getAutoCommit();
       connection.setAutoCommit(false);
       current.set(connection);
+
+      T result = null;
+      Throwable failure = null;
       try {
-        T result = work.execute();
+        result = work.execute();
         connection.commit();
-        return result;
-      } catch (Exception | Error failure) {
+        committed = true;
+      } catch (Exception | Error primary) {
+        failure = primary;
         try {
           connection.rollback();
         } catch (SQLException rollbackFailure) {
-          failure.addSuppressed(rollbackFailure);
+          primary.addSuppressed(rollbackFailure);
         }
-        if (failure instanceof RuntimeException runtime) {
-          throw runtime;
-        }
-        if (failure instanceof Error error) {
-          throw error;
-        }
-        throw new JdbcException("Transaction failed", failure);
       } finally {
+        // Never allow auto-commit restoration to conceal a work/commit failure.
         current.remove();
-        connection.setAutoCommit(originalAutoCommit);
+        try {
+          connection.setAutoCommit(originalAutoCommit);
+        } catch (SQLException restoreFailure) {
+          if (failure != null) {
+            failure.addSuppressed(restoreFailure);
+          } else {
+            failure = restoreFailure;
+          }
+        }
       }
-    } catch (SQLException e) {
-      throw new JdbcException("Cannot manage JDBC transaction", e);
+
+      if (failure != null) {
+        if (committed) {
+          throw new JdbcException("Transaction committed but auto-commit restoration failed", failure);
+        }
+        throw propagate(failure);
+      }
+      return result;
+    } catch (SQLException failure) {
+      // A try-with-resources close failure after commit must not imply rollback.
+      throw new JdbcException(committed
+          ? "Transaction committed but JDBC connection close failed"
+          : "Cannot manage JDBC transaction", failure);
     }
+  }
+
+  private static RuntimeException propagate(Throwable failure) {
+    if (failure instanceof RuntimeException runtime) {
+      return runtime;
+    }
+    if (failure instanceof Error error) {
+      throw error;
+    }
+    return new JdbcException("Transaction failed", failure);
   }
 
   public void inTransaction(Runnable work) {
