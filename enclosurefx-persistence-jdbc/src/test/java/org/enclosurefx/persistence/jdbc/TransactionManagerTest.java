@@ -127,6 +127,10 @@ final class TransactionManagerTest {
 
   private static void assertThreadLocalCleared(TransactionManager transactions,
       ConnectionFixture jdbc) {
+    // The follow-up connection is intentionally healthy: this assertion checks
+    // transaction scope, not the previous connection's injected close failure.
+    jdbc.closeFailure = null;
+    jdbc.restoreFailure = null;
     try {
       transactions.withConnection(connection -> {
         assertTrue(connection != null);
