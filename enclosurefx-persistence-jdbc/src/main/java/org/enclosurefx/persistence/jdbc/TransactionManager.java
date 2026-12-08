@@ -3,10 +3,13 @@ package org.enclosurefx.persistence.jdbc;
 import java.sql.Connection;
 import java.sql.SQLException;
 import java.util.Objects;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import javax.sql.DataSource;
 
 /** One connection per transaction, scoped to the calling thread. */
 public final class TransactionManager {
+  private static final Logger LOG = LogManager.getLogger(TransactionManager.class);
   private final DataSource dataSource;
   private final ThreadLocal<Connection> current = new ThreadLocal<>();
 
@@ -26,12 +29,12 @@ public final class TransactionManager {
       }
     }
     boolean committed = false;
+    T result = null;
     try (var connection = dataSource.getConnection()) {
       boolean originalAutoCommit = connection.getAutoCommit();
       connection.setAutoCommit(false);
       current.set(connection);
 
-      T result = null;
       Throwable failure = null;
       try {
         result = work.execute();
@@ -52,6 +55,8 @@ public final class TransactionManager {
         } catch (SQLException restoreFailure) {
           if (failure != null) {
             failure.addSuppressed(restoreFailure);
+          } else if (committed) {
+            logPostCommitCleanupFailure("restore auto-commit", restoreFailure);
           } else {
             failure = restoreFailure;
           }
@@ -59,18 +64,22 @@ public final class TransactionManager {
       }
 
       if (failure != null) {
-        if (committed) {
-          throw new JdbcException("Transaction committed but auto-commit restoration failed", failure);
-        }
         throw propagate(failure);
       }
-      return result;
     } catch (SQLException failure) {
-      // A try-with-resources close failure after commit must not imply rollback.
-      throw new JdbcException(committed
-          ? "Transaction committed but JDBC connection close failed"
-          : "Cannot manage JDBC transaction", failure);
+      // An exception from close() after a completed commit must not invite a retry.
+      if (committed) {
+        logPostCommitCleanupFailure("close connection", failure);
+      } else {
+        throw new JdbcException("Cannot manage JDBC transaction", failure);
+      }
     }
+    return result;
+  }
+
+  private static void logPostCommitCleanupFailure(String operation, SQLException failure) {
+    LOG.warn("Transaction committed; JDBC cleanup failed while {}: {}", operation, failure.toString());
+    LOG.debug("JDBC cleanup failure after successful commit", failure);
   }
 
   private static RuntimeException propagate(Throwable failure) {
