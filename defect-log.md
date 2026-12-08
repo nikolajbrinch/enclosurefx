@@ -27,7 +27,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
 | EFX-DEF-007 | P2 | MERGED / PR #9; review and JDK 21 stub tests reported | Executor ownership and capacity per workspace |
 | EFX-DEF-008 | P2 | CLOSED / NOT A DEFECT — BY DESIGN; synchronous shutdown hardened, tests pending | Kernel shutdown may block JavaFX thread |
-| EFX-DEF-009 | P2 | OPEN / confirmed risk | JDBC transaction cleanup may mask original failure |
+| EFX-DEF-009 | P2 | IMPLEMENTED ON BRANCH / review revisions; JDK 27 verification pending | JDBC transaction cleanup may mask original failure |
 | EFX-DEF-010 | P3 | OPEN / endpoint semantics to confirm | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
 | EFX-DEF-011 | P1 | MERGED / PR #14; owner reports tests green | Save can overwrite a file created or changed after the user's save decision |
 
@@ -338,25 +338,38 @@ The potential application-exit wait is deliberate, not a demonstrated user-facin
 ## EFX-DEF-009 — JDBC transaction cleanup may mask failures
 
 **Priority:** P2  
-**Status:** OPEN / confirmed risk  
+**Status:** IMPLEMENTED ON BRANCH / revised after review; JDK 27 verification and CI pending  
 **Source:** `enclosurefx-persistence-jdbc/.../TransactionManager.java`, `inTransaction()`  
-**Suggested branch:** `fix/efx-def-009-transaction-cleanup`
+**Branch:** `fix/efx-def-009-transaction-cleanup` (created from `develop` at `c35bc84dd9c6d46bed784ec66d6265fcfb9c6e86`)
 
 ### Problem
 
-Restoring `setAutoCommit(original)` in `finally` can throw an `SQLException`, hiding a primary work/rollback failure or turning a committed transaction into an apparent failure during cleanup.
+Restoring `setAutoCommit(original)` or closing a connection can fail during transaction cleanup. Such failures must not hide a primary work/commit error or cause callers to retry work that has already been committed.
 
-### Proposed fix
+### Decision and failure contract
 
-Preserve the primary failure and attach rollback/cleanup exceptions as suppressed. Separate commit outcome from cleanup failures; guarantee ThreadLocal removal. Check pooled versus non-pooled JDBC connection semantics and avoid suppressing meaningful close failures.
+- **Work failure:** Attempt rollback. Preserve the original unchecked exception or `Error`; wrap a checked failure in `JdbcException` with its original cause. Attach rollback and restoration failures as suppressed exceptions. `try-with-resources` likewise retains a connection-close failure as suppressed on the thrown exception.
+- **Commit throws:** Attempt rollback, retain the commit exception as the cause of a neutral `JdbcException("Transaction failed", ...)`, and attach rollback/restoration failures. **A thrown commit exception does not prove rollback succeeded or even that commit failed on the server. The durable transaction outcome may be unknown.** Do not describe this path as definitely rolled back.
+- **Commit returns normally:** The transaction is treated as committed. If restoring auto-commit and/or closing the connection subsequently raises `SQLException`, log a concise Log4j **WARN** and the stack trace at **DEBUG**, and **return the committed work's result**. Do not retry or rollback committed work, and do not throw a cleanup exception that suggests the save failed. Independent post-commit cleanup failures are each logged.
+- **ThreadLocal cleanup:** Always remove `current` before attempting auto-commit restoration, including error paths. A nested transaction shares the existing connection rather than acquiring or closing another one.
 
-### Acceptance criteria
+### JDBC connection ownership and limitation
 
-- Primary transaction failure remains primary.
-- Cleanup and rollback errors are retained as suppressed causes.
-- ThreadLocal cleanup occurs in every path.
-- A successfully committed transaction followed by cleanup error has documented reporting semantics.
-- Tests inject failures in work, commit, rollback and auto-commit restoration.
+Connections come from a caller-owned `DataSource` and are closed at the end of the outer transaction. The current application uses HSQLDB `JDBCDataSource` with non-pooled connections, but `TransactionManager` remains generic: restore the original auto-commit state before closing. **If a future connection pool is introduced, a failed `setAutoCommit(original)` might return a connection with `autoCommit=false` to that pool.** Pool-specific connection invalidation/eviction (potentially `Connection.abort(...)`) must be reviewed before enabling pooling. Logging alone is not proof that a pooled connection has been safely reset.
+
+### Implementation and regression tests
+
+- Added `log4j-api` to `enclosurefx-persistence-jdbc/pom.xml` and `requires org.apache.logging.log4j` to its module descriptor.
+- Consolidated overlapping tests into `TransactionManagerTest`. Cases cover work exceptions, checked exceptions, `Error`, commit exceptions, rollback/restore/close failure suppression, successful commit followed by restore and/or close failure, nested transactions and ThreadLocal cleanup.
+- Earlier review reported that all 13 tests in the two original test classes passed three times with **JDK 21 and a JUnit stub**. Those results do **not** verify the final implementation, which changes post-commit behavior and consolidates tests.
+- **Verification still required:** Run the full Maven reactor tests on **JDK 27**, confirm CI, and review the revised implementation before marking this defect resolved/merged.
+
+From the repository root, without `install`:
+
+```bash
+mvn -pl enclosurefx-persistence-jdbc -am test
+```
+
 
 ---
 
