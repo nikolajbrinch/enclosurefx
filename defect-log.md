@@ -30,6 +30,8 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-009 | P2 | MERGED / PR #17; develop CI passed on JDK 27 | JDBC transaction cleanup may mask original failure |
 | EFX-DEF-010 | P3 | MERGED / PR #18; owner tests and develop CI passed | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
 | EFX-DEF-011 | P1 | MERGED / PR #14; owner reports tests green | Save can overwrite a file created or changed after the user's save decision |
+| EFX-DEF-012 | P1 | CONFIRMED / implementation started on dedicated branch | Workspace open/read failures are not shown to users |
+| EFX-DEF-013 | P2 (startup lifecycle risk P1) | CONFIRMED / implementation pending agreed branch | Settings persistence failures disrupt workspace and preferences flows |
 
 ### Baseline verification after PR #18
 
@@ -489,3 +491,43 @@ Hard-link creation may be rejected by providers/shares (including FAT32/exFAT an
 | 10 | EFX-DEF-010 | Define frequency endpoint semantics |
 
 Open defects require implementation and regression testing on separately agreed branches. EFX-DEF-001 and EFX-DEF-002 are merged, with recorded PR/CI evidence and owner-reported review and JDK 21 test runs; see their sections for details and the DEF-002 workflow caveat. EFX-DEF-006 is closed by design decision. No merge or release publication is authorized by this document.
+
+---
+
+## EFX-DEF-012 — Workspace open failures are not reported to users
+
+**Priority:** P1  
+**Status:** CONFIRMED / implementation started; regression verification pending  
+**Source:** `WorkspaceWindowManager.openWorkspace(Path)`, `startWorkspace(Stage)`, `WorkspaceFileDialogs`  
+**Branch:** `fix/efx-def-012-workspace-open-errors` (created from `develop` at `46fc8060417439ad49519c0ef5a2bcbe1e9efc52`)
+
+### Problem
+
+When opening a workspace fails due to malformed/newer serialization, access denial, or a concurrent modification detected by `readWorkspaceAtVersion`, the menu/Open Recent path propagates an `IllegalStateException` to the JavaFX event thread without an actionable dialog. Startup restoration logs and opens an empty workspace, but does not tell the user why restoration failed.
+
+### Acceptance criteria
+
+- Display a localized error dialog with the selected path and underlying reason on read/deserialize/version failure; offer retry guidance for concurrent modifications.
+- Both regular Open and Open Recent paths report the error; startup restoration gives clear feedback and retains its empty-workspace fallback.
+- A failed read does not replace an existing workspace or leave a partially opened session/window/controller.
+- Tests cover the failure-handling boundary and message-catalogue parity. Do not mark resolved before JDK 27 verification and review.
+
+---
+
+## EFX-DEF-013 — Settings persistence errors affect workspace lifecycle
+
+**Priority:** P2; **P1 impact for startup restoration/controller consistency**  
+**Status:** CONFIRMED / implementation pending separately agreed fix branch  
+**Source:** `WorkspaceWindowManager.openWorkspace`, `startWorkspace`, `missingWorkspace`; `SettingsController.applyPreferences`; `DefaultApplicationSettingsService.updatePreferences`  
+**Suggested branch:** `fix/efx-def-013-settings-failure-isolation`
+
+### Problem
+
+The recent-workspace settings write can fail after successful workspace reading, aborting Open. During startup, a failure after `showWorkspace` is caught as if workspace restoration failed, and `newWorkspace(stage)` is called while the prior session/controller may still be tracked. Removing a missing recent workspace also writes unguarded. Preference updates mutate in-memory settings before persistence; a persistence failure prevents listeners being notified despite changed live state.
+
+### Acceptance criteria
+
+- Recent-workspace persistence is **best effort** in Open, startup restore, and missing-workspace handling. Log failure without invalidating a successful open, without duplicating windows, and without misrepresenting the underlying read outcome.
+- Preferences commit atomically at the service boundary: persist a candidate first; only on successful persistence replace in-memory settings and notify listeners. On error, retain old preferences and keep the settings dialog open with a localized user-visible error.
+- Regression tests inject settings store write failures into recent-list and preferences flows; verify window/session integrity and listener behavior.
+- Obtain explicit agreement on the dedicated branch before changing application code for DEF-013.
