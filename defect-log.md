@@ -27,8 +27,8 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
 | EFX-DEF-007 | P2 | MERGED / PR #9; review and JDK 21 stub tests reported | Executor ownership and capacity per workspace |
 | EFX-DEF-008 | P2 | CLOSED / NOT A DEFECT — BY DESIGN; synchronous shutdown hardened, tests pending | Kernel shutdown may block JavaFX thread |
-| EFX-DEF-009 | P2 | IMPLEMENTED ON BRANCH / review revisions; JDK 27 verification pending | JDBC transaction cleanup may mask original failure |
-| EFX-DEF-010 | P3 | OPEN / endpoint semantics to confirm | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
+| EFX-DEF-009 | P2 | MERGED / PR #17; final JDK 27 verification not recorded | JDBC transaction cleanup may mask original failure |
+| EFX-DEF-010 | P3 | IMPLEMENTED ON BRANCH / regression tests added; JDK 27 verification pending | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
 | EFX-DEF-011 | P1 | MERGED / PR #14; owner reports tests green | Save can overwrite a file created or changed after the user's save decision |
 
 ---
@@ -338,7 +338,7 @@ The potential application-exit wait is deliberate, not a demonstrated user-facin
 ## EFX-DEF-009 — JDBC transaction cleanup may mask failures
 
 **Priority:** P2  
-**Status:** IMPLEMENTED ON BRANCH / revised after review; JDK 27 verification and CI pending  
+**Status:** MERGED / [PR #17](https://github.com/nikolajbrinch/enclosurefx/pull/17), 2026-12-08; final JDK 27 verification not independently recorded  
 **Source:** `enclosurefx-persistence-jdbc/.../TransactionManager.java`, `inTransaction()`  
 **Branch:** `fix/efx-def-009-transaction-cleanup` (created from `develop` at `c35bc84dd9c6d46bed784ec66d6265fcfb9c6e86`)
 
@@ -362,7 +362,7 @@ Connections come from a caller-owned `DataSource` and are closed at the end of t
 - Added `log4j-api` to `enclosurefx-persistence-jdbc/pom.xml` and `requires org.apache.logging.log4j` to its module descriptor.
 - Consolidated overlapping tests into `TransactionManagerTest`. Cases cover work exceptions, checked exceptions, `Error`, commit exceptions, rollback/restore/close failure suppression, successful commit followed by restore and/or close failure, nested transactions and ThreadLocal cleanup.
 - Earlier review reported that all 13 tests in the two original test classes passed three times with **JDK 21 and a JUnit stub**. Those results do **not** verify the final implementation, which changes post-commit behavior and consolidates tests.
-- **Verification still required:** Run the full Maven reactor tests on **JDK 27**, confirm CI, and review the revised implementation before marking this defect resolved/merged.
+- **Merge:** [PR #17](https://github.com/nikolajbrinch/enclosurefx/pull/17) was merged into `develop` on 2026-12-08 at 19:07:36 UTC. **Verification:** Final revised implementation has no separately recorded local JDK 27 result in this log. Merge status must not be confused with completed local verification.
 
 From the repository root, without `install`:
 
@@ -376,24 +376,32 @@ mvn -pl enclosurefx-persistence-jdbc -am test
 ## EFX-DEF-010 — Audio frequency sweep endpoint
 
 **Priority:** P3  
-**Status:** OPEN / endpoint contract unconfirmed  
-**Source:** `FrequencySweeps.AUDIO`, `FrequencySweep.frequencies()`  
-**Suggested branch:** `fix/efx-def-010-frequency-endpoint`
+**Status:** IMPLEMENTED ON BRANCH / regression tests added; JDK 27 verification pending  
+**Source:** `FrequencySweeps.AUDIO`, `FrequencySweep.frequencies()`, `FrequencySweepCalculator.calculate()`  
+**Branch:** `fix/efx-def-010-frequency-endpoint` (created from `develop` at `3a71b62ffda898955bb656e244f06f9b8a30844b`)
 
 ### Problem
 
-The sweep is configured for 5–20,000 Hz at 24 points/octave, but multiplicative stepping stops when the next sample exceeds the maximum. This does **not guarantee** that exactly 20,000 Hz is sampled.
+The audio frequency sweep uses multiplicative stepping from 5 Hz towards 20,000 Hz at 24 points per octave. A calculated next point can overshoot the upper bound without ever generating an exact 20,000 Hz sample. The original record method and calculator duplicated the step logic and had different progress checks.
 
-### Proposed fix
+### Decision and implementation
 
-First specify whether `maximum` is an inclusive sample or only an upper limit. If inclusive, append the exact endpoint when missing (without duplication), preserving strictly increasing frequencies across numeric backends.
+- **Inclusive endpoints:** Both the supplied minimum and maximum frequency are always included as the **exact original `Frequency` values**, not approximations obtained by repeated multiplication. If minimum and maximum compare equal in the evaluator, return a single sample.
+- Intermediate frequencies follow geometric stepping by `2^(1/pointsPerOctave)` and must be **strictly increasing** in the numeric backend. If the evaluator cannot make progress, throw `ArithmeticException` rather than loop forever.
+- Require a strictly positive frequency range with `minimum <= maximum` and `pointsPerOctave > 0`. Reject invalid ranges or resolutions.
+- `FrequencySweep.frequencies()` owns the calculation. `FrequencySweepCalculator.calculate()` delegates to this single implementation so the two public APIs share the same semantics.
+- Tests cover the standard 5–20,000 Hz AUDIO sweep, exact-octave endpoints (no duplicates), equal endpoints, short and non-octave ranges, invalid ranges, calculator parity and strictly increasing samples using `DoubleEvaluator` and `BigDecimalEvaluator(MathContext.DECIMAL128)`.
 
-### Acceptance criteria
+### Verification
 
-- Endpoint semantics are documented and tested.
-- Frequency samples are increasing with no duplicates.
-- The endpoint is included when that is the chosen contract.
-- Test multiple ranges and precision evaluators.
+Changes and regression tests are committed only to the agreed branch. **JDK 27 Maven tests and CI have not yet been run or independently confirmed.** Do not mark as merged or verified.
+
+From the repository root:
+
+```bash
+mvn -pl enclosurefx-physics -am test
+```
+
 
 ---
 
