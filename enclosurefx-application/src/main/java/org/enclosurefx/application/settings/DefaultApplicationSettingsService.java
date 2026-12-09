@@ -33,12 +33,9 @@ public final class DefaultApplicationSettingsService
 
   @Override
   public void updatePreferences(ApplicationPreferences preferences) {
-    settings = new ApplicationSettings(
-        preferences,
-        settings.state()
-    );
-
-    save();
+    var updated = new ApplicationSettings(preferences, settings.state());
+    store.save(updated);
+    settings = updated;
 
     preferencesListeners.forEach(
         listener -> listener.accept(preferences)
@@ -92,15 +89,8 @@ public final class DefaultApplicationSettingsService
   }
 
   private void updateState(ApplicationState state) {
-    settings = new ApplicationSettings(
-        settings.preferences(),
-        state
-    );
-
-    save();
-  }
-
-  private void save() {
-    store.save(settings);
+    var updated = new ApplicationSettings(settings.preferences(), state);
+    store.save(updated);
+    settings = updated;
   }
 }
