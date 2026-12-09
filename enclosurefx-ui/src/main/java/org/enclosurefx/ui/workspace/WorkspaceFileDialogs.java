@@ -16,6 +16,9 @@ public interface WorkspaceFileDialogs {
 
   void showWorkspaceSaveError(Window owner, Path path, Throwable cause);
 
+  /** Report a workspace read failure without changing the open workspace. */
+  void showWorkspaceOpenError(Window owner, Path path, Throwable cause);
+
   /** The native Save As chooser already confirms replacement; do not prompt twice. */
   SaveConflictChoice confirmWorkspaceSaveConflict(Window owner, Path destination);
 
