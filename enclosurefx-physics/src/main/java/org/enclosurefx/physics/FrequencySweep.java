@@ -46,13 +46,16 @@ public record FrequencySweep(
       throw new ArithmeticException("Frequency sweep factor does not progress");
     }
 
+    // Reserve at least half a logarithmic step for the exact upper endpoint.
+    // This also avoids near-duplicate endpoints caused by rounding at grid points.
+    var halfStepFactor = evaluator.sqrt(factor);
     var current = minimumHz;
     while (true) {
       var next = evaluator.multiply(current, factor);
       if (evaluator.compare(next, current) <= 0) {
         throw new ArithmeticException("Frequency sweep does not progress");
       }
-      if (evaluator.compare(next, maximumHz) >= 0) {
+      if (evaluator.compare(evaluator.multiply(next, halfStepFactor), maximumHz) >= 0) {
         break;
       }
       frequencies.add(Frequency.hertz(evaluator.toValue(next)));
