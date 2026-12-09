@@ -28,7 +28,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-007 | P2 | MERGED / PR #9; review and JDK 21 stub tests reported | Executor ownership and capacity per workspace |
 | EFX-DEF-008 | P2 | CLOSED / NOT A DEFECT — BY DESIGN; synchronous shutdown hardened, tests pending | Kernel shutdown may block JavaFX thread |
 | EFX-DEF-009 | P2 | MERGED / PR #17; final JDK 27 verification not recorded | JDBC transaction cleanup may mask original failure |
-| EFX-DEF-010 | P3 | IMPLEMENTED ON BRANCH / half-step tests added; final JDK 27 verification pending | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
+| EFX-DEF-010 | P3 | IMPLEMENTED / TESTS PASSED / READY FOR PR | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
 | EFX-DEF-011 | P1 | MERGED / PR #14; owner reports tests green | Save can overwrite a file created or changed after the user's save decision |
 
 ---
@@ -376,7 +376,7 @@ mvn -pl enclosurefx-persistence-jdbc -am test
 ## EFX-DEF-010 — Audio frequency sweep endpoint
 
 **Priority:** P3  
-**Status:** IMPLEMENTED ON BRANCH / half-step review fix and regression tests added; final JDK 27 verification pending  
+**Status:** IMPLEMENTED / TESTS PASSED / READY FOR PR (not merged)  
 **Source:** `FrequencySweeps.AUDIO`, `FrequencySweep.frequencies()`, `FrequencySweepCalculator.calculate()`  
 **Branch:** `fix/efx-def-010-frequency-endpoint` (created from `develop` at `3a71b62ffda898955bb656e244f06f9b8a30844b`)
 
@@ -391,13 +391,13 @@ The audio frequency sweep uses multiplicative stepping from 5 Hz towards 20,000 
 - **Exception:** If the entire specified range is narrower than half a geometric step, retain both exact endpoints (two samples); the minimum-spacing rule is mathematically impossible for that special case. If minimum equals maximum, retain one sample.
 - Require a strictly positive frequency range with `minimum <= maximum` and `pointsPerOctave > 0`. Reject invalid ranges or resolutions.
 - `FrequencySweep.frequencies()` owns the calculation. `FrequencySweepCalculator.calculate()` delegates to this single implementation so the two public APIs share the same semantics.
-- The 5–20,000 Hz AUDIO sweep is expected to change from **289 to 288 samples**, adjusting the final graph interval and potentially slightly changing results calculated at the upper end of a curve.
+- **Final decision:** The 5–20,000 Hz AUDIO sweep changes from **289 to 288 samples**, preserving the exact 20,000 Hz endpoint while eliminating the too-short final interval. This adjusts the final graph interval and may slightly change results calculated at the upper end of a curve.
 - Tests cover AUDIO and its 288-point count, 20–20,480 Hz @ 24 points/octave, 1–1,024 Hz @ 3 points/octave, short 100–101 Hz @ 24 points/octave, exact endpoints, invalid inputs, calculator parity and strictly increasing samples using `DoubleEvaluator` and `BigDecimalEvaluator(MathContext.DECIMAL128)`.
 - **Numeric boundary caveat:** Exact half-step tie cases can round differently between double and BigDecimal, so equal sample counts across backends are asserted **for the tested intervals**, not promised universally. Iterative multiplication is intentionally retained in this fix.
 
 ### Verification
 
-The owner reported the initial six tests green before the half-step review correction. Changes and expanded regression tests are committed only to the agreed branch. **The final revision still needs a fresh JDK 27 Maven run, review and CI verification.** Do not mark as merged or fully verified.
+**Owner verification (2026-12-09):** The owner reports green tests after the final half-step correction and expanded regression suite, following the JDK 27 Maven test instructions below. Test execution was owner-reported, not run through this GitHub connector. **Ready for PR**, but not merged; separate CI/PR verification remains pending.
 
 From the repository root:
 
