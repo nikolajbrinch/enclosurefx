@@ -27,8 +27,8 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
 | EFX-DEF-007 | P2 | MERGED / PR #9; review and JDK 21 stub tests reported | Executor ownership and capacity per workspace |
 | EFX-DEF-008 | P2 | CLOSED / NOT A DEFECT — BY DESIGN; synchronous shutdown hardened, tests pending | Kernel shutdown may block JavaFX thread |
-| EFX-DEF-009 | P2 | OPEN / confirmed risk | JDBC transaction cleanup may mask original failure |
-| EFX-DEF-010 | P3 | OPEN / endpoint semantics to confirm | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
+| EFX-DEF-009 | P2 | MERGED / PR #17; final JDK 27 verification not recorded | JDBC transaction cleanup may mask original failure |
+| EFX-DEF-010 | P3 | IMPLEMENTED / TESTS PASSED / READY FOR PR | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
 | EFX-DEF-011 | P1 | MERGED / PR #14; owner reports tests green | Save can overwrite a file created or changed after the user's save decision |
 
 ---
@@ -338,49 +338,73 @@ The potential application-exit wait is deliberate, not a demonstrated user-facin
 ## EFX-DEF-009 — JDBC transaction cleanup may mask failures
 
 **Priority:** P2  
-**Status:** OPEN / confirmed risk  
+**Status:** MERGED / [PR #17](https://github.com/nikolajbrinch/enclosurefx/pull/17), 2026-12-08; final JDK 27 verification not independently recorded  
 **Source:** `enclosurefx-persistence-jdbc/.../TransactionManager.java`, `inTransaction()`  
-**Suggested branch:** `fix/efx-def-009-transaction-cleanup`
+**Branch:** `fix/efx-def-009-transaction-cleanup` (created from `develop` at `c35bc84dd9c6d46bed784ec66d6265fcfb9c6e86`)
 
 ### Problem
 
-Restoring `setAutoCommit(original)` in `finally` can throw an `SQLException`, hiding a primary work/rollback failure or turning a committed transaction into an apparent failure during cleanup.
+Restoring `setAutoCommit(original)` or closing a connection can fail during transaction cleanup. Such failures must not hide a primary work/commit error or cause callers to retry work that has already been committed.
 
-### Proposed fix
+### Decision and failure contract
 
-Preserve the primary failure and attach rollback/cleanup exceptions as suppressed. Separate commit outcome from cleanup failures; guarantee ThreadLocal removal. Check pooled versus non-pooled JDBC connection semantics and avoid suppressing meaningful close failures.
+- **Work failure:** Attempt rollback. Preserve the original unchecked exception or `Error`; wrap a checked failure in `JdbcException` with its original cause. Attach rollback and restoration failures as suppressed exceptions. `try-with-resources` likewise retains a connection-close failure as suppressed on the thrown exception.
+- **Commit throws:** Attempt rollback, retain the commit exception as the cause of a neutral `JdbcException("Transaction failed", ...)`, and attach rollback/restoration failures. **A thrown commit exception does not prove rollback succeeded or even that commit failed on the server. The durable transaction outcome may be unknown.** Do not describe this path as definitely rolled back.
+- **Commit returns normally:** The transaction is treated as committed. If restoring auto-commit and/or closing the connection subsequently raises `SQLException`, log a concise Log4j **WARN** and the stack trace at **DEBUG**, and **return the committed work's result**. Do not retry or rollback committed work, and do not throw a cleanup exception that suggests the save failed. Independent post-commit cleanup failures are each logged.
+- **ThreadLocal cleanup:** Always remove `current` before attempting auto-commit restoration, including error paths. A nested transaction shares the existing connection rather than acquiring or closing another one.
 
-### Acceptance criteria
+### JDBC connection ownership and limitation
 
-- Primary transaction failure remains primary.
-- Cleanup and rollback errors are retained as suppressed causes.
-- ThreadLocal cleanup occurs in every path.
-- A successfully committed transaction followed by cleanup error has documented reporting semantics.
-- Tests inject failures in work, commit, rollback and auto-commit restoration.
+Connections come from a caller-owned `DataSource` and are closed at the end of the outer transaction. The current application uses HSQLDB `JDBCDataSource` with non-pooled connections, but `TransactionManager` remains generic: restore the original auto-commit state before closing. **If a future connection pool is introduced, a failed `setAutoCommit(original)` might return a connection with `autoCommit=false` to that pool.** Pool-specific connection invalidation/eviction (potentially `Connection.abort(...)`) must be reviewed before enabling pooling. Logging alone is not proof that a pooled connection has been safely reset.
+
+### Implementation and regression tests
+
+- Added `log4j-api` to `enclosurefx-persistence-jdbc/pom.xml` and `requires org.apache.logging.log4j` to its module descriptor.
+- Consolidated overlapping tests into `TransactionManagerTest`. Cases cover work exceptions, checked exceptions, `Error`, commit exceptions, rollback/restore/close failure suppression, successful commit followed by restore and/or close failure, nested transactions and ThreadLocal cleanup.
+- Earlier review reported that all 13 tests in the two original test classes passed three times with **JDK 21 and a JUnit stub**. Those results do **not** verify the final implementation, which changes post-commit behavior and consolidates tests.
+- **Merge:** [PR #17](https://github.com/nikolajbrinch/enclosurefx/pull/17) was merged into `develop` on 2026-12-08 at 19:07:36 UTC. **Verification:** Final revised implementation has no separately recorded local JDK 27 result in this log. Merge status must not be confused with completed local verification.
+
+From the repository root, without `install`:
+
+```bash
+mvn -pl enclosurefx-persistence-jdbc -am test
+```
+
 
 ---
 
 ## EFX-DEF-010 — Audio frequency sweep endpoint
 
 **Priority:** P3  
-**Status:** OPEN / endpoint contract unconfirmed  
-**Source:** `FrequencySweeps.AUDIO`, `FrequencySweep.frequencies()`  
-**Suggested branch:** `fix/efx-def-010-frequency-endpoint`
+**Status:** IMPLEMENTED / TESTS PASSED / READY FOR PR (not merged)  
+**Source:** `FrequencySweeps.AUDIO`, `FrequencySweep.frequencies()`, `FrequencySweepCalculator.calculate()`  
+**Branch:** `fix/efx-def-010-frequency-endpoint` (created from `develop` at `3a71b62ffda898955bb656e244f06f9b8a30844b`)
 
 ### Problem
 
-The sweep is configured for 5–20,000 Hz at 24 points/octave, but multiplicative stepping stops when the next sample exceeds the maximum. This does **not guarantee** that exactly 20,000 Hz is sampled.
+The audio frequency sweep uses multiplicative stepping from 5 Hz towards 20,000 Hz at 24 points per octave. A calculated next point can overshoot the upper bound without ever generating an exact 20,000 Hz sample. The original record method and calculator duplicated the step logic and had different progress checks.
 
-### Proposed fix
+### Decision and implementation
 
-First specify whether `maximum` is an inclusive sample or only an upper limit. If inclusive, append the exact endpoint when missing (without duplication), preserving strictly increasing frequencies across numeric backends.
+- **Inclusive endpoints:** Both the supplied minimum and maximum frequency are always included as the **exact original `Frequency` values**, not approximations obtained by repeated multiplication. If minimum and maximum compare equal in the evaluator, return a single sample.
+- Intermediate frequencies follow geometric stepping by `2^(1/pointsPerOctave)` and must be **strictly increasing** in the numeric backend. Reserve at least **half a nominal geometric step** before the exact maximum: if the *next* candidate multiplied by `2^(1/(2·pointsPerOctave))` reaches or exceeds the maximum, omit that candidate and append the exact maximum instead. This prevents a final near-duplicate caused by rounding on the frequency grid. If the evaluator cannot make progress, throw `ArithmeticException` rather than loop forever.
+- **Exception:** If the entire specified range is narrower than half a geometric step, retain both exact endpoints (two samples); the minimum-spacing rule is mathematically impossible for that special case. If minimum equals maximum, retain one sample.
+- Require a strictly positive frequency range with `minimum <= maximum` and `pointsPerOctave > 0`. Reject invalid ranges or resolutions.
+- `FrequencySweep.frequencies()` owns the calculation. `FrequencySweepCalculator.calculate()` delegates to this single implementation so the two public APIs share the same semantics.
+- **Final decision:** The 5–20,000 Hz AUDIO sweep changes from **289 to 288 samples**, preserving the exact 20,000 Hz endpoint while eliminating the too-short final interval. This adjusts the final graph interval and may slightly change results calculated at the upper end of a curve.
+- Tests cover AUDIO and its 288-point count, 20–20,480 Hz @ 24 points/octave, 1–1,024 Hz @ 3 points/octave, short 100–101 Hz @ 24 points/octave, exact endpoints, invalid inputs, calculator parity and strictly increasing samples using `DoubleEvaluator` and `BigDecimalEvaluator(MathContext.DECIMAL128)`.
+- **Numeric boundary caveat:** Exact half-step tie cases can round differently between double and BigDecimal, so equal sample counts across backends are asserted **for the tested intervals**, not promised universally. Iterative multiplication is intentionally retained in this fix.
 
-### Acceptance criteria
+### Verification
 
-- Endpoint semantics are documented and tested.
-- Frequency samples are increasing with no duplicates.
-- The endpoint is included when that is the chosen contract.
-- Test multiple ranges and precision evaluators.
+**Owner verification (2026-12-09):** The owner reports green tests after the final half-step correction and expanded regression suite, following the JDK 27 Maven test instructions below. Test execution was owner-reported, not run through this GitHub connector. **Ready for PR**, but not merged; separate CI/PR verification remains pending.
+
+From the repository root:
+
+```bash
+mvn -pl enclosurefx-physics -am test
+```
+
 
 ---
 
