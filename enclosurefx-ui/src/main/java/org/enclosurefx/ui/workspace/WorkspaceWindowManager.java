@@ -19,7 +19,6 @@ import org.apache.logging.log4j.Logger;
 import org.enclosurefx.application.context.ApplicationContext;
 import org.enclosurefx.application.platform.ApplicationFiles;
 import org.enclosurefx.application.workspace.WorkspaceSession;
-import org.enclosurefx.platform.filesystem.FileConflictException;
 import org.enclosurefx.platform.filesystem.FileVersion;
 import org.enclosurefx.ui.actions.ApplicationActions;
 import org.enclosurefx.ui.menu.MenuBarConfigurer;
@@ -87,17 +86,21 @@ public final class WorkspaceWindowManager {
         if (Files.notExists(path)) {
           settings.removeRecentWorkspace(path);
         } else if (Files.isRegularFile(path)) {
+          final WorkspaceOpenOperation.OpenedWorkspace opened;
           try {
-            var opened = readWorkspaceAtVersion(path);
-            var session = WorkspaceSession.open(opened.workspace(), path);
-            savedFileVersions.put(session, opened.version());
-            showWorkspace(stage, session);
-            settings.addRecentWorkspace(path);
-            return;
+            opened = readWorkspaceAtVersion(path);
           } catch (IOException | RuntimeException exception) {
             LOG.warn("Could not restore recent workspace {}; starting with an empty workspace",
                 path, exception);
+            fileDialogs.showWorkspaceOpenError(stage, path, exception);
+            newWorkspace(stage);
+            return;
           }
+          var session = WorkspaceSession.open(opened.workspace(), path);
+          savedFileVersions.put(session, opened.version());
+          showWorkspace(stage, session);
+          settings.addRecentWorkspace(path);
+          return;
         }
       }
     }
@@ -130,7 +133,7 @@ public final class WorkspaceWindowManager {
     }
 
     var reusable = findReusableWorkspace();
-    final OpenedWorkspace opened;
+    final WorkspaceOpenOperation.OpenedWorkspace opened;
     try {
       opened = readWorkspaceAtVersion(normalizedPath);
     } catch (IOException | RuntimeException exception) {
@@ -139,7 +142,10 @@ public final class WorkspaceWindowManager {
         missingWorkspace(normalizedPath);
         return;
       }
-      throw new IllegalStateException("Could not read stable workspace " + normalizedPath, exception);
+      LOG.warn("Could not open workspace {}", normalizedPath, exception);
+      fileDialogs.showWorkspaceOpenError(windows.values().stream().findFirst().orElse(null),
+          normalizedPath, exception);
+      return;
     }
     var session = WorkspaceSession.open(opened.workspace(), normalizedPath);
     savedFileVersions.put(session, opened.version());
@@ -154,16 +160,8 @@ public final class WorkspaceWindowManager {
     showWorkspace(new Stage(), session);
   }
 
-  private record OpenedWorkspace(Workspace workspace, FileVersion version) {}
-
-  private OpenedWorkspace readWorkspaceAtVersion(Path path) throws IOException {
-    var before = FileVersion.capture(path);
-    if (!before.exists()) {
-      throw new FileConflictException(path, "The selected workspace no longer exists");
-    }
-    var workspace = applicationContext.getWorkspaceSerializer().read(path);
-    before.verifyUnchanged(path);
-    return new OpenedWorkspace(workspace, before);
+  private WorkspaceOpenOperation.OpenedWorkspace readWorkspaceAtVersion(Path path) throws IOException {
+    return WorkspaceOpenOperation.readAtVersion(path, applicationContext.getWorkspaceSerializer());
   }
 
   private void missingWorkspace(Path path) {
