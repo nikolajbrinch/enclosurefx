@@ -25,11 +25,15 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-004 | P1 | MERGED / PR #11; develop CI passed | Workspace save is not atomic |
 | EFX-DEF-005 | P1 | MERGED / PR #13; owner reports tests green | Save failures and settings persistence |
 | EFX-DEF-006 | P1 | CLOSED / NOT A DEFECT — BY DESIGN | Intentional permissive decimal input grammar |
-| EFX-DEF-007 | P2 | MERGED / PR #9; review and JDK 21 stub tests reported | Executor ownership and capacity per workspace |
-| EFX-DEF-008 | P2 | CLOSED / NOT A DEFECT — BY DESIGN; synchronous shutdown hardened, tests pending | Kernel shutdown may block JavaFX thread |
-| EFX-DEF-009 | P2 | MERGED / PR #17; final JDK 27 verification not recorded | JDBC transaction cleanup may mask original failure |
-| EFX-DEF-010 | P3 | IMPLEMENTED / TESTS PASSED / READY FOR PR | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
+| EFX-DEF-007 | P2 | MERGED / PR #9; develop CI passed on JDK 27 | Executor ownership and capacity per workspace |
+| EFX-DEF-008 | P2 | CLOSED / BY DESIGN; hardening merged PR #16; develop CI passed | Kernel shutdown may block JavaFX thread |
+| EFX-DEF-009 | P2 | MERGED / PR #17; develop CI passed on JDK 27 | JDBC transaction cleanup may mask original failure |
+| EFX-DEF-010 | P3 | MERGED / PR #18; owner tests and develop CI passed | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
 | EFX-DEF-011 | P1 | MERGED / PR #14; owner reports tests green | Save can overwrite a file created or changed after the user's save decision |
+
+### Baseline verification after PR #18
+
+On 2026-12-09, GitHub Actions [Build run 48282653319](https://github.com/nikolajbrinch/enclosurefx/actions/runs/48282653319) completed **successfully** for `develop` at `46fc8060417439ad49519c0ef5a2bcbe1e9efc52`. Verification jobs succeeded on Windows x64, Linux x64, macOS x64 and macOS ARM64 (plus experimental Linux ARM64); packaging jobs succeeded on Windows x64, Linux x64 and both macOS architectures. This supports the integrated automated build status of the merged DEF-001–011 code, but does **not** substitute for manual alpha acceptance testing of workspace file conflicts, read-only destinations, exFAT/SMB atomic-move fallbacks or multi-window scheduling. The 2026-12-08 CI failure on the earlier `3a71b62` develop commit was superseded by this later successful run.
 
 ---
 
@@ -270,7 +274,7 @@ No fix to calculation or input semantics is required.
 ## EFX-DEF-007 — Executor ownership per workspace
 
 **Priority:** P2  
-**Status:** MERGED into `develop` via PR #9 (`ad0848f530909e0d0f8a405616d08027c6b39233`); review and JDK 21 stub tests reported  
+**Status:** MERGED into `develop` via PR #9 (`ad0848f530909e0d0f8a405616d08027c6b39233`); develop JDK 27 CI passed  
 **Source:** Workspace initialization and `DefaultKernel.create()`  
 **Suggested branch:** `fix/efx-def-007-executor-ownership`
 
@@ -299,7 +303,7 @@ Use one application-owned kernel shared across workspaces, with workspace-local 
 
 ### Verification status
 
-Both tests in `ApplicationContextKernelTest` were executed by the reviewer with JDK 21 using a stub instead of JUnit; both passed in five consecutive runs. The isolation test subsequently gained `@Timeout(10)` and explicit latch release in `finally`; no later test run was reported. PR #9 was merged into `develop` (merge commit `ad0848f530909e0d0f8a405616d08027c6b39233`). Full JDK 27 build/CI outcome has not been independently confirmed here. The JavaFX wiring was reviewed statically, not tested end-to-end.
+Both tests in `ApplicationContextKernelTest` were executed by the reviewer with JDK 21 using a stub instead of JUnit; both passed in five consecutive runs. The isolation test subsequently gained `@Timeout(10)` and explicit latch release in `finally`; no later test run was reported. PR #9 was merged into `develop` (merge commit `ad0848f530909e0d0f8a405616d08027c6b39233`). Subsequent `develop` CI completed successfully on JDK 27 at `46fc806` (run 48282653319; Windows x64, Linux x64 and macOS x64/ARM64 verification jobs). The original JDK 21 stub-test result remains separate; JavaFX wiring was reviewed statically, not manually tested end-to-end.
 
 **Follow-up:** EFX-DEF-008 (shutdown responsiveness) and EFX-DEF-003 (queue/cancellation scheduling).
 
@@ -309,7 +313,7 @@ Both tests in `ApplicationContextKernelTest` were executed by the reviewer with 
 ## EFX-DEF-008 — Potentially blocking application kernel shutdown
 
 **Priority:** P2  
-**Status:** CLOSED / NOT A DEFECT — BY DESIGN; synchronous shutdown hardening implemented on branch, JDK 27 tests pending  
+**Status:** CLOSED / NOT A DEFECT — BY DESIGN; synchronous shutdown hardening MERGED via [PR #16](https://github.com/nikolajbrinch/enclosurefx/pull/16); develop CI passed  
 **Source:** `EnclosureFxApplication.stop()`, `ApplicationShutdown.close()`, `ApplicationContext.close()`  
 **Branch:** `fix/efx-def-008-shutdown-hardening` (created from `develop` at `70db03322e5831e87df1a08b02921aec1194f2e0`)
 
@@ -328,7 +332,7 @@ The potential application-exit wait is deliberate, not a demonstrated user-facin
 - If the first close attempt fails, the first caller receives the failure. A later call returns without retrying partially closed resources. This is an **at-most-once close attempt**, not a guarantee of successful cleanup after an error.
 - Keep the original kernel-then-database order and attempt database closure even if kernel closure throws. JavaFX `stop()` invokes a small synchronous `ApplicationShutdown` helper, which logs a runtime shutdown failure via Log4j rather than throwing it through the JavaFX lifecycle.
 - Tests added for two concurrent close callers blocked on a slow database close, one-time cleanup, failed-close/no-retry behavior, and error handling through the JavaFX-independent shutdown boundary.
-- **Verification status:** Code and tests are committed on the feature branch only. JDK 27 Maven tests and CI are **not yet run or verified**; no PR or merge has been performed.
+- **Merge/verification:** Hardening merged via [PR #16](https://github.com/nikolajbrinch/enclosurefx/pull/16) at `c35bc84dd9c6d46bed784ec66d6265fcfb9c6e86`. Subsequent `develop` CI passed on JDK 27 at `46fc806` (run 48282653319), including Windows, Linux and macOS verification jobs. This is automated verification, not a manual test of application shutdown.
 
 **Dependencies:** EFX-DEF-007 provides application-level ownership of the shared kernel; EFX-DEF-003 provides queue cancellation and the measured vented latency context.
 
@@ -338,7 +342,7 @@ The potential application-exit wait is deliberate, not a demonstrated user-facin
 ## EFX-DEF-009 — JDBC transaction cleanup may mask failures
 
 **Priority:** P2  
-**Status:** MERGED / [PR #17](https://github.com/nikolajbrinch/enclosurefx/pull/17), 2026-12-08; final JDK 27 verification not independently recorded  
+**Status:** MERGED / [PR #17](https://github.com/nikolajbrinch/enclosurefx/pull/17), 2026-12-08; subsequent develop JDK 27 CI passed  
 **Source:** `enclosurefx-persistence-jdbc/.../TransactionManager.java`, `inTransaction()`  
 **Branch:** `fix/efx-def-009-transaction-cleanup` (created from `develop` at `c35bc84dd9c6d46bed784ec66d6265fcfb9c6e86`)
 
@@ -362,7 +366,7 @@ Connections come from a caller-owned `DataSource` and are closed at the end of t
 - Added `log4j-api` to `enclosurefx-persistence-jdbc/pom.xml` and `requires org.apache.logging.log4j` to its module descriptor.
 - Consolidated overlapping tests into `TransactionManagerTest`. Cases cover work exceptions, checked exceptions, `Error`, commit exceptions, rollback/restore/close failure suppression, successful commit followed by restore and/or close failure, nested transactions and ThreadLocal cleanup.
 - Earlier review reported that all 13 tests in the two original test classes passed three times with **JDK 21 and a JUnit stub**. Those results do **not** verify the final implementation, which changes post-commit behavior and consolidates tests.
-- **Merge:** [PR #17](https://github.com/nikolajbrinch/enclosurefx/pull/17) was merged into `develop` on 2026-12-08 at 19:07:36 UTC. **Verification:** Final revised implementation has no separately recorded local JDK 27 result in this log. Merge status must not be confused with completed local verification.
+- **Merge:** [PR #17](https://github.com/nikolajbrinch/enclosurefx/pull/17) was merged into `develop` on 2026-12-08 at 19:07:36 UTC. **Verification:** Subsequent `develop` CI passed on JDK 27 at `46fc806` (run 48282653319), covering the merged code. A separate local run of the final tests is not recorded here; automated CI and local verification are distinct.
 
 From the repository root, without `install`:
 
@@ -376,7 +380,7 @@ mvn -pl enclosurefx-persistence-jdbc -am test
 ## EFX-DEF-010 — Audio frequency sweep endpoint
 
 **Priority:** P3  
-**Status:** IMPLEMENTED / TESTS PASSED / READY FOR PR (not merged)  
+**Status:** MERGED into `develop` via [PR #18](https://github.com/nikolajbrinch/enclosurefx/pull/18), commit `46fc8060417439ad49519c0ef5a2bcbe1e9efc52`; owner tests and develop JDK 27 CI passed  
 **Source:** `FrequencySweeps.AUDIO`, `FrequencySweep.frequencies()`, `FrequencySweepCalculator.calculate()`  
 **Branch:** `fix/efx-def-010-frequency-endpoint` (created from `develop` at `3a71b62ffda898955bb656e244f06f9b8a30844b`)
 
@@ -397,7 +401,7 @@ The audio frequency sweep uses multiplicative stepping from 5 Hz towards 20,000 
 
 ### Verification
 
-**Owner verification (2026-12-09):** The owner reports green tests after the final half-step correction and expanded regression suite, following the JDK 27 Maven test instructions below. Test execution was owner-reported, not run through this GitHub connector. **Ready for PR**, but not merged; separate CI/PR verification remains pending.
+**Owner verification (2026-12-09):** The owner reports green tests after the final half-step correction and expanded regression suite, following the JDK 27 Maven test instructions below. Test execution was owner-reported, not run through this GitHub connector. **Merged via [PR #18](https://github.com/nikolajbrinch/enclosurefx/pull/18)** on 2026-12-09 at 10:35:12 UTC. Subsequent `develop` JDK 27 CI passed (run 48282653319), with successful Windows, Linux and macOS verification and packaging jobs. The owner's green local tests remain owner-reported.
 
 From the repository root:
 
