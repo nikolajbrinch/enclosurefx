@@ -30,7 +30,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-009 | P2 | MERGED / PR #17; develop CI passed on JDK 27 | JDBC transaction cleanup may mask original failure |
 | EFX-DEF-010 | P3 | MERGED / PR #18; owner tests and develop CI passed | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
 | EFX-DEF-011 | P1 | MERGED / PR #14; owner reports tests green | Save can overwrite a file created or changed after the user's save decision |
-| EFX-DEF-012 | P1 | CONFIRMED / implementation started on dedicated branch | Workspace open/read failures are not shown to users |
+| EFX-DEF-012 | P1 | IMPLEMENTED / regression tests added; CI pending | Workspace open/read failures are not shown to users |
 | EFX-DEF-013 | P2 (startup lifecycle risk P1) | CONFIRMED / implementation pending agreed branch | Settings persistence failures disrupt workspace and preferences flows |
 
 ### Baseline verification after PR #18
@@ -497,7 +497,7 @@ Open defects require implementation and regression testing on separately agreed 
 ## EFX-DEF-012 — Workspace open failures are not reported to users
 
 **Priority:** P1  
-**Status:** CONFIRMED / implementation started; regression verification pending  
+**Status:** IMPLEMENTED / regression tests added; JDK 27 CI and review pending  
 **Source:** `WorkspaceWindowManager.openWorkspace(Path)`, `startWorkspace(Stage)`, `WorkspaceFileDialogs`  
 **Branch:** `fix/efx-def-012-workspace-open-errors` (created from `develop` at `46fc8060417439ad49519c0ef5a2bcbe1e9efc52`)
 
@@ -511,6 +511,15 @@ When opening a workspace fails due to malformed/newer serialization, access deni
 - Both regular Open and Open Recent paths report the error; startup restoration gives clear feedback and retains its empty-workspace fallback.
 - A failed read does not replace an existing workspace or leave a partially opened session/window/controller.
 - Tests cover the failure-handling boundary and message-catalogue parity. Do not mark resolved before JDK 27 verification and review.
+
+### Implementation and failure policy
+
+- Implemented `WorkspaceOpenOperation.readAtVersion` as a testable read/version-check boundary; existing windows are not replaced on read failure.
+- Regular Open and Open Recent now carry the originating workspace window into error reporting. Startup restoration shows a localized read-error dialog and opens an empty workspace instead of throwing on the JavaFX event thread.
+- English and Danish error dialogs include the selected path and deepest exception message; localized `.properties` text uses a single escaped `\\n` to render a real line break.
+- **Decision:** Preserve unreadable recent-workspace entries on startup instead of removing them automatically. In particular, a disconnected NAS/SMB share or temporary permission problem can be recoverable. The user may see the dialog again on subsequent starts while automatic restore remains enabled. A missing file follows the existing missing-file removal behavior, unless the failure only becomes apparent after the preflight check.
+- Added `WorkspaceOpenOperationTest` covering missing paths, serializer failures, concurrent file modification, and successful stable reads. These tests are not a substitute for a manual JavaFX dialog/restore test. **JDK 27 CI has not yet been verified on this branch.**
+
 
 ---
 
