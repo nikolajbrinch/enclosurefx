@@ -516,7 +516,7 @@ When opening a workspace fails due to malformed/newer serialization, access deni
 
 - Implemented `WorkspaceOpenOperation.readAtVersion` as a testable read/version-check boundary; existing windows are not replaced on read failure.
 - Regular Open and Open Recent now carry the originating workspace window into error reporting. Startup restoration shows a localized read-error dialog and opens an empty workspace instead of throwing on the JavaFX event thread.
-- English and Danish error dialogs include the selected path and deepest exception message; localized `.properties` text uses a single escaped `\\n` to render a real line break.
+- English and Danish error dialogs include the selected path and deepest exception message; localized `.properties` text uses a single escaped `\n` to render a real line break.
 - **Decision:** Preserve unreadable recent-workspace entries on startup instead of removing them automatically. In particular, a disconnected NAS/SMB share or temporary permission problem can be recoverable. The user may see the dialog again on subsequent starts while automatic restore remains enabled. A missing file follows the existing missing-file removal behavior, unless the failure only becomes apparent after the preflight check.
 - Added `WorkspaceOpenOperationTest` covering missing paths, serializer failures, concurrent file modification, and successful stable reads. These tests are not a substitute for a manual JavaFX dialog/restore test. **JDK 27 CI has not yet been verified on this branch.**
 
