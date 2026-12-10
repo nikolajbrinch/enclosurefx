@@ -86,6 +86,25 @@ public final class JavaFxWorkspaceFileDialogs implements WorkspaceFileDialogs {
   }
 
   @Override
+  public void showWorkspaceOpenError(Window owner, Path path, Throwable cause) {
+    var alert = new Alert(Alert.AlertType.ERROR);
+    if (owner != null) {
+      alert.initOwner(owner);
+    }
+    alert.setTitle(Messages.get("workspace_open_error_title"));
+    alert.setHeaderText(Messages.get("workspace_open_error_header", path));
+    var detail = cause;
+    while (detail.getCause() != null && detail.getCause() != detail) {
+      detail = detail.getCause();
+    }
+    var reason = detail.getMessage();
+    var explanation = reason == null || reason.isBlank()
+        ? detail.getClass().getSimpleName() : reason;
+    alert.setContentText(Messages.get("workspace_open_error_content", explanation));
+    alert.showAndWait();
+  }
+
+  @Override
   public SaveConflictChoice confirmWorkspaceSaveConflict(Window owner, Path destination) {
     var alert = new Alert(Alert.AlertType.WARNING);
     if (owner != null) {
