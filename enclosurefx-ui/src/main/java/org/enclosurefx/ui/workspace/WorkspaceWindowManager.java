@@ -19,7 +19,6 @@ import org.apache.logging.log4j.Logger;
 import org.enclosurefx.application.context.ApplicationContext;
 import org.enclosurefx.application.platform.ApplicationFiles;
 import org.enclosurefx.application.workspace.WorkspaceSession;
-import org.enclosurefx.platform.filesystem.FileConflictException;
 import org.enclosurefx.platform.filesystem.FileVersion;
 import org.enclosurefx.ui.actions.ApplicationActions;
 import org.enclosurefx.ui.menu.MenuBarConfigurer;
@@ -91,22 +90,26 @@ public final class WorkspaceWindowManager {
             LOG.warn("Could not remove missing startup workspace {} from recent workspaces", path, failure);
           }
         } else if (Files.isRegularFile(path)) {
+          final WorkspaceOpenOperation.OpenedWorkspace opened;
           try {
-            var opened = readWorkspaceAtVersion(path);
-            var session = WorkspaceSession.open(opened.workspace(), path);
-            savedFileVersions.put(session, opened.version());
-            showWorkspace(stage, session);
-            // A recent-list persistence failure is not a failed workspace restore.
-            try {
-              settings.addRecentWorkspace(path);
-            } catch (RuntimeException failure) {
-              LOG.warn("Could not update recent workspaces after restoring {}", path, failure);
-            }
-            return;
+            opened = readWorkspaceAtVersion(path);
           } catch (IOException | RuntimeException exception) {
             LOG.warn("Could not restore recent workspace {}; starting with an empty workspace",
                 path, exception);
+            fileDialogs.showWorkspaceOpenError(stage, path, exception);
+            newWorkspace(stage);
+            return;
           }
+          var session = WorkspaceSession.open(opened.workspace(), path);
+          savedFileVersions.put(session, opened.version());
+          showWorkspace(stage, session);
+          // A recent-list persistence failure is not a failed workspace restore.
+          try {
+            settings.addRecentWorkspace(path);
+          } catch (RuntimeException failure) {
+            LOG.warn("Could not update recent workspaces after restoring {}", path, failure);
+          }
+          return;
         }
       }
     }
@@ -120,14 +123,23 @@ public final class WorkspaceWindowManager {
   public void openWorkspace(WorkspaceSession session) {
     var owner = windows.get(session);
 
-    fileDialogs.openWorkspace(owner).ifPresent(this::openWorkspace);
+    fileDialogs.openWorkspace(owner).ifPresent(path -> openWorkspace(path, owner));
+  }
+
+  /** Open a recent workspace from the originating window, for correctly owned dialogs. */
+  public void openWorkspace(WorkspaceSession session, Path path) {
+    openWorkspace(path, windows.get(session));
   }
 
   public void openWorkspace(Path path) {
+    openWorkspace(path, null);
+  }
+
+  private void openWorkspace(Path path, Stage owner) {
     var normalizedPath = normalize(path);
 
     if (Files.notExists(normalizedPath)) {
-      missingWorkspace(normalizedPath);
+      missingWorkspace(normalizedPath, owner);
       return;
     }
 
@@ -139,16 +151,18 @@ public final class WorkspaceWindowManager {
     }
 
     var reusable = findReusableWorkspace();
-    final OpenedWorkspace opened;
+    final WorkspaceOpenOperation.OpenedWorkspace opened;
     try {
       opened = readWorkspaceAtVersion(normalizedPath);
     } catch (IOException | RuntimeException exception) {
       // The file may disappear after the preflight check.
       if (Files.notExists(normalizedPath)) {
-        missingWorkspace(normalizedPath);
+        missingWorkspace(normalizedPath, owner);
         return;
       }
-      throw new IllegalStateException("Could not read stable workspace " + normalizedPath, exception);
+      LOG.warn("Could not open workspace {}", normalizedPath, exception);
+      fileDialogs.showWorkspaceOpenError(owner, normalizedPath, exception);
+      return;
     }
     var session = WorkspaceSession.open(opened.workspace(), normalizedPath);
     savedFileVersions.put(session, opened.version());
@@ -168,25 +182,16 @@ public final class WorkspaceWindowManager {
     showWorkspace(new Stage(), session);
   }
 
-  private record OpenedWorkspace(Workspace workspace, FileVersion version) {}
-
-  private OpenedWorkspace readWorkspaceAtVersion(Path path) throws IOException {
-    var before = FileVersion.capture(path);
-    if (!before.exists()) {
-      throw new FileConflictException(path, "The selected workspace no longer exists");
-    }
-    var workspace = applicationContext.getWorkspaceSerializer().read(path);
-    before.verifyUnchanged(path);
-    return new OpenedWorkspace(workspace, before);
+  private WorkspaceOpenOperation.OpenedWorkspace readWorkspaceAtVersion(Path path) throws IOException {
+    return WorkspaceOpenOperation.readAtVersion(path, applicationContext.getWorkspaceSerializer());
   }
 
-  private void missingWorkspace(Path path) {
+  private void missingWorkspace(Path path, Stage owner) {
     try {
       applicationContext.applicationSettingsService().removeRecentWorkspace(path);
     } catch (RuntimeException failure) {
       LOG.warn("Could not remove missing workspace {} from recent workspaces", path, failure);
     }
-    var owner = windows.values().stream().findFirst().orElse(null);
     fileDialogs.showWorkspaceNotFound(owner, path);
   }
 
