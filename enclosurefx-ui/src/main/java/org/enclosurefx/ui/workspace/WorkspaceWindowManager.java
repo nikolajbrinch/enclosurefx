@@ -114,14 +114,23 @@ public final class WorkspaceWindowManager {
   public void openWorkspace(WorkspaceSession session) {
     var owner = windows.get(session);
 
-    fileDialogs.openWorkspace(owner).ifPresent(this::openWorkspace);
+    fileDialogs.openWorkspace(owner).ifPresent(path -> openWorkspace(path, owner));
+  }
+
+  /** Open a recent workspace from the originating window, for correctly owned dialogs. */
+  public void openWorkspace(WorkspaceSession session, Path path) {
+    openWorkspace(path, windows.get(session));
   }
 
   public void openWorkspace(Path path) {
+    openWorkspace(path, null);
+  }
+
+  private void openWorkspace(Path path, Stage owner) {
     var normalizedPath = normalize(path);
 
     if (Files.notExists(normalizedPath)) {
-      missingWorkspace(normalizedPath);
+      missingWorkspace(normalizedPath, owner);
       return;
     }
 
@@ -139,12 +148,11 @@ public final class WorkspaceWindowManager {
     } catch (IOException | RuntimeException exception) {
       // The file may disappear after the preflight check.
       if (Files.notExists(normalizedPath)) {
-        missingWorkspace(normalizedPath);
+        missingWorkspace(normalizedPath, owner);
         return;
       }
       LOG.warn("Could not open workspace {}", normalizedPath, exception);
-      fileDialogs.showWorkspaceOpenError(windows.values().stream().findFirst().orElse(null),
-          normalizedPath, exception);
+      fileDialogs.showWorkspaceOpenError(owner, normalizedPath, exception);
       return;
     }
     var session = WorkspaceSession.open(opened.workspace(), normalizedPath);
@@ -164,9 +172,8 @@ public final class WorkspaceWindowManager {
     return WorkspaceOpenOperation.readAtVersion(path, applicationContext.getWorkspaceSerializer());
   }
 
-  private void missingWorkspace(Path path) {
+  private void missingWorkspace(Path path, Stage owner) {
     applicationContext.applicationSettingsService().removeRecentWorkspace(path);
-    var owner = windows.values().stream().findFirst().orElse(null);
     fileDialogs.showWorkspaceNotFound(owner, path);
   }
 
