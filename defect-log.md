@@ -538,7 +538,7 @@ The recent-workspace settings write can fail after successful workspace reading,
 
 - Recent-workspace persistence is **best effort** in Open, startup restore, and missing-workspace handling. Log failure without invalidating a successful open, without duplicating windows, and without misrepresenting the underlying read outcome.
 - Preferences commit atomically at the service boundary: persist a candidate first; only on successful persistence replace in-memory settings and notify listeners. On error, retain old preferences and keep the settings dialog open with a localized user-visible error.
-- Regression tests inject settings store write failures into recent-list and preferences flows; verify window/session integrity and listener behavior.
+- Regression tests inject settings-store write failures into recent-list and preferences flows, and verify listener behavior; manual JavaFX window/session verification is still required.
 - Obtain explicit agreement on the dedicated branch before changing application code for DEF-013.
 
 
@@ -550,4 +550,4 @@ The recent-workspace settings write can fail after successful workspace reading,
 - Preferences are saved before changing the in-memory state, and listener failures are isolated so remaining listeners are notified without reporting an already-committed preference change as a save failure.
 - Added a regression test for a listener throwing after successful persistence, verifying that the committed settings remain active and subsequent listeners are notified. Earlier persistence-failure tests remain.
 - The EN/DA message catalogs include both `workspace_open_error_*` and `settings_save_error_*` key families, without duplicates.
-- **Status:** Changes committed on the DEF-013 branch; branch history still diverges from `develop`. The user must integrate `develop` into DEF-013 and resolve any Git-level merge conflicts; this work has not merged or rebased branches. JDK 27 CI and the combined manual workspace-flow review are still outstanding.
+- **Status:** Changes committed on the DEF-013 branch; the owner merged `develop` into DEF-013, after which review identified a conflict-resolution regression: DEF-013's workspace recent-list guards and settings i18n keys were dropped. These have now been restored on this branch, while DEF-012's read-error handling and originating-window ownership remain intact. JDK 27 CI and the combined manual workspace-flow review are still outstanding.
