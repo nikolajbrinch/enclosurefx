@@ -32,7 +32,7 @@ public final class WorkspaceWindowActions implements WorkspaceActions {
   @Override
   public void openWorkspace(Path path) {
     commitPendingEdits.run();
-    windowManager.openWorkspace(path);
+    windowManager.openWorkspace(session, path);
   }
 
   @Override
