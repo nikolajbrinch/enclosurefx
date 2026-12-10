@@ -5,7 +5,6 @@ import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import java.nio.file.Path;
-import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
 import org.junit.jupiter.api.Test;
@@ -62,6 +61,29 @@ final class SettingsPersistenceFailureTest {
     service.updatePreferences(changed);
     assertEquals(changed, service.preferences());
     assertEquals(1, notificationCount.get());
+  }
+
+  @Test
+  void failingListenerAfterSuccessfulSaveDoesNotBlockOtherListeners() {
+    var store = new FailingStore();
+    var service = new DefaultApplicationSettingsService(store);
+    var original = service.preferences();
+    var changed = new ApplicationPreferences(
+        original.appearance(), original.unitSystem(), original.graphPalette(),
+        original.linePalette(), original.graphLineWidth(),
+        !original.openRecentWorkspaceOnStartup(), original.calculationPrecision());
+    var notifications = new AtomicInteger();
+
+    service.addPreferencesListener(ignored -> {
+      throw new IllegalStateException("listener failed after persistence");
+    });
+    service.addPreferencesListener(ignored -> notifications.incrementAndGet());
+
+    org.junit.jupiter.api.Assertions.assertDoesNotThrow(() -> service.updatePreferences(changed));
+
+    assertEquals(changed, store.saved.preferences());
+    assertEquals(changed, service.preferences());
+    assertEquals(1, notifications.get());
   }
 
   private static final class FailingStore implements ApplicationSettingsStore {
