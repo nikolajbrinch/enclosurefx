@@ -1,6 +1,8 @@
 package org.enclosurefx.ui.menu;
 
 import java.util.Optional;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import java.util.function.Consumer;
 
 import javafx.fxml.FXML;
@@ -27,6 +29,8 @@ import org.enclosurefx.ui.actions.WorkspaceActions;
 import org.enclosurefx.ui.i18n.Messages;
 
 public final class MenuBarController {
+
+  private static final Logger LOG = LogManager.getLogger(MenuBarController.class);
 
   @FXML
   private MenuBar menuBar;
@@ -334,8 +338,12 @@ public final class MenuBarController {
     clearItem.setDisable(recent.isEmpty());
 
     clearItem.setOnAction(event -> {
-      applicationSettingsService.clearRecentWorkspaces();
-      populateOpenRecentMenu();
+      try {
+        applicationSettingsService.clearRecentWorkspaces();
+        populateOpenRecentMenu();
+      } catch (RuntimeException failure) {
+        LOG.warn("Could not clear recently opened workspaces", failure);
+      }
     });
 
     openRecentMenu.getItems().add(clearItem);
