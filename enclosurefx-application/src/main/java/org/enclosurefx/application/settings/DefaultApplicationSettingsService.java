@@ -4,11 +4,14 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Consumer;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 
 public final class DefaultApplicationSettingsService
     implements ApplicationSettingsService {
 
   private static final int MAX_RECENT_WORKSPACES = 10;
+  private static final Logger LOG = LogManager.getLogger(DefaultApplicationSettingsService.class);
 
   private final ApplicationSettingsStore store;
   private ApplicationSettings settings;
@@ -37,9 +40,15 @@ public final class DefaultApplicationSettingsService
     store.save(updated);
     settings = updated;
 
-    preferencesListeners.forEach(
-        listener -> listener.accept(preferences)
-    );
+    // Persistence succeeded. One failing listener must not prevent the others
+    // from seeing the committed preferences or masquerade as a failed save.
+    for (var listener : List.copyOf(preferencesListeners)) {
+      try {
+        listener.accept(preferences);
+      } catch (RuntimeException failure) {
+        LOG.warn("A preferences listener failed after settings were saved", failure);
+      }
+    }
   }
 
   @Override
