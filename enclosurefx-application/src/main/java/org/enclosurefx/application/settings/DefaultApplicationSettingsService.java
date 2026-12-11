@@ -4,11 +4,14 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Consumer;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 
 public final class DefaultApplicationSettingsService
     implements ApplicationSettingsService {
 
   private static final int MAX_RECENT_WORKSPACES = 10;
+  private static final Logger LOG = LogManager.getLogger(DefaultApplicationSettingsService.class);
 
   private final ApplicationSettingsStore store;
   private ApplicationSettings settings;
@@ -33,16 +36,19 @@ public final class DefaultApplicationSettingsService
 
   @Override
   public void updatePreferences(ApplicationPreferences preferences) {
-    settings = new ApplicationSettings(
-        preferences,
-        settings.state()
-    );
+    var updated = new ApplicationSettings(preferences, settings.state());
+    store.save(updated);
+    settings = updated;
 
-    save();
-
-    preferencesListeners.forEach(
-        listener -> listener.accept(preferences)
-    );
+    // Persistence succeeded. One failing listener must not prevent the others
+    // from seeing the committed preferences or masquerade as a failed save.
+    for (var listener : List.copyOf(preferencesListeners)) {
+      try {
+        listener.accept(preferences);
+      } catch (RuntimeException failure) {
+        LOG.warn("A preferences listener failed after settings were saved", failure);
+      }
+    }
   }
 
   @Override
@@ -92,15 +98,8 @@ public final class DefaultApplicationSettingsService
   }
 
   private void updateState(ApplicationState state) {
-    settings = new ApplicationSettings(
-        settings.preferences(),
-        state
-    );
-
-    save();
-  }
-
-  private void save() {
-    store.save(settings);
+    var updated = new ApplicationSettings(settings.preferences(), state);
+    store.save(updated);
+    settings = updated;
   }
 }

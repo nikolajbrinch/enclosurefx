@@ -5,6 +5,7 @@ import org.enclosurefx.ui.i18n.Messages;
 import java.io.IOException;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
+import javafx.scene.control.Alert;
 import javafx.scene.Parent;
 import javafx.scene.control.TreeItem;
 import javafx.scene.control.TreeView;
@@ -126,7 +127,23 @@ public final class SettingsController extends AbstractPreferencesDialog {
         graphPaletteController.lineWidth(), generalController.openRecentWorkspaceOnStartup(),
         generalController.calculationPrecision());
     if (!preferences.equals(settingsService.preferences())) {
-      settingsService.updatePreferences(preferences);
+      try {
+        settingsService.updatePreferences(preferences);
+      } catch (RuntimeException failure) {
+        var alert = new Alert(Alert.AlertType.ERROR);
+        alert.initOwner(stage);
+        alert.setTitle(Messages.get("settings_save_error_title"));
+        alert.setHeaderText(Messages.get("settings_save_error_header"));
+        var detail = failure;
+        while (detail.getCause() != null && detail.getCause() != detail) {
+          detail = detail.getCause();
+        }
+        var reason = detail.getMessage();
+        alert.setContentText(Messages.get("settings_save_error_content",
+            reason == null || reason.isBlank() ? detail.getClass().getSimpleName() : reason));
+        alert.showAndWait();
+        return false;
+      }
     }
     return true;
   }
