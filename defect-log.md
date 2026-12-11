@@ -31,7 +31,7 @@ Track correctness, reliability and input-handling defects independently of new f
 | EFX-DEF-010 | P3 | MERGED / PR #18; owner tests and develop CI passed | Audio frequency sweep does not guarantee exact 20 kHz endpoint |
 | EFX-DEF-011 | P1 | MERGED / PR #14; owner reports tests green | Save can overwrite a file created or changed after the user's save decision |
 | EFX-DEF-012 | P1 | IMPLEMENTED / regression tests added; CI pending | Workspace open/read failures are not shown to users |
-| EFX-DEF-013 | P2 (startup lifecycle risk P1) | CONFIRMED / implementation pending agreed branch | Settings persistence failures disrupt workspace and preferences flows |
+| EFX-DEF-013 | P2 (startup lifecycle risk P1) | IMPLEMENTED ON BRANCH / JDK 27 CI PENDING | Settings persistence failures disrupt workspace and preferences flows |
 
 ### Baseline verification after PR #18
 
@@ -526,9 +526,9 @@ When opening a workspace fails due to malformed/newer serialization, access deni
 ## EFX-DEF-013 — Settings persistence errors affect workspace lifecycle
 
 **Priority:** P2; **P1 impact for startup restoration/controller consistency**  
-**Status:** CONFIRMED / implementation pending separately agreed fix branch  
+**Status:** IMPLEMENTED on `fix/efx-def-013-settings-failure-isolation`; JDK 27 CI and review pending  
 **Source:** `WorkspaceWindowManager.openWorkspace`, `startWorkspace`, `missingWorkspace`; `SettingsController.applyPreferences`; `DefaultApplicationSettingsService.updatePreferences`  
-**Suggested branch:** `fix/efx-def-013-settings-failure-isolation`
+**Branch:** `fix/efx-def-013-settings-failure-isolation`
 
 ### Problem
 
@@ -538,5 +538,16 @@ The recent-workspace settings write can fail after successful workspace reading,
 
 - Recent-workspace persistence is **best effort** in Open, startup restore, and missing-workspace handling. Log failure without invalidating a successful open, without duplicating windows, and without misrepresenting the underlying read outcome.
 - Preferences commit atomically at the service boundary: persist a candidate first; only on successful persistence replace in-memory settings and notify listeners. On error, retain old preferences and keep the settings dialog open with a localized user-visible error.
-- Regression tests inject settings store write failures into recent-list and preferences flows; verify window/session integrity and listener behavior.
+- Regression tests inject settings-store write failures into recent-list and preferences flows, and verify listener behavior; manual JavaFX window/session verification is still required.
 - Obtain explicit agreement on the dedicated branch before changing application code for DEF-013.
+
+
+### Integration notes (2026-12-10)
+
+- DEF-013's workspace window manager code now incorporates DEF-012's already-merged stable read boundary, localized error dialogs and originating window ownership, while retaining best-effort recent-workspace settings writes.
+- On startup the read `try/catch` ends **before** `showWorkspace`. Updating recent workspaces occurs in its own protected `try/catch` after the window is shown; settings persistence errors cannot be mistaken for failed workspace restoration.
+- Recent-workspace removal on missing-file paths is also best effort; the Clear Recent menu action catches settings-write failures.
+- Preferences are saved before changing the in-memory state, and listener failures are isolated so remaining listeners are notified without reporting an already-committed preference change as a save failure.
+- Added a regression test for a listener throwing after successful persistence, verifying that the committed settings remain active and subsequent listeners are notified. Earlier persistence-failure tests remain.
+- The EN/DA message catalogs include both `workspace_open_error_*` and `settings_save_error_*` key families, without duplicates.
+- **Status:** Changes committed on the DEF-013 branch; the owner merged `develop` into DEF-013, after which review identified a conflict-resolution regression: DEF-013's workspace recent-list guards and settings i18n keys were dropped. These have now been restored on this branch, while DEF-012's read-error handling and originating-window ownership remain intact. JDK 27 CI and the combined manual workspace-flow review are still outstanding.

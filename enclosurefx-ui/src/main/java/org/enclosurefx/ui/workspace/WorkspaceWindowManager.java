@@ -84,7 +84,11 @@ public final class WorkspaceWindowManager {
       if (!recent.isEmpty()) {
         var path = normalize(recent.getFirst());
         if (Files.notExists(path)) {
-          settings.removeRecentWorkspace(path);
+          try {
+            settings.removeRecentWorkspace(path);
+          } catch (RuntimeException failure) {
+            LOG.warn("Could not remove missing startup workspace {} from recent workspaces", path, failure);
+          }
         } else if (Files.isRegularFile(path)) {
           final WorkspaceOpenOperation.OpenedWorkspace opened;
           try {
@@ -99,7 +103,12 @@ public final class WorkspaceWindowManager {
           var session = WorkspaceSession.open(opened.workspace(), path);
           savedFileVersions.put(session, opened.version());
           showWorkspace(stage, session);
-          settings.addRecentWorkspace(path);
+          // Updating the recent list is secondary to successful restoration.
+          try {
+            settings.addRecentWorkspace(path);
+          } catch (RuntimeException failure) {
+            LOG.warn("Could not update recent workspaces after restoring {}", path, failure);
+          }
           return;
         }
       }
@@ -158,7 +167,12 @@ public final class WorkspaceWindowManager {
     var session = WorkspaceSession.open(opened.workspace(), normalizedPath);
     savedFileVersions.put(session, opened.version());
 
-    applicationContext.applicationSettingsService().addRecentWorkspace(normalizedPath);
+    // Opening a valid workspace cannot depend on updating the recent-files list.
+    try {
+      applicationContext.applicationSettingsService().addRecentWorkspace(normalizedPath);
+    } catch (RuntimeException failure) {
+      LOG.warn("Could not update recent workspaces after opening {}", normalizedPath, failure);
+    }
 
     if (reusable.isPresent()) {
       replaceWorkspace(reusable.get(), session);
@@ -173,7 +187,11 @@ public final class WorkspaceWindowManager {
   }
 
   private void missingWorkspace(Path path, Stage owner) {
-    applicationContext.applicationSettingsService().removeRecentWorkspace(path);
+    try {
+      applicationContext.applicationSettingsService().removeRecentWorkspace(path);
+    } catch (RuntimeException failure) {
+      LOG.warn("Could not remove missing workspace {} from recent workspaces", path, failure);
+    }
     fileDialogs.showWorkspaceNotFound(owner, path);
   }
 
