@@ -1,6 +1,6 @@
 ## EnclosureFX — Agent Instructions
 
-Read [README.md](README.md) for the application, its capabilities and build instructions. Read [ADR-0002](docs/adr/0002-domain-and-calculation-boundaries.md) for durable domain and mathematical modelling decisions, [backlog.md](backlog.md) for current work, and relevant technical documentation and source before significant changes.
+Read [README.md](README.md) for the application, its capabilities and build instructions. Read [ADR-0001](docs/adr/0001-development-versioning-and-release-strategy.md) for the GitHub Flow and release decisions, [ADR-0002](docs/adr/0002-domain-and-calculation-boundaries.md) for durable domain and mathematical modelling decisions, and relevant technical documentation and source before significant changes.
 
 Repository documentation is contextual rather than a substitute for inspecting the current implementation and tests.
 
@@ -165,7 +165,7 @@ When discovering behavior that appears intentional but is undocumented, preserve
 
 Git and Scope
 
-**Obtain explicit user permission before repository changes, and agree on the exact branch first. Never edit `main` or `develop` directly, never merge, and never create/delete a branch or publish a release without specific approval. If an agreed branch disappears or changes, inspect history and ask before recreating or changing scope.**
+**Use GitHub Flow:** `main` is the permanent trunk; work on short-lived, explicitly agreed branches from `main`. Obtain explicit user permission before repository changes. Never edit `main` directly, never merge or tag, and never create/delete a branch or publish a release without specific approval. Changes are proposed by pull request for human review and integration. If an agreed branch disappears or changes, inspect history and ask before recreating or changing scope.
 
 Keep changes focused on the requested task.
 
@@ -197,10 +197,10 @@ Keep documentation close to the code and update it when significant behavior cha
 Use:
 
 * AGENTS.md for instructions about how agents should work in the repository
-* docs/adr/ for recorded design decisions and rationale; backlog.md for current status
+* docs/adr/ for recorded design decisions and rationale; GitHub Issues for ongoing work
 * docs/ for detailed technical documentation
 
-Important engineering knowledge should eventually live in the repository rather than only in ChatGPT conversations.
+Record durable engineering knowledge in repository documentation and track actionable work in GitHub Issues.
 
 Uncertainty
 
