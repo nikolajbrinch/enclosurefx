@@ -1,9 +1,9 @@
 # ADR-0001: Trunk-based development, versioning and release strategy
 
-- **Status:** Accepted (strategic direction; implementation details noted below remain open)
+- **Status:** Accepted
 - **Date:** 2026-11-27
 - **Scope:** EnclosureFX development, versions, releases, and platform distribution
-- **Implementation:** Initial automation implemented on feature branch; release build and publication not yet end-to-end verified
+- **Implementation:** GitHub Flow and release automation defined for `main`; first manual release dry run and publication remain unverified
 
 ## Context
 
@@ -21,8 +21,8 @@ a stable version, with enough build identity to diagnose installations.
 
 The repository already uses GitHub Actions, the Maven Wrapper, BellSoft
 Liberica JDK 27.0.1.1+5, `jlink`, and `jpackage` for macOS DMG and Windows
-MSI packaging. Existing implementation is not assumed to implement this
-release strategy merely because this ADR is checked in.
+MSI packaging. The release workflow verifies the selected commit is already on `main` before
+building a release candidate.
 
 ## Decision
 
@@ -113,48 +113,47 @@ Avoid publishing partially built or unverified releases.
 - CI and packaging failures are separate signals; a successful Maven
   verification is not proof of a successful installer.
 
-## Resolution of the original implementation questions (27 November 2026)
+## Implemented release policy and remaining verification
 
-The six issues from the first revision are now resolved as a **design** and
-initially implemented in `.github/workflows/release.yml` and the associated
-build scripts. This does **not** imply that installer upgrade behavior,
-signing, or the end-to-end publication path have been verified.
+The repository uses **GitHub Flow**: `main` is the permanent integration branch,
+and reviewed short-lived branches are the only route for new changes. The
+previous migration work on `develop` is archived separately by the maintainer;
+it is not part of the ongoing branching model.
 
-1. **Maven:** One CI-friendly `${revision}` in all 17 POMs. Default
-   `0.0.0-SNAPSHOT`; the release injects `-Drevision=<SemVer>`. Internal
-   module dependencies remain aligned. The application does not currently
-   publish modules as Maven artifacts; reconsider flattening if it does.
-2. **Windows:** Stable and Preview use distinct fixed UpgradeCodes and
-   installation identities. Stable uses numerical `MAJOR.MINOR.PATCH`;
-   Preview uses monotonically increasing `1.0.<release workflow run number>`.
-   The workflow enforces MSI component limits. Native upgrade tests remain
-   a release-readiness gate, not a proven property of a successful package.
-3. **Release transaction:** An explicit manual workflow selects a commit
-   already in trunk, validates SemVer and uniqueness, tests and packages
-   first, then uses a protected `release` environment for publication.
-   The final job creates a draft GitHub Release/tag and publishes after
-   artifacts are present. No workflow relies on a tag created by
-   `GITHUB_TOKEN` to trigger another workflow; failed publication after
-   tag creation requires human recovery, never a tag move.
-4. **Build identity:** Maven-filtered `build-info.properties` records
-   the source identity, release version, CI run and Java version. GitHub
-   release assets include `build-info.json`, SHA-256 checksums and
-   provenance attestations. The About dialog is separate UI work.
-5. **Signing and approval:** GitHub Environment `release` must be
-   configured by maintainers with required reviewers; publication is
-   opt-in, `publish=false` by default. Windows signing and macOS
-   signing/notarization are explicit pre-production distribution work.
-6. **SemVer:** Only stable `MAJOR.MINOR.PATCH` and
-   `-alpha.N`/`-beta.N`/`-rc.N` releases are supported initially.
-   Version selection is manual and must advance SemVer order; no automatic
-   bump from commit messages. During 0.x, minor represents substantial
-   functionality/compatibility work, patch repairs; 1.x follows strict
-   compatibility guarantees.
+1. **Maven:** All 17 POMs share one CI-friendly `${revision}` property.
+   Trunk defaults to `0.0.0-SNAPSHOT`; the release injects
+   `-Drevision=<SemVer>`. Internal dependencies stay aligned. Maven modules
+   are not published as separate artifacts.
+2. **Windows:** Stable and Preview use distinct installation identities and
+   fixed UpgradeCodes. Stable receives the numerical `MAJOR.MINOR.PATCH`
+   package version; Preview receives a monotonically increasing numerical
+   `1.0.<release workflow run number>`, subject to Windows version limits.
+   Actual native upgrade, removal and coexistence behavior still needs testing.
+3. **Manual release:** `.github/workflows/release.yml` requires an explicitly
+   selected commit already on `main`, validates version/tag uniqueness and
+   builds a release candidate before any publication. `publish=false` is
+   the default. Only the publication job, subject to the `release`
+   environment approvals, has write permissions.
+4. **Installers and provenance:** The release candidate contains five native
+   installers: Linux x64 DEB and RPM, Windows x64 MSI, macOS ARM64 DMG and
+   macOS x64 DMG. The assembly stage validates the exact manifest and writes
+   `SHA256SUMS.txt` and `build-info.json`. Application metadata is recorded
+   in Maven-filtered `build-info.properties`; publication includes
+   provenance attestations.
+5. **Signing and approval:** Repository maintainers must configure the
+   protected `release` environment and tag rules before public publication.
+   Windows signing, macOS signing/notarization and native installer smoke tests
+   remain outstanding.
+6. **SemVer:** Supported release versions are `MAJOR.MINOR.PATCH` and
+   `-alpha.N`, `-beta.N` or `-rc.N`. Versions must strictly advance
+   relative to all existing `v*` release tags; releases and tags must never
+   be overwritten. During 0.x, minor versions represent substantive changes
+   and patches corrections.
 
-See `docs/releasing.md` for operations, limits, and mandatory settings.
-**Outstanding verification:** the dry-run release workflow from `main`
-after authorized integration, installer upgrade/uninstall tests, protected
-environment configuration, signing and notarization.
+**Verification status:** The release workflow has not yet been executed
+end-to-end from `main` with `publish=false`. A successful ordinary CI build
+does not establish native installation or publication readiness. See
+[release operations](../releasing.md) for the exact gates.
 
 ## Rejected alternatives
 
