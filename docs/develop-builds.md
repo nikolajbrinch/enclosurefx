@@ -1,12 +1,12 @@
-# EnclosureFX — Develop Builds
+# EnclosureFX — CI Builds
 
 Development installers are built by [GitHub Actions](https://github.com/nikolajbrinch/enclosurefx/actions/workflows/build.yml) from the current development workflow. They are **not official releases**: they are unsigned, may change between builds and have not completed full install, upgrade, removal, or platform smoke testing.
 
 ## Download the latest installers
 
-**[Open the Build workflow runs](https://github.com/nikolajbrinch/enclosurefx/actions/workflows/build.yml?query=branch%3Abuild%2Fgithub-actions-develop)**
+**[Open the Build workflow runs](https://github.com/nikolajbrinch/enclosurefx/actions/workflows/build.yml?query=branch%3Amain)**
 
-1. Open a recent run on `build/github-actions-develop`. Prefer one with a **green** overall status.
+1. Open a recent run on `main`. Prefer one with a **green** overall status.
 2. On the run's **Summary** page, scroll to **Artifacts**.
 3. Download the artifact for your operating system and CPU architecture.
 4. Unzip the downloaded GitHub Actions artifact. For Linux, choose the appropriate `.deb` or `.rpm` from the ZIP.
@@ -31,10 +31,10 @@ An individual run may not contain all five artifacts if a packaging job failed. 
 - **macOS ARM64** tests run on macOS 27; the DMG is currently packaged on macOS 26 due to a `jpackage`/`hdiutil` failure observed on the macOS 27 runner.
 - Each installer includes a bundled runtime through `jlink`; a separate Java installation is not intended to be necessary for end users.
 
-## Develop builds versus releases
+## CI builds versus releases
 
-Develop Builds are **temporary CI artifacts**, built for testing and feedback. A future stable download page with permanent, versioned direct links should use **GitHub Releases** (including prereleases when appropriate), not the short-lived Actions artifact store.
+CI builds are **temporary CI artifacts**, built for testing and feedback. A future stable download page with permanent, versioned direct links should use **GitHub Releases** (including prereleases when appropriate), not the short-lived Actions artifact store.
 
 The [release process](releasing.md) is not yet verified end-to-end. No public release or Git tag is created by the ordinary Build workflow.
 
-See the [README](../README.md) for product information and local build instructions, or the [backlog](../backlog.md) for installer and release-readiness work.
+See the [README](../README.md) for product information and local build instructions, or [GitHub Issues](https://github.com/nikolajbrinch/enclosurefx/issues) for installer and release-readiness work.
