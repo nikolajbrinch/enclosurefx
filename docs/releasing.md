@@ -9,7 +9,7 @@ Maven Release Plugin, no long-lived release branch and no automatic next version
 
 Use the repository Maven Wrapper; its Maven version is pinned in
 `.mvn/wrapper/maven-wrapper.properties` and GitHub Actions selects
-**BellSoft Liberica JDK 27.0.1.1+5**. All 17 POMs use Maven's CI-friendly
+**BellSoft Liberica JDK 27.0.1.1+5**. All POMs use Maven's CI-friendly
 `${revision}` property, defaulting on trunk to `0.0.0-SNAPSHOT`. This is a
 **neutral placeholder, not a forecast of the next release**.
 
