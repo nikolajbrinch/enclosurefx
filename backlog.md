@@ -77,7 +77,6 @@
 
 ## 6. Fremtidige modeller, signal og optimering
 
-- [ ] **EPIC-01 function-composition / equation DSL — RESEARCH.** Modellens konfiguration vælger sammensatte beregningsfunktioner, ikke hver funktion selv. Eventuelle ANTLR-udtryk skal versioneres/valideres. Undgå at omskrive fungerende Java-beregninger uden en konkret fordel.
 - [ ] **HPF-01 / EXCUR-01** — worst-case excursion og constraint-baseret højpasvalg med dokumenteret RMS-voltage og sikkerhedsmargin; ikke simpel Fb-cutoff-regel.
 - [ ] **PHASE-01 / BR-01** — kompleks phase response samt separate cone/port-bidrag og korrekt kompleks sum. Forveksl ikke fase/gruppeforsinkelse med en feature, der allerede er implementeret.
 - [ ] **PASSIVE-01 / LIMIT-01 / ELEC-03–05** — passiv HF-beskyttelse, limiter, referencegrænser for termisk rating, spænding/strøm, PSU og flerkanalsbelastning; modelantagelser tydeligt markeret.
