@@ -98,19 +98,45 @@ and UpgradeCode handling remains with `jpackage`/WiX.
 
 The job confirms that the commit is already on `main`, the tag is absent,
 and the version is newer than existing version tags. It then verifies all
-four platforms from **that exact commit**, and packages Windows MSI, macOS
-ARM64/x64 DMGs and a Linux runtime archive, always with Maven Wrapper and
-the pinned Liberica JDK.
+four production targets from **that exact commit** and creates five installers,
+using the Maven Wrapper and pinned Liberica JDK:
 
-With `publish=false` the build does not create Git refs or GitHub Releases.
-Artifacts can be reviewed in the workflow run.
+| Platform | Release asset |
+| --- | --- |
+| Linux x64 | `EnclosureFX-<version>-linux-x64.deb` |
+| Linux x64 | `EnclosureFX-<version>-linux-x64.rpm` |
+| Windows x64 | `EnclosureFX-<version>-windows-x64.msi` |
+| macOS ARM64 | `EnclosureFX-<version>-macos-arm64.dmg` |
+| macOS x64 | `EnclosureFX-<version>-macos-x64.dmg` |
 
-With `publish=true`, the **publish job** waits at GitHub Environment
-`release`, downloads the verified artifacts, checks all four are present,
-produces `SHA256SUMS.txt` and `build-info.json`, attests the build artifacts,
-then creates a **draft** GitHub Release/tag for the selected SHA and publishes
-the draft. No other job receives write permission. If any verification
-or packaging job fails, publication cannot run.
+Linux ARM64 remains **experimental** in the development build workflow and
+is **not** a release asset. Release verification uses macOS 27 on ARM64,
+while the ARM64 DMG is packaged on macOS 26 pending resolution of the JDK
+`jpackage` / macOS 27 `hdiutil` issue.
+
+The unprotected `assemble` job runs **for both publish modes**. It downloads
+the four platform artifact groups, checks an **exact five-file manifest**,
+rejects missing/extra/empty installers, generates `SHA256SUMS.txt` and
+`build-info.json`, verifies SHA-256, and uploads a
+`release-candidate-verified` artifact for review.
+
+With `publish=false`, the workflow **only builds and verifies the candidate**.
+It does not create Git refs or GitHub Releases. This is the required first
+release test after the workflow is on a runnable branch and the selected
+commit is already on `main`.
+
+With `publish=true`, the **publish job** waits at the protected GitHub
+Environment `release`, downloads the already-validated candidate and rechecks
+its SHA-256 before attesting the files and creating/publishing a GitHub Release
+and its tag. No other job receives write permission. If any verification,
+packaging or assembly job fails, publication cannot run.
+
+**Current status:** The release workflow is prepared for the permanent `main`
+branch, but its release-specific execution, environment approval and actual
+publishing have **not** yet been tested. CI success for ordinary build
+installers is not evidence that the release workflow has passed. First run
+`version=0.1.0-alpha.1` with `publish=false` after the selected commit is on
+`main`. Do not select `publish=true` without separate authorization.
 
 ### Mandatory repository settings before public releases
 
@@ -134,9 +160,12 @@ Do not rely on `GITHUB_TOKEN`-created tags triggering another workflow.
 
 ### Implementation status
 
-The release pipeline is introduced on the feature branch only. It must
-pass PR verification, and its complete manually triggered flow must be
-tested after authorized integration into `main` (which this change does
-not perform). No actual product release is created by checking in these
-files. Signing/notarization and native upgrade smoke tests are not
-implemented as part of the initial release workflow.
+The release workflow defines a manual five-installer pipeline for `main`.
+Before the initial release, its full `publish=false` flow must pass after
+the maintainer has ported the application to `main`. The `assemble` job
+verifies the exact five-file manifest and produces `SHA256SUMS.txt`,
+`build-info.json` and the `release-candidate-verified` artifact, even for
+`publish=false`. A committed workflow is not evidence of a published
+release. Signing/notarization and native upgrade smoke tests remain
+unimplemented; release-environment approvals and distribution rights must
+be verified before any public `publish=true` run.
