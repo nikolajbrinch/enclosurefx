@@ -55,10 +55,6 @@ For Maven directly, use `sh ./mvnw` on macOS/Linux or `mvnw.cmd` from Windows. T
 
 More detail: [command-line builds](docs/cli-build.md).
 
-## Develop Builds
-
-**[Download development installers](docs/develop-builds.md)** via the GitHub Actions artifact list. These are temporary unsigned CI artifacts, not published releases; GitHub login is normally needed to download them. Linux ARM64 builds are experimental.
-
 ## Continuous integration and installers
 
 GitHub Actions runs the supported build matrix on four targets, plus a separate **non-blocking experimental** Linux ARM64 job:
@@ -93,18 +89,18 @@ Modules are organised under `enclosurefx-*`. The executable application module i
 
 ## Roadmap and project documentation
 
-- [Develop Builds downloads](docs/develop-builds.md) — latest temporary CI installers and download instructions.
-- [Active backlog](backlog.md) — current work, known verification gaps and proposed features.
+- [CI installer artifacts](docs/develop-builds.md) — temporary unsigned installers from `main` for internal testing.
+- [GitHub Issues](https://github.com/nikolajbrinch/enclosurefx/issues) — open tasks, verification gaps and proposed features.
 - [Build instructions](docs/cli-build.md) — Maven, JavaFX, jlink and native packaging.
 - [Release process](docs/releasing.md) — manual version selection, prereleases, checksums and publishing gates.
 - [Development and versioning ADR](docs/adr/0001-development-versioning-and-release-strategy.md) — project decisions.
 - [Domain and calculation boundaries](docs/adr/0002-domain-and-calculation-boundaries.md) — durable modelling decisions and proposed composition direction.
 
-Near-term work includes native installer testing, end-to-end release verification, and evaluation of experimental Linux ARM64. Longer-term topics include measured DATS V3 driver/impedance import, more flexible low-frequency reference conventions, and optional semi-inductive Wright voice-coil modelling. See the backlog for the status of each item.
+Near-term work includes native installer testing, end-to-end release verification, and evaluation of experimental Linux ARM64. Longer-term topics include measured DATS V3 driver/impedance import, more flexible low-frequency reference conventions, and optional semi-inductive Wright voice-coil modelling. Track current scope and status in GitHub Issues.
 
 ## Releases and contributions
 
-Releases are **manual**, identified by immutable SemVer tags, and must be built from an explicitly selected commit already on the release branch. The current [release workflow](.github/workflows/release.yml) is being verified and is **not evidence that a public release has been shipped**. Signing, notarization and native installer smoke tests remain release-readiness considerations.
+Releases are **manual**, identified by immutable SemVer tags, and must be built from an explicitly selected commit already on `main`. The current [release workflow](.github/workflows/release.yml) has not yet been verified end-to-end and is **not evidence that a public release has been shipped**. Signing, notarization and native installer smoke tests remain release-readiness considerations.
 
 Contributions and repository changes should be proposed on an agreed branch and reviewed before integration. No change or release is published automatically just because a CI build succeeds.
 
