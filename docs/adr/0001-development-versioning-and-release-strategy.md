@@ -120,7 +120,7 @@ and reviewed short-lived branches are the only route for new changes. The
 previous migration work on `develop` is archived separately by the maintainer;
 it is not part of the ongoing branching model.
 
-1. **Maven:** All 17 POMs share one CI-friendly `${revision}` property.
+1. **Maven:** All POMs share one CI-friendly `${revision}` property.
    Trunk defaults to `0.0.0-SNAPSHOT`; the release injects
    `-Drevision=<SemVer>`. Internal dependencies stay aligned. Maven modules
    are not published as separate artifacts.
