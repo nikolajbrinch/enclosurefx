@@ -37,4 +37,4 @@ CI builds are **temporary CI artifacts**, built for testing and feedback. A futu
 
 The [release process](releasing.md) is not yet verified end-to-end. No public release or Git tag is created by the ordinary Build workflow.
 
-See the [README](../README.md) for product information and local build instructions, or [GitHub Issues](https://github.com/nikolajbrinch/enclosurefx/issues) for installer and release-readiness work.
+See the [README](../README.md) for product information and local build instructions, or the [backlog](../backlog.md) for installer and release-readiness work.
