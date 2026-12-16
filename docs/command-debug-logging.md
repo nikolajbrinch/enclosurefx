@@ -51,7 +51,7 @@ Log4j 2 uses `{}` placeholders (not `{0}`) for parameterized logging.
 
 ## Maven test configuration
 
-All 16 Maven modules have a `src/test/resources/log4j2.xml` with
+Modules with tests use `src/test/resources/log4j2.xml` with
 console logging to stdout (INFO by default, DEBUG for command lifecycle loggers).
 The executable app additionally ships `src/main/resources/log4j2.xml`.
 
@@ -76,4 +76,4 @@ so reversing that dependency would create a cycle.
 - Undo/Redo: history logs include both the stable action key and the original command class name (for example `UpdatePortLengthCommand`), together with savepoint/dirty transitions.
 - Verify named-module runtime and packaged `jlink` image on Java 27.
 
-No green build/runtime test has been claimed for this branch yet.
+This document records the diagnostic contract; green CI and platform verification must be established from the corresponding workflow runs, not inferred from documentation.
