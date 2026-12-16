@@ -90,13 +90,13 @@ Modules are organised under `enclosurefx-*`. The executable application module i
 ## Roadmap and project documentation
 
 - [CI installer artifacts](docs/develop-builds.md) — temporary unsigned installers from `main` for internal testing.
-- [GitHub Issues](https://github.com/nikolajbrinch/enclosurefx/issues) — open tasks, verification gaps and proposed features.
+- [Active backlog](backlog.md) — open tasks, verification gaps and proposed features.
 - [Build instructions](docs/cli-build.md) — Maven, JavaFX, jlink and native packaging.
 - [Release process](docs/releasing.md) — manual version selection, prereleases, checksums and publishing gates.
 - [Development and versioning ADR](docs/adr/0001-development-versioning-and-release-strategy.md) — project decisions.
 - [Domain and calculation boundaries](docs/adr/0002-domain-and-calculation-boundaries.md) — durable modelling decisions and proposed composition direction.
 
-Near-term work includes native installer testing, end-to-end release verification, and evaluation of experimental Linux ARM64. Longer-term topics include measured DATS V3 driver/impedance import, more flexible low-frequency reference conventions, and optional semi-inductive Wright voice-coil modelling. Track current scope and status in GitHub Issues.
+Near-term work includes native installer testing, end-to-end release verification, and evaluation of experimental Linux ARM64. Longer-term topics include measured DATS V3 driver/impedance import, more flexible low-frequency reference conventions, and optional semi-inductive Wright voice-coil modelling. Track current scope and status in the [backlog](backlog.md).
 
 ## Releases and contributions
 
