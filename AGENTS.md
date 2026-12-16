@@ -197,10 +197,10 @@ Keep documentation close to the code and update it when significant behavior cha
 Use:
 
 * AGENTS.md for instructions about how agents should work in the repository
-* docs/adr/ for recorded design decisions and rationale; GitHub Issues for ongoing work
+* docs/adr/ for recorded design decisions and rationale; backlog.md for ongoing work
 * docs/ for detailed technical documentation
 
-Record durable engineering knowledge in repository documentation and track actionable work in GitHub Issues.
+Record durable engineering knowledge in repository documentation and track actionable work in backlog.md.
 
 Uncertainty
 
