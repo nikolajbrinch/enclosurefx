@@ -134,7 +134,7 @@ public final class SettingsController extends AbstractPreferencesDialog {
         alert.initOwner(stage);
         alert.setTitle(Messages.get("settings_save_error_title"));
         alert.setHeaderText(Messages.get("settings_save_error_header"));
-        var detail = failure;
+        Throwable detail = failure;
         while (detail.getCause() != null && detail.getCause() != detail) {
           detail = detail.getCause();
         }
