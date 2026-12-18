@@ -1,6 +1,7 @@
 package org.enclosurefx.ui.settings;
 
 import org.enclosurefx.ui.i18n.Messages;
+import org.enclosurefx.platform.Exceptions;
 
 import java.io.IOException;
 import javafx.fxml.FXML;
@@ -134,13 +135,8 @@ public final class SettingsController extends AbstractPreferencesDialog {
         alert.initOwner(stage);
         alert.setTitle(Messages.get("settings_save_error_title"));
         alert.setHeaderText(Messages.get("settings_save_error_header"));
-        Throwable detail = failure;
-        while (detail.getCause() != null && detail.getCause() != detail) {
-          detail = detail.getCause();
-        }
-        var reason = detail.getMessage();
         alert.setContentText(Messages.get("settings_save_error_content",
-            reason == null || reason.isBlank() ? detail.getClass().getSimpleName() : reason));
+            Exceptions.reason(failure)));
         alert.showAndWait();
         return false;
       }
