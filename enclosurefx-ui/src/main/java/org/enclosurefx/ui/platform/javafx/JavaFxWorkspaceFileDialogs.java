@@ -9,6 +9,7 @@ import javafx.scene.control.ButtonType;
 import javafx.stage.FileChooser;
 import javafx.stage.Modality;
 import javafx.stage.Window;
+import org.enclosurefx.platform.Exceptions;
 import org.enclosurefx.ui.workspace.SaveChangesResult;
 import org.enclosurefx.ui.workspace.SaveConflictChoice;
 import org.enclosurefx.ui.i18n.Messages;
@@ -75,13 +76,8 @@ public final class JavaFxWorkspaceFileDialogs implements WorkspaceFileDialogs {
     }
     alert.setTitle(Messages.get("workspace_save_error_title"));
     alert.setHeaderText(Messages.get("workspace_save_error_header", path));
-    var detail = cause;
-    while (detail.getCause() != null && detail.getCause() != detail) {
-      detail = detail.getCause();
-    }
-    var reason = detail.getMessage();
     alert.setContentText(Messages.get("workspace_save_error_content",
-        reason == null || reason.isBlank() ? detail.getClass().getSimpleName() : reason));
+        Exceptions.reason(cause)));
     alert.showAndWait();
   }
 
@@ -93,14 +89,8 @@ public final class JavaFxWorkspaceFileDialogs implements WorkspaceFileDialogs {
     }
     alert.setTitle(Messages.get("workspace_open_error_title"));
     alert.setHeaderText(Messages.get("workspace_open_error_header", path));
-    var detail = cause;
-    while (detail.getCause() != null && detail.getCause() != detail) {
-      detail = detail.getCause();
-    }
-    var reason = detail.getMessage();
-    var explanation = reason == null || reason.isBlank()
-        ? detail.getClass().getSimpleName() : reason;
-    alert.setContentText(Messages.get("workspace_open_error_content", explanation));
+    alert.setContentText(Messages.get("workspace_open_error_content",
+        Exceptions.reason(cause)));
     alert.showAndWait();
   }
 

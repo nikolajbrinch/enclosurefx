@@ -50,4 +50,27 @@ final class ExceptionsTest {
     assertThrows(NullPointerException.class, () -> Exceptions.rootCause(null));
     assertThrows(NullPointerException.class, () -> Exceptions.reason(null));
   }
+
+  @Test
+  void containsCauseMatchesAnyCauseIncludingTheOuterException() {
+    var failure = new IllegalStateException("save", new IOException("disk full"));
+
+    assertEquals(true, Exceptions.containsCause(failure, IllegalStateException.class));
+    assertEquals(true, Exceptions.containsCause(failure, IOException.class));
+    assertEquals(false, Exceptions.containsCause(failure, IllegalArgumentException.class));
+  }
+
+  @Test
+  void containsCauseHandlesNullAndCyclicChains() {
+    var first = new IllegalStateException("first");
+    var second = new IllegalArgumentException("second");
+    first.initCause(second);
+    second.initCause(first);
+
+    assertEquals(true, Exceptions.containsCause(first, IllegalArgumentException.class));
+    assertEquals(false, Exceptions.containsCause(first, IOException.class));
+    assertEquals(false, Exceptions.containsCause(null, IOException.class));
+    assertThrows(NullPointerException.class,
+        () -> Exceptions.containsCause(first, null));
+  }
 }
