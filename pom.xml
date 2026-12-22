@@ -72,6 +72,11 @@
         <groupId>org.junit.jupiter</groupId>
         <version>${junit.version}</version>
       </dependency>
+      <dependency>
+        <groupId>org.junit.platform</groupId>
+        <artifactId>junit-platform-launcher</artifactId>
+        <version>${junit.version}</version>
+      </dependency>
 
       <dependency>
         <artifactId>javafx-controls</artifactId>
@@ -106,6 +111,14 @@
     </dependencies>
   </dependencyManagement>
 
+  <!-- Align the native IDE and Surefire JUnit Platform launcher with JUnit Jupiter. -->
+  <dependencies>
+    <dependency>
+      <groupId>org.junit.platform</groupId>
+      <artifactId>junit-platform-launcher</artifactId>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
 
   <build>
     <pluginManagement>
