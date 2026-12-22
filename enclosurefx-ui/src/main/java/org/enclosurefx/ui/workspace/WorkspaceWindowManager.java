@@ -30,7 +30,6 @@ import org.enclosurefx.ui.platform.WorkspaceWindowBoundsListener;
 import org.enclosurefx.ui.platform.WorkspaceWindowBoundsResolver;
 import org.enclosurefx.ui.window.DialogWindowManager;
 import org.enclosurefx.ui.units.UnitManager;
-import org.enclosurefx.ui.i18n.Messages;
 import org.enclosurefx.workspace.Workspace;
 
 public final class WorkspaceWindowManager {

@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import java.io.IOException;
 import java.util.ListResourceBundle;
+import org.enclosurefx.ui.design.FxmlFixtureController;
 import org.junit.jupiter.api.Test;
 
 final class FxmlViewsTest {

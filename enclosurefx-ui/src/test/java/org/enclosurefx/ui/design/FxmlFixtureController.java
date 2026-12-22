@@ -1,4 +1,4 @@
-package org.enclosurefx.ui.fxml;
+package org.enclosurefx.ui.design;
 
 import javafx.fxml.FXML;
 import javafx.scene.layout.VBox;

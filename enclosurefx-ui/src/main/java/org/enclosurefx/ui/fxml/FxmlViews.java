@@ -13,12 +13,12 @@ public final class FxmlViews {
   private FxmlViews() {
   }
 
-  public static <C> FxmlView<Parent, C> load(
+  public static <C> FxmlView<C> load(
       Class<?> owner, String resource, Class<C> controllerType) throws IOException {
     return load(owner, resource, controllerType, Messages.bundle());
   }
 
-  public static <C> FxmlView<Parent, C> load(
+  public static <C> FxmlView<C> load(
       Class<?> owner, String resource, Class<C> controllerType, ResourceBundle bundle)
       throws IOException {
     Objects.requireNonNull(controllerType, "controllerType");
@@ -27,12 +27,12 @@ public final class FxmlViews {
         loader.getController(), "FXML has no controller: " + resource)));
   }
 
-  public static <C> FxmlView<Parent, C> loadWithController(
+  public static <C> FxmlView<C> loadWithController(
       Class<?> owner, String resource, C controller) throws IOException {
     return loadWithController(owner, resource, controller, Messages.bundle());
   }
 
-  public static <C> FxmlView<Parent, C> loadWithController(
+  public static <C> FxmlView<C> loadWithController(
       Class<?> owner, String resource, C controller, ResourceBundle bundle)
       throws IOException {
     var loader = loader(owner, resource, bundle);
@@ -40,7 +40,7 @@ public final class FxmlViews {
     return load(loader, () -> controller);
   }
 
-  private static <C> FxmlView<Parent, C> load(FXMLLoader loader, Supplier<C> controller)
+  private static <C> FxmlView<C> load(FXMLLoader loader, Supplier<C> controller)
       throws IOException {
     Parent root = loader.load();
     return new FxmlView<>(root, controller.get());
