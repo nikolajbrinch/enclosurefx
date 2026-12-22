@@ -9,7 +9,7 @@ import java.util.Optional;
 import javafx.application.Platform;
 import javafx.event.Event;
 import java.util.ArrayList;
-import javafx.fxml.FXMLLoader;
+import org.enclosurefx.ui.fxml.FxmlViews;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
@@ -420,13 +420,10 @@ public final class WorkspaceWindowManager {
 
   private void showWorkspace(Stage stage, WorkspaceSession session) {
     try {
-      var loader = new FXMLLoader(
-          WorkspaceWindowManager.class.getResource("/org/enclosurefx/ui/workspace/Workspace.fxml"),
-          Messages.bundle());
-
-      Parent root = loader.load();
-
-      WorkspaceController controller = loader.getController();
+      var view = FxmlViews.load(WorkspaceWindowManager.class, "Workspace.fxml",
+          WorkspaceController.class);
+      Parent root = view.root();
+      WorkspaceController controller = view.controller();
       controller.setKernel(applicationContext.kernel());
 
       controller.setCalculationPrecision(applicationContext.applicationSettingsService().preferences().calculationPrecision());
