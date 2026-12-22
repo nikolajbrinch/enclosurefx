@@ -6,7 +6,9 @@
   <packaging>pom</packaging>
 
   <!-- Reactor-wide source and execution data. Test-support modules are excluded
-       from coverage because they are test fixtures, not production code. -->
+       from coverage because they are test fixtures, not production code.
+       When adding a production module to the reactor, add it as a dependency
+       here too, or the aggregate JaCoCo report will silently omit it. -->
   <dependencies>
     <dependency>
       <groupId>org.enclosurefx</groupId>

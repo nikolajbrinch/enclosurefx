@@ -47,13 +47,16 @@ results. A partial run will not represent total project coverage.
 1. Import the project as Maven (using its Maven Wrapper, Maven 4).
 2. Select **JDK 27** for the project, Maven importer/runner and test run configuration.
 3. Reimport Maven projects after changing the POM.
-4. Run a JUnit test from the gutter using the IDE's native JUnit runner. Keep the
-   tests modular (module path). If needed, enable Maven Surefire setting import
-   under **Settings > Build, Execution, Deployment > Build Tools > Maven >
-   Running Tests**; in particular, import `argLine` when explicit JVM options
-   are required.
-5. The **Delegate IDE build/run actions to Maven** option is a useful diagnostic
-   workaround, but not the target development workflow.
+4. In **Run > Edit Configurations**, edit the JUnit run configuration,
+   select **Modify options**, and enable **Do not use --module-path option**.
+   Apply the same option to the JUnit configuration template for newly created
+   configurations. IntelliJ IDEA 2026.3 currently may split JUnit dependencies
+   between the classpath and module path, causing `InaccessibleObjectException`
+   (JUnit cannot instantiate test classes) and `IllegalAccessError`.
+5. Run or debug a test directly from the gutter with IntelliJ's native JUnit
+   runner; this should work without delegating to Maven. The IDE workaround
+   uses the classpath and does **not** validate JPMS boundaries. Always run
+   Maven's modular `clean verify` for that validation.
 
 ### Eclipse
 
@@ -87,6 +90,3 @@ test execution. Do not relax production JPMS encapsulation just to make tests
 start. Verify a representative test both in Maven and directly in IntelliJ;
 repeat in Eclipse where available.
 
-**Status:** Modular Surefire and JaCoCo configuration are prepared on
-`chore/test-tooling`. Runtime/IDE verification still requires a JDK 27 build
-and direct IDE test run.
