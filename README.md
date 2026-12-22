@@ -53,7 +53,7 @@ Other supported commands:
 
 For Maven directly, use `sh ./mvnw` on macOS/Linux or `mvnw.cmd` from Windows. The script runs Maven for the full multi-module reactor and supplies the appropriate JavaFX goals.
 
-More detail: [command-line builds](docs/cli-build.md).
+More detail: [command-line builds](docs/cli-build.md) and [modular tests and JaCoCo coverage](docs/testing-and-coverage.md).
 
 ## Continuous integration and installers
 
