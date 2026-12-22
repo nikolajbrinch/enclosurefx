@@ -20,6 +20,7 @@ module org.enclosurefx.ui {
   exports org.enclosurefx.ui.actions;
   exports org.enclosurefx.ui.platform;
   opens org.enclosurefx.ui.i18n;
+  opens org.enclosurefx.ui.fxml to javafx.fxml;
   opens org.enclosurefx.ui.design to javafx.fxml;
   opens org.enclosurefx.ui.driver to javafx.fxml;
   opens org.enclosurefx.ui.graph to javafx.fxml;
