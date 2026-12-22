@@ -21,6 +21,7 @@
     <jackson.version>3.2.2</jackson.version>
     <log4j.version>2.26.1</log4j.version>
     <junit.version>6.1.3</junit.version>
+    <jacoco.version>0.8.16</jacoco.version>
     <maven.compiler.release>27</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <toolchain.jdk.version>[27,28)</toolchain.jdk.version>
@@ -71,6 +72,11 @@
         <groupId>org.junit.jupiter</groupId>
         <version>${junit.version}</version>
       </dependency>
+      <dependency>
+        <groupId>org.junit.platform</groupId>
+        <artifactId>junit-platform-launcher</artifactId>
+        <version>${junit.version}</version>
+      </dependency>
 
       <dependency>
         <artifactId>javafx-controls</artifactId>
@@ -105,6 +111,14 @@
     </dependencies>
   </dependencyManagement>
 
+  <!-- Align the native IDE and Surefire JUnit Platform launcher with JUnit Jupiter. -->
+  <dependencies>
+    <dependency>
+      <groupId>org.junit.platform</groupId>
+      <artifactId>junit-platform-launcher</artifactId>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
 
   <build>
     <pluginManagement>
@@ -169,9 +183,29 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
-        <configuration>
-          <useModulePath>false</useModulePath>
-        </configuration>
+      </plugin>
+
+      <!-- Keep the Java agent active for tests in every reactor module.
+           Surefire inherits the argLine prepared by JaCoCo automatically. -->
+      <plugin>
+        <groupId>org.jacoco</groupId>
+        <artifactId>jacoco-maven-plugin</artifactId>
+        <version>${jacoco.version}</version>
+        <executions>
+          <execution>
+            <id>attach-coverage-agent</id>
+            <goals>
+              <goal>prepare-agent</goal>
+            </goals>
+          </execution>
+          <execution>
+            <id>module-coverage-report</id>
+            <phase>verify</phase>
+            <goals>
+              <goal>report</goal>
+            </goals>
+          </execution>
+        </executions>
       </plugin>
 
       <plugin>
@@ -206,6 +240,7 @@
     <subproject>enclosurefx-test-support-core</subproject>
     <subproject>enclosurefx-test-support-math</subproject>
     <subproject>enclosurefx-test-support-domain</subproject>
+    <subproject>enclosurefx-coverage</subproject>
   </subprojects>
 
 </project>
