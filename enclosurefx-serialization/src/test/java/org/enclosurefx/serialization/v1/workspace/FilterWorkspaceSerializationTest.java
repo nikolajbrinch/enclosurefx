@@ -2,11 +2,15 @@ package org.enclosurefx.serialization.v1.workspace;
 
 import static org.enclosurefx.domain.parameter.Parameters.missing;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
+import java.util.regex.Pattern;
 import org.enclosurefx.domain.enclosure.EnclosureLosses;
 import org.enclosurefx.domain.enclosure.SealedEnclosure;
+import org.enclosurefx.domain.filter.BesselFilter;
 import org.enclosurefx.domain.filter.ButterworthFilter;
 import org.enclosurefx.domain.filter.FilterEntry;
 import org.enclosurefx.domain.filter.FilterId;
@@ -37,6 +41,36 @@ class FilterWorkspaceSerializationTest {
             FilterPass.LOW, FilterOrder.of(4), Frequency.hertz("120")), false));
 
     assertEquals(filters, saveAndLoad(filters));
+  }
+
+  @Test
+  void besselFilterIsNotRestoredAsButterworth() {
+    var filters = List.of(new FilterEntry(FilterId.create(), new BesselFilter(
+        FilterPass.LOW, FilterOrder.of(4), Frequency.hertz("80")), true));
+
+    assertEquals(filters, saveAndLoad(filters));
+  }
+
+  @Test
+  void savedJsonDistinguishesAllFilterTypes() throws Exception {
+    var filters = List.of(
+        new FilterEntry(FilterId.create(), new BesselFilter(
+            FilterPass.LOW, FilterOrder.of(4), Frequency.hertz("80")), true),
+        new FilterEntry(FilterId.create(), new ButterworthFilter(
+            FilterPass.HIGH, FilterOrder.of(3), Frequency.hertz("32.5")), true),
+        new FilterEntry(FilterId.create(), new LinkwitzRileyFilter(
+            FilterPass.LOW, FilterOrder.of(4), Frequency.hertz("120")), false));
+
+    assertEquals(filters, saveAndLoad(filters));
+    var json = Files.readString(temp.resolve("filters.efx"));
+    assertTypeName(json, "bessel-filter");
+    assertTypeName(json, "butterworth-filter");
+    assertTypeName(json, "linkwitz-riley-filter");
+  }
+
+  private static void assertTypeName(String json, String typeName) {
+    var pattern = Pattern.compile("\"type\"\\s*:\\s*\"" + typeName + "\"");
+    assertTrue(pattern.matcher(json).find(), "Missing JSON filter type: " + typeName);
   }
 
   private List<FilterEntry> saveAndLoad(List<FilterEntry> filters) {
