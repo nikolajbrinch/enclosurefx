@@ -5,7 +5,7 @@ import org.enclosurefx.platform.Exceptions;
 
 import java.io.IOException;
 import javafx.fxml.FXML;
-import javafx.fxml.FXMLLoader;
+import org.enclosurefx.ui.fxml.FxmlViews;
 import javafx.scene.control.Alert;
 import javafx.scene.Parent;
 import javafx.scene.control.TreeItem;
@@ -83,25 +83,25 @@ public final class SettingsController extends AbstractPreferencesDialog {
 
   private void loadPages() {
     try {
-      var generalLoader = new FXMLLoader(getClass().getResource(
-          "/org/enclosurefx/ui/settings/GeneralPane.fxml"), Messages.bundle());
-      generalPane = generalLoader.load();
-      generalController = generalLoader.getController();
+      var general = FxmlViews.load(getClass(), "GeneralPane.fxml",
+          GeneralPaneController.class);
+      generalPane = general.root();
+      generalController = general.controller();
 
-      var appearanceLoader = new FXMLLoader(getClass().getResource(
-          "/org/enclosurefx/ui/settings/AppearancePane.fxml"), Messages.bundle());
-      appearancePane = appearanceLoader.load();
-      appearanceController = appearanceLoader.getController();
+      var appearance = FxmlViews.load(getClass(), "AppearancePane.fxml",
+          AppearancePaneController.class);
+      appearancePane = appearance.root();
+      appearanceController = appearance.controller();
 
-      var graphLoader = new FXMLLoader(getClass().getResource(
-          "/org/enclosurefx/ui/settings/GraphPalettePane.fxml"), Messages.bundle());
-      graphPalettePane = graphLoader.load();
-      graphPaletteController = graphLoader.getController();
+      var graph = FxmlViews.load(getClass(), "GraphPalettePane.fxml",
+          GraphPalettePaneController.class);
+      graphPalettePane = graph.root();
+      graphPaletteController = graph.controller();
 
-      var unitsLoader = new FXMLLoader(getClass().getResource(
-          "/org/enclosurefx/ui/settings/UnitsPane.fxml"), Messages.bundle());
-      unitsPane = unitsLoader.load();
-      unitsController = unitsLoader.getController();
+      var units = FxmlViews.load(getClass(), "UnitsPane.fxml",
+          UnitsPaneController.class);
+      unitsPane = units.root();
+      unitsController = units.controller();
 
     } catch (IOException e) {
       throw new IllegalStateException("Could not load application settings pages", e);
