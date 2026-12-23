@@ -18,6 +18,8 @@ import javafx.scene.control.CheckBox;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
+import javafx.scene.control.Tooltip;
+import org.enclosurefx.physics.calculations.ThieleSmallQValidation;
 import org.enclosurefx.domain.catalog.DriverCatalogEntry;
 import org.enclosurefx.domain.catalog.DriverSource;
 import org.enclosurefx.domain.driver.DriverCharacteristics;
@@ -525,8 +527,37 @@ public final class DriverEditorDialogController {
           MechanicalResistance::newtonSecondsPerMetre
       );
 
+      showQDerivationErrors(parameters);
+
     } finally {
       refreshing = wasRefreshing;
+    }
+  }
+
+  /**
+   * Keep the error next to the affected derived Q parameter. A missing Q
+   * stays editable; it must not appear as a silently valid calculated value.
+   */
+  private void showQDerivationErrors(ThieleSmallParameters parameters) {
+    showQDerivationError(qesField, qesOriginLabel,
+        ThieleSmallQValidation.cannotDeriveQes(parameters),
+        org.enclosurefx.ui.i18n.Messages.get("validation_qes_not_derivable"));
+    showQDerivationError(qmsField, qmsOriginLabel,
+        ThieleSmallQValidation.cannotDeriveQms(parameters),
+        org.enclosurefx.ui.i18n.Messages.get("validation_qms_not_derivable"));
+  }
+
+  private void showQDerivationError(TextField field, Label originLabel,
+      boolean invalid, String explanation) {
+    field.setTooltip(invalid ? new Tooltip(explanation) : null);
+    originLabel.setTooltip(invalid ? new Tooltip(explanation) : null);
+    if (invalid) {
+      originLabel.setText("!");
+      if (!originLabel.getStyleClass().contains("validation-error")) {
+        originLabel.getStyleClass().add("validation-error");
+      }
+    } else {
+      originLabel.getStyleClass().remove("validation-error");
     }
   }
 
