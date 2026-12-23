@@ -4,11 +4,70 @@
   "manufacturer": "Beyma",
   "model": "15LX60V2",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.beyma.com/en/products/c/low-mid-frequency/115LX60V28/altavoz-15lx60v2-8-oh/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "21.23"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "105.53",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "910",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "147",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.1",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -87,7 +146,8 @@
         "USPL [dB]": "96.3",
         "BL²/Re": "87.3",
         "Updated": "2016-03-01/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Xmax 9 against 8."
     }
   ],
   "rejected": []

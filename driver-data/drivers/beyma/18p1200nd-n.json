@@ -4,11 +4,70 @@
   "manufacturer": "Beyma",
   "model": "18P1200Nd/N",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.beyma.com/en/products/c/low-mid-frequency/118P12NDN8/loudspeaker-18p1200nd-n-8-oh/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.4"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "198",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1225",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "199",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "26.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

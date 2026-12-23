@@ -4,11 +4,70 @@
   "manufacturer": "Beyma",
   "model": "SM-212",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.beyma.com/en/products/c/low-mid-frequency/112SM2128/altavoz-sm-212-8-oh/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.3"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "103",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "550",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "57",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

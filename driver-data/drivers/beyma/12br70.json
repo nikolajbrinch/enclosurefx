@@ -4,11 +4,70 @@
   "manufacturer": "Beyma",
   "model": "12BR70",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.beyma.com/en/products/c/low-mid-frequency/212BR708/altavoz-12br70-8-oh/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.44"
+        },
+        "qes": {
+          "value": "0.56"
+        },
+        "qts": {
+          "value": "0.50"
+        },
+        "vas": {
+          "value": "142",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "540",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "74",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.1",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

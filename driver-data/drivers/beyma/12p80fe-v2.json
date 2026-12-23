@@ -2,13 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Beyma",
-  "model": "12P80FeV2",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "model": "12P80Fe/V2",
+  "aliases": [
+    "12P80FeV2"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.beyma.com/en/products/c/low-mid-frequency/112P80FEV28/loudspeaker-12p80-fe-v2-8-oh/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.5"
+        },
+        "qes": {
+          "value": "0.22"
+        },
+        "qts": {
+          "value": "0.21"
+        },
+        "vas": {
+          "value": "61",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "550",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "68",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -86,8 +147,10 @@
         "BL²/Re": "99.26",
         "Revision": "11/15",
         "Updated": "2016-03-01/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Qms 4.9 against 6.5, Vas 66.8 against 61."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The manufacturer's own values do not fit together: Mms 68 g and Cms 143 um/N give Fs 51 Hz, not 48 Hz."
 }
