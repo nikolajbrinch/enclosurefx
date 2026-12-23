@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Acoustics",
+  "model": "SB15CAC30-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/sbacoustics_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.14",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.77"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "17.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "82",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "10.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.7",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -4,11 +4,70 @@
   "manufacturer": "SB Acoustics",
   "model": "SW26SFC38-4",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/sbacoustics_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.27",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.04"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "84",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "340",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "63",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -87,7 +146,8 @@
         "BL²/Re": "35.84",
         "Revision": "1 (04.07.2022)",
         "Updated": "2023-12-29/Kimmo Saunisto"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.3 against 0.33."
     }
   ],
   "rejected": []

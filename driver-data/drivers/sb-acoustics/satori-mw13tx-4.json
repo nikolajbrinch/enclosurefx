@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Acoustics",
+  "model": "SATORI MW13TX-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/sbacoustics_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.16",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.08"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "16",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "70",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "7.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

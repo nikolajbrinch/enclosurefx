@@ -4,11 +4,48 @@
   "manufacturer": "SB Acoustics",
   "model": "SB29NRX-00",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": null,
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/sbacoustics_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "10.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.8"
+        },
+        "vas": {
+          "value": "66",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "312",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "505",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -64,5 +101,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Passive radiator."
 }
