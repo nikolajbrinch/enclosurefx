@@ -16,6 +16,9 @@ import javafx.scene.control.Label;
 import javafx.scene.control.Spinner;
 import javafx.scene.control.SpinnerValueFactory;
 import javafx.scene.control.TextField;
+import javafx.scene.control.Tooltip;
+import org.enclosurefx.domain.parameter.CalculatedValue;
+import org.enclosurefx.physics.calculations.CalculationInputs;
 import javafx.scene.control.TitledPane;
 import javafx.util.StringConverter;
 import org.enclosurefx.ui.i18n.Messages;
@@ -329,6 +332,8 @@ public final class PortPaneController {
     portHeight.setQuantity(null);
     portDiameter.setQuantity(null);
     portLength.setQuantity(null);
+    portLength.setTooltip(null);
+    portLength.getStyleClass().remove("validation-error");
 
     portArea.setQuantity(null);
     portVolume.setQuantity(null);
@@ -433,6 +438,20 @@ public final class PortPaneController {
     }
 
     portLength.setQuantity(port.length().optional().orElse(null));
+    var impossibleLength = port.length().optional()
+        .filter(value -> !CalculationInputs.positive(value.metres())).isPresent();
+    if (impossibleLength) {
+      var message = port.length() instanceof CalculatedValue<?>
+          ? Messages.get("validation_unrealizable_port")
+          : Messages.get("validation_port_length_positive");
+      portLength.setTooltip(new Tooltip(message));
+      if (!portLength.getStyleClass().contains("validation-error")) {
+        portLength.getStyleClass().add("validation-error");
+      }
+    } else {
+      portLength.setTooltip(null);
+      portLength.getStyleClass().remove("validation-error");
+    }
     portArea.setQuantity(calculatePortArea(port).orElse(null));
     portVolume.setQuantity(calculatePortVolume(port).orElse(null));
 
