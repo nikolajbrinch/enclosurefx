@@ -4,11 +4,59 @@
   "manufacturer": "Scan-Speak",
   "model": "25W/8561",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.scan-speak.dk/datasheet/archive/25w-8561.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.12",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.43"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "8.95",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -84,8 +132,10 @@
         "Size [in]": "10",
         "USPL [dB]": "92.2",
         "BL²/Re": "12.23"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.42 against 0.35, Bl 8.2 against 8.95."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The Scan-Speak sheet states a lower Qes (0.35) and a higher Bl (8.95 Tm) than VituixCAD. Vas and Sd could not be read, so the VituixCAD values are kept as default."
 }
