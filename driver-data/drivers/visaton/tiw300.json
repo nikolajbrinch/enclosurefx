@@ -2,13 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "TIW300",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "TIW 300",
+  "aliases": [
+    "TIW300"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/woofers/tiw-300-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.7",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.59"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "160",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "510",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "92",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 23 mm - pole plate 8 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

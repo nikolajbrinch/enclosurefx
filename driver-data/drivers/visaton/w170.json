@@ -2,13 +2,66 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "W170",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "W 170",
+  "aliases": [
+    "W170"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/woofers/w-170-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "57",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.92"
+        },
+        "qes": {
+          "value": "0.9"
+        },
+        "qts": {
+          "value": "0.69"
+        },
+        "vas": {
+          "value": "24",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "137",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "8.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.0",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

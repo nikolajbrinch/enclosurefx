@@ -2,13 +2,55 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "GF200-2",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "GF 200",
+  "aliases": [
+    "GF200-2"
+  ],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/woofers/gf-200-2-x-4-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "qms": {
+          "value": "4.33"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "57",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "214",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "25",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -22,6 +64,10 @@
           "manufacturer": "Visaton",
           "model": "GF200-2"
         }
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {
@@ -80,7 +126,8 @@
         "USPL [dB]": "97",
         "BL²/Re": "11.6",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Mms 23.3 against 25."
     }
   ],
   "rejected": []

@@ -2,13 +2,62 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "WS20E-8",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "WS 20 E",
+  "aliases": [
+    "WS20E-8"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/woofers/ws-20-e-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "47",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.36"
+        },
+        "qes": {
+          "value": "1.59"
+        },
+        "qts": {
+          "value": "1.23"
+        },
+        "vas": {
+          "value": "44",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "240",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "21",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,7 +129,8 @@
         "USPL [dB]": "87.3",
         "BL²/Re": "3.9",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Bl 5.15 against 5.5."
     }
   ],
   "rejected": []

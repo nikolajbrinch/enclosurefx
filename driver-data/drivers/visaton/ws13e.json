@@ -2,13 +2,62 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "WS13E",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "WS 13 E",
+  "aliases": [
+    "WS13E"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/fullrange-systems/ws-13-e-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "83",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.52"
+        },
+        "qes": {
+          "value": "1.56"
+        },
+        "qts": {
+          "value": "1.08"
+        },
+        "vas": {
+          "value": "7.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "86.5",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "5.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.6",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
