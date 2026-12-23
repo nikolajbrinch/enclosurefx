@@ -4,11 +4,70 @@
   "manufacturer": "Beyma",
   "model": "18G40",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/beyma/beyma_2010.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.0",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "12.7"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "323",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1300",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "171",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

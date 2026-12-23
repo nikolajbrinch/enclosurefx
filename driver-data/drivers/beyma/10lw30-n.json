@@ -4,11 +4,70 @@
   "manufacturer": "Beyma",
   "model": "10LW30/N",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/beyma/beyma_2010.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.9"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "56",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "350",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "53",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.9",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -88,7 +147,8 @@
         "BL²/Re": "60.08",
         "Revision": "12/14",
         "Updated": "2016-03-01/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Fs 55 against 38, Qes 0.3 against 0.24, Qms 8.5 against 9.9, Vas 28 against 56, Xmax 7 against 5, Bl 19.3 against 17.9."
     }
   ],
   "rejected": []

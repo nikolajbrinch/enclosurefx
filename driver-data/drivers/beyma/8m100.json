@@ -10,10 +10,62 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://manualzz.com/doc/2787388/beyma-8m100-car-speaker-datasheet",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "94",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.55"
+        },
+        "qes": {
+          "value": "0.63"
+        },
+        "qts": {
+          "value": "0.54"
+        },
+        "vas": {
+          "value": "11.35",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "210",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "16",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -88,7 +140,8 @@
         "Size [in]": "8",
         "USPL [dB]": "95.4",
         "BL²/Re": "15.31"
-      }
+      },
+      "note": "Differs from the published values: Fs 83.6 against 94, Re 7.2 against 5.3, Qes 0.48 against 0.63, Qms 3.73 against 3.55, Vas 16 against 11.35, Mms 14 against 16, Bl 10.5 against 9.4."
     },
     {
       "id": "winisd",
@@ -178,7 +231,8 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.216"
-      }
+      },
+      "note": "Differs from the published values: Re 7.2 against 5.3, Qes 0.5 against 0.63, Qms 3.73 against 3.55, Vas 16 against 11.35, Mms 12.2 against 16, Bl 9.9781 against 9.4."
     }
   ],
   "rejected": []
