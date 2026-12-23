@@ -10,10 +10,58 @@
   },
   "status": "verified",
   "verifiedBy": [
+    "manufacturer",
     "dealer-datasheet"
   ],
   "default": "catalogue-2018",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://lavocespeakers.com/product/wsf152-50/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.77",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.12"
+        },
+        "qes": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "137.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "90.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.16",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "catalogue-2018",
       "kind": "datasheet-copy",
@@ -70,5 +118,6 @@
       "note": "From the Lavoce catalogue of April 2018."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The values shown on Lavoce's current product page agree with the 2018 catalogue."
 }

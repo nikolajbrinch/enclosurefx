@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "FSF030.70-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://lavocespeakers.com/product/fsf030-70-2/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "128",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.04",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.52"
+        },
+        "qes": {
+          "value": "0.91"
+        },
+        "qts": {
+          "value": "0.78"
+        },
+        "vas": {
+          "value": "1.13",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "33",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.90",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.11",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.65",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

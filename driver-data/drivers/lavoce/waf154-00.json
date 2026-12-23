@@ -10,10 +10,50 @@
   },
   "status": "verified",
   "verifiedBy": [
+    "manufacturer",
     "dealer-datasheet"
   ],
   "default": "catalogue-2018",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://lavocespeakers.com/product/waf154-00/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.74"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "167.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "27.35",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "catalogue-2018",
       "kind": "datasheet-copy",
@@ -70,5 +110,6 @@
       "note": "From the Lavoce catalogue of April 2018."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The values shown on Lavoce's current product page agree with the 2018 catalogue."
 }

@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "FSN030.71-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lavocespeakers.com/product/fsn030-71-2/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "134",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.04",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.67"
+        },
+        "qes": {
+          "value": "0.8"
+        },
+        "qts": {
+          "value": "0.73"
+        },
+        "vas": {
+          "value": "0.85",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "33",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.55",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.19",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

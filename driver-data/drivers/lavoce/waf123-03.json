@@ -10,10 +10,61 @@
   },
   "status": "verified",
   "verifiedBy": [
+    "manufacturer",
     "dealer-datasheet"
   ],
   "default": "catalogue-2018",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://lavocespeakers.com/product/waf123-03/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.9",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.6"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "70",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "556",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "66",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "catalogue-2018",
       "kind": "datasheet-copy",
@@ -70,5 +121,6 @@
       "note": "From the Lavoce catalogue of April 2018."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The values shown on Lavoce's current product page agree with the 2018 catalogue."
 }

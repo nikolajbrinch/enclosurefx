@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "SAF184.01-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.50",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.19",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.79"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "227",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1150",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.60",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "193.49",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.68",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

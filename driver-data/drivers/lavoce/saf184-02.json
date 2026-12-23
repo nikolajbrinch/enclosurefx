@@ -10,10 +10,57 @@
   },
   "status": "verified",
   "verifiedBy": [
+    "manufacturer",
     "dealer-datasheet"
   ],
-  "default": "catalogue-2018",
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://lavocespeakers.com/product/saf184-02/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.9",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.48"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "sd": {
+          "value": "1150",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "239.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "catalogue-2018",
       "kind": "datasheet-copy",
@@ -70,5 +117,6 @@
       "note": "From the Lavoce catalogue of April 2018."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Lavoce has revised the published values since the 2018 catalogue. The current values are the default."
 }

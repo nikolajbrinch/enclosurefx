@@ -10,10 +10,58 @@
   },
   "status": "verified",
   "verifiedBy": [
+    "manufacturer",
     "dealer-datasheet"
   ],
-  "default": "catalogue-2018",
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://lavocespeakers.com/product/waf154-02/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.75",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.51"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "104.65",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "148.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.95",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "catalogue-2018",
       "kind": "datasheet-copy",
@@ -71,5 +119,5 @@
     }
   ],
   "rejected": [],
-  "note": "The catalogue's Fs, Mms and Sd give a Vas of about 104 l, which does not fit the Vas it states."
+  "note": "Lavoce has revised the published values since the 2018 catalogue. The current values are the default. Their Xmax was not read; the catalogue gives 7.9 mm."
 }

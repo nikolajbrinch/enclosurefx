@@ -10,10 +10,65 @@
   },
   "status": "verified",
   "verifiedBy": [
+    "manufacturer",
     "dealer-datasheet"
   ],
-  "default": "catalogue-2018",
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.80",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.52",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.22"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "192.78",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1150",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.60",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "199.82",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.15",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "catalogue-2018",
       "kind": "datasheet-copy",
@@ -70,5 +125,6 @@
       "note": "From the Lavoce catalogue of April 2018."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Lavoce has revised the published values since the 2018 catalogue. The current values are the default."
 }

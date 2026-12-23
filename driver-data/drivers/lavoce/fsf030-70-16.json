@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "FSF030.70-16",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "127",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "12.40",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.10",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.93"
+        },
+        "qes": {
+          "value": "1.19"
+        },
+        "qts": {
+          "value": "0.99"
+        },
+        "vas": {
+          "value": "1.08",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "33",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.10",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.25",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.32",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
