@@ -10,57 +10,41 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "dealer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "database",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
         "format": "web-page",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "url": "https://www.toutlehautparleur.com/catalogsearch/result/index?cat=0&p=3&q=Audax+",
         "retrieved": "2026-12-23"
       },
       "parameters": {
         "fs": {
-          "value": "20.0",
+          "value": "20",
           "unit": "Hz"
         },
+        "qts": {
+          "value": "0.22"
+        },
         "vas": {
-          "value": "710.0",
+          "value": "710",
           "unit": "l"
-        },
-        "re": {
-          "value": "6.10",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "4.830"
-        },
-        "qes": {
-          "value": "0.230"
-        },
-        "sd": {
-          "value": "900.0",
-          "unit": "cm2"
-        },
-        "le": {
-          "value": "0.74",
-          "unit": "mH"
         },
         "xmax": {
           "value": "3.8",
           "unit": "mm"
+        },
+        "mms": {
+          "value": "115",
+          "unit": "g"
         }
-      },
-      "calculatedInSource": [
-        "qts",
-        "mms",
-        "bl"
-      ]
+      }
     },
     {
       "id": "vituixcad",

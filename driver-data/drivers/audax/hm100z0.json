@@ -89,52 +89,33 @@
       }
     },
     {
-      "id": "database",
-      "kind": "database",
+      "id": "dealer-price-list",
+      "kind": "dealer",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "url": "http://www.geocities.ws/pd071/audax.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
         "fs": {
-          "value": "250.0",
+          "value": "250",
           "unit": "Hz"
         },
+        "qts": {
+          "value": "0.81"
+        },
         "vas": {
-          "value": "0.8",
+          "value": "0.84",
           "unit": "l"
         },
-        "re": {
-          "value": "6.40",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "4.260"
-        },
-        "qes": {
-          "value": "0.990"
-        },
-        "sd": {
-          "value": "52.0",
-          "unit": "cm2"
-        },
-        "le": {
-          "value": "0.19",
-          "unit": "mH"
-        },
         "xmax": {
-          "value": "1.0",
+          "value": "1.25",
           "unit": "mm"
         }
       },
-      "calculatedInSource": [
-        "qts",
-        "mms",
-        "bl"
-      ]
+      "note": "Copy of a dealer price list for Audax. States only these values."
     }
   ],
   "rejected": [],

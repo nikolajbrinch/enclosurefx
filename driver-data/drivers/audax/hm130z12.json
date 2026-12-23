@@ -10,59 +10,10 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "dealer",
-    "database"
+    "dealer"
   ],
-  "default": "database",
+  "default": "dealer",
   "datasets": [
-    {
-      "id": "database",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "54.9",
-          "unit": "Hz"
-        },
-        "vas": {
-          "value": "10.7",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.28",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "4.780"
-        },
-        "qes": {
-          "value": "0.440"
-        },
-        "sd": {
-          "value": "83.4",
-          "unit": "cm2"
-        },
-        "le": {
-          "value": "0.33",
-          "unit": "mH"
-        },
-        "xmax": {
-          "value": "3.1",
-          "unit": "mm"
-        }
-      },
-      "calculatedInSource": [
-        "qts",
-        "mms",
-        "bl"
-      ]
-    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -192,5 +143,6 @@
       "note": "Differs from the other sources. May be another edition."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No source for this version states Sd."
 }

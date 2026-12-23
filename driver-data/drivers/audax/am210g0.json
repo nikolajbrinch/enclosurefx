@@ -8,9 +8,9 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "conflict",
+  "status": "unreviewed",
   "verifiedBy": [],
-  "default": null,
+  "default": "vituixcad",
   "datasets": [
     {
       "id": "vituixcad",
@@ -84,56 +84,7 @@
         "BL²/Re": "13.14",
         "Updated": "2017-07-01/Data import"
       }
-    },
-    {
-      "id": "database",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "35.0",
-          "unit": "Hz"
-        },
-        "vas": {
-          "value": "71.7",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.96",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "2.430"
-        },
-        "qes": {
-          "value": "0.500"
-        },
-        "sd": {
-          "value": "227.0",
-          "unit": "cm2"
-        },
-        "le": {
-          "value": "1.10",
-          "unit": "mH"
-        },
-        "xmax": {
-          "value": "4.4",
-          "unit": "mm"
-        }
-      },
-      "calculatedInSource": [
-        "qts",
-        "mms",
-        "bl"
-      ]
     }
   ],
-  "rejected": [],
-  "note": "Fs 28 Hz and Vas 103 l against 35 Hz and 72 l. Both sets are internally consistent, and no datasheet was found to decide."
+  "rejected": []
 }

@@ -8,60 +8,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "verified",
-  "verifiedBy": [
-    "database"
-  ],
+  "status": "unreviewed",
+  "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
-    {
-      "id": "database",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "40.0",
-          "unit": "Hz"
-        },
-        "vas": {
-          "value": "36.0",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.40",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "8.100"
-        },
-        "qes": {
-          "value": "0.370"
-        },
-        "sd": {
-          "value": "126.0",
-          "unit": "cm2"
-        },
-        "le": {
-          "value": "0.35",
-          "unit": "mH"
-        },
-        "xmax": {
-          "value": "3.5",
-          "unit": "mm"
-        }
-      },
-      "calculatedInSource": [
-        "qts",
-        "mms",
-        "bl"
-      ]
-    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -10,58 +10,60 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "database",
+    "dealer",
     "transcription"
   ],
-  "default": "database",
+  "default": "dealer-catalogue",
   "datasets": [
     {
-      "id": "database",
-      "kind": "database",
+      "id": "dealer-catalogue",
+      "kind": "dealer",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "url": "https://madisound.com/pdf/audaxcatalog.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
         "fs": {
-          "value": "46.0",
+          "value": "46",
           "unit": "Hz"
         },
-        "vas": {
-          "value": "18.1",
-          "unit": "l"
-        },
         "re": {
-          "value": "6.20",
+          "value": "6.2",
           "unit": "ohm"
-        },
-        "qms": {
-          "value": "3.600"
-        },
-        "qes": {
-          "value": "0.340"
-        },
-        "sd": {
-          "value": "85.0",
-          "unit": "cm2"
         },
         "le": {
           "value": "0.39",
           "unit": "mH"
         },
+        "qms": {
+          "value": "3.6"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "mms": {
+          "value": "6.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.97",
+          "unit": "Tm"
+        },
+        "vas": {
+          "value": "18.1",
+          "unit": "l"
+        },
         "xmax": {
-          "value": "3.0",
+          "value": "3",
           "unit": "mm"
         }
-      },
-      "calculatedInSource": [
-        "qts",
-        "mms",
-        "bl"
-      ]
+      }
     },
     {
       "id": "published",
@@ -112,5 +114,6 @@
       },
       "reason": "Every value equals the HM130Z10 record, a different driver. The other sources have Fs 46 Hz and Vas 18.1 l."
     }
-  ]
+  ],
+  "note": "No source for this version states Sd."
 }
