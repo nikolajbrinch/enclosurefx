@@ -2,16 +2,66 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Focal",
-  "model": "6K4311",
-  "aliases": [],
+  "model": "6 K 4311",
+  "aliases": [
+    "6K4311"
+  ],
   "nominalImpedance": {
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.waraudio.com.au/p/8788238/focal-6-k-4311.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "56.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.88",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.69",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.91"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "16.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

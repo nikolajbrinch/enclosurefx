@@ -2,16 +2,64 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Focal",
-  "model": "7K4412",
-  "aliases": [],
+  "model": "7 K 4412",
+  "aliases": [
+    "7K4412"
+  ],
   "nominalImpedance": {
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://nedlab.com/wp/wp-content/uploads/2014/06/Focal-7K4412-woofer.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.77",
+          "unit": "mH"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "40.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "176.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "16.66",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

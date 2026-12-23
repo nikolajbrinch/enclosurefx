@@ -2,16 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Focal",
-  "model": "6W4311",
-  "aliases": [],
+  "model": "6 W 4311",
+  "aliases": [
+    "6W4311"
+  ],
   "nominalImpedance": {
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://site.diy-loudspeakers.com/images/datasheets/loudspeakers/focal/recent_focal_drivers/FOCAL_WOOFER_6W4311.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.68",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.73"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "22.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "136.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11.92",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.86",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

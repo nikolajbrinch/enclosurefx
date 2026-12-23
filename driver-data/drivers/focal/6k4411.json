@@ -4,11 +4,51 @@
   "manufacturer": "Focal",
   "model": "6 K 4411",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://site.diy-loudspeakers.com/images/datasheets/loudspeakers/focal/recent_focal_drivers/FOCAL_WOOFER_6K4411.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52.0",
+          "unit": "Hz"
+        },
+        "le": {
+          "value": "0.57",
+          "unit": "mH"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "16.0",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

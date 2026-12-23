@@ -2,18 +2,66 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Focal",
-  "model": "Utopia 33WX",
+  "model": "Utopia 33 WX",
   "aliases": [
-    "Utopia 33 WX"
+    "Utopia 33WX"
   ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.scribd.com/document/989736786/FOCAL-33WX-specs",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.52",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.32",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.05",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.75"
+        },
+        "qes": {
+          "value": "0.360"
+        },
+        "qts": {
+          "value": "0.349"
+        },
+        "vas": {
+          "value": "73.06",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "551.55",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

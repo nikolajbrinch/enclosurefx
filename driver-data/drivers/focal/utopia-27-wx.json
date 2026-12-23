@@ -5,13 +5,69 @@
   "model": "Utopia 27 WX",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://dragbouss.free.fr/02.caraudio/car_subutopia.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.12",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.4"
+        },
+        "qes": {
+          "value": "0.6"
+        },
+        "qts": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "38.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "79.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -99,7 +155,8 @@
         "Mcost": "66.11164",
         "c": "343.68",
         "roo": "1.20095"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.543 against 0.6, Vas 42.86 against 38.6, Mms 71.9 against 79.1."
     },
     {
       "id": "winisd-2",
@@ -188,7 +245,8 @@
         "Mcost": "66.11164",
         "c": "343.68",
         "roo": "1.20095"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.543 against 0.6, Vas 42.86 against 38.6, Mms 71.9 against 79.1."
     }
   ],
   "rejected": []

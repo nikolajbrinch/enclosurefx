@@ -4,11 +4,33 @@
   "manufacturer": "Focal",
   "model": "5 NV 4211 DB",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://nedlab.com/wp/wp-content/uploads/2014/06/Focal-5NV4211DB.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "xmax": {
+          "value": "2.75",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -22,6 +44,10 @@
           "manufacturer": "Focal",
           "model": "5 NV 4211 DB"
         }
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {
@@ -85,5 +111,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Two 8 ohm voice coils of 6 ohm DC resistance each. Re 3.1 ohm in the stored values is both coils in parallel."
 }
