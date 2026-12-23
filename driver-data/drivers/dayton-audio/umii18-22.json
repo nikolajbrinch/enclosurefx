@@ -4,11 +4,74 @@
   "manufacturer": "Dayton Audio",
   "model": "UMII18-22",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-718--dayton-audio-UMII18-22-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.15",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.53"
+        },
+        "qes": {
+          "value": "0.67"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "vas": {
+          "value": "248.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1184",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "28",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "420",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.2",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -22,6 +85,10 @@
           "manufacturer": "Dayton Audio",
           "model": "UMII18-22"
         }
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
       },
       "parameters": {
         "fs": {

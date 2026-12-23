@@ -8,10 +8,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-475-dayton-audio-dcs450-4-specifications-46179.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.23",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.98"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "248",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1134.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "273",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -91,7 +147,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Re 3.2 against 3, Qms 5.64 against 4.98."
     }
   ],
   "rejected": []

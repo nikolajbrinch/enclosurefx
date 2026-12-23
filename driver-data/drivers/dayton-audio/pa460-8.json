@@ -11,10 +11,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://daytonaudio.com/images/resources/295-036-dayton-audio-pa460-8-specifications-46885.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.9",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.2"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "402",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1241.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "171",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -173,7 +229,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Re 5.3 against 5.6, Qms 6.9 against 11.2."
     },
     {
       "id": "matt-measurement",

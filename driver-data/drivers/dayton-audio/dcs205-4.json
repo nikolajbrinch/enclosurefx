@@ -5,13 +5,69 @@
   "model": "DCS205-4",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-200-dayton-audio-dcs205-4-specifications-46584.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.78",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.28"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "27",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "213.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "57.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -89,7 +145,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CEECEENNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Fs 30.2 against 32.3, Re 3.53 against 3.9, Qes 0.35 against 0.4, Qms 5.86 against 6.28, Vas 33.8 against 27."
     }
   ],
   "rejected": []

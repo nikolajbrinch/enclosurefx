@@ -3,15 +3,77 @@
   "version": 1,
   "manufacturer": "Dayton Audio",
   "model": "UM18-22",
-  "aliases": [],
+  "aliases": [
+    "UM18-22 new"
+  ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-518--dayton-audio-um18-22-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.05"
+        },
+        "qes": {
+          "value": "0.85"
+        },
+        "qts": {
+          "value": "0.70"
+        },
+        "vas": {
+          "value": "144.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1219",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "22",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "532",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.1",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -90,7 +152,89 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CEECEENNEENCECCCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Fs 19.51 against 26.2, Qms 3.082 against 4.05, Vas 216.794 against 144.7, Bl 24.49 against 21.1."
+    },
+    {
+      "id": "matt-2",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Dayton Audio UM18-22 new.wdr",
+        "sidecar": "sources/matt/Dayton Audio UM18-22 new_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "3.82"
+        },
+        "re": {
+          "value": "4.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00222",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "23.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.655",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.1219",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.022",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20170611",
+        "DateModified": "20170611",
+        "Znom": "6",
+        "SPL": "86.0986464645623",
+        "Vd": "0.0026818",
+        "no": "0.00247980539605686",
+        "Dd": "0.393964339126292",
+        "EBP": "31.2809597380198",
+        "numVC": "1",
+        "SPLmax": "113.098646464562",
+        "SPLmaxLF": "109.133008308818",
+        "USPL": "88.6998484101862",
+        "gamma": "36.3358778625954",
+        "Rme": "128.736363636364",
+        "Mpow": "11.3462048120225",
+        "Gloss": "0.0291970715909091",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      },
+      "note": "Differs from the published values: Qms 3.82 against 4.05, Mms 655 against 532, Bl 23.8 against 21.1."
     }
   ],
   "rejected": []

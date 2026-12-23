@@ -4,11 +4,44 @@
   "manufacturer": "Dayton Audio",
   "model": "RS225P-8A",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/product/1420/rs225p-8a-8-reference-paper-woofer-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.1",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "1.25"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

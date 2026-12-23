@@ -4,11 +4,54 @@
   "manufacturer": "Dayton Audio",
   "model": "ND140-8",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/product/58/nd140-8-5-1-4-aluminum-cone-midbass-driver-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "56.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.44",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.01"
+        },
+        "qes": {
+          "value": "0.79"
+        },
+        "qts": {
+          "value": "0.68"
+        },
+        "mms": {
+          "value": "10.4",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

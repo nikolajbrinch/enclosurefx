@@ -10,10 +10,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-456-dayton-audio-rss210hf-4-specifications-46171.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.7",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.25"
+        },
+        "qes": {
+          "value": "0.69"
+        },
+        "qts": {
+          "value": "0.57"
+        },
+        "vas": {
+          "value": "23.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "219.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "78.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.12",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -89,7 +145,8 @@
         "Size [in]": "8",
         "USPL [dB]": "86.7",
         "BL²/Re": "18.25"
-      }
+      },
+      "note": "Differs from the published values: Re 3.3 against 3.1, Qes 0.6 against 0.69, Qms 3.08 against 3.25, Vas 32.4 against 23.7, Mms 66.02 against 78.4."
     },
     {
       "id": "matt",
@@ -166,7 +223,8 @@
         "c": "343.684120962152",
         "roo": "1.20095217714682",
         "ParState": "CCECENNNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Re 3.3 against 3.1, Qms 3.08 against 3.25, Mms 66.02 against 78.4."
     }
   ],
   "rejected": []

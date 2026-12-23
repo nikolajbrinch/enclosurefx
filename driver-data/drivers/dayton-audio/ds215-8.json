@@ -11,10 +11,43 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.daytonaudio.com/index.php/loudspeaker-components/loudspeaker-drivers-by-series/designer-series/ds215-8-8-designer-series-woofer-speaker.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.25",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.75"
+        },
+        "qes": {
+          "value": "0.38"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -93,7 +126,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Qms 1.84 against 1.75."
     },
     {
       "id": "matt-measurement",

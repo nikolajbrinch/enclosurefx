@@ -8,10 +8,50 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.daytonaudio.com/index.php/loudspeaker-components/loudspeaker-drivers-by-type/subwoofers/rss265hf-4-10-reference-hf-subwoofer-4-ohm.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.06"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "54",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "356.3",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "120",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -169,7 +209,8 @@
         "c": "343.684120962152",
         "roo": "1.20095217714682",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Qms 3.26 against 3.06, Mms 145.9 against 120."
     }
   ],
   "rejected": []

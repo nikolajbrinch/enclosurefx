@@ -4,11 +4,50 @@
   "manufacturer": "Dayton Audio",
   "model": "DSA215-8",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/product/1315/dsa215-8-8-designer-series-aluminum-cone-woofer-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.87"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "37.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "211.2",
+          "unit": "cm2"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -8,10 +8,43 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/product/1317/dsa315-8-12-designer-series-aluminum-cone-woofer-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.23",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.89"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "147",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "506.7",
+          "unit": "cm2"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",

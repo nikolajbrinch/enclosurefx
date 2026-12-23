@@ -5,13 +5,61 @@
   "model": "RSS265HO-4",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/product/120/rss265ho-4-10-reference-ho-subwoofer-4-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.9",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.74",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.02"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "29.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "349.7",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "201",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -169,7 +217,8 @@
         "c": "343.684120962152",
         "roo": "1.20095217714682",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Qms 4.48 against 4.02."
     }
   ],
   "rejected": []

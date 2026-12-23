@@ -5,13 +5,73 @@
   "model": "UM15-22",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-514--dayton-audio-um15-22-specifications.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.31",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.40"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "224.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "814.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "19",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "279.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -23,6 +83,10 @@
         "file": "sources/matt/Dayton Audio UM15-22.wdr",
         "sidecar": "sources/matt/Dayton Audio UM15-22_meta.yml",
         "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
       },
       "parameters": {
         "qms": {
@@ -90,8 +154,10 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Bl 14.1 against 15.4."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The manufacturer states Bl 15.4 Tm, which does not fit its own Qes 0.59. Bl 14.1 Tm from the other source does, and the remaining values are the same, so that dataset is the default."
 }

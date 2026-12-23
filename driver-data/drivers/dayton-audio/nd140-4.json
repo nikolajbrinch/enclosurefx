@@ -4,11 +4,70 @@
   "manufacturer": "Dayton Audio",
   "model": "ND140-4",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.daytonaudio.com/specs/specsheet.php?prod=290-216",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "59.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.79",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.35"
+        },
+        "qes": {
+          "value": "0.72"
+        },
+        "qts": {
+          "value": "0.63"
+        },
+        "vas": {
+          "value": "7.22",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "86.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "10.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.9",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -88,5 +147,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The manufacturer's own values do not fit together: Bl 3.9 Tm gives Qes 0.91, not 0.72. Qes 0.72 needs Bl 4.4 Tm."
 }

@@ -3,15 +3,77 @@
   "version": 1,
   "manufacturer": "Dayton Audio",
   "model": "UM10-22",
-  "aliases": [],
+  "aliases": [
+    "Ultimax UM10-22 DVC"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-510-dayton-audio-um10-22-specifications.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.9",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.28",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.08"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "vas": {
+          "value": "23.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "327.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "19",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "227",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -90,6 +152,89 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      },
+      "note": "Differs from the published values: Re 3 against 3.2, Mms 160.4 against 227, Bl 12.7 against 14.5."
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dayton Audio",
+          "model": "Ultimax UM10-22 DVC"
+        }
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.08"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.5"
+        },
+        "vas": {
+          "value": "23.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.28",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "14.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "227",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.156",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "12.314",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "328",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "19",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "10",
+        "USPL [dB]": "84.9",
+        "BL²/Re": "65.7",
+        "Updated": "2017-06-09/Damian Demendecki"
       }
     }
   ],

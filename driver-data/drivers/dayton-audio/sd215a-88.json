@@ -2,16 +2,78 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Dayton Audio",
-  "model": "SD215-88A",
-  "aliases": [],
+  "model": "SD215A-88",
+  "aliases": [
+    "SD215-88A"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-484-dayton-audio-sd215a-88-specifications-47084.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.0",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.20",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.16",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.10"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "38.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "208.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "42.40",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.70",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",

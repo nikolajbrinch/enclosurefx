@@ -5,13 +5,69 @@
   "model": "DC160-4",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-309-dayton-audio-dc160-4-specifications.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.99",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.31"
+        },
+        "qes": {
+          "value": "0.49"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "15",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "136.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "29.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.02",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -90,7 +146,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Re 3.6 against 3.4, Qms 2.91 against 3.31, Mms 21.6 against 29.2, Bl 6.31 against 7.02."
     }
   ],
   "rejected": []
