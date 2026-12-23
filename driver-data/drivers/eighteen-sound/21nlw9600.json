@@ -4,11 +4,74 @@
   "manufacturer": "Eighteen Sound",
   "model": "21NLW9600",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer-2012",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": "2012",
+        "url": "https://cdn-docs.av-iq.com/brochure/18_Sound_2012_catalogue_web_copy.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "sd": {
+          "value": "1662",
+          "unit": "cm2"
+        },
+        "qms": {
+          "value": "9.32"
+        },
+        "qes": {
+          "value": "0.23"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "304",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "390",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "43.5",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "3",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "14",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1800",
+          "unit": "W"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

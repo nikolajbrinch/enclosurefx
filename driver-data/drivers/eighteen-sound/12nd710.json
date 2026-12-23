@@ -4,11 +4,70 @@
   "manufacturer": "Eighteen Sound",
   "model": "12ND710",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eighteensound.com/en/products/lf-driver/12-0/8/12ND710",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.0",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.2"
+        },
+        "qms": {
+          "value": "6.0"
+        },
+        "qts": {
+          "value": "0.2"
+        },
+        "vas": {
+          "value": "92.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "40.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.0",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "1.0",
+          "unit": "mH"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

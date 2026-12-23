@@ -4,11 +4,70 @@
   "manufacturer": "Eighteen Sound",
   "model": "18NLW9601",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.eighteensound.it/en/products/lf-driver/18-0/8/18NLW9601",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.7",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qms": {
+          "value": "5.7"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "120.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1130.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "275.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "31.0",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "2.19",
+          "unit": "mH"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -85,8 +144,10 @@
         "USPL [dB]": "98.1",
         "BL²/Re": "204.47",
         "Updated": "2016-02-28/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Mms 255 against 275."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The manufacturer's page says Mms 275 g, but its own Qes and Bl fit 255 g, which its bandpass kit document also states."
 }

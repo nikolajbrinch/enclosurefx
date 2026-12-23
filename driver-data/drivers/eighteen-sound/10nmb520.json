@@ -4,11 +4,70 @@
   "manufacturer": "Eighteen Sound",
   "model": "10NMB520",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.eighteensound.com/en/products/lf-driver/10-0/16/10NMB520",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "64",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "11.7",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qms": {
+          "value": "4.0"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "43.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "340.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "23.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.5",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "0.33",
+          "unit": "mH"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

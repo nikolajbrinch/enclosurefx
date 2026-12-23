@@ -4,11 +4,74 @@
   "manufacturer": "Eighteen Sound",
   "model": "12CX800",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer-2012",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": "2012",
+        "url": "https://cdn-docs.av-iq.com/brochure/18_Sound_2012_catalogue_web_copy.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "53",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "sd": {
+          "value": "530",
+          "unit": "cm2"
+        },
+        "qms": {
+          "value": "4"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "73",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "48",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.5",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "1.3",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "6.25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

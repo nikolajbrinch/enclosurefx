@@ -4,11 +4,70 @@
   "manufacturer": "Eighteen Sound",
   "model": "21LW2500",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.eighteensound.it/en/products/lf-driver/archive/21lw2500",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.9",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qms": {
+          "value": "15.7"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "310.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1660.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "370.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.0",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "1.6",
+          "unit": "mH"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -85,8 +144,10 @@
         "USPL [dB]": "97.5",
         "BL²/Re": "193.8",
         "Updated": "2016-02-28/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Fs 30 against 28, Qes 0.37 against 0.47, Qms 9.35 against 15.7, Vas 290 against 310, Bl 30.5 against 19."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The Bl of 19 on the manufacturer's page does not fit its own Qes 0.47, which needs about 26. The driver was made in more than one version."
 }

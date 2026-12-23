@@ -4,11 +4,70 @@
   "manufacturer": "Eighteen Sound",
   "model": "15MB650",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.eighteensound.it/en/products/lf-driver/15-0/8/15MB650",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qms": {
+          "value": "3.95"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "210.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "900.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "77.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.0",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "1.36",
+          "unit": "mH"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -85,7 +144,8 @@
         "USPL [dB]": "100.6",
         "BL²/Re": "72.73",
         "Updated": "2016-02-28/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Sd 850 against 900."
     }
   ],
   "rejected": []

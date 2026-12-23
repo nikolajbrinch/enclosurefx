@@ -4,11 +4,58 @@
   "manufacturer": "Eighteen Sound",
   "model": "15NCX750H",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.eighteensound.it/en/products/coaxial/15-0/8/15NCX750H",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "49",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qms": {
+          "value": "6.32"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "141.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "881.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

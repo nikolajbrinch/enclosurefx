@@ -4,11 +4,74 @@
   "manufacturer": "Eighteen Sound",
   "model": "10NMB420",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer-2012",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": "2012",
+        "url": "https://cdn-docs.av-iq.com/brochure/18_Sound_2012_catalogue_web_copy.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "65",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "10.5",
+          "unit": "ohm"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "qms": {
+          "value": "4.6"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "30",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "31.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.5",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "0.4",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "350",
+          "unit": "W"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -4,11 +4,58 @@
   "manufacturer": "Eighteen Sound",
   "model": "8CX650",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.eighteensound.com/en/products/coaxial/8-0/8/8CX650",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "65",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.9",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qms": {
+          "value": "6.4"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "16.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "227.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.0",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

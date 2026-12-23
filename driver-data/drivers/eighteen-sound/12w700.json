@@ -4,11 +4,74 @@
   "manufacturer": "Eighteen Sound",
   "model": "12W700",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer-2012",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": "2012",
+        "url": "https://cdn-docs.av-iq.com/brochure/18_Sound_2012_catalogue_web_copy.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "58",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "sd": {
+          "value": "531",
+          "unit": "cm2"
+        },
+        "qms": {
+          "value": "3.93"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "55",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "51",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.7",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "1.48",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "450",
+          "unit": "W"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

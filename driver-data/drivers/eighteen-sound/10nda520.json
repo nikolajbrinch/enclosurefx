@@ -4,11 +4,46 @@
   "manufacturer": "Eighteen Sound",
   "model": "10NDA520",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "database",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://loudspeakerdatabase.com/18Sound/10NDA520",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "63",
+          "unit": "Hz"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qms": {
+          "value": "7.10"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

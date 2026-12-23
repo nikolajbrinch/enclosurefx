@@ -4,11 +4,70 @@
   "manufacturer": "Eighteen Sound",
   "model": "12NCX750",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eighteensound.com/en/products/coaxial/12-0/8/12NCX750",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "58",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qms": {
+          "value": "6.42"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "63.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "531.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "48.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.5",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "0.62",
+          "unit": "mH"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

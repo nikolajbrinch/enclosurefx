@@ -4,11 +4,70 @@
   "manufacturer": "Eighteen Sound",
   "model": "10CX650",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.eighteensound.it/en/products/coaxial/10-0/8/10CX650",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "54",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qms": {
+          "value": "5.9"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "36.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "39.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.0",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "0.9",
+          "unit": "mH"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

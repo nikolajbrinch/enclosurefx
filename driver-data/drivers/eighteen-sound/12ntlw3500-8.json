@@ -2,13 +2,62 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eighteen Sound",
-  "model": "12NTLW3500-8",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "12NTLW3500",
+  "aliases": [
+    "12NTLW3500-8"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.eighteensound.it/en/products/lf-driver/12-0/8/12ntlw3500",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "53",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qms": {
+          "value": "8.0"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "45.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "531.0",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "19.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

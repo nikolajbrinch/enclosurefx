@@ -4,11 +4,70 @@
   "manufacturer": "Eighteen Sound",
   "model": "12MB650",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.eighteensound.it/en/products/lf-driver/12-0/8/12MB650",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.0",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qms": {
+          "value": "3.2"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "90.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "531.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "48.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.0",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "0.83",
+          "unit": "mH"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

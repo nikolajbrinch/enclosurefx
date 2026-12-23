@@ -4,89 +4,83 @@
   "manufacturer": "Eighteen Sound",
   "model": "15ND730",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eighteensound.it/en/products/lf-driver/15-0/8/15ND730",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qms": {
+          "value": "8.1"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "156.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "900.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "86.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.0",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "1.35",
+          "unit": "mH"
+        }
+      }
+    }
+  ],
+  "rejected": [
+    {
       "origin": {
         "format": "vituixcad-drivers",
-        "variant": "columns-29",
         "version": "2025-10-31",
-        "encoding": "utf-8",
         "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
         "record": {
           "manufacturer": "Eighteen Sound",
           "model": "15ND730"
         }
       },
-      "parameters": {
-        "fs": {
-          "value": "35",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.7"
-        },
-        "qes": {
-          "value": "0.34"
-        },
-        "qts": {
-          "value": "0.32"
-        },
-        "vas": {
-          "value": "163",
-          "unit": "l"
-        },
-        "re": {
-          "value": "4.9",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.8",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "21.6",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "146",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.14",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "4.85",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "910",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "9",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "1000",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "15",
-        "USPL [dB]": "97.3",
-        "BL²/Re": "95.22",
-        "Updated": "2016-02-28/Datasheet Import"
-      }
+      "reason": "Every value equals the 15NLW9500 record, a different driver. The manufacturer states Fs 44 Hz and Vas 156 l."
     }
-  ],
-  "rejected": []
+  ]
 }

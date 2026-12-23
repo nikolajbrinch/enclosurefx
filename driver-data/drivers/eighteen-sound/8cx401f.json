@@ -4,11 +4,70 @@
   "manufacturer": "Eighteen Sound",
   "model": "8CX401F",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.eighteensound.it/en/products/coaxial/8-0/8/8CX401F",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "56",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.0",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qms": {
+          "value": "3.23"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "23.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "227.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "18.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.3",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "0.96",
+          "unit": "mH"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -85,8 +144,10 @@
         "USPL [dB]": "95.7",
         "BL²/Re": "17.3",
         "Updated": "2016-02-28/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Fs 64 against 56, Qes 0.43 against 0.38."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The manufacturer's page says Fs 56 Hz and Qes 0.38, but its own Vas, Mms and Bl fit 64 Hz and 0.42, as in VituixCAD."
 }
