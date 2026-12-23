@@ -8,10 +8,54 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/490302/Jl-Audio-10w0.html?page=2",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.57",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "11.29"
+        },
+        "qes": {
+          "value": "0.420"
+        },
+        "qts": {
+          "value": "0.405"
+        },
+        "vas": {
+          "value": "357.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "840",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.6",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
