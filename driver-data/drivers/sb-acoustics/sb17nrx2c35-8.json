@@ -4,11 +4,71 @@
   "manufacturer": "SB Acoustics",
   "model": "SB17NRX2C35-8",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/wp-content/uploads/2020/02/6in-SB17NRX2C35-8.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.15",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.55"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "27",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "118",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "13.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.25",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page states the linear coil travel peak to peak (11 mm). Xmax here is half of that."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

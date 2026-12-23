@@ -4,11 +4,71 @@
   "manufacturer": "SB Acoustics",
   "model": "SATORI MW13P-8",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/product/5in-satori-mw13p-8/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.15",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.55"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "vas": {
+          "value": "15.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "70",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page states the linear coil travel peak to peak (10 mm). Xmax here is half of that."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -4,11 +4,71 @@
   "manufacturer": "SB Acoustics",
   "model": "SATORI MR16TX-8",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/products/mr16tx-8",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.11",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.47"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "38.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "117",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.85",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "10.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page states the linear coil travel peak to peak (5.7 mm). Xmax here is half of that."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
