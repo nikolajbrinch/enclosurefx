@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "SSF153.00",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "catalogue-2018",
+  "datasets": [
+    {
+      "id": "catalogue-2018",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lspshop.se/wp-content/uploads/2018/07/LAVOCEProductsCatalogueApr2018.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "47",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.00",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.2"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.40"
+        },
+        "vas": {
+          "value": "117",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "103.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "From the Lavoce catalogue of April 2018."
+    }
+  ],
+  "rejected": []
+}

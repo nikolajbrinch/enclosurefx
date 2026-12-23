@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "SSF082.00L",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "catalogue-2018",
+  "datasets": [
+    {
+      "id": "catalogue-2018",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lspshop.se/wp-content/uploads/2018/07/LAVOCEProductsCatalogueApr2018.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.9"
+        },
+        "qes": {
+          "value": "0.51"
+        },
+        "qts": {
+          "value": "0.50"
+        },
+        "vas": {
+          "value": "9.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "216",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "66.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "From the Lavoce catalogue of April 2018."
+    }
+  ],
+  "rejected": []
+}

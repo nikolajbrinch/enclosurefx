@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "SAN184.51",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://lavocespeakers.com/product/san184-51/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.38",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.04"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "132.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "19.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "306.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.79",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

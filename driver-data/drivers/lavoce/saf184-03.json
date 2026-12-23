@@ -1,0 +1,144 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "SAF184.03",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848864057538",
+      "url": "https://musicalinstrumentshoppe.com/products/lavoce-saf184-03-18-subwoofer-8-ohm-2301522",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "type": "mpn",
+      "value": "VLR10184",
+      "url": "https://en.toutlehautparleur.com/speaker-lavoce-saf184-03-8-ohm-18-inch.html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer",
+    "dealer-datasheet"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://lavocespeakers.com/product/saf184-03/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.98",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.39"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "143.23",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "255.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "28.05",
+          "unit": "Tm"
+        }
+      }
+    },
+    {
+      "id": "catalogue-2018",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lspshop.se/wp-content/uploads/2018/07/LAVOCEProductsCatalogueApr2018.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.7"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "245",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1225",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "250",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "28",
+          "unit": "Tm"
+        }
+      },
+      "note": "From the Lavoce catalogue of April 2018."
+    }
+  ],
+  "rejected": [],
+  "note": "Lavoce has revised the published values since the 2018 catalogue. The current values are the default."
+}

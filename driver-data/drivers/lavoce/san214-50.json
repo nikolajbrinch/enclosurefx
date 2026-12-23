@@ -1,0 +1,130 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "SAN214.50",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer",
+    "dealer-datasheet"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://lavocespeakers.com/product/san214-50/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.65",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.14"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "218.27",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1690",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "15.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "426.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "39.62",
+          "unit": "Tm"
+        }
+      }
+    },
+    {
+      "id": "catalogue-2018",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lspshop.se/wp-content/uploads/2018/07/LAVOCEProductsCatalogueApr2018.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.70",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.5"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "226",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1661",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "15.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "388",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "39.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "From the Lavoce catalogue of April 2018."
+    }
+  ],
+  "rejected": [],
+  "note": "Lavoce has revised the published values since the 2018 catalogue. The current values are the default."
+}
