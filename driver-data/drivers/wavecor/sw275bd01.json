@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Wavecor",
+  "model": "SW275BD01",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.94",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "12.7"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "31",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "314",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "16",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "121",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.1",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

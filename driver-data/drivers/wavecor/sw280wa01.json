@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Wavecor",
+  "model": "SW280WA01",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.2"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "41.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "335",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "137.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.4",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Wavecor",
+  "model": "WF168WA05",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.24",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.2"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "27.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "131",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "14",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -5,10 +5,45 @@
   "model": "PR178WA01",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "24"
+        },
+        "vas": {
+          "value": "17",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "131",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "50",
+          "unit": "g"
+        }
+      },
+      "note": "The dealer states Fs for all extra weights and for none; the value here is without extra weight."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -61,8 +96,10 @@
         "Status": "Active",
         "Size [in]": "6.5",
         "Updated": "2016-03-25/Kimmo Saunisto"
-      }
+      },
+      "note": "Differs from the published values: Vas 18.1 against 17."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Passive radiator."
 }

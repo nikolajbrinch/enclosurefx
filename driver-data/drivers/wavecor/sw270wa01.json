@@ -4,11 +4,70 @@
   "manufacturer": "Wavecor",
   "model": "SW270WA01",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.1"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.5"
+        },
+        "vas": {
+          "value": "51",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "312",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "88",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

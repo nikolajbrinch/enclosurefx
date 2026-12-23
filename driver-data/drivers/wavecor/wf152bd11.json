@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Wavecor",
+  "model": "WF152BD11",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "49",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "10.5"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "9.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "85",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.8",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

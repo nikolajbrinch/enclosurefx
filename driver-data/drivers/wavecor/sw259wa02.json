@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Wavecor",
+  "model": "SW259WA02",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "14.2"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "40",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "312",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "158",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.6",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

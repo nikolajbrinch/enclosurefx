@@ -4,11 +4,70 @@
   "manufacturer": "Wavecor",
   "model": "SW215WA01",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "12"
+        },
+        "qes": {
+          "value": "0.49"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "27.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "206",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "53",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

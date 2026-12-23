@@ -1,0 +1,50 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Wavecor",
+  "model": "PR312WA03",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "27"
+        },
+        "vas": {
+          "value": "91",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "488",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "278",
+          "unit": "g"
+        }
+      },
+      "note": "The dealer states Fs for all extra weights and for none; the value here is without extra weight."
+    }
+  ],
+  "rejected": [],
+  "note": "Passive radiator."
+}

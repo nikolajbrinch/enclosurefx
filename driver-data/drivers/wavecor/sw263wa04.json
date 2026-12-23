@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Wavecor",
+  "model": "SW263WA04",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.8"
+        },
+        "qes": {
+          "value": "0.5"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "28",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "314",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "173",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.2",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

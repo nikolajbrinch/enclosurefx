@@ -5,10 +5,45 @@
   "model": "PR182BD01",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_alt_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "10",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "9"
+        },
+        "vas": {
+          "value": "85",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "131",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "72",
+          "unit": "g"
+        }
+      },
+      "note": "The dealer states Fs for all extra weights and for none; the value here is without extra weight."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -65,5 +100,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Passive radiator."
 }

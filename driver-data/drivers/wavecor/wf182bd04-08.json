@@ -3,12 +3,74 @@
   "version": 1,
   "manufacturer": "Wavecor",
   "model": "WF182BD04/08",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "aliases": [
+    "WF182BD04",
+    "WF182BD08"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.14",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.1"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "32.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "131",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "16.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -85,7 +147,8 @@
         "USPL [dB]": "89.1",
         "BL²/Re": "11.47",
         "Updated": "2016-03-25/Kimmo Saunisto"
-      }
+      },
+      "note": "Differs from the published values: Xmax 4.5 against 5.5."
     }
   ],
   "rejected": []

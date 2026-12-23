@@ -1,0 +1,50 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Wavecor",
+  "model": "PR275BD01",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "19"
+        },
+        "vas": {
+          "value": "49",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "314",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "190",
+          "unit": "g"
+        }
+      },
+      "note": "The dealer states Fs for all extra weights and for none; the value here is without extra weight."
+    }
+  ],
+  "rejected": [],
+  "note": "Passive radiator."
+}

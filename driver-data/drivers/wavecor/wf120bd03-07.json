@@ -3,12 +3,74 @@
   "version": 1,
   "manufacturer": "Wavecor",
   "model": "WF120BD03/07",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "aliases": [
+    "WF120BD03",
+    "WF120BD07"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "70",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.086",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "4.25",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "54",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6.55",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -85,8 +147,10 @@
         "USPL [dB]": "89.9",
         "BL²/Re": "6.33",
         "Updated": "2016-03-25/Kimmo Saunisto"
-      }
+      },
+      "note": "Differs from the published values: Fs 61.5 against 70."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The dealer lists another Fs. The VituixCAD value fits Vas, Sd and the moving mass, so that set is default."
 }

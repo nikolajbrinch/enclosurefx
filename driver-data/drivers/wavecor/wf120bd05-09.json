@@ -3,12 +3,74 @@
   "version": 1,
   "manufacturer": "Wavecor",
   "model": "WF120BD05/09",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "aliases": [
+    "WF120BD05",
+    "WF120BD09"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/wavecor_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.087",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.4"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "6.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "54",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "7.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.1",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -85,7 +147,8 @@
         "USPL [dB]": "88.1",
         "BL²/Re": "5.25",
         "Updated": "2016-03-25/Kimmo Saunisto"
-      }
+      },
+      "note": "Differs from the published values: Xmax 4.5 against 4."
     }
   ],
   "rejected": []
