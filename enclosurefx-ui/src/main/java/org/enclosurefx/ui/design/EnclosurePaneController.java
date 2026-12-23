@@ -223,9 +223,11 @@ public final class EnclosurePaneController {
       return;
     }
 
-    if (portCalculator.requiredPhysicalLength(enclosure.port(),
+    var physicalLength = portCalculator.requiredPhysicalLength(enclosure.port(),
         volume.orElseThrow(), tuning.orElseThrow(),
-        AcousticConstants.SPEED_OF_SOUND).isEmpty()) {
+        AcousticConstants.SPEED_OF_SOUND);
+    if (physicalLength.isEmpty()
+        || evaluator.apply(physicalLength.orElseThrow().metres()).signum() <= 0) {
       markTuningError(Messages.get("validation_unrealizable_port"));
       return;
     }

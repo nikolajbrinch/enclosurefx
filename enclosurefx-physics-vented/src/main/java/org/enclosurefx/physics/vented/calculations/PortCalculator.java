@@ -63,10 +63,11 @@ public final class PortCalculator {
 
     var coefficient = combinedEndCorrectionCoefficient(port);
 
+    // A non-positive result is a valid calculation of an impossible geometry.
+    // Preserve it for diagnostics; the model validation decides if it can be used.
     var physicalLength = PortFormulas.requiredPhysicalLength(
         enclosureVolume, area.orElseThrow(), targetTuning, speedOfSound, coefficient);
-    return CalculationInputs.positive(physicalLength.metres())
-        ? Optional.of(physicalLength) : Optional.empty();
+    return Optional.of(physicalLength);
   }
 
   private EndCorrectionCoefficient combinedEndCorrectionCoefficient(

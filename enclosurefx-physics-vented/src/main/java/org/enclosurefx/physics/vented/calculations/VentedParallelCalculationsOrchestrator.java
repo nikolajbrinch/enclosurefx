@@ -109,7 +109,8 @@ public final class VentedParallelCalculationsOrchestrator<T> implements Calculat
     if (enclosure.tuning() instanceof org.enclosurefx.domain.parameter.SuppliedValue<?>) {
       var physicalLength = new PortCalculator().requiredPhysicalLength(
           enclosure.port(), volume.orElseThrow(), tuning.orElseThrow(), AcousticConstants.SPEED_OF_SOUND);
-      if (physicalLength.isEmpty()) {
+      if (physicalLength.isEmpty()
+          || !CalculationInputs.positive(physicalLength.orElseThrow().metres())) {
         return DesignCalculation.empty();
       }
     }
