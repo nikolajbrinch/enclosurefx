@@ -14,7 +14,6 @@ module org.enclosurefx.application {
   requires org.apache.logging.log4j;
   requires org.hsqldb;
   requires org.enclosurefx.serialization;
-  requires tools.jackson.dataformat.yaml;
   requires tools.jackson.databind;
   exports org.enclosurefx.application.calculation;
   exports org.enclosurefx.application.services;
@@ -27,7 +26,4 @@ module org.enclosurefx.application {
   exports org.enclosurefx.application.command;
   exports org.enclosurefx.application.history;
   opens org.enclosurefx.application.tools.catalog;
-  opens org.enclosurefx.application.tools.importing;
-  opens org.enclosurefx.application.tools.importing.vituixcad;
-  opens org.enclosurefx.application.tools.importing.winisd;
 }
