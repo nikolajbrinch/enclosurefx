@@ -92,6 +92,7 @@ normal for discontinued drivers. Each code has `type`, `value`, and the `url` an
 | `wdr` | `legacy-main` | `[Main]` and `[Parameters]` before `[Driver]` | 1 |
 | `vituixcad-drivers` | `columns-29` | Collected tab-separated file with 29 columns | 1,879 records |
 | `datasheet-pdf`, `web-page`, `datasheet-database` | | Read from the web | |
+| `comparison-table` | `low-frequency`, `coaxial` | Sheet in a manufacturer's spreadsheet of all models | |
 
 A `.wdr` file contains no version number, so `version` is `null`. An unknown variant must stop the import with an error.
 

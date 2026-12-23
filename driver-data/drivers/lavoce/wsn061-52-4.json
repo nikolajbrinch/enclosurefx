@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "WSN061.52-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "90",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.50",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.33",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.49"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "5.15",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "14.90",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.65",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "125",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "165 (6.5)",
+        "Minimum Impedance (Ω)": "4.2",
+        "Program power (W)": "250",
+        "AES Power rating (W)": "125",
+        "Sensitivity (dB)": "92.5",
+        "Frequency Range (Hz)": "90 ÷ 6000",
+        "Voice coil diameter mm (in.)": "38 (1.5)",
+        "Chassis material": "STEEL",
+        "Magnet material": "NEODYMIUM",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "75 x 45 x 4 (2.95 x 1.77 x 0.16)",
+        "Coil Material": "COPPER",
+        "Former material": "POLYIMIDE",
+        "Cone material": "WATER RESISTANT TREATED PAPER",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "6.50 (0.26)",
+        "Gap height mm (in.)": "6 (0.24)",
+        "Voice coil winding height mm (in.)": "10.90 (0.43)",
+        "Driver displacement volume l (ft³)": "0.30 (0.011)",
+        "Recommended enclosure l (ft³)": "10.50 (0.371)",
+        "Recommended tuning Hz": "90",
+        "Cms (mm/N)": "0.209",
+        "Eta 0 (%)": "0.92",
+        "EBP (Hz)": "231",
+        "Net weight kg (lb.)": "0.90 (1.98)",
+        "Multipack size W x D x H mm (in.)": "218 x 415 x 375 (8.60 x 16.30 x 14.80)",
+        "Multipack weight kg (lb.)": "10 (22.05)",
+        "Multipack quantity (pcs)": "8",
+        "Multipack Volume cm3": "0.034"
+      }
+    }
+  ],
+  "rejected": []
+}

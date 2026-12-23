@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "WAF154.03",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.36",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.86"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "146.12",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.20",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "113.30",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.83",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "850",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "380 (15)",
+        "Minimum Impedance (Ω)": "7.4",
+        "Program power (W)": "1700",
+        "AES Power rating (W)": "850",
+        "Sensitivity (dB)": "97.5",
+        "Frequency Range (Hz)": "40 ÷ 3000",
+        "Voice coil diameter mm (in.)": "100 (4)",
+        "Chassis material": "ALUMINIUM",
+        "Magnet material": "FERRITE",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "220 x 110 x 25 (8.66 x 4.33 x 0.98)",
+        "Coil Material": "CCAW",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF FRONT SIDE TREATMENT",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "14.10 (0.56)",
+        "Gap height mm (in.)": "14.50 (0.57)",
+        "Voice coil winding height mm (in.)": "17.70 (0.70)",
+        "Driver displacement volume l (ft³)": "5.20 (0.184)",
+        "Recommended enclosure l (ft³)": "99.60 (3.517)",
+        "Recommended tuning Hz": "65",
+        "Cms (mm/N)": "0.141",
+        "Eta 0 (%)": "2.48",
+        "EBP (Hz)": "111",
+        "Net weight kg (lb.)": "11.30 (24.91)",
+        "Multipack size W x D x H mm (in.)": "231 x 422 x 422 (9.10 x 16.60 x 16.60)",
+        "Multipack weight kg (lb.)": "12.90 (28.44)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.0384"
+      }
+    }
+  ],
+  "rejected": []
+}

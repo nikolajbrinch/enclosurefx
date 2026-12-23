@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "SAN216.00iP",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "1",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "0.70",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.46",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.45"
+        },
+        "qes": {
+          "value": "0.19"
+        },
+        "qts": {
+          "value": "0.18"
+        },
+        "vas": {
+          "value": "161.68",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1690",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "20.80",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "481.60",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.92",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "2500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "530 (21)",
+        "Minimum Impedance (Ω)": "1.05",
+        "Program power (W)": "5000",
+        "AES Power rating (W)": "2500",
+        "Sensitivity (dB)": "99",
+        "Frequency Range (Hz)": "35 ÷ 1000",
+        "Voice coil diameter mm (in.)": "152 (6.0)",
+        "Chassis material": "ALUMINIUM",
+        "Magnet material": "NEODYMIUM",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "144,8 x 50,8 x 24 (5.7 x 2 x 0.94)",
+        "Coil Material": "EDGEWOUND CCA",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF FRONT SIDE TREATMENT",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "32.30 (1.27)",
+        "Gap height mm (in.)": "18 (0.71)",
+        "Voice coil winding height mm (in.)": "50.60 (1.99)",
+        "Driver displacement volume l (ft³)": "7.95 (0.281)",
+        "Recommended enclosure l (ft³)": "200 (7.063)",
+        "Recommended tuning Hz": "40",
+        "Cms (mm/N)": "0.04",
+        "Eta 0 (%)": "3.83",
+        "EBP (Hz)": "186",
+        "Net weight kg (lb.)": "20.70 (45.70)",
+        "Multipack size W x D x H mm (in.)": "305 x 570 x 570 (12 x 22.40 x 22.40)",
+        "Multipack weight kg (lb.)": "26.09 (57.52)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.099"
+      }
+    }
+  ],
+  "rejected": []
+}

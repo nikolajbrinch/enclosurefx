@@ -19,9 +19,9 @@
       "id": "manufacturer",
       "kind": "datasheet",
       "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
         "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
         "retrieved": "2026-12-23"
       },
@@ -66,7 +66,41 @@
         "bl": {
           "value": "25.15",
           "unit": "Tm"
+        },
+        "pe": {
+          "value": "700",
+          "unit": "W"
         }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "460 (18)",
+        "Minimum Impedance (Ω)": "5.8",
+        "Program power (W)": "1400",
+        "AES Power rating (W)": "700",
+        "Sensitivity (dB)": "98",
+        "Frequency Range (Hz)": "30 ÷1400",
+        "Voice coil diameter mm (in.)": "100 (4)",
+        "Chassis material": "ALUMINIUM",
+        "Magnet material": "FERRITE",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "220 x 110 x 25 (8.66 x 4.33x 0.98)",
+        "Coil Material": "COPPER",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF BOTH SIDES TREATMENT",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "12.90 (0.51)",
+        "Gap height mm (in.)": "11 (0.43)",
+        "Voice coil winding height mm (in.)": "18.80 (0.74)",
+        "Driver displacement volume l (ft³)": "8.50 (0.30)",
+        "Recommended enclosure l (ft³)": "159 (5.615)",
+        "Recommended tuning Hz": "40",
+        "Cms (mm/N)": "0.102",
+        "Eta 0 (%)": "2.39",
+        "EBP (Hz)": "106",
+        "Net weight kg (lb.)": "11.90 (26.19)",
+        "Multipack size W x D x H mm (in.)": "250 x 490 x 490 (9.80 x 19.30 x 19.30)",
+        "Multipack weight kg (lb.)": "14.60 (32.19)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.06"
       }
     },
     {
@@ -122,9 +156,8 @@
           "unit": "Tm"
         }
       },
-      "note": "From the Lavoce catalogue of April 2018."
+      "note": "From the Lavoce catalogue of April 2018. Lavoce has since changed: Fs 33 to 35, Qes 0.31 to 0.33, Qms 8.7 to 4.22, Vas 221 to 192.78."
     }
   ],
-  "rejected": [],
-  "note": "Lavoce has revised the published values since the 2018 catalogue. The current values are the default."
+  "rejected": []
 }

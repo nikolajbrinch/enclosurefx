@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "SAN214.50-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.40",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.60",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.35"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "230.39",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1690",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "15.40",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "432.50",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "32.10",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "1700",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "530 (21)",
+        "Minimum Impedance (Ω)": "4.4",
+        "Program power (W)": "3400",
+        "AES Power rating (W)": "1700",
+        "Sensitivity (dB)": "97",
+        "Frequency Range (Hz)": "30 ÷ 1000",
+        "Voice coil diameter mm (in.)": "115 (4.5)",
+        "Chassis material": "ALUMINIUM",
+        "Magnet material": "NEODYMIUM",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "113 x 40 x 17 (4.45 x 1.57 x 0.67)",
+        "Coil Material": "CCAW",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF BOTH SIDES TREATMENT",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "23.90 (0.94)",
+        "Gap height mm (in.)": "14 (0.55)",
+        "Voice coil winding height mm (in.)": "37.90 (1.49)",
+        "Driver displacement volume l (ft³)": "10.30 (0.364)",
+        "Recommended enclosure l (ft³)": "296.10 (10.457)",
+        "Recommended tuning Hz": "35",
+        "Cms (mm/N)": "0.057",
+        "Eta 0 (%)": "2.54",
+        "EBP (Hz)": "110",
+        "Net weight kg (lb.)": "15.20 (33.51)",
+        "Multipack size W x D x H mm (in.)": "300 x 580 x 580 (11.80 x 22.80 x 22.80)",
+        "Multipack weight kg (lb.)": "17.60 (38.80)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.101"
+      }
+    }
+  ],
+  "rejected": []
+}

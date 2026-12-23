@@ -1,0 +1,165 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "MAN062.00-16",
+  "aliases": [
+    "MAN062.00"
+  ],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer",
+    "dealer-datasheet"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "103",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "9.50",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.39",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.28"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "3.77",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.90",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "15.60",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.90",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "165 (6.5)",
+        "Minimum Impedance (Ω)": "10.8",
+        "Program power (W)": "500",
+        "AES Power rating (W)": "250",
+        "Sensitivity (dB)": "94.5",
+        "Frequency Range (Hz)": "100 ÷ 4000",
+        "Voice coil diameter mm (in.)": "51 (2.0)",
+        "Chassis material": "ALUMINIUM",
+        "Magnet material": "NEODYMIUM",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "50 x 9 + 48 x 5 (1.97 x 0.35 + 1.89 x 0.2)",
+        "Coil Material": "CCAW",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF FRONT SIDE TREATMENT",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "6.40 (0.25)",
+        "Gap height mm (in.)": "6 (0.24)",
+        "Voice coil winding height mm (in.)": "10.80 (0.43)",
+        "Driver displacement volume l (ft³)": "0.423 (0.015)",
+        "Recommended enclosure l (ft³)": "7 (0.247)",
+        "Recommended tuning Hz": "107",
+        "Cms (mm/N)": "0.153",
+        "Eta 0 (%)": "1.05",
+        "EBP (Hz)": "271",
+        "Net weight kg (lb.)": "0.90 (1.98)",
+        "Multipack size W x D x H mm (in.)": "200 x 385 x 355 (7.90 x 15.20 x 14)",
+        "Multipack weight kg (lb.)": "9.10 (20.06)",
+        "Multipack quantity (pcs)": "8",
+        "Multipack Volume cm3": "0.027"
+      }
+    },
+    {
+      "id": "catalogue-2018",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lspshop.se/wp-content/uploads/2018/07/LAVOCEProductsCatalogueApr2018.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "103",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "9.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.36",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.2"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "3.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "128",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "15.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "From the Lavoce catalogue of April 2018."
+    }
+  ],
+  "rejected": []
+}

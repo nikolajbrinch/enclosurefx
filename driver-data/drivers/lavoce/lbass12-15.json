@@ -10,10 +10,99 @@
   },
   "status": "verified",
   "verifiedBy": [
+    "manufacturer",
     "dealer-datasheet"
   ],
-  "default": "catalogue-2018",
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.40",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.70",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.43"
+        },
+        "qes": {
+          "value": "0.56"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "160.93",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "535.02",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.70",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "44.30",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.08",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "300 (12)",
+        "Minimum Impedance (Ω)": "5.9",
+        "Program power (W)": "200",
+        "AES Power rating (W)": "100",
+        "Sensitivity (dB)": "95.5",
+        "Frequency Range (Hz)": "40 ÷ 4000",
+        "Voice coil diameter mm (in.)": "38 (1.5)",
+        "Chassis material": "STEEL",
+        "Magnet material": "FERRITE",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "110 x 45 x 17 (4.33 x 1.77 x 0.67)",
+        "Coil Material": "COPPER",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "8.70 (0.34)",
+        "Gap height mm (in.)": "8 (0.31)",
+        "Voice coil winding height mm (in.)": "13.30 (0.52)",
+        "Driver displacement volume l (ft³)": "1.70 (0.06)",
+        "Recommended enclosure l (ft³)": "40.90 (1.444)",
+        "Recommended tuning Hz": "50",
+        "Cms (mm/N)": "0.40",
+        "Eta 0 (%)": "1.50",
+        "EBP (Hz)": "68",
+        "Net weight kg (lb.)": "2.40 (5.29)",
+        "Multipack size W x D x H mm (in.)": "162 x 356 x 356 (6.40 x 14 x 14)",
+        "Multipack weight kg (lb.)": "3.50 (7.72)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.0219"
+      }
+    },
     {
       "id": "catalogue-2018",
       "kind": "datasheet-copy",
@@ -67,7 +156,7 @@
           "unit": "Tm"
         }
       },
-      "note": "From the Lavoce catalogue of April 2018."
+      "note": "From the Lavoce catalogue of April 2018. Lavoce has since changed: Xmax 4 to 4.7."
     }
   ],
   "rejected": []

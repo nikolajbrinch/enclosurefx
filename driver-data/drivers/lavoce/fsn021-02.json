@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "FSN021.02",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "151",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.70",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.10",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.50"
+        },
+        "qes": {
+          "value": "0.77"
+        },
+        "qts": {
+          "value": "0.68"
+        },
+        "vas": {
+          "value": "0.30",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "18",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.30",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "1.70",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.44",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "25",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "50 (2)",
+        "Minimum Impedance (Ω)": "6",
+        "Program power (W)": "50",
+        "AES Power rating (W)": "25",
+        "Sensitivity (dB)": "85",
+        "Frequency Range (Hz)": "140 ÷ 20000",
+        "Voice coil diameter mm (in.)": "25 (1.0)",
+        "Chassis material": "STEEL",
+        "Magnet material": "NEODYMIUM",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "24,9 x 5 (0.98 x 0.2)",
+        "Coil Material": "CCAW",
+        "Former material": "POLYIMIDE",
+        "Cone material": "ALUMINIUM",
+        "Surround material": "RUBBER",
+        "Xmech mm (in.)": "3.30 (0.13)",
+        "Gap height mm (in.)": "4 (0.16)",
+        "Voice coil winding height mm (in.)": "6.60 (0.26)",
+        "Driver displacement volume l (ft³)": "0.026 (0.001)",
+        "Recommended enclosure l (ft³)": "0.63 (0.022)",
+        "Recommended tuning Hz": "Sealed",
+        "Cms (mm/N)": "0.65",
+        "Eta 0 (%)": "0.13",
+        "EBP (Hz)": "196",
+        "Net weight kg (lb.)": "0.15 (0.33)",
+        "Multipack size W x D x H mm (in.)": "180 x 360 x 335 (7.10 x 14.20 x 13.20)",
+        "Multipack weight kg (lb.)": "11.30 (24.91)",
+        "Multipack quantity (pcs)": "60",
+        "Multipack Volume cm3": "0.0193"
+      }
+    }
+  ],
+  "rejected": []
+}

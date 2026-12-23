@@ -19,10 +19,10 @@
       "id": "manufacturer",
       "kind": "datasheet",
       "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://lavocespeakers.com/product/fsf030-70/",
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -31,8 +31,12 @@
           "unit": "Hz"
         },
         "re": {
-          "value": "6.3",
+          "value": "6.30",
           "unit": "ohm"
+        },
+        "le": {
+          "value": "0.06",
+          "unit": "mH"
         },
         "qms": {
           "value": "5.87"
@@ -43,22 +47,60 @@
         "qts": {
           "value": "0.77"
         },
+        "vas": {
+          "value": "1.17",
+          "unit": "l"
+        },
         "sd": {
           "value": "33",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "2.1",
+          "value": "2.10",
           "unit": "mm"
         },
         "mms": {
-          "value": "2.2",
+          "value": "2.20",
           "unit": "g"
         },
         "bl": {
           "value": "3.47",
           "unit": "Tm"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
         }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "70 (3)",
+        "Minimum Impedance (Ω)": "7",
+        "Program power (W)": "60",
+        "AES Power rating (W)": "30",
+        "Sensitivity (dB)": "86.5",
+        "Frequency Range (Hz)": "120 ÷ 21000",
+        "Voice coil diameter mm (in.)": "20 (0.75)",
+        "Chassis material": "STEEL",
+        "Magnet material": "FERRITE",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "70 x 32 x 15 (2.76 x 1.26 x 0.59)",
+        "Coil Material": "CCAW",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER",
+        "Surround material": "RUBBER",
+        "Xmech mm (in.)": "3.10 (0.12)",
+        "Gap height mm (in.)": "4 (0.16)",
+        "Voice coil winding height mm (in.)": "6.20 (0.24)",
+        "Driver displacement volume l (ft³)": "0.13 (0.005)",
+        "Recommended enclosure l (ft³)": "1.96 (0.069)",
+        "Recommended tuning Hz": "Sealed",
+        "Cms (mm/N)": "0.76",
+        "Eta 0 (%)": "0.23",
+        "EBP (Hz)": "138",
+        "Net weight kg (lb.)": "0.50 (1.1)",
+        "Multipack size W x D x H mm (in.)": "183 x 592 x 243 (7.20 x 23.30 x 9.60)",
+        "Multipack weight kg (lb.)": "11.20 (24.69)",
+        "Multipack quantity (pcs)": "20",
+        "Multipack Volume cm3": "0.026"
       }
     },
     {
@@ -114,9 +156,8 @@
           "unit": "Tm"
         }
       },
-      "note": "From the Lavoce catalogue of April 2018."
+      "note": "From the Lavoce catalogue of April 2018. Lavoce has since changed: Fs 114 to 123, Qms 4.6 to 5.87, Vas 1.4 to 1.17, Mms 2 to 2.2."
     }
   ],
-  "rejected": [],
-  "note": "Lavoce has revised the published values since the 2018 catalogue. The current values are the default."
+  "rejected": []
 }

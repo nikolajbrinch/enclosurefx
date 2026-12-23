@@ -19,10 +19,10 @@
       "id": "manufacturer",
       "kind": "datasheet",
       "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://lavocespeakers.com/product/san214-50/",
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -31,7 +31,7 @@
           "unit": "Hz"
         },
         "re": {
-          "value": "5.2",
+          "value": "5.20",
           "unit": "ohm"
         },
         "le": {
@@ -56,17 +56,51 @@
           "unit": "cm2"
         },
         "xmax": {
-          "value": "15.4",
+          "value": "15.40",
           "unit": "mm"
         },
         "mms": {
-          "value": "426.9",
+          "value": "426.90",
           "unit": "g"
         },
         "bl": {
           "value": "39.62",
           "unit": "Tm"
+        },
+        "pe": {
+          "value": "1700",
+          "unit": "W"
         }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "530 (21)",
+        "Minimum Impedance (Ω)": "6.8",
+        "Program power (W)": "3400",
+        "AES Power rating (W)": "1700",
+        "Sensitivity (dB)": "98",
+        "Frequency Range (Hz)": "30 ÷1000",
+        "Voice coil diameter mm (in.)": "115 (4.5)",
+        "Chassis material": "ALUMINIUM",
+        "Magnet material": "NEODYMIUM",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "113 x 40 x 17 (4.45 x 1.57 x 0.67)",
+        "Coil Material": "CCAW",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF BOTH SIDES TREATMENT",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "23.90 (0.94)",
+        "Gap height mm (in.)": "14 (0.55)",
+        "Voice coil winding height mm (in.)": "37.90 (1.49)",
+        "Driver displacement volume l (ft³)": "10.30 (0.364)",
+        "Recommended enclosure l (ft³)": "296.10 (10.457)",
+        "Recommended tuning Hz": "35",
+        "Cms (mm/N)": "0.054",
+        "Eta 0 (%)": "2.59",
+        "EBP (Hz)": "114",
+        "Net weight kg (lb.)": "15.20 (33.51)",
+        "Multipack size W x D x H mm (in.)": "300 x 580 x 580 (11.80 x 22.80 x 22.80)",
+        "Multipack weight kg (lb.)": "17.60 (38.80)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.101"
       }
     },
     {
@@ -122,9 +156,8 @@
           "unit": "Tm"
         }
       },
-      "note": "From the Lavoce catalogue of April 2018."
+      "note": "From the Lavoce catalogue of April 2018. Lavoce has since changed: Fs 30 to 33, Qms 5.5 to 6.14, Mms 388 to 426.9."
     }
   ],
-  "rejected": [],
-  "note": "Lavoce has revised the published values since the 2018 catalogue. The current values are the default."
+  "rejected": []
 }

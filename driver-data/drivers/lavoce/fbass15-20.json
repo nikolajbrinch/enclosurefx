@@ -10,10 +10,99 @@
   },
   "status": "verified",
   "verifiedBy": [
+    "manufacturer",
     "dealer-datasheet"
   ],
-  "default": "catalogue-2018",
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.20",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.69",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.71"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "vas": {
+          "value": "234.41",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.30",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "70.34",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.78",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "380 (15)",
+        "Minimum Impedance (Ω)": "5.9",
+        "Program power (W)": "400",
+        "AES Power rating (W)": "200",
+        "Sensitivity (dB)": "98",
+        "Frequency Range (Hz)": "40 ÷ 4000",
+        "Voice coil diameter mm (in.)": "50 (2.0)",
+        "Chassis material": "STEEL",
+        "Magnet material": "FERRITE",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "140 x 60 x 17 (5.51 x 2.36 x 0.67)",
+        "Coil Material": "COPPER",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "8.40 (0.33)",
+        "Gap height mm (in.)": "8.20 (0.32)",
+        "Voice coil winding height mm (in.)": "12.60 (0.50)",
+        "Driver displacement volume l (ft³)": "3 (0.106)",
+        "Recommended enclosure l (ft³)": "84.40 (2.981)",
+        "Recommended tuning Hz": "50",
+        "Cms (mm/N)": "0.23",
+        "Eta 0 (%)": "2.52",
+        "EBP (Hz)": "70",
+        "Net weight kg (lb.)": "4.10 (9.04)",
+        "Multipack size W x D x H mm (in.)": "204 x 438 x 438 (8 x 17.20 x 17.20)",
+        "Multipack weight kg (lb.)": "6.20 (13.67)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.0391"
+      }
+    },
     {
       "id": "catalogue-2018",
       "kind": "datasheet-copy",

@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "SAN215.30",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.40",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.76",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.48"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "204.15",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1690",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14.90",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "464.40",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "38.34",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "2000",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "530 (21)",
+        "Minimum Impedance (Ω)": "6.9",
+        "Program power (W)": "4000",
+        "AES Power rating (W)": "2000",
+        "Sensitivity (dB)": "97",
+        "Frequency Range (Hz)": "30 ÷ 1000",
+        "Voice coil diameter mm (in.)": "134 (5.3)",
+        "Chassis material": "ALUMINIUM",
+        "Magnet material": "NEODYMIUM",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "130 x 35 x 14 (5.12 x 1.38 x 0.55)",
+        "Coil Material": "COPPER",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF FRONT SIDE TREATMENT",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "26.40 (1.04)",
+        "Gap height mm (in.)": "18 (0.71)",
+        "Voice coil winding height mm (in.)": "38.80 (1.53)",
+        "Driver displacement volume l (ft³)": "10.55 (0.373)",
+        "Recommended enclosure l (ft³)": "299 (10.559)",
+        "Recommended tuning Hz": "32",
+        "Cms (mm/N)": "0.051",
+        "Eta 0 (%)": "1.96",
+        "EBP (Hz)": "94",
+        "Net weight kg (lb.)": "17 (37.54)",
+        "Multipack size W x D x H mm (in.)": "310 x 580 x 580 (12.20 x 22.80 x 22.80)",
+        "Multipack weight kg (lb.)": "20.20 (44.53)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.1042"
+      }
+    }
+  ],
+  "rejected": []
+}

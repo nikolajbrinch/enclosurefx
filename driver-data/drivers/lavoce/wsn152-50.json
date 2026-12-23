@@ -10,10 +10,99 @@
   },
   "status": "verified",
   "verifiedBy": [
+    "manufacturer",
     "dealer-datasheet"
   ],
-  "default": "catalogue-2018",
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.60",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.773",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.22"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "vas": {
+          "value": "159.90",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.70",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "90.50",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.24",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "380 (15)",
+        "Minimum Impedance (Ω)": "6.2",
+        "Program power (W)": "500",
+        "AES Power rating (W)": "250",
+        "Sensitivity (dB)": "97.5",
+        "Frequency Range (Hz)": "45 ÷ 3000",
+        "Voice coil diameter mm (in.)": "65 (2.5)",
+        "Chassis material": "STEEL",
+        "Magnet material": "NEODYMIUM",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "64 x 8 (2.52 x 0.31)",
+        "Coil Material": "COPPER",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF FRONT SIDE TREATMENT",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "8.80 (0.35)",
+        "Gap height mm (in.)": "8.20 (0.32)",
+        "Voice coil winding height mm (in.)": "13.40 (0.53)",
+        "Driver displacement volume l (ft³)": "3.30 (0.117)",
+        "Recommended enclosure l (ft³)": "100.80 (3.56)",
+        "Recommended tuning Hz": "50",
+        "Cms (mm/N)": "0.155",
+        "Eta 0 (%)": "2.30",
+        "EBP (Hz)": "83",
+        "Net weight kg (lb.)": "2.60 (5.73)",
+        "Multipack size W x D x H mm (in.)": "205 x 445 x 445 (8.10 x 17.50 x 17.50)",
+        "Multipack weight kg (lb.)": "5 (11.02)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.043"
+      }
+    },
     {
       "id": "catalogue-2018",
       "kind": "datasheet-copy",

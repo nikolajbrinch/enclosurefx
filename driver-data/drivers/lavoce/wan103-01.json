@@ -10,10 +10,99 @@
   },
   "status": "verified",
   "verifiedBy": [
+    "manufacturer",
     "dealer-datasheet"
   ],
-  "default": "catalogue-2018",
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "70",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.50",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.72",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.94"
+        },
+        "qes": {
+          "value": "0.23"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "22.29",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "350",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "39.60",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.57",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "450",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "250 (10)",
+        "Minimum Impedance (Ω)": "6.6",
+        "Program power (W)": "900",
+        "AES Power rating (W)": "450",
+        "Sensitivity (dB)": "99",
+        "Frequency Range (Hz)": "70 ÷ 3500",
+        "Voice coil diameter mm (in.)": "75 (3.0)",
+        "Chassis material": "ALUMINIUM",
+        "Magnet material": "NEODYMIUM",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "120 x 80 x 10 (4.72 x 3.15 x 0.39)",
+        "Coil Material": "CCAW",
+        "Former material": "KAPTON",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF FRONT SIDE TREATMENT",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "10.10 (0.40)",
+        "Gap height mm (in.)": "9.50 (0.37)",
+        "Voice coil winding height mm (in.)": "14.70 (0.58)",
+        "Driver displacement volume l (ft³)": "1.60 (0.057)",
+        "Recommended enclosure l (ft³)": "26.30 (0.929)",
+        "Recommended tuning Hz": "97",
+        "Cms (mm/N)": "0.129",
+        "Eta 0 (%)": "3.28",
+        "EBP (Hz)": "304",
+        "Net weight kg (lb.)": "3.10 (6.83)",
+        "Multipack size W x D x H mm (in.)": "150 x 290 x 300 (5.90 x 11.40 x 11.80)",
+        "Multipack weight kg (lb.)": "3.80 (8.38)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.013"
+      }
+    },
     {
       "id": "catalogue-2018",
       "kind": "datasheet-copy",

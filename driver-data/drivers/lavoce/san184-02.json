@@ -19,10 +19,10 @@
       "id": "manufacturer",
       "kind": "datasheet",
       "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://lavocespeakers.com/product/san184-02/",
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -31,7 +31,7 @@
           "unit": "Hz"
         },
         "re": {
-          "value": "5.4",
+          "value": "5.40",
           "unit": "ohm"
         },
         "le": {
@@ -44,6 +44,9 @@
         "qes": {
           "value": "0.44"
         },
+        "qts": {
+          "value": "0.40"
+        },
         "vas": {
           "value": "149.55",
           "unit": "l"
@@ -53,17 +56,51 @@
           "unit": "cm2"
         },
         "xmax": {
-          "value": "8.6",
+          "value": "8.60",
           "unit": "mm"
         },
         "mms": {
-          "value": "245.9",
+          "value": "245.90",
           "unit": "g"
         },
         "bl": {
           "value": "26.95",
           "unit": "Tm"
+        },
+        "pe": {
+          "value": "1200",
+          "unit": "W"
         }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "460 (18)",
+        "Minimum Impedance (Ω)": "6.1",
+        "Program power (W)": "2400",
+        "AES Power rating (W)": "1200",
+        "Sensitivity (dB)": "96.5",
+        "Frequency Range (Hz)": "40 ÷ 1000",
+        "Voice coil diameter mm (in.)": "100 (4)",
+        "Chassis material": "ALUMINIUM",
+        "Magnet material": "NEODYMIUM",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "97 x 20 x 9 (3.82 x 0.79 x 0.35)",
+        "Coil Material": "COPPER",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF BOTH SIDES TREATMENT",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "17.10 (0.67)",
+        "Gap height mm (in.)": "14 (0.55)",
+        "Voice coil winding height mm (in.)": "24.20 (0.95)",
+        "Driver displacement volume l (ft³)": "7.80 (0.275)",
+        "Recommended enclosure l (ft³)": "176.40 (6.23)",
+        "Recommended tuning Hz": "42",
+        "Cms (mm/N)": "0.07",
+        "Eta 0 (%)": "1.81",
+        "EBP (Hz)": "86",
+        "Net weight kg (lb.)": "9 (19.84)",
+        "Multipack size W x D x H mm (in.)": "260 x 495 x 495 (10.20 x 19.50 x 19.50)",
+        "Multipack weight kg (lb.)": "11.90 (26.23)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.064"
       }
     },
     {
@@ -119,9 +156,8 @@
           "unit": "Tm"
         }
       },
-      "note": "From the Lavoce catalogue of April 2018."
+      "note": "From the Lavoce catalogue of April 2018. Lavoce has since changed: Qms 11.9 to 4.99, Xmax 9.5 to 8.6."
     }
   ],
-  "rejected": [],
-  "note": "Lavoce has revised the published values since the 2018 catalogue. The current values are the default."
+  "rejected": []
 }

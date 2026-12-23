@@ -1,0 +1,123 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "CPF082.00K",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "coaxial",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "93",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.90",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.43",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.07"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "11.10",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.30",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "18.10",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.91",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter LF mm (in.)": "200 (8)",
+        "HF Exit mm (in.)": "25.4 (1)",
+        "Nominal impedance HF (Ω)": "8",
+        "Minimum Impedance LF (Ω)": "6.7",
+        "Minimum Impedance HF (Ω)": "7.5",
+        "Program power (W) LF": "400",
+        "Program power (W) HF": "70",
+        "AES Power rating (W) LF": "200",
+        "AES Power rating (W) HF": "35",
+        "Sensitivity (dB) LF": "95.50",
+        "Sensitivity (dB) HF": "103.50",
+        "Frequency Range (Hz) LF": "90 ÷ 5000",
+        "Frequency Range (Hz) HF": "1500 ÷ 20000",
+        "Voice coil diameter mm (in.) LF": "51 (2)",
+        "Voice coil diameter mm (in.) HF": "35 (1.4)",
+        "Chassis material": "ABS",
+        "Magnet material (LF)": "FERRITE",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "140 x 62 x 22 (5.51 x 2.44 x 0.87)",
+        "Coil Material (LF)": "EDGEWOUND CCA",
+        "Coil Material (HF)": "CCAW",
+        "Former material LF": "GLASS FIBER",
+        "Former material HF": "KAPTON",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF FRONT SIDE TREATMENT",
+        "Dome material": "POLYIMIDE",
+        "Surround material LF": "POLYCOTTON",
+        "Surround material HF": "POLYIMIDE",
+        "Flux density (T) LF": "1",
+        "Flux density (T) HF": "1.5",
+        "Recommended crossover (Hz) HF": "2200",
+        "Xmech mm (in.)": "7.30 (0.29)",
+        "Gap height mm (in.)": "8 (0.31)",
+        "Voice coil winding height mm (in.)": "10.70 (0.42)",
+        "Driver displacement volume l (ft³)": "1.10 (0.04)",
+        "Recommended enclosure l (ft³)": "10.55 (0.37)",
+        "Recommended tuning Hz": "100 Hz",
+        "Cms (mm/N)": "0.162",
+        "Eta 0 (%)": "1.63",
+        "EBP (Hz)": "179",
+        "Net weight kg (lb.)": "2.90 (6.40)",
+        "Multipack size W x D x H mm (in.)": "170 x 244 x 244 (6.7 x 9.6 x 9.6)",
+        "Multipack weight kg (lb.)": "3.3 (7.28)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.01012112"
+      },
+      "note": "Coaxial driver. The values are those of the woofer."
+    }
+  ],
+  "rejected": []
+}

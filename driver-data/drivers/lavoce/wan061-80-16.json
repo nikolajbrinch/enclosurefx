@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "WAN061.80-16",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "62",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "10.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.46",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.55"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "10.26",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.20",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "15.80",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.9",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "165 (6.5)",
+        "Minimum Impedance (Ω)": "11.4",
+        "Program power (W)": "400",
+        "AES Power rating (W)": "200",
+        "Sensitivity (dB)": "92.5",
+        "Frequency Range (Hz)": "60 ÷ 5500",
+        "Voice coil diameter mm (in.)": "45 (1.8)",
+        "Chassis material": "ALUMINIUM",
+        "Magnet material": "NEODYMIUM",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "92 x 54 x 6 (3.62 x 2.13 x 0.24)",
+        "Coil Material": "CCAW",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER",
+        "Surround material": "RUBBER",
+        "Xmech mm (in.)": "7.70 (0.30)",
+        "Gap height mm (in.)": "6 (0.24)",
+        "Voice coil winding height mm (in.)": "13.30 (0.52)",
+        "Driver displacement volume l (ft³)": "0.33 (0.012)",
+        "Recommended enclosure l (ft³)": "10 (0.353)",
+        "Recommended tuning Hz": "70",
+        "Cms (mm/N)": "0.416",
+        "Eta 0 (%)": "0.71",
+        "EBP (Hz)": "188",
+        "Net weight kg (lb.)": "1.39 (3.06)",
+        "Multipack size W x D x H mm (in.)": "215 x 405 x 380 (8.50 x 15.90 x 15)",
+        "Multipack weight kg (lb.)": "12.02 (26.5)",
+        "Multipack quantity (pcs)": "8",
+        "Multipack Volume cm3": "0.033"
+      }
+    }
+  ],
+  "rejected": []
+}

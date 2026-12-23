@@ -27,10 +27,10 @@
     "manufacturer",
     "dealer-datasheet"
   ],
-  "default": "manufacturer",
+  "default": "product-page",
   "datasets": [
     {
-      "id": "manufacturer",
+      "id": "product-page",
       "kind": "datasheet",
       "origin": {
         "format": "web-page",
@@ -81,6 +81,94 @@
           "value": "28.05",
           "unit": "Tm"
         }
+      }
+    },
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.70",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.97",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.73"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "223.28",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.10",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "265.60",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "28.60",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "1500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "460 (18)",
+        "Minimum Impedance (Ω)": "7.2",
+        "Program power (W)": "3000",
+        "AES Power rating (W)": "1500",
+        "Sensitivity (dB)": "96",
+        "Frequency Range (Hz)": "30 ÷ 1000",
+        "Voice coil diameter mm (in.)": "100 (4)",
+        "Chassis material": "ALUMINIUM",
+        "Magnet material": "FERRITE",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "220 x 115 x 30 (8.66 x 4.53 x 1.18)",
+        "Coil Material": "COPPER",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF FRONT SIDE TREATMENT",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "21.30 (0.84)",
+        "Gap height mm (in.)": "15 (0.59)",
+        "Voice coil winding height mm (in.)": "31.70 (1.25)",
+        "Driver displacement volume l (ft³)": "8.50 (0.30)",
+        "Recommended enclosure l (ft³)": "172.80 (6.102)",
+        "Recommended tuning Hz": "35",
+        "Cms (mm/N)": "0.106",
+        "Eta 0 (%)": "1.66",
+        "EBP (Hz)": "86",
+        "Net weight kg (lb.)": "16.40 (36.16)",
+        "Multipack size W x D x H mm (in.)": "270 x 490 x 490 (10.60 x 19.30 x 19.30)",
+        "Multipack weight kg (lb.)": "18.30 (40.34)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.065"
       }
     },
     {
@@ -136,9 +224,9 @@
           "unit": "Tm"
         }
       },
-      "note": "From the Lavoce catalogue of April 2018."
+      "note": "From the Lavoce catalogue of April 2018. Lavoce has since changed: Vas 245 to 223.28, Xmax 13 to 12.1, Mms 250 to 265.6."
     }
   ],
   "rejected": [],
-  "note": "Lavoce has revised the published values since the 2018 catalogue. The current values are the default."
+  "note": "Lavoce's product page gives Fs 38 Hz and Vas 143 l, while its comparison table gives 30 Hz and 223 l. The product page is the default."
 }

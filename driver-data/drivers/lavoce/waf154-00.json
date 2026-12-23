@@ -13,16 +13,16 @@
     "manufacturer",
     "dealer-datasheet"
   ],
-  "default": "catalogue-2018",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
       "kind": "datasheet",
       "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://lavocespeakers.com/product/waf154-00/",
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -31,8 +31,12 @@
           "unit": "Hz"
         },
         "re": {
-          "value": "5.8",
+          "value": "5.80",
           "unit": "ohm"
+        },
+        "le": {
+          "value": "1.88",
+          "unit": "mH"
         },
         "qms": {
           "value": "5.74"
@@ -40,18 +44,63 @@
         "qes": {
           "value": "0.31"
         },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "109.68",
+          "unit": "l"
+        },
         "sd": {
           "value": "855",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "12.10",
+          "unit": "mm"
+        },
         "mms": {
-          "value": "167.3",
+          "value": "167.30",
           "unit": "g"
         },
         "bl": {
           "value": "27.35",
           "unit": "Tm"
+        },
+        "pe": {
+          "value": "1500",
+          "unit": "W"
         }
+      },
+      "extra": {
+        "Nominal diameter mm (in.)": "380 (15)",
+        "Minimum Impedance (Ω)": "8",
+        "Program power (W)": "3000",
+        "AES Power rating (W)": "1500",
+        "Sensitivity (dB)": "96",
+        "Frequency Range (Hz)": "40 ÷ 1000",
+        "Voice coil diameter mm (in.)": "100 (4)",
+        "Chassis material": "ALUMINIUM",
+        "Magnet material": "FERRITE",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "220 x 115 x 30 (8.66 x 4.53 x 1.18)",
+        "Coil Material": "COPPER",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF FRONT SIDE TREATMENT",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "21.40 (0.84)",
+        "Gap height mm (in.)": "15 (0.59)",
+        "Voice coil winding height mm (in.)": "31.70 (1.25)",
+        "Driver displacement volume l (ft³)": "5.40 (0.191)",
+        "Recommended enclosure l (ft³)": "107.60 (3.80)",
+        "Recommended tuning Hz": "45",
+        "Cms (mm/N)": "0.106",
+        "Eta 0 (%)": "1.83",
+        "EBP (Hz)": "123",
+        "Net weight kg (lb.)": "15.50 (34.17)",
+        "Multipack size W x D x H mm (in.)": "240 x 420 x 420 (9.40 x 16.50 x 16.50)",
+        "Multipack weight kg (lb.)": "17 (37.48)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.0423"
       }
     },
     {
@@ -107,9 +156,8 @@
           "unit": "Tm"
         }
       },
-      "note": "From the Lavoce catalogue of April 2018."
+      "note": "From the Lavoce catalogue of April 2018. Lavoce has since changed: Vas 103 to 109.68."
     }
   ],
-  "rejected": [],
-  "note": "The values shown on Lavoce's current product page agree with the 2018 catalogue."
+  "rejected": []
 }

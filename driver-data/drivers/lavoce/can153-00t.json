@@ -1,0 +1,123 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lavoce",
+  "model": "CAN153.00T",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "comparison-table",
+        "variant": "coaxial",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.80",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.20",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.84",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.50"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "133.10",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "89.80",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Nominal diameter LF mm (in.)": "380 (15)",
+        "HF Exit mm (in.)": "36 (1.4)",
+        "Nominal impedance HF (Ω)": "8",
+        "Minimum Impedance LF (Ω)": "6",
+        "Minimum Impedance HF (Ω)": "7.8",
+        "Program power (W) LF": "800",
+        "Program power (W) HF": "160",
+        "AES Power rating (W) LF": "400",
+        "AES Power rating (W) HF": "80",
+        "Sensitivity (dB) LF": "99",
+        "Sensitivity (dB) HF": "105",
+        "Frequency Range (Hz) LF": "45 ÷ 4000",
+        "Frequency Range (Hz) HF": "600 ÷ 18000",
+        "Voice coil diameter mm (in.) LF": "75 (3)",
+        "Voice coil diameter mm (in.) HF": "75 (3)",
+        "Chassis material": "ALUMINIUM",
+        "Magnet material (LF)": "NEODYMIUM",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "135 x 85 x 10 (5.31 x 3.35 x 0.39)",
+        "Coil Material (LF)": "COPPER",
+        "Coil Material (HF)": "EDGEWOUND CCA",
+        "Former material LF": "GLASS FIBER",
+        "Former material HF": "KAPTON",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF FRONT SIDE TREATMENT",
+        "Dome material": "TITANIUM",
+        "Surround material LF": "POLYCOTTON",
+        "Surround material HF": "POLYIMIDE",
+        "Flux density (T) LF": "1.21",
+        "Flux density (T) HF": "1.85",
+        "Recommended crossover (Hz) HF": "1200",
+        "Xmech mm (in.)": "10 (0.39)",
+        "Gap height mm (in.)": "8 (0.31)",
+        "Voice coil winding height mm (in.)": "16 (0.63)",
+        "Driver displacement volume l (ft³)": "5 (0.18)",
+        "Recommended enclosure l (ft³)": "120 (4.24)",
+        "Recommended tuning Hz": "42 Hz",
+        "Cms (mm/N)": "0.13",
+        "Eta 0 (%)": "3.10",
+        "EBP (Hz)": "110",
+        "Net weight kg (lb.)": "5.74 (12.70)",
+        "Multipack size W x D x H mm (in.)": "244 x 422 x 422 (9.60 x 16.60 x 16.60)",
+        "Multipack weight kg (lb.)": "7.29 (16.07)",
+        "Multipack quantity (pcs)": "1",
+        "Multipack Volume cm3": "0.04345249600000001"
+      },
+      "note": "Coaxial driver. The values are those of the woofer."
+    }
+  ],
+  "rejected": []
+}

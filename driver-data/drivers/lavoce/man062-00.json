@@ -5,23 +5,23 @@
   "model": "MAN062.00",
   "aliases": [],
   "nominalImpedance": {
-    "value": "16",
+    "value": "8",
     "unit": "ohm"
   },
   "status": "verified",
   "verifiedBy": [
-    "dealer-datasheet"
+    "manufacturer"
   ],
-  "default": "catalogue-2018",
+  "default": "manufacturer",
   "datasets": [
     {
-      "id": "catalogue-2018",
-      "kind": "datasheet-copy",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "datasheet-pdf",
-        "variant": null,
-        "version": null,
-        "url": "https://www.lspshop.se/wp-content/uploads/2018/07/LAVOCEProductsCatalogueApr2018.pdf",
+        "format": "comparison-table",
+        "variant": "low-frequency",
+        "version": "rev. 01/2026",
+        "url": "https://lavocespeakers.com/wp-content/uploads/2026/08/LAVOCE-PRODUCT-COMPARISON-TABLE-2026-Rev01.xlsx",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -30,44 +30,77 @@
           "unit": "Hz"
         },
         "re": {
-          "value": "9.3",
+          "value": "5.70",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.36",
+          "value": "0.31",
           "unit": "mH"
         },
         "qms": {
-          "value": "3.2"
+          "value": "2.83"
         },
         "qes": {
-          "value": "0.37"
+          "value": "0.33"
         },
         "qts": {
-          "value": "0.34"
+          "value": "0.30"
         },
         "vas": {
-          "value": "3.6",
+          "value": "4.07",
           "unit": "l"
         },
         "sd": {
-          "value": "128",
+          "value": "132",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "3.9",
+          "value": "3.90",
           "unit": "mm"
         },
         "mms": {
-          "value": "15.6",
+          "value": "14.50",
           "unit": "g"
         },
         "bl": {
-          "value": "15.8",
+          "value": "12.72",
           "unit": "Tm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
         }
       },
-      "note": "From the Lavoce catalogue of April 2018."
+      "extra": {
+        "Nominal diameter mm (in.)": "165 (6.5)",
+        "Minimum Impedance (Ω)": "6.7",
+        "Program power (W)": "500",
+        "AES Power rating (W)": "250",
+        "Sensitivity (dB)": "95",
+        "Frequency Range (Hz)": "100 ÷ 4000",
+        "Voice coil diameter mm (in.)": "51 (2.0)",
+        "Chassis material": "ALUMINIUM",
+        "Magnet material": "NEODYMIUM",
+        "Magnet dimensions (OD x ID x H) mm (in.)": "50 x 9 + 48 x 5 (1.97 x 0.35 + 1.89 x 0.2)",
+        "Coil Material": "CCAW",
+        "Former material": "GLASS FIBER",
+        "Cone material": "WATER RESISTANT TREATED PAPER + WATER PROOF FRONT SIDE TREATMENT",
+        "Surround material": "POLYCOTTON",
+        "Xmech mm (in.)": "6.40 (0.25)",
+        "Gap height mm (in.)": "6 (0.24)",
+        "Voice coil winding height mm (in.)": "10.80 (0.43)",
+        "Driver displacement volume l (ft³)": "0.423 (0.015)",
+        "Recommended enclosure l (ft³)": "7 (0.247)",
+        "Recommended tuning Hz": "107",
+        "Cms (mm/N)": "0.165",
+        "Eta 0 (%)": "1.29",
+        "EBP (Hz)": "312",
+        "Net weight kg (lb.)": "0.90 (1.98)",
+        "Multipack size W x D x H mm (in.)": "200 x 385 x 355 (7.90 x 15.20 x 14)",
+        "Multipack weight kg (lb.)": "9.10 (20.06)",
+        "Multipack quantity (pcs)": "8",
+        "Multipack Volume cm3": "0.027"
+      }
     }
   ],
   "rejected": []
