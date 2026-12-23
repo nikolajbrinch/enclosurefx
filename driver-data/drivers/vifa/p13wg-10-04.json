@@ -4,8 +4,11 @@
   "manufacturer": "Vifa",
   "model": "P13WG-10-04",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -86,5 +89,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "A data sheet is listed in the nedlab.com archive, but it could not be read."
 }

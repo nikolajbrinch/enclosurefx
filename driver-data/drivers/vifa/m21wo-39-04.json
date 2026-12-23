@@ -2,10 +2,15 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Vifa",
-  "model": "M21WO39-04",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "model": "M21WO-39-04",
+  "aliases": [
+    "M21WO39-04"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -89,5 +94,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Only the data sheet for the 8 ohm version was found."
 }

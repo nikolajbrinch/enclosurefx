@@ -2,10 +2,15 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Vifa",
-  "model": "P22WO03-08",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "model": "P22WO-03-08",
+  "aliases": [
+    "P22WO03-08"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -89,5 +94,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No data sheet for this model was found."
 }

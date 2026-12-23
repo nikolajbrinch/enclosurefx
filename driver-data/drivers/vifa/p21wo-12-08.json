@@ -4,8 +4,11 @@
   "manufacturer": "Vifa",
   "model": "P21WO-12-08",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -82,5 +85,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "A data sheet is listed in the nedlab.com archive, but it could not be read."
 }

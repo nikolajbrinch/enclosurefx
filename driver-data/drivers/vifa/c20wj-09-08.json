@@ -4,8 +4,11 @@
   "manufacturer": "Vifa",
   "model": "C20WJ-09-08",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -86,5 +89,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No data sheet for this model was found."
 }
