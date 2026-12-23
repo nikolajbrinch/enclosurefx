@@ -5,13 +5,58 @@
   "model": "Kappa Perfect 12.1d",
   "aliases": [],
   "nominalImpedance": {
-    "value": "4",
+    "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwebed25d6/pdfs/KAPPA%20PERFECT%2012.1D%5EINF%5Ees%5E%5E%5E%5E.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23.663",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.12",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.93",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "12.70"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "mms": {
+          "value": "207.00",
+          "unit": "g"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -21,6 +66,10 @@
         "version": null,
         "encoding": "ascii",
         "file": "sources/winisd/Infinity Kappa Perfect 12.1d.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {
