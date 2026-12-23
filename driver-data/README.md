@@ -23,6 +23,7 @@ together with the import code. Until then, `sources/...` paths in the JSON files
 |---|---|
 | `status` | Assessment of the data. It does not decide whether the driver is in the application. |
 | `nominalImpedance` | `null` when no source states it. The collected VituixCAD file does not. |
+| `productCodes` | Optional. EAN and the manufacturer's part number, see below. |
 | `verifiedBy` | What confirms the values, see below. |
 | `default` | The dataset to use. `null` when none can be chosen. |
 | `datasets` | Every known set of values, each from one source. |
@@ -45,6 +46,22 @@ them as two different states, so that neither is mistaken for a `verified` drive
 - Other spellings from the source records are kept in `aliases`.
 - The impedance is not part of `model` unless the manufacturer makes it so. Versions of the same model with different
   impedance are separate drivers with the same `model`, told apart by `nominalImpedance`. Their file names end with the impedance.
+
+### Product codes
+
+`productCodes` makes it possible to look a driver up in shops. The field is left out when no code is known, which is
+normal for discontinued drivers. Each code has `type`, `value`, and the `url` and `retrieved` date it was read from.
+
+| `type` | Meaning |
+|---|---|
+| `ean` | 13 digits with a valid check digit. A 12-digit UPC is stored with a leading zero. |
+| `mpn` | The manufacturer's own part or order number, written as the source writes it. |
+
+- Codes belong to one impedance, like the file. A code that may cover several versions is not stored.
+- Codes come from the manufacturer or a dealer, not from marketplace listings. A dealer's own item number is not an `mpn`.
+- Codes are never calculated, even when a manufacturer builds its EAN from the part number.
+- A driver may have several codes of the same type.
+- Prices are not stored here. They change too often, so the application looks them up.
 
 ## Dataset
 
