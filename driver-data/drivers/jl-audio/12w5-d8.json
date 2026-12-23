@@ -8,10 +8,55 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/490241/Jl-Audio-12w5-D4.html",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.225"
+        },
+        "qes": {
+          "value": "0.616"
+        },
+        "qts": {
+          "value": "0.551"
+        },
+        "vas": {
+          "value": "90.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "506",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.1",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -24,7 +69,7 @@
       },
       "voiceCoils": {
         "count": 2,
-        "wiring": null
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {

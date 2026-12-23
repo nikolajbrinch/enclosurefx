@@ -8,10 +8,59 @@
     "value": "1",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/486415/Jl-Audio-15w4-D2.html",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.32",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "8.738"
+        },
+        "qes": {
+          "value": "0.387"
+        },
+        "qts": {
+          "value": "0.370"
+        },
+        "vas": {
+          "value": "340.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "845",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.2",
+          "unit": "mm"
+        }
+      },
+      "note": "The manual gives Re with the two voice coils in series."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -24,7 +73,7 @@
       },
       "voiceCoils": {
         "count": 2,
-        "wiring": null
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {

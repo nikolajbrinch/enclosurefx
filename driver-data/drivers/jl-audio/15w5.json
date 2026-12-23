@@ -8,10 +8,51 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/486417/Jl-Audio-15w5-Speci-Cations.html",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "13.96",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.334"
+        },
+        "qes": {
+          "value": "0.513"
+        },
+        "qts": {
+          "value": "0.468"
+        },
+        "vas": {
+          "value": "500.1",
+          "unit": "l"
+        }
+      },
+      "note": "The manual gives Re with the two voice coils in series."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -24,7 +65,7 @@
       },
       "voiceCoils": {
         "count": 2,
-        "wiring": null
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {
