@@ -2,13 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Monacor",
-  "model": "SP-12-500FH",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "SP-12/500FH",
+  "aliases": [
+    "SP-12-500FH"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "hifitest",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hifitest.de/test/ausstattungsliste/lautsprecherchassis_tieftoener/monacor-sp-12500fh_13595",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.83",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.90"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "76.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "490",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "56",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "Technical data as printed in a magazine test."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

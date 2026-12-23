@@ -4,8 +4,11 @@
   "manufacturer": "Monacor",
   "model": "SPH-6TB",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -83,5 +86,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The values fit each other, but no source was found."
 }
