@@ -52,6 +52,7 @@ together with the import code. Until then, `sources/...` paths in the JSON files
 | `variant` | How the file is structured within the format. |
 | `version` | The edition stated by the source, or its date. `null` when the source states none. |
 | `encoding` | Character encoding, for files. |
+| `duplicates` | Other source files with the same values. |
 | `file`, `record` | File in `sources/`, and the record within a collected file. |
 | `url`, `retrieved` | For data from the web. |
 
@@ -70,6 +71,7 @@ A `.wdr` file contains no version number, so `version` is `null`. An unknown var
 `ParState` has one character per field: `E` entered, `C` calculated by WinISD, `N` empty.
 The positions were determined from the files (counted from 0): Fs 1, BL 8, Cms 11, Qms 12, Qes 13, Mms 16.
 Calculated values are not stored; their names are listed in `calculatedInSource`.
+Files without `ParState` do not say which values were calculated, so all their values are stored.
 
 ### New edition of the VituixCAD file
 
