@@ -2,16 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "PW 256",
-  "aliases": [],
+  "model": "PW256",
+  "aliases": [
+    "PW 256"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://ciare.com/en/products-archive/lf-driver/10/8/PW256",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "69",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.43",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.62",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "12.45"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "30",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "302",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "31.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.05",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,8 +159,10 @@
         "Depth": "0.103",
         "Magnet": "0.192",
         "Outer": "0.266"
-      }
+      },
+      "note": "Differs from the published values: Mms 22.9 against 31.9, Bl 14.3979 against 17.05."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The manufacturer's own values do not fit together: Sd 302 cm2 and Cms 0.17 mm/N give Vas 22 l, not 30 l."
 }

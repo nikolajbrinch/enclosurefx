@@ -2,16 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "HW 250",
-  "aliases": [],
+  "model": "HW250",
+  "aliases": [
+    "HW 250"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.ciare.com/en/products/lf-driver/10/8/HW250",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "275",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "340",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "29",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.55",
+          "unit": "Tm"
+        }
+      },
+      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,7 +160,8 @@
         "Depth": "0.1015",
         "Magnet": "0.102",
         "Outer": "0.265"
-      }
+      },
+      "note": "Differs from the published values: Xmax 5 against 6.5."
     }
   ],
   "rejected": []

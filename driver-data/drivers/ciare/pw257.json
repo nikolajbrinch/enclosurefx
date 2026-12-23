@@ -2,16 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "PW 257",
-  "aliases": [],
+  "model": "PW257",
+  "aliases": [
+    "PW 257"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.ciare.com/en/products/lf-driver/10/8/PW257",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "57",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.21",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.94",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.2"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "31",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "353",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "44.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.86",
+          "unit": "Tm"
+        }
+      },
+      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,7 +160,8 @@
         "Depth": "0.104",
         "Magnet": "0.156",
         "Outer": "0.266"
-      }
+      },
+      "note": "Differs from the published values: Xmax 3.5 against 5.5."
     }
   ],
   "rejected": []

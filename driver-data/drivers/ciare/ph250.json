@@ -2,16 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "PH 250",
-  "aliases": [],
+  "model": "PH250",
+  "aliases": [
+    "PH 250"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.ciare.com/it/products-archive/fullrange-driver/10/8/PH250",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.86"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "52",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "356",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "29",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,7 +160,8 @@
         "Depth": "0.0985",
         "Magnet": "0.134",
         "Outer": "6.73101346202692"
-      }
+      },
+      "note": "Differs from the published values: Xmax 1 against 3.3."
     }
   ],
   "rejected": []

@@ -2,16 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "PW 388",
-  "aliases": [],
+  "model": "PW388",
+  "aliases": [
+    "PW 388"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://ciare.com/it/products-archive/lf-driver/15/8/PW388",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.91",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "17.15"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "277",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "74.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.24",
+          "unit": "Tm"
+        }
+      },
+      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,7 +160,8 @@
         "Depth": "0.147",
         "Magnet": "0.156",
         "Outer": "0.383"
-      }
+      },
+      "note": "Differs from the published values: Xmax 2 against 3.8."
     }
   ],
   "rejected": []

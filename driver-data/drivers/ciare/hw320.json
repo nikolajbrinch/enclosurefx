@@ -2,16 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "HW 320",
-  "aliases": [],
+  "model": "HW320",
+  "aliases": [
+    "HW 320"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.ciare.com/en/products/lf-driver/12/8/HW320",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.66",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.5"
+        },
+        "qes": {
+          "value": "0.51"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "293",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "539",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "43",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.63",
+          "unit": "Tm"
+        }
+      },
+      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,7 +160,8 @@
         "Depth": "0.123",
         "Magnet": "0.12",
         "Outer": "0.313"
-      }
+      },
+      "note": "Differs from the published values: Sd 510.645 against 539, Xmax 4.1 against 6.3."
     }
   ],
   "rejected": []
