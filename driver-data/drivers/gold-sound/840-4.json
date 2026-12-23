@@ -5,13 +5,58 @@
   "model": "840",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://goldsound.net/component-thiele.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.48",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.5"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "53.80",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "7.62",
+          "unit": "mm"
+        }
+      },
+      "note": "Vas is stated as 1.9 cubic feet and Xmax as 0.3 inch."
+    },
     {
       "id": "winisd",
       "kind": "database",

@@ -2,16 +2,63 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Gold Sound",
-  "model": "512 -8",
-  "aliases": [],
+  "model": "512",
+  "aliases": [
+    "512 -8"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://goldsound.net/component-thiele.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "71",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.2"
+        },
+        "qes": {
+          "value": "0.56"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "5.10",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "5.08",
+          "unit": "mm"
+        }
+      },
+      "note": "Vas is stated as 0.18 cubic feet and Xmax as 0.2 inch."
+    },
     {
       "id": "winisd",
       "kind": "database",

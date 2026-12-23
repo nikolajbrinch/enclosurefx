@@ -2,16 +2,63 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Gold Sound",
-  "model": "4l0",
-  "aliases": [],
+  "model": "410",
+  "aliases": [
+    "4l0"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://goldsound.net/component-thiele.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "95",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.8"
+        },
+        "qes": {
+          "value": "0.6"
+        },
+        "qts": {
+          "value": "0.5"
+        },
+        "vas": {
+          "value": "3.11",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "5.08",
+          "unit": "mm"
+        }
+      },
+      "note": "Vas is stated as 0.11 cubic feet and Xmax as 0.2 inch."
+    },
     {
       "id": "winisd",
       "kind": "database",
