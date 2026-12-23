@@ -4,11 +4,78 @@
   "manufacturer": "Dayton Audio",
   "model": "DC380-8",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt-measurement",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0844632000287",
+      "url": "https://www.daytonaudio.com/product/35/dc380-8-15-classic-woofer-8-ohm",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/295-325-dayton-audio-dc380-8-specifications-46152.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.09",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.87"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "vas": {
+          "value": "391.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "834.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.35",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "182.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt-measurement",
       "kind": "measurement",

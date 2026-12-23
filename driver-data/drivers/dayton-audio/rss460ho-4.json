@@ -5,7 +5,7 @@
   "model": "RSS460HO-4",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
   "productCodes": [
@@ -16,10 +16,66 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-472-dayton-audio-rss460ho-4-specifications.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.24",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.05"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "272",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1164.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "499",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -98,7 +154,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Re 3.41 against 3.2, Mms 425.9 against 499, Bl 20.4 against 23.4."
     }
   ],
   "rejected": []

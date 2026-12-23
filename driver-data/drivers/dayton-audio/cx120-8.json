@@ -4,11 +4,67 @@
   "manufacturer": "Dayton Audio",
   "model": "CX120-8",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-384--dayton-audio-cx120-8-coaxial-driver-with-1-inch-tweeter-specifications.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "87.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.22",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.63",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.89"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "sd": {
+          "value": "52.51",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "4.82",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.08",
+          "unit": "Tm"
+        }
+      },
+      "note": "The values are for the woofer. Only the values listed here were read from the page."
+    },
     {
       "id": "matt",
       "kind": "database",

@@ -16,10 +16,63 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/product/39/dcs305-4-12-classic-subwoofer-4-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.06",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.07"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "92.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "498.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.3",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "13.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -98,7 +151,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CEECEENNEENCECCCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Fs 22.9 against 24.2, Qms 5.59 against 5.07, Vas 116.6 against 92.3, Bl 12.31 against 13.7."
     }
   ],
   "rejected": []
