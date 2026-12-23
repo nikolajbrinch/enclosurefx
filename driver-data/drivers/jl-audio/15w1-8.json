@@ -8,10 +8,33 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/490247/Jl-Audio-15w1-4.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "qms": {
+          "value": "9.789"
+        },
+        "vas": {
+          "value": "350.6",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

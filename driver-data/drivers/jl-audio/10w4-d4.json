@@ -8,10 +8,44 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/486398/Jl-Audio-10w4-4-Speci-Cation.html",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.92",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.450"
+        },
+        "qts": {
+          "value": "0.410"
+        }
+      },
+      "note": "The manual gives Re with the two voice coils in series."
+    },
     {
       "id": "winisd",
       "kind": "database",

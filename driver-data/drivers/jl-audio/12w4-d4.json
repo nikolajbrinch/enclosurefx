@@ -8,10 +8,55 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/490316/Jl-Audio-12w4-4.html",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.44",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.490"
+        },
+        "qes": {
+          "value": "0.417"
+        },
+        "qts": {
+          "value": "0.391"
+        },
+        "vas": {
+          "value": "135.1",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "10.2",
+          "unit": "mm"
+        }
+      },
+      "note": "The manual gives Re with the two voice coils in series."
+    },
     {
       "id": "winisd",
       "kind": "database",

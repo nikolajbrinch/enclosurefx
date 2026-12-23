@@ -2,16 +2,59 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "JL Audio",
-  "model": "13W7",
-  "aliases": [],
+  "model": "13W7-D1.5",
+  "aliases": [
+    "13W7"
+  ],
   "nominalImpedance": {
-    "value": "1",
+    "value": "0.75",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/80077/Jl-Audio-W7.html?page=6",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.41",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.517"
+        },
+        "qes": {
+          "value": "0.476"
+        },
+        "qts": {
+          "value": "0.448"
+        },
+        "vas": {
+          "value": "104.3",
+          "unit": "l"
+        }
+      },
+      "note": "The manual gives Re with the two voice coils in series."
+    },
     {
       "id": "winisd",
       "kind": "database",

@@ -8,10 +8,59 @@
     "value": "1",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/490315/Jl-Audio-12w3.html?page=2",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.7",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.70",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "8.103"
+        },
+        "qes": {
+          "value": "0.506"
+        },
+        "qts": {
+          "value": "0.476"
+        },
+        "vas": {
+          "value": "92.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "526",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.0",
+          "unit": "mm"
+        }
+      },
+      "note": "The manual gives Re with the two voice coils in series."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -21,6 +70,10 @@
         "version": null,
         "encoding": "ascii",
         "file": "sources/winisd/JL Audio 12W3-D2.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {

@@ -8,10 +8,39 @@
     "value": "12",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/486422/Jl-Audio-6w0.html?page=2",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.261"
+        },
+        "qes": {
+          "value": "0.535"
+        },
+        "qts": {
+          "value": "0.498"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

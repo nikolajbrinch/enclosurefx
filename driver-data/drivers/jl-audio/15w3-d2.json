@@ -8,10 +8,47 @@
     "value": "1",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/79953/Jl-Audio-15w3-18w3.html?page=2",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.854"
+        },
+        "qes": {
+          "value": "0.4559"
+        },
+        "qts": {
+          "value": "0.434"
+        },
+        "vas": {
+          "value": "238.5",
+          "unit": "l"
+        }
+      },
+      "note": "The manual gives Re with the two voice coils in series."
+    },
     {
       "id": "winisd",
       "kind": "database",

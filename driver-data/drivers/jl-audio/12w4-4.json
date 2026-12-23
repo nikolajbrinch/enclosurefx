@@ -8,10 +8,47 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/490316/Jl-Audio-12w4-4.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.898"
+        },
+        "qes": {
+          "value": "0.416"
+        },
+        "qts": {
+          "value": "0.396"
+        },
+        "vas": {
+          "value": "145.6",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "10.2",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

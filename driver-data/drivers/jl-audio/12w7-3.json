@@ -2,16 +2,55 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "JL Audio",
-  "model": "12W7",
-  "aliases": [],
+  "model": "12W7-3",
+  "aliases": [
+    "12W7"
+  ],
   "nominalImpedance": {
-    "value": "4",
+    "value": "3",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/490314/Jl-Audio-10w7ae.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.807"
+        },
+        "qes": {
+          "value": "0.514"
+        },
+        "qts": {
+          "value": "0.482"
+        },
+        "vas": {
+          "value": "66.0",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "29",
+          "unit": "mm"
+        }
+      },
+      "note": "These values are for the 12W7AE-3 anniversary edition."
+    },
     {
       "id": "winisd",
       "kind": "database",

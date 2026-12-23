@@ -2,16 +2,47 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "JL Audio",
-  "model": "10W7",
-  "aliases": [],
+  "model": "10W7-3",
+  "aliases": [
+    "10W7"
+  ],
   "nominalImpedance": {
-    "value": "4",
+    "value": "3",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://audio.manualsonline.com/manuals/mfg/jl_audio/w7.html?p=10",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.647"
+        },
+        "qes": {
+          "value": "0.578"
+        },
+        "qts": {
+          "value": "0.537"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
