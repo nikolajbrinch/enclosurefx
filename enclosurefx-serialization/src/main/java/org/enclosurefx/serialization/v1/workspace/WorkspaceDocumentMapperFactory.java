@@ -1,6 +1,6 @@
 package org.enclosurefx.serialization.v1.workspace;
 
-import org.enclosurefx.model.codec.v1.driver.DriverDocumentMapper;
+import org.enclosurefx.serialization.v1.driver.DriverDocumentMapper;
 import org.enclosurefx.serialization.v1.driver.DriverSelectionDocumentMapper;
 import org.enclosurefx.serialization.v1.enclosure.EnclosureDocumentMapper;
 import org.enclosurefx.serialization.v1.filter.BesselFilterDocumentMapper;
@@ -13,10 +13,10 @@ import org.enclosurefx.serialization.v1.loudspeaker.DriverConfigurationDocumentM
 import org.enclosurefx.serialization.v1.loudspeaker.LoudspeakerDesignDocumentMapper;
 import org.enclosurefx.serialization.v1.loudspeaker.LoudspeakerDocumentMapper;
 import org.enclosurefx.serialization.v1.loudspeaker.SingleDriverDocumentMapper;
-import org.enclosurefx.model.codec.v1.math.ValueDocumentMapper;
-import org.enclosurefx.model.codec.v1.parameters.ParameterValueDocumentMapper;
-import org.enclosurefx.model.codec.v1.quantity.VoltageMapper;
-import org.enclosurefx.model.codec.v1.quantity.VoltageMapperImpl;
+import org.enclosurefx.serialization.v1.math.ValueDocumentMapper;
+import org.enclosurefx.serialization.v1.parameters.ParameterValueDocumentMapper;
+import org.enclosurefx.serialization.v1.quantity.VoltageMapper;
+import org.enclosurefx.serialization.v1.quantity.VoltageMapperImpl;
 import org.mapstruct.factory.Mappers;
 
 public final class WorkspaceDocumentMapperFactory {

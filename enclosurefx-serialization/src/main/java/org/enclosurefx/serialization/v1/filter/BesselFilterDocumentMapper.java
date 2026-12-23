@@ -3,7 +3,7 @@ package org.enclosurefx.serialization.v1.filter;
 import org.enclosurefx.domain.filter.BesselFilter;
 import org.enclosurefx.domain.filter.FilterPass;
 import org.enclosurefx.domain.quantity.Frequency;
-import org.enclosurefx.model.codec.v1.math.ValueDocumentMapper;
+import org.enclosurefx.serialization.v1.math.ValueDocumentMapper;
 
 public final class BesselFilterDocumentMapper {
 

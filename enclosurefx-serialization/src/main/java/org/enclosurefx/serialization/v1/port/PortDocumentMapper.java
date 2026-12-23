@@ -10,9 +10,9 @@ import org.enclosurefx.domain.port.FreeTermination;
 import org.enclosurefx.domain.port.WallAdjacentTermination;
 import org.enclosurefx.domain.port.UserDefinedTermination;
 import org.enclosurefx.math.Values;
-import org.enclosurefx.model.codec.v1.math.ValueDocumentMapper;
-import org.enclosurefx.model.codec.v1.parameters.ParameterValueDocumentMapper;
-import org.enclosurefx.model.codec.v1.quantity.LengthMapper;
+import org.enclosurefx.serialization.v1.math.ValueDocumentMapper;
+import org.enclosurefx.serialization.v1.parameters.ParameterValueDocumentMapper;
+import org.enclosurefx.serialization.v1.quantity.LengthMapper;
 
 public class PortDocumentMapper {
 

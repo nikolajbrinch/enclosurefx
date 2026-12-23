@@ -2,7 +2,7 @@ package org.enclosurefx.serialization.v1.port;
 
 import org.enclosurefx.domain.port.EndCorrectionCoefficient;
 import org.enclosurefx.math.Value;
-import org.enclosurefx.model.codec.v1.math.ValueDocumentMapper;
+import org.enclosurefx.serialization.v1.math.ValueDocumentMapper;
 import org.mapstruct.Mapper;
 
 @Mapper(uses = ValueDocumentMapper.class)

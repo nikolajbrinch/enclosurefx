@@ -3,9 +3,9 @@ package org.enclosurefx.serialization.v1.port;
 import org.enclosurefx.domain.port.CircularPortGeometry;
 import org.enclosurefx.domain.port.PortGeometry;
 import org.enclosurefx.domain.port.RectangularPortGeometry;
-import org.enclosurefx.model.codec.v1.math.ValueDocumentMapper;
-import org.enclosurefx.model.codec.v1.parameters.ParameterValueDocumentMapper;
-import org.enclosurefx.model.codec.v1.quantity.LengthMapper;
+import org.enclosurefx.serialization.v1.math.ValueDocumentMapper;
+import org.enclosurefx.serialization.v1.parameters.ParameterValueDocumentMapper;
+import org.enclosurefx.serialization.v1.quantity.LengthMapper;
 
 public final class PortGeometryDocumentMapper {
 

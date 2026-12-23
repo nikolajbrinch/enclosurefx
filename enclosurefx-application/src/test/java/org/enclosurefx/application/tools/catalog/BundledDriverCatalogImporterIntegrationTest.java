@@ -16,7 +16,7 @@ import org.enclosurefx.domain.loudspeaker.DriverId;
 import org.enclosurefx.application.services.DriverService;
 import org.enclosurefx.persistence.v1.V1DatabaseInitializer;
 import org.enclosurefx.persistence.v1.repositories.V1RepositoryFactory;
-import org.enclosurefx.catalog.v1.DriverCatalogCodec;
+import org.enclosurefx.driver.io.bundle.DriverBundleCodec;
 import org.enclosurefx.test.domain.TestDrivers;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -53,7 +53,7 @@ class BundledDriverCatalogImporterIntegrationTest {
 
   private void importCatalog(List<DriverCatalogEntry> entries) throws Exception {
     var output = new ByteArrayOutputStream();
-    new DriverCatalogCodec().write(output, entries);
+    new DriverBundleCodec().write(output, entries);
     var importer = new BundledDriverCatalogImporter(repository);
     importer.importFrom(new ByteArrayInputStream(output.toByteArray()));
   }

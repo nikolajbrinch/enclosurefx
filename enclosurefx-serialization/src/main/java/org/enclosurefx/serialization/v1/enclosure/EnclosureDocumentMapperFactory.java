@@ -1,20 +1,20 @@
 package org.enclosurefx.serialization.v1.enclosure;
 
-import org.enclosurefx.model.codec.v1.math.ValueDocumentMapper;
-import org.enclosurefx.model.codec.v1.parameters.ParameterValueDocumentMapper;
+import org.enclosurefx.serialization.v1.math.ValueDocumentMapper;
+import org.enclosurefx.serialization.v1.parameters.ParameterValueDocumentMapper;
 import org.enclosurefx.serialization.v1.port.EndCorrectionCoefficientMapper;
 import org.enclosurefx.serialization.v1.port.EndCorrectionCoefficientMapperImpl;
 import org.enclosurefx.serialization.v1.port.PortDocumentMapper;
 import org.enclosurefx.serialization.v1.port.PortGeometryDocumentMapper;
 import org.enclosurefx.serialization.v1.port.PortTerminationDocumentMapper;
-import org.enclosurefx.model.codec.v1.quantity.FrequencyMapper;
-import org.enclosurefx.model.codec.v1.quantity.FrequencyMapperImpl;
-import org.enclosurefx.model.codec.v1.quantity.LengthMapper;
-import org.enclosurefx.model.codec.v1.quantity.LengthMapperImpl;
-import org.enclosurefx.model.codec.v1.quantity.QFactorMapper;
-import org.enclosurefx.model.codec.v1.quantity.QFactorMapperImpl;
-import org.enclosurefx.model.codec.v1.quantity.VolumeMapper;
-import org.enclosurefx.model.codec.v1.quantity.VolumeMapperImpl;
+import org.enclosurefx.serialization.v1.quantity.FrequencyMapper;
+import org.enclosurefx.serialization.v1.quantity.FrequencyMapperImpl;
+import org.enclosurefx.serialization.v1.quantity.LengthMapper;
+import org.enclosurefx.serialization.v1.quantity.LengthMapperImpl;
+import org.enclosurefx.serialization.v1.quantity.QFactorMapper;
+import org.enclosurefx.serialization.v1.quantity.QFactorMapperImpl;
+import org.enclosurefx.serialization.v1.quantity.VolumeMapper;
+import org.enclosurefx.serialization.v1.quantity.VolumeMapperImpl;
 import org.mapstruct.factory.Mappers;
 
 public class EnclosureDocumentMapperFactory {

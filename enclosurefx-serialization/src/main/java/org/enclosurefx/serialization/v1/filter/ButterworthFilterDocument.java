@@ -1,6 +1,6 @@
 package org.enclosurefx.serialization.v1.filter;
 
-import org.enclosurefx.model.codec.v1.math.ValueDocument;
+import org.enclosurefx.serialization.v1.math.ValueDocument;
 
 public record ButterworthFilterDocument(
     String pass,

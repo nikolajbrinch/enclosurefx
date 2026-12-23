@@ -14,7 +14,7 @@ module org.enclosurefx.application {
   requires org.apache.logging.log4j;
   requires org.hsqldb;
   requires org.enclosurefx.serialization;
-  requires org.enclosurefx.catalog;
+  requires org.enclosurefx.driver.io;
   requires tools.jackson.databind;
   exports org.enclosurefx.application.calculation;
   exports org.enclosurefx.application.services;

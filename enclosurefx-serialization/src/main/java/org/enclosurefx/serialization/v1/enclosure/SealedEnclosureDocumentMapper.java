@@ -1,9 +1,9 @@
 package org.enclosurefx.serialization.v1.enclosure;
 
 import org.enclosurefx.domain.enclosure.SealedEnclosure;
-import org.enclosurefx.model.codec.v1.math.ValueDocumentMapper;
-import org.enclosurefx.model.codec.v1.parameters.ParameterValueDocumentMapper;
-import org.enclosurefx.model.codec.v1.quantity.VolumeMapper;
+import org.enclosurefx.serialization.v1.math.ValueDocumentMapper;
+import org.enclosurefx.serialization.v1.parameters.ParameterValueDocumentMapper;
+import org.enclosurefx.serialization.v1.quantity.VolumeMapper;
 
 public final class SealedEnclosureDocumentMapper {
 

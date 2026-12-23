@@ -7,9 +7,9 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.enclosurefx.domain.enclosure.EnclosureLossMode;
 import org.enclosurefx.domain.enclosure.EnclosureLosses;
 import org.enclosurefx.domain.quantity.QFactor;
-import org.enclosurefx.model.codec.v1.math.ValueDocumentMapper;
-import org.enclosurefx.model.codec.v1.parameters.ParameterValueDocumentMapper;
-import org.enclosurefx.model.codec.v1.quantity.QFactorMapperImpl;
+import org.enclosurefx.serialization.v1.math.ValueDocumentMapper;
+import org.enclosurefx.serialization.v1.parameters.ParameterValueDocumentMapper;
+import org.enclosurefx.serialization.v1.quantity.QFactorMapperImpl;
 import org.junit.jupiter.api.Test;
 
 class EnclosureLossesDocumentMapperTest {

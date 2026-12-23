@@ -1,0 +1,19 @@
+<project xmlns="http://maven.apache.org/POM/4.1.0">
+  <modelVersion>4.1.0</modelVersion>
+  <parent/>
+  <artifactId>enclosurefx-driver-generator</artifactId>
+  <dependencies>
+    <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-driver-io</artifactId></dependency>
+    <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-domain</artifactId></dependency>
+    <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-math</artifactId></dependency>
+    <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-persistence</artifactId></dependency>
+  </dependencies>
+  <build><plugins><plugin>
+    <groupId>org.codehaus.mojo</groupId>
+    <artifactId>exec-maven-plugin</artifactId>
+    <version>3.6.2</version>
+    <configuration>
+      <mainClass>org.enclosurefx.driver.generator.DriverBundleGeneratorMain</mainClass>
+    </configuration>
+  </plugin></plugins></build>
+</project>
