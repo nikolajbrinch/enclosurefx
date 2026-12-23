@@ -1,0 +1,65 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "HM170FCR16",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://audax-speaker.de/index.php?index%5Bshop_article=&index%5Bshop_articles%5D%5Baction%5D=details&index%5Bshop_articles%5D%5Bcategory%5D=5&module=shop_articles",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "11.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.5"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "vas": {
+          "value": "24",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "133",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "24",
+          "unit": "g"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

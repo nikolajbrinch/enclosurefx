@@ -8,10 +8,58 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audaxspeaker.de/index.php?module=shop_articles&index%5Bshop_articles%5D%5Baction%5D=details&index%5Bshop_articles%5D%5Bdata%5D%5Bshop_articles_id%5D=149&lang=en",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.70"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "206",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "892",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "102",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -85,7 +133,8 @@
         "Size [in]": "15",
         "USPL [dB]": "97.1",
         "BL²/Re": "34.56"
-      }
+      },
+      "note": "Differs from the published values: Fs 52.3 against 42, Qes 0.76 against 0.53, Qms 4.12 against 4.7, Vas 130 against 206, Xmax 4.15 against 4.5, Mms 79.5 against 102."
     },
     {
       "id": "dealer",
