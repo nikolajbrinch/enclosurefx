@@ -2,16 +2,59 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "JBL",
-  "model": "GT150d",
-  "aliases": [],
+  "model": "GT150D",
+  "aliases": [
+    "GT150d"
+  ],
   "nominalImpedance": {
-    "value": "4",
+    "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw778d839d/pdfs/GRAND%20TOURING%20GT%20150D%5EJBL%5Ees%5E%5E%5E%5E.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27.13",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.78",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.15",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.28"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.42"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -21,6 +64,10 @@
         "version": null,
         "encoding": "ascii",
         "file": "sources/winisd/JBL GT150d.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {

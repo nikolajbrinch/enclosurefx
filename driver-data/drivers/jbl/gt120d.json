@@ -2,16 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "JBL",
-  "model": "GT120d",
-  "aliases": [],
+  "model": "GT120D",
+  "aliases": [
+    "GT120d"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw32b7dd6b/pdfs/GRAND%20TOURING%20GT%20120D%5EJBL%5Ees%5E%5E%5E%5E.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.75",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.56",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.54",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.46"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "91.12",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "531.00",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "181.74",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.78",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
