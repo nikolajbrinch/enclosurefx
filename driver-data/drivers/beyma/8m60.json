@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "8M60",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Beyma",
+          "model": "8M60"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "80",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.84"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "18",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.4",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "9.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "13.58",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.29",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.4",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "210",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "M",
+        "Size [in]": "8",
+        "USPL [dB]": "95.1",
+        "BL²/Re": "13.17"
+      }
+    }
+  ],
+  "rejected": []
+}

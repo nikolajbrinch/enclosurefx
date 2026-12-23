@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "Colossus 18 BASS",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fane",
+          "model": "Colossus 18 BASS"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "209",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.73",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "36",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "186",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.11",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "13.71",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1165",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "18",
+        "USPL [dB]": "96.6",
+        "BL²/Re": "212.46"
+      }
+    }
+  ],
+  "rejected": []
+}

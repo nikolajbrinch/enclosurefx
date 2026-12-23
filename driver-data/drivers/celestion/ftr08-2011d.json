@@ -1,0 +1,176 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "FTR08-2011D",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "FTR08-2011D"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "86.1",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.238"
+        },
+        "qes": {
+          "value": "0.541"
+        },
+        "qts": {
+          "value": "0.436"
+        },
+        "vas": {
+          "value": "8.99",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.82",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.38",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "12.71",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "27.75",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.12",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "6.71",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "226.98",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "8",
+        "Beta": "0",
+        "USPL [dB]": "93.6",
+        "BL²/Re": "27.76",
+        "Updated": "2024-10-18/Celestion"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Celestion FTR08-2011D.wdr",
+        "sidecar": "sources/matt/Celestion FTR08-2011D_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "2.594"
+        },
+        "re": {
+          "value": "5.74",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00039",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "12.26",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.02694",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00012",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0227",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0035",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20140929",
+        "DateModified": "20140929",
+        "Znom": "8",
+        "SPL": "92.2996417715533",
+        "Vd": "7.945E-5",
+        "no": "0.0103399188752235",
+        "Dd": "0.170007463558187",
+        "EBP": "154.70045399817",
+        "numVC": "1",
+        "SPLmax": "112.309941728193",
+        "SPLmaxLF": "78.566358610874",
+        "USPL": "93.7462515580594",
+        "gamma": "455.085374907201",
+        "Rme": "26.1859930313589",
+        "Mpow": "5.11722513002495",
+        "Gloss": "0.00905798232",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

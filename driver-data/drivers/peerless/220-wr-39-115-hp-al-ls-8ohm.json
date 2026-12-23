@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "220 WR 39 115 HP AL LS 8ohm",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Peerless",
+          "model": "220 WR 39 115 HP AL LS 8ohm"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.96"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "78.8",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.9",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "30.4",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.79",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "235",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "90.1",
+        "BL²/Re": "15.38"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Monacor",
+  "model": "SPH-6TB",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Monacor",
+          "model": "SPH-6TB"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "10",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.44",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "13.23",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "25.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.404",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.314",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "133",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "11",
+        "Z10k [ohm]": "43",
+        "USPL [dB]": "89.3",
+        "BL²/Re": "27.18",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

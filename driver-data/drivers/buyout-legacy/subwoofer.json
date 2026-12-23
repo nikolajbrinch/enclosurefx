@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Buyout Legacy",
+  "model": "subwoofer",
+  "aliases": [
+    "15in subwoofer"
+  ],
+  "nominalImpedance": {
+    "value": "12",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt-measurement",
+  "datasets": [
+    {
+      "id": "matt-measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Buyout Legacy 15in subwoofer.wdr",
+        "sidecar": "sources/matt/WT3 Buyout Legacy 15in subwoofer_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "5.837"
+        },
+        "re": {
+          "value": "7.995",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.01186",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "31.33",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.389",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000132",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0824",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0195",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "800",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20160908",
+        "DateModified": "20160908",
+        "Znom": "12",
+        "SPL": "87.0169614000017",
+        "Vd": "0.0016068",
+        "no": "0.00306372015924351",
+        "Dd": "0.32390575556198",
+        "EBP": "50.2311188774071",
+        "numVC": "1",
+        "SPLmax": "113.047861269921",
+        "SPLmaxLF": "104.683717041199",
+        "USPL": "87.024505429665",
+        "gamma": "80.5398457583547",
+        "Rme": "122.772845528455",
+        "Mpow": "11.0802908593798",
+        "Gloss": "0.0258231725230769",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

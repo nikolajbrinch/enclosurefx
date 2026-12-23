@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "CDT Audio",
+  "model": "MS-80",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/CDT Audio MS-80.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "16.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.22"
+        },
+        "qes": {
+          "value": "0.283"
+        },
+        "qts": {
+          "value": "0.268"
+        },
+        "vas": {
+          "value": "0.0628",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00211",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "11.19",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1036",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0008983",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.05705",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0222",
+          "unit": "m2"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020225",
+        "DateModified": "20020225",
+        "Znom": "4",
+        "SPL": "82.02",
+        "no": "0.000969",
+        "Dd": "0.1681",
+        "EBP": "58.29",
+        "numVC": "1",
+        "USPL": "85.87",
+        "gamma": "108.01158",
+        "Rme": "37.94427",
+        "Mpow": "6.15989",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

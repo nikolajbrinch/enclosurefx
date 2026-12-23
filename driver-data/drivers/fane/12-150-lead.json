@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "12-150 LEAD",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fane",
+          "model": "12-150 LEAD"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "84.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.86"
+        },
+        "qes": {
+          "value": "0.63"
+        },
+        "qts": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "30",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "21.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "44",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.08",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.83",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "517.5",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "97.7",
+        "BL²/Re": "76.13"
+      }
+    }
+  ],
+  "rejected": []
+}

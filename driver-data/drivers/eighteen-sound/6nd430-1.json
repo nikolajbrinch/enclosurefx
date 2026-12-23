@@ -1,0 +1,97 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eighteen Sound",
+  "model": "6ND430-1",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/eighteensound 6ND430-1.wdr",
+        "sidecar": "sources/matt/eighteensound 6ND430-1_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "63",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.3"
+        },
+        "vas": {
+          "value": "0.0133089053566928",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "11",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00147",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "11.4",
+          "unit": "Tm"
+        },
+        "sd": {
+          "value": "0.0133",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.005",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "130",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qes",
+        "qts",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20120726",
+        "DateModified": "20120726",
+        "Znom": "16",
+        "SPL": "91.200293815885",
+        "Vd": "6.65E-5",
+        "no": "0.00802753736706693",
+        "Dd": "0.130131033750515",
+        "EBP": "156.268841110952",
+        "numVC": "1",
+        "SPLmax": "109.339727338953",
+        "SPLmaxLF": "77.0209134860681",
+        "USPL": "89.8220956747885",
+        "gamma": "947.414644808902",
+        "Rme": "11.8145454545455",
+        "Mpow": "3.43722932818651",
+        "Gloss": "0.0125172762102057",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECEENNEENCECCCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

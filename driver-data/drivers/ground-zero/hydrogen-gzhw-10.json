@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ground Zero",
+  "model": "Hydrogen GZHW 10",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Ground Zero Hydrogen GZHW 10.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.5"
+        },
+        "qes": {
+          "value": "0.356"
+        },
+        "qts": {
+          "value": "0.338"
+        },
+        "vas": {
+          "value": "0.06203",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "14",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.122",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000343",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.90187",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0357",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.025",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020223",
+        "DateModified": "20020223",
+        "Znom": "6",
+        "SPL": "86.17",
+        "Vd": "0.000893",
+        "no": "0.002523",
+        "Dd": "0.2132",
+        "EBP": "69.11",
+        "numVC": "1",
+        "SPLmax": "110.95",
+        "SPLmaxLF": "99.58",
+        "USPL": "89.53",
+        "gamma": "114.7541",
+        "Rme": "52.97297",
+        "Mpow": "7.27825",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

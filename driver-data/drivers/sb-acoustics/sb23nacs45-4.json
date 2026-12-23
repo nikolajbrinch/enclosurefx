@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Acoustics",
+  "model": "SB23NACS45-4",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "SB Acoustics",
+          "model": "SB23NACS45-4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.4"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "95.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.27",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "6.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "32.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.454",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.881",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "216",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "8",
+        "USPL [dB]": "91",
+        "BL²/Re": "13.6",
+        "Updated": "2017-06-09/Damian Demendecki"
+      }
+    }
+  ],
+  "rejected": []
+}

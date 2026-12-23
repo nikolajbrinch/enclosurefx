@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Scan-Speak",
+  "model": "28W/4878T00",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Scan-Speak",
+          "model": "28W/4878T00"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "18",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.6"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "127",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "11.2",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "114.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.68",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.3",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "363",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "10",
+        "Beta": "0",
+        "USPL [dB]": "89.8",
+        "BL²/Re": "40.46",
+        "Revision": "May 18, 2020",
+        "Updated": "2020-11-09/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

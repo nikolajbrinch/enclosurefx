@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "18P1000Fe",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Beyma",
+          "model": "18P1000Fe"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "15"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "163",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "26.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "212.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.074",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.561",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1250",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "22",
+        "Z10k [ohm]": "70",
+        "USPL [dB]": "98.1",
+        "BL²/Re": "133.57",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

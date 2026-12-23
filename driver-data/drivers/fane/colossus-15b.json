@@ -1,0 +1,102 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "Colossus 15B",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Fane Colossus 15B.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.74"
+        },
+        "qes": {
+          "value": "0.163"
+        },
+        "qts": {
+          "value": "0.156"
+        },
+        "vas": {
+          "value": "0.267",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.76",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "25.87866",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1005",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002799",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "5.06731",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.082",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.004",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "40-2Khz",
+        "DateAdded": "20040416",
+        "DateModified": "20040416",
+        "Znom": "8",
+        "SPL": "98.49",
+        "Vd": "0.00033",
+        "no": "0.043011",
+        "Dd": "0.323088646177292",
+        "EBP": "184.05",
+        "numVC": "1",
+        "SPLmax": "121.51",
+        "SPLmaxLF": "90.88",
+        "USPL": "99.92",
+        "gamma": "257.39149",
+        "Rme": "116.26826",
+        "Mpow": "10.78278",
+        "Gloss": "0.069001",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.406400812801626"
+      }
+    }
+  ],
+  "rejected": []
+}

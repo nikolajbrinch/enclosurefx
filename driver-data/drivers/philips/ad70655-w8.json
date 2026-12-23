@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Philips",
+  "model": "AD70655-W8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Philips AD70655-W8.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.39",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.871"
+        },
+        "qes": {
+          "value": "0.575"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "0.0131390044372457",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "8.18548",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0194",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0006055",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.02812",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0123677419354839",
+          "unit": "m2"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "My measurement",
+        "DateAdded": "20040421",
+        "DateModified": "20040421",
+        "Znom": "8",
+        "SPL": "85.62",
+        "no": "0.002219",
+        "Dd": "0.125476250952502",
+        "EBP": "80.68",
+        "numVC": "1",
+        "USPL": "86.33",
+        "gamma": "421.11527",
+        "Rme": "9.85326",
+        "Mpow": "3.13899",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.007",
+        "Depth": "0.078",
+        "MagDepth": "0.029",
+        "Magnet": "0.112",
+        "Basket": "0.141",
+        "Outer": "0.166"
+      }
+    }
+  ],
+  "rejected": []
+}

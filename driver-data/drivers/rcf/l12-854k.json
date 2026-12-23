@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "RCF",
+  "model": "L12/854K",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "RCF",
+          "model": "L12/854K"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "56.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "80",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "12.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "30",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.27",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.52",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "464",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "12",
+        "USPL [dB]": "100",
+        "BL²/Re": "30.05"
+      }
+    }
+  ],
+  "rejected": []
+}

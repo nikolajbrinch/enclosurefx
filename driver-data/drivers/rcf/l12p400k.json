@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "RCF",
+  "model": "L12P400K",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "RCF",
+          "model": "L12P400K"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "33.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "130",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "15.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "50",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.45",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.51",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "456",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "12",
+        "USPL [dB]": "96.1",
+        "BL²/Re": "40.04"
+      }
+    }
+  ],
+  "rejected": []
+}

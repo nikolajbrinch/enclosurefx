@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "M14NP(H452)",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "M14NP(H452)"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.16"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "10",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.97",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "7.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.174",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.125",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "78",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "140",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "9.5",
+        "Z10k [ohm]": "20",
+        "USPL [dB]": "88.6",
+        "BL²/Re": "5.48",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

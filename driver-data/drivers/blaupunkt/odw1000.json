@@ -1,0 +1,97 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Blaupunkt",
+  "model": "ODw1000",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Blaupunkt ODw1000.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.17"
+        },
+        "qes": {
+          "value": "0.7"
+        },
+        "qts": {
+          "value": "0.645"
+        },
+        "vas": {
+          "value": "0.0373782022783713",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.68",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "11.25662",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1279",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002201",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.95015",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0346",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.01",
+          "unit": "m"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Bosch",
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040325",
+        "DateModified": "20040325",
+        "Znom": "4",
+        "SPL": "83.62",
+        "Vd": "0.00035",
+        "no": "0.001402",
+        "Dd": "0.209804419608839",
+        "EBP": "42.86",
+        "numVC": "1",
+        "SPLmaxLF": "91.35",
+        "USPL": "87",
+        "gamma": "88.03248",
+        "Rme": "34.43246",
+        "Mpow": "5.86792",
+        "Gloss": "0.027601",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.304800609601219"
+      }
+    }
+  ],
+  "rejected": []
+}

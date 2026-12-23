@@ -1,0 +1,105 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ciare",
+  "model": "8.5 W",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Ciare  8.5 W.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "63.11",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.31"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.372"
+        },
+        "vas": {
+          "value": "0.0136",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.001",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "13.13771",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.029",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002192",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.16697",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0209",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.004",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040420",
+        "DateModified": "20040420",
+        "Znom": "8",
+        "SPL": "91.34",
+        "Vd": "8E-5",
+        "no": "0.008299",
+        "Dd": "0.163068326136652",
+        "EBP": "157.77",
+        "numVC": "1",
+        "SPLmax": "111.36",
+        "SPLmaxLF": "79.01",
+        "USPL": "92.6",
+        "gamma": "452.74074",
+        "Rme": "28.76658",
+        "Mpow": "5.36345",
+        "Gloss": "0.015592",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.203"
+      }
+    }
+  ],
+  "rejected": []
+}

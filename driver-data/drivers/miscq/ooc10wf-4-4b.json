@@ -1,0 +1,96 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "MISCQ",
+  "model": "OOC10WF-4-4B",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "12",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/MISCQ OOC10WF-4-4B.wdr",
+        "sidecar": "sources/matt/MISCQ OOC10WF-4-4B_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.3"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "0.0674",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "7.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.002",
+          "unit": "H"
+        },
+        "sd": {
+          "value": "0.0337",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0177",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "bl",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20131119",
+        "DateModified": "20131119",
+        "Znom": "12",
+        "SPL": "87.1022917832976",
+        "Vd": "0.00059649",
+        "no": "0.00312451153672639",
+        "Dd": "0.20714287981385",
+        "EBP": "82.7586206896552",
+        "numVC": "1",
+        "SPLmax": "104.102291783298",
+        "SPLmaxLF": "96.0765439246689",
+        "USPL": "87.3298845709755",
+        "gamma": "193.897489315155",
+        "Rme": "54.6582150892627",
+        "Mpow": "7.39311944237767",
+        "Gloss": "0.0243649311824715",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECEENNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

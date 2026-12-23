@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "ALPHA 15A",
+  "aliases": [
+    "ALPHA_15A"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "ALPHA_15A"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "41",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.23"
+        },
+        "qes": {
+          "value": "1.53"
+        },
+        "qts": {
+          "value": "1.26"
+        },
+        "vas": {
+          "value": "260",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.88",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.84",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "59",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.25",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.15",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "856.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.8",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "USPL [dB]": "94",
+        "BL²/Re": "10.08",
+        "Updated": "2016-02-28/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

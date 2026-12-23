@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "TF1530e",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "TF1530e"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "43.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.757"
+        },
+        "qes": {
+          "value": "0.373"
+        },
+        "qts": {
+          "value": "0.328"
+        },
+        "vas": {
+          "value": "191.62",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.48",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.79",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "17.03",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "71.94",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.19",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "7.15",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "855.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "Beta": "0",
+        "USPL [dB]": "99.9",
+        "BL²/Re": "52.92",
+        "Updated": "2024-10-18/Celestion"
+      }
+    }
+  ],
+  "rejected": []
+}

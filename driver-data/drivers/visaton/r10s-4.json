@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Visaton",
+  "model": "R10S-4",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Visaton",
+          "model": "R10S-4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "180",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.53"
+        },
+        "qes": {
+          "value": "1.96"
+        },
+        "qts": {
+          "value": "1.45"
+        },
+        "vas": {
+          "value": "1.9",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "1.88",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "1.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.433",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.37",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "56",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "20",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "4",
+        "Z10k [ohm]": "8",
+        "USPL [dB]": "93.2",
+        "BL²/Re": "1.04",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

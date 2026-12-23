@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Cadence",
+  "model": "BM15-1",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "1",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Cadence  BM15-1.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "11.44"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.386"
+        },
+        "vas": {
+          "value": "0.147530631719935",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "0.86",
+          "unit": "ohm"
+        },
+        "xmax": {
+          "value": "0.0111",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040410",
+        "DateModified": "20040410",
+        "Znom": "1",
+        "SPL": "93.26",
+        "no": "0.01289",
+        "EBP": "82.5",
+        "numVC": "1",
+        "SPLmax": "122.02",
+        "USPL": "102.95",
+        "Gloss": "0.02055",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.381000762001524"
+      }
+    }
+  ],
+  "rejected": []
+}

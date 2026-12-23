@@ -1,0 +1,106 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Sica",
+  "model": "LP 266.50/640 WT 8W",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Sica LP 266.50_640 WT 8W.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "53",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.36"
+        },
+        "qes": {
+          "value": "0.64"
+        },
+        "qts": {
+          "value": "0.558"
+        },
+        "vas": {
+          "value": "0.0514",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00096",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "9.57388",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0271",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0003327",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.06993",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.033",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.003",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "Professional-Audio Woofer¤Ref. # Z006660",
+        "DateAdded": "20040420",
+        "DateModified": "20040420",
+        "Znom": "8",
+        "SPL": "92.81",
+        "Vd": "0.0001",
+        "no": "0.011628",
+        "Dd": "0.20497840995682",
+        "EBP": "82.81",
+        "numVC": "1",
+        "SPLmax": "109.81",
+        "SPLmaxLF": "80.48",
+        "USPL": "93.72",
+        "gamma": "353.26547",
+        "Rme": "14.10141",
+        "Mpow": "3.75518",
+        "Gloss": "0.029477",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.266"
+      }
+    }
+  ],
+  "rejected": []
+}

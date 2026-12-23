@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Purifi Audio",
+  "model": "PTT5.25X04-NFA-01",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Purifi Audio",
+          "model": "PTT5.25X04-NFA-01"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.5"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "13",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.39",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "23.3",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.27",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.66",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "84.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.8",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "80",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "5.25",
+        "Beta": "0",
+        "USPL [dB]": "86.5",
+        "BL²/Re": "17.34",
+        "Revision": "(1.10) February 2023",
+        "Updated": "2023-05-18/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

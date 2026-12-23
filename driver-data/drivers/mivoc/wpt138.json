@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "mivoc",
+  "model": "WPT138",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "mivoc",
+          "model": "WPT138"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "51",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.6"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "11.6",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.54",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "7.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.232",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.704",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "82",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "9",
+        "Z10k [ohm]": "26",
+        "USPL [dB]": "87.7",
+        "BL²/Re": "4.87",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

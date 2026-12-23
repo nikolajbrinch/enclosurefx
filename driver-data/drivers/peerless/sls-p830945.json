@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "SLS-P830945",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Peerless",
+          "model": "SLS-P830945"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "51.49",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.95"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "5.87",
+          "unit": "l"
+        },
+        "re": {
+          "value": "2.71",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.2",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "15.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.6019",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.3",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "83.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "50",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "5.25",
+        "Z1k [ohm]": "5",
+        "Z10k [ohm]": "15",
+        "USPL [dB]": "89.7",
+        "BL²/Re": "12.85",
+        "Revision": "1.0",
+        "Updated": "2016-03-03/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

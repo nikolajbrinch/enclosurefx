@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "SLS-P830946",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Peerless",
+          "model": "SLS-P830946"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "42.18",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.92"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "11.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "2.73",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.65",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "30.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.4667",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.64",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "123.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "75",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "6.5",
+        "Z1k [ohm]": "7.5",
+        "Z10k [ohm]": "36",
+        "USPL [dB]": "90.1",
+        "BL²/Re": "21.16",
+        "Revision": "1.0",
+        "Updated": "2016-03-03/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

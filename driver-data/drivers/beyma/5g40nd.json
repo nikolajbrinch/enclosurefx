@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "5G40Nd",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Beyma",
+          "model": "5G40Nd"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "110",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.9"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "3.1",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.9",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "9.94",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "6.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.306",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.964",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "85",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8",
+        "Z10k [ohm]": "15",
+        "USPL [dB]": "93.6",
+        "BL²/Re": "14.32",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

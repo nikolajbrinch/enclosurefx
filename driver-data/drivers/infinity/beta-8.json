@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Infinity",
+  "model": "Beta 8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Infinity Beta 8.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.69"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.251"
+        },
+        "vas": {
+          "value": "0.042",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "10.54977",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.059",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0006346",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.25433",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0216",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0095",
+          "unit": "m"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "Comment": "This data may contain some incorrect values. Use with caution. ¤Most Electro-Mechanical parameters derived from T/S-parameters.",
+        "DateAdded": "20020324",
+        "DateModified": "20020324",
+        "Znom": "4",
+        "SPL": "86.57",
+        "Vd": "0.000205",
+        "no": "0.002761",
+        "Dd": "0.1658",
+        "EBP": "100",
+        "numVC": "1",
+        "SPLmaxLF": "86.81",
+        "USPL": "90.83",
+        "gamma": "178.6726",
+        "Rme": "37.09925",
+        "Mpow": "6.09092",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

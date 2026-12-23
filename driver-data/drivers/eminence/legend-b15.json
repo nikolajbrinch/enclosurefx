@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "Legend B15",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Eminence  Legend B15.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "11.44"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.451"
+        },
+        "vas": {
+          "value": "0.2151",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.55",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "16.37473",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0766",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002068",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.68182",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.08563",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0003",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Eminence Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040408",
+        "DateModified": "20040408",
+        "Znom": "10",
+        "SPL": "96.7",
+        "Vd": "3E-5",
+        "no": "0.028485",
+        "Dd": "0.330200660401321",
+        "EBP": "85.11",
+        "numVC": "1",
+        "SPLmax": "118.47",
+        "SPLmaxLF": "68.76",
+        "USPL": "97.57",
+        "gamma": "213.89915",
+        "Rme": "40.93617",
+        "Mpow": "6.39814",
+        "Gloss": "0.517511",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.3849"
+      }
+    }
+  ],
+  "rejected": []
+}

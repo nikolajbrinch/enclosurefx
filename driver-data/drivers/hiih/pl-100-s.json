@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "HIIH",
+  "model": "PL 100 S",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "HIIH",
+          "model": "PL 100 S"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "77.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.88"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "46.9",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.23",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.9",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "14.45",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "26.73",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.16",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.66",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "460",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "99.3",
+        "BL²/Re": "28.88"
+      }
+    }
+  ],
+  "rejected": []
+}

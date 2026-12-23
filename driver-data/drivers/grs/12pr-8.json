@@ -1,0 +1,96 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "GRS",
+  "model": "12PR-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "12",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/GRS 12PR-8.wdr",
+        "sidecar": "sources/matt/GRS 12PR-8_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.13"
+        },
+        "qes": {
+          "value": "1.82"
+        },
+        "vas": {
+          "value": "0.0951445148903997",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "7.59",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0014",
+          "unit": "H"
+        },
+        "sd": {
+          "value": "0.0498",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0035",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "bl",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20150209",
+        "DateModified": "20150209",
+        "Znom": "12",
+        "SPL": "84.370958576718",
+        "Vd": "0.0001743",
+        "no": "0.00166589955394348",
+        "Dd": "0.251808120059324",
+        "EBP": "17.5824175824176",
+        "numVC": "1",
+        "SPLmax": "101.370958576718",
+        "SPLmaxLF": "85.3904283222059",
+        "USPL": "84.6042695282489",
+        "gamma": "95.7458976663981",
+        "Rme": "10.1045817721753",
+        "Mpow": "3.17877048120423",
+        "Gloss": "0.0693095274529947",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECEENNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

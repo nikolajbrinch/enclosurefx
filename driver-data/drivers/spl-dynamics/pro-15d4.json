@@ -1,0 +1,103 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SPL Dynamics",
+  "model": "PRO-15D4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/SPL Dynamics PRO-15D4.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": null
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.29"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.415"
+        },
+        "vas": {
+          "value": "0.094",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "1.84",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "14.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.275",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "9.58E-5",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "10.13065",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.08315",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.017",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "700",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020113",
+        "DateModified": "20020113",
+        "Znom": "2",
+        "SPL": "89.97",
+        "Vd": "0.001414",
+        "no": "0.006052",
+        "Dd": "0.3254",
+        "EBP": "68.89",
+        "numVC": "2",
+        "SPLmax": "115.42",
+        "SPLmaxLF": "103.57",
+        "USPL": "96.36",
+        "gamma": "53.81818",
+        "Rme": "119.03145",
+        "Mpow": "10.91015",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W8-1363SB",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Tang Band",
+          "model": "W8-1363SB"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.7"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "15.4",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.687",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "13.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "99.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.227",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "6.316",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "8",
+        "USPL [dB]": "86.7",
+        "BL²/Re": "60.38",
+        "Updated": "2017-06-09/Damian Demendecki"
+      }
+    }
+  ],
+  "rejected": []
+}

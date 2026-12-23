@@ -1,0 +1,201 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "L21RN4X-P",
+  "aliases": [
+    "L21RN4X/P"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Seas  L21RN4X-P.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.61"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.277"
+        },
+        "vas": {
+          "value": "0.077",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0027",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "11.10849",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0427",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0011215",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.70912",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.022",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.014",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "125",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Seas of Norway",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "20-1000Hz",
+        "DateAdded": "20040403",
+        "DateModified": "20040403",
+        "Znom": "8",
+        "SPL": "86.98",
+        "Vd": "0.00031",
+        "no": "0.003037",
+        "Dd": "0.16738633477267",
+        "EBP": "76.67",
+        "numVC": "1",
+        "SPLmax": "104.95",
+        "SPLmaxLF": "90.34",
+        "USPL": "88.23",
+        "gamma": "260.18515",
+        "Rme": "20.56644",
+        "Mpow": "4.53502",
+        "Gloss": "0.033541",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Depth": "0.0803",
+        "Magnet": "0.11",
+        "Basket": "0.1888",
+        "Outer": "0.2154"
+      }
+    },
+    {
+      "id": "winisd-2",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Seas L21RN4X_P.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.98"
+        },
+        "qes": {
+          "value": "0.286"
+        },
+        "qts": {
+          "value": "0.267"
+        },
+        "vas": {
+          "value": "0.08239",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0027",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "11",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0399",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0012",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.44887",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.022",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.007",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "125",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020217",
+        "DateModified": "20020217",
+        "Znom": "8",
+        "SPL": "87.48",
+        "Vd": "0.000154",
+        "no": "0.00341",
+        "Dd": "0.1674",
+        "EBP": "80.44",
+        "numVC": "1",
+        "Hc": "0.02",
+        "Hg": "0.006",
+        "SPLmax": "105.45",
+        "SPLmaxLF": "84.31",
+        "USPL": "88.74",
+        "gamma": "275.68922",
+        "Rme": "20.16667",
+        "Mpow": "4.49073",
+        "Mcost": "43.69444",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

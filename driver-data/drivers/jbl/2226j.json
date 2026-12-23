@@ -1,0 +1,171 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "2226J",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "JBL",
+          "model": "2226J"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.7"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "175",
+          "unit": "l"
+        },
+        "re": {
+          "value": "10",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.5",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "27.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "98.08",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.16",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.32",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "880",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "15",
+        "USPL [dB]": "96.2",
+        "BL²/Re": "73.44"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/JBL 2226H.wdr",
+        "sidecar": "sources/matt/JBL 2226H_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "0.175564283428714",
+          "unit": "m3"
+        },
+        "le": {
+          "value": "0.00175",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "19.2",
+          "unit": "Tm"
+        },
+        "sd": {
+          "value": "0.0883870967741936",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0076",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "re",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20121127",
+        "DateModified": "20121127",
+        "Znom": "8",
+        "SPL": "97.3543575691156",
+        "Vd": "0.000671741935483871",
+        "no": "0.0331122514322532",
+        "Dd": "0.33546675969049",
+        "EBP": "121.212121212121",
+        "numVC": "1",
+        "SPLmax": "122.135870072952",
+        "SPLmaxLF": "97.1085298053442",
+        "USPL": "99.5383858880629",
+        "gamma": "192.129799817811",
+        "Rme": "76.1083695484294",
+        "Mpow": "8.72401109286488",
+        "Gloss": "0.0204280712493037",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECCENNEEECEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

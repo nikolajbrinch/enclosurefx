@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Vifa",
+  "model": "NE315W-08",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Vifa",
+          "model": "NE315W-08"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "20.09",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "11.72"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "161.47",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.34",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.54",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "17.68",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "140.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.4478",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.51",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "506.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "190",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "88.6",
+        "BL²/Re": "49.3",
+        "Revision": "1",
+        "Updated": "2016-03-03/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

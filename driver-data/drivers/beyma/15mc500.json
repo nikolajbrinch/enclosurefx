@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "15MC500",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Beyma",
+          "model": "15MC500"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8"
+        },
+        "qes": {
+          "value": "0.49"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "131.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.15",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "18.25",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "98",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.12",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.5",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "880",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "USPL [dB]": "97.6",
+        "BL²/Re": "58.43",
+        "Revision": "02/14",
+        "Updated": "2016-03-01/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

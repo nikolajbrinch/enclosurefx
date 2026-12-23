@@ -1,0 +1,103 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Mohawk",
+  "model": "RED6",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Mohawk RED6.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.172"
+        },
+        "qes": {
+          "value": "0.336"
+        },
+        "qts": {
+          "value": "0.291"
+        },
+        "vas": {
+          "value": "0.0186891011391857",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00048",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "6.40856",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0144",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000977",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.76481",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0116129032258065",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "75",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Stillwater Designs",
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040216",
+        "DateModified": "20040216",
+        "Znom": "4",
+        "SPL": "88.34",
+        "no": "0.004153",
+        "Dd": "0.121666243332487",
+        "EBP": "126.49",
+        "numVC": "1",
+        "SPLmax": "104.09",
+        "USPL": "91.81",
+        "gamma": "446.44862",
+        "Rme": "11.40824",
+        "Mpow": "3.37761",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Depth": "0.07",
+        "MagDepth": "0.015",
+        "Magnet": "0.1",
+        "Basket": "0.138",
+        "Outer": "0.165"
+      }
+    }
+  ],
+  "rejected": []
+}

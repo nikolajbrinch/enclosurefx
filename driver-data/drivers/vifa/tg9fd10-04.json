@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Vifa",
+  "model": "TG9FD10-04",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Vifa",
+          "model": "TG9FD10-04"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "113",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3"
+        },
+        "qes": {
+          "value": "1.14"
+        },
+        "qts": {
+          "value": "0.83"
+        },
+        "vas": {
+          "value": "1.29",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "2.38",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "2.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.699",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.672",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "36.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "4.8",
+        "Z10k [ohm]": "7.9",
+        "USPL [dB]": "88.1",
+        "BL²/Re": "1.77",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,85 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "KP15-200C",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fane",
+          "model": "KP15-200C"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "39.1",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.7"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "187",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "20",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "92",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.18",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.97",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "861.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "15",
+        "USPL [dB]": "99.2",
+        "BL²/Re": "76.92"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,177 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "Delta-15LF-4",
+  "aliases": [
+    "DELTA_15LF_4"
+  ],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "DELTA_15LF_4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.22"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "vas": {
+          "value": "253.93",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.37",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.76",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10.32",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "66",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.24",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.67",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "873",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "USPL [dB]": "100.6",
+        "BL²/Re": "31.6",
+        "Updated": "2016-02-28/Datasheet Import"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Eminence Delta-15LF-4.wdr",
+        "sidecar": "sources/matt/Eminence Delta-15LF-4_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "6.22"
+        },
+        "re": {
+          "value": "3.37",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00076",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10.32",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.066",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00024",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0873",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.006",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20160218",
+        "DateModified": "20160218",
+        "Znom": "6",
+        "SPL": "97.0330870761465",
+        "Vd": "0.0005238",
+        "no": "0.0307511712516697",
+        "Dd": "0.333397378896985",
+        "EBP": "76.2088994296838",
+        "numVC": "1",
+        "SPLmax": "121.814599579983",
+        "SPLmaxLF": "94.9477904617903",
+        "USPL": "100.792516777919",
+        "gamma": "156.363636363636",
+        "Rme": "31.6030860534125",
+        "Mpow": "5.62166221445334",
+        "Gloss": "0.025889556",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

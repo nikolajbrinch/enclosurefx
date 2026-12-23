@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "GIA",
+  "model": "130-04",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "GIA",
+          "model": "130-04"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.93"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "12",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "6.14",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "9.4",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.391",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.348",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "78.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "40",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8",
+        "Z10k [ohm]": "18",
+        "USPL [dB]": "87.5",
+        "BL²/Re": "6.5",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

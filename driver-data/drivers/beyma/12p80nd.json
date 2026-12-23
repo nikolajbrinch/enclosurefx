@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "12P80Nd",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Beyma",
+          "model": "12P80Nd"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.6"
+        },
+        "qes": {
+          "value": "0.15"
+        },
+        "qts": {
+          "value": "0.15"
+        },
+        "vas": {
+          "value": "96",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "23.26",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "55.2",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.227",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.365",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "550",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "800",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "10",
+        "Z10k [ohm]": "40",
+        "USPL [dB]": "101.5",
+        "BL²/Re": "104.04",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

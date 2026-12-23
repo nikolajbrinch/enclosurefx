@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Visaton",
+  "model": "SC13",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Visaton",
+          "model": "SC13"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "78",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.95"
+        },
+        "qes": {
+          "value": "0.94"
+        },
+        "qts": {
+          "value": "0.71"
+        },
+        "vas": {
+          "value": "7.4",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.7",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "4.2",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "4.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.845",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.82",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "79",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "40",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "5.25",
+        "Z1k [ohm]": "9",
+        "Z10k [ohm]": "19",
+        "USPL [dB]": "88.2",
+        "BL²/Re": "2.45",
+        "Revision": "01.10.2015",
+        "Updated": "2016-03-04/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

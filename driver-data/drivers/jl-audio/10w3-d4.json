@@ -1,0 +1,103 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JL Audio",
+  "model": "10W3-D4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/JL Audio 10W3-D4.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": null
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.26"
+        },
+        "qes": {
+          "value": "0.546"
+        },
+        "qts": {
+          "value": "0.512"
+        },
+        "vas": {
+          "value": "0.0469",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "1.705",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.76153",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1034",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002778",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.33551",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0345",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0147",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020406",
+        "DateModified": "20020406",
+        "Znom": "2",
+        "SPL": "85.56",
+        "Vd": "0.000507",
+        "no": "0.002188",
+        "Dd": "0.2096",
+        "EBP": "54.4",
+        "numVC": "2",
+        "SPLmax": "106.54",
+        "SPLmaxLF": "94.67",
+        "USPL": "92.28",
+        "gamma": "75.07943",
+        "Rme": "35.33213",
+        "Mpow": "5.94408",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

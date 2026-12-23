@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W8-1747A",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Tang Band",
+          "model": "W8-1747A"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.15"
+        },
+        "qes": {
+          "value": "0.5"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "23.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.604",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "9.97",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "69.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.342",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "7.215",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "350",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "8",
+        "USPL [dB]": "86.4",
+        "BL²/Re": "27.61",
+        "Updated": "2017-06-09/Damian Demendecki"
+      }
+    }
+  ],
+  "rejected": []
+}

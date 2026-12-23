@@ -1,0 +1,177 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "Delta Pro-18C",
+  "aliases": [
+    "DELTA_PRO_18C"
+  ],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "DELTA_PRO_18C"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "13.24"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "488.8",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.65",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "16.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "137",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.25",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.78",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1188",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.7",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "18",
+        "USPL [dB]": "100",
+        "BL²/Re": "71.64",
+        "Updated": "2016-02-28/Datasheet Import"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Eminence Delta Pro-18C.wdr",
+        "sidecar": "sources/matt/Eminence Delta Pro-18C_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "13.24"
+        },
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00265",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "16.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1396",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00025",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.1188",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0067",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20120824",
+        "DateModified": "20120824",
+        "Znom": "6",
+        "SPL": "96.7568493410327",
+        "Vd": "0.00079596",
+        "no": "0.0288561168760267",
+        "Dd": "0.388922688865714",
+        "EBP": "81.6806161528587",
+        "numVC": "1",
+        "SPLmax": "120.746549384393",
+        "SPLmaxLF": "98.582305446926",
+        "USPL": "99.9947420853504",
+        "gamma": "118.194842406877",
+        "Rme": "71.6447368421053",
+        "Mpow": "8.46432140470252",
+        "Gloss": "0.0510824007462687",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

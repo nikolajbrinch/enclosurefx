@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PHL",
+  "model": "B46-7530",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHL",
+          "model": "B46-7530"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.3"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "320",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "23.52",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "166.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.139",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "8.042",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1280",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "11.6",
+        "Z10k [ohm]": "80",
+        "USPL [dB]": "98.7",
+        "BL²/Re": "98.78",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

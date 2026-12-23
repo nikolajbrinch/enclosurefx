@@ -1,0 +1,102 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "Alpha 15",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Eminence  Alpha 15.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.23"
+        },
+        "qes": {
+          "value": "1.53"
+        },
+        "qts": {
+          "value": "1.263"
+        },
+        "vas": {
+          "value": "0.26",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.88",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00084",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "7.72533",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0603",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00025",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.14788",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.08563",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0038",
+          "unit": "m"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Eminence Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "40Hz - 4kHz",
+        "DateAdded": "20040406",
+        "DateModified": "20040406",
+        "Znom": "8",
+        "SPL": "92.72",
+        "Vd": "0.00033",
+        "no": "0.01139",
+        "Dd": "0.330200660401321",
+        "EBP": "26.8",
+        "numVC": "1",
+        "SPLmaxLF": "90.81",
+        "USPL": "94.06",
+        "gamma": "128.15411",
+        "Rme": "10.14978",
+        "Mpow": "3.18587",
+        "Gloss": "0.038887",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.381"
+      }
+    }
+  ],
+  "rejected": []
+}

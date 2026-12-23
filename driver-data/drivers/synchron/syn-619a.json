@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Synchron",
+  "model": "SYN-619A",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Synchron",
+          "model": "SYN-619A"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "53.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.1"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "20",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.47",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "6.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "10.3",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.85",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.66",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "130",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "6.5",
+        "USPL [dB]": "91.8",
+        "BL²/Re": "7.94"
+      }
+    }
+  ],
+  "rejected": []
+}

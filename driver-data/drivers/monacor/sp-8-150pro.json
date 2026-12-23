@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Monacor",
+  "model": "SP-8-150PRO",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Monacor",
+          "model": "SP-8-150PRO"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "56",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.52"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "22",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "12.01",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "23.3",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.346",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.4",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "213",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "14",
+        "Z10k [ohm]": "45",
+        "USPL [dB]": "92.2",
+        "BL²/Re": "20.03",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

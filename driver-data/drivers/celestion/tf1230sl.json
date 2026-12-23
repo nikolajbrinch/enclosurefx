@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "TF1230SL",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "TF1230SL"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "56.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.635"
+        },
+        "qes": {
+          "value": "0.437"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "53.76",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.17",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.89",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "15.68",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "58.32",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.14",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.72",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "530.93",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "350",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "12",
+        "Beta": "0",
+        "USPL [dB]": "97.4",
+        "BL²/Re": "47.56",
+        "Updated": "2024-10-18/Celestion"
+      }
+    }
+  ],
+  "rejected": []
+}

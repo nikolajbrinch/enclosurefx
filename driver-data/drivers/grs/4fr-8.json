@@ -1,0 +1,259 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "GRS",
+  "model": "4FR-8",
+  "aliases": [
+    "4FR-8 #1",
+    "4FR-8 #2"
+  ],
+  "nominalImpedance": {
+    "value": "12",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/GRS 4FR-8.wdr",
+        "sidecar": "sources/matt/GRS 4FR-8_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "100",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.14"
+        },
+        "qes": {
+          "value": "0.98"
+        },
+        "vas": {
+          "value": "0.00311485018986428",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "8.11",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00071",
+          "unit": "H"
+        },
+        "sd": {
+          "value": "0.0062",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.001",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "15",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "bl",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20150110",
+        "DateModified": "20150110",
+        "Znom": "12",
+        "SPL": "87.0554464277304",
+        "Vd": "6.2E-6",
+        "no": "0.0030909899784778",
+        "Dd": "0.0888486644658096",
+        "EBP": "102.040816326531",
+        "numVC": "1",
+        "SPLmax": "95.8163590182872",
+        "SPLmaxLF": "56.4123143699711",
+        "USPL": "87.0009665961046",
+        "gamma": "1082.85862538633",
+        "Rme": "2.84305275959702",
+        "Mpow": "1.68613545114176",
+        "Gloss": "0.0248405346391533",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECEENNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "matt-measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 GRS 4FR-8 #1.wdr",
+        "sidecar": "sources/matt/WT3 GRS 4FR-8 #1_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "4.907"
+        },
+        "re": {
+          "value": "7.394",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0006825",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "4.594",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.003853",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000469",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0062",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.001",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "15",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20150115",
+        "DateModified": "20150115",
+        "Znom": "12",
+        "SPL": "88.2932649402763",
+        "Vd": "6.2E-6",
+        "no": "0.00411035609742796",
+        "Dd": "0.0888486644658096",
+        "EBP": "117.902674875371",
+        "numVC": "1",
+        "SPLmax": "97.0541775308331",
+        "SPLmaxLF": "56.4123143699711",
+        "USPL": "88.6401991883912",
+        "gamma": "1192.31767453932",
+        "Rme": "2.85431917771166",
+        "Mpow": "1.68947304734691",
+        "Gloss": "0.01772117552905",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "matt-measurement-2",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 GRS 4FR-8 #2.wdr",
+        "sidecar": "sources/matt/WT3 GRS 4FR-8 #2_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "5.251"
+        },
+        "re": {
+          "value": "7.294",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.000709",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "4.845",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.004201",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000445",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0062",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.001",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "15",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20150115",
+        "DateModified": "20150115",
+        "Znom": "10",
+        "SPL": "88.0633841729253",
+        "Vd": "6.2E-6",
+        "no": "0.00389844464126641",
+        "Dd": "0.0888486644658096",
+        "EBP": "121.924014494986",
+        "numVC": "1",
+        "SPLmax": "96.8242967634821",
+        "SPLmaxLF": "56.4123143699711",
+        "USPL": "88.4694552936335",
+        "gamma": "1153.29683408712",
+        "Rme": "3.21826501233891",
+        "Mpow": "1.79395234394309",
+        "Gloss": "0.01833299280925",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "GS",
+  "model": "10S",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/GS  10S.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.66"
+        },
+        "qes": {
+          "value": "0.61"
+        },
+        "qts": {
+          "value": "0.539"
+        },
+        "vas": {
+          "value": "0.0370950340792928",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00127",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "11.32193",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0994",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00026",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.19678",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0317096774193548",
+          "unit": "m2"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong",
+        "DateAdded": "20040127",
+        "DateModified": "20040127",
+        "Znom": "4",
+        "SPL": "84.74",
+        "no": "0.001813",
+        "Dd": "0.200914401828804",
+        "EBP": "51.31",
+        "numVC": "1",
+        "USPL": "87.75",
+        "gamma": "113.90269",
+        "Rme": "32.04651",
+        "Mpow": "5.66096",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

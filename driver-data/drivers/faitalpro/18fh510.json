@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "FaitalPRO",
+  "model": "18FH510",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "FaitalPRO",
+          "model": "18FH510"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "13.6"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "369.4",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.06",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "21",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "139",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.22",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.92",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1134",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "18",
+        "USPL [dB]": "99.2",
+        "BL²/Re": "86.47",
+        "Revision": "June 17th, 2018",
+        "Updated": "2018-06-17/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

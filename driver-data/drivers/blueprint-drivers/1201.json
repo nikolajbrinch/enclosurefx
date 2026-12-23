@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Blueprint Drivers",
+  "model": "1201",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Blueprint Drivers 1201.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18.51",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.34"
+        },
+        "qes": {
+          "value": "0.451"
+        },
+        "qts": {
+          "value": "0.397"
+        },
+        "vas": {
+          "value": "0.15564",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "11.35",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1561",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004735",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "5.43685",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.04813",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.012",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "450",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020217",
+        "DateModified": "20020217",
+        "Znom": "4",
+        "SPL": "85.43",
+        "Vd": "0.000578",
+        "no": "0.002128",
+        "Dd": "0.2476",
+        "EBP": "41.04",
+        "numVC": "1",
+        "SPLmax": "108.96",
+        "SPLmaxLF": "95.8",
+        "USPL": "89.42",
+        "gamma": "72.7098",
+        "Rme": "40.25703",
+        "Mpow": "6.34484",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

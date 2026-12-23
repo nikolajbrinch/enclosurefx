@@ -1,0 +1,173 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "FTR15-3070C",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "FTR15-3070C"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "41.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.51"
+        },
+        "qes": {
+          "value": "0.429"
+        },
+        "qts": {
+          "value": "0.382"
+        },
+        "vas": {
+          "value": "187.62",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.07",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.59",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "17.33",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "81.73",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.18",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "6.05",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "855.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "Beta": "0",
+        "USPL [dB]": "98.1",
+        "BL²/Re": "49.48",
+        "Updated": "2024-10-18/Celestion"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Celestion FTR15-3070C.wdr",
+        "sidecar": "sources/matt/Celestion FTR15-3070C_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "7.1"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00059",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "18.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.08415",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0855",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.005",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20140301",
+        "DateModified": "20140301",
+        "Znom": "10",
+        "SPL": "97.05232442839",
+        "Vd": "0.0004275",
+        "no": "0.0308876876652386",
+        "Dd": "0.329942390539404",
+        "EBP": "101.750339686101",
+        "numVC": "1",
+        "SPLmax": "120.07292434167",
+        "SPLmaxLF": "93.1832029612898",
+        "USPL": "97.9589195724472",
+        "gamma": "222.222222222222",
+        "Rme": "53.7984615384615",
+        "Mpow": "7.33474345416808",
+        "Gloss": "0.0330091839",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

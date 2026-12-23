@@ -1,0 +1,165 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "LEGEND BP102-4",
+  "aliases": [
+    "Legend BP102-4"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "LEGEND BP102-4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.61"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "103.8",
+          "unit": "l"
+        },
+        "re": {
+          "value": "2.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.68",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "34",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.63",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.7",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "344.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "10",
+        "Beta": "0",
+        "USPL [dB]": "97.2",
+        "BL²/Re": "18.67"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Eminence Legend BP102-4.wdr",
+        "sidecar": "sources/matt/Eminence Legend BP102-4_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "10.61"
+        },
+        "re": {
+          "value": "2.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00068",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "7.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0338",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00063",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.03449",
+          "unit": "m2"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130907",
+        "DateModified": "20130907",
+        "Znom": "4",
+        "SPL": "92.4934451903483",
+        "no": "0.0108117868026647",
+        "Dd": "0.20955675101966",
+        "EBP": "87.9136607633404",
+        "numVC": "1",
+        "USPL": "97.2155362592443",
+        "gamma": "210.059171597633",
+        "Rme": "18.6703703703704",
+        "Mpow": "4.32092239809631",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCNCEENNENNEECCCEENCNCCENNNNCNNNCCCCNNNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

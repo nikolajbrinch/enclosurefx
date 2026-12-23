@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "FaitalPRO",
+  "model": "12RS550",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "FaitalPRO",
+          "model": "12RS550"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.9"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "43.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "20.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "123",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.12",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.77",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "512.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "93.1",
+        "BL²/Re": "82.4",
+        "Revision": "June 17th, 2018",
+        "Updated": "2018-06-17/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

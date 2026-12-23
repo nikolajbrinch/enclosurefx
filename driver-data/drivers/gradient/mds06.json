@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Gradient",
+  "model": "MDS06",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Gradient",
+          "model": "MDS06"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.61"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "22.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.58",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "19",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.924",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.256",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "131",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "5",
+        "Z10k [ohm]": "10",
+        "USPL [dB]": "89.9",
+        "BL²/Re": "9.44",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

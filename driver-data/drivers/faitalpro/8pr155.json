@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "FaitalPRO",
+  "model": "8PR155",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "FaitalPRO",
+          "model": "8PR155"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "85",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.8"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "8.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.41",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "13.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "24.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.14",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.48",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "207",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.57",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "8",
+        "USPL [dB]": "95.2",
+        "BL²/Re": "33.88",
+        "Revision": "June 17th, 2018",
+        "Updated": "2018-06-17/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

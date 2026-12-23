@@ -1,0 +1,85 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Bumper",
+  "model": "1048-RF",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Bumper",
+          "model": "1048-RF"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "9.04"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "36.8",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "11.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "47.19",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.25",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.52",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "324",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "10",
+        "USPL [dB]": "95.7",
+        "BL²/Re": "39.34"
+      }
+    }
+  ],
+  "rejected": []
+}

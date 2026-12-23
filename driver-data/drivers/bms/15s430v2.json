@@ -1,0 +1,176 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "BMS",
+  "model": "15S430V2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "BMS",
+          "model": "15S430V2"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "39.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.6"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "135",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.73",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "24.96",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "132",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.12",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "897",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "USPL [dB]": "99",
+        "BL²/Re": "124.6",
+        "Revision": "2011-04",
+        "Updated": "2016-03-03/Kimmo Saunisto"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/BMS 15S430V2.wdr",
+        "sidecar": "sources/matt/BMS 15S430V2_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.4"
+        },
+        "re": {
+          "value": "4.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00073",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "23.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.13",
+          "unit": "kg"
+        },
+        "sd": {
+          "value": "0.088",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.008",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1200",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qes",
+        "qts",
+        "vas",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130207",
+        "DateModified": "20130207",
+        "Znom": "8",
+        "SPL": "96.8261172443075",
+        "Vd": "0.000704",
+        "no": "0.0293200481154697",
+        "Dd": "0.33473135487536",
+        "EBP": "140.854675196313",
+        "numVC": "1",
+        "SPLmax": "124.617929704784",
+        "SPLmaxLF": "97.5159337628483",
+        "USPL": "99.0494335810374",
+        "gamma": "180.769230769231",
+        "Rme": "115.052083333333",
+        "Mpow": "10.7262334178095",
+        "Gloss": "0.0196021996281291",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECEENNEENCECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,88 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PHL",
+  "model": "E25-3020 KT",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHL",
+          "model": "E25-3020 KT"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "62",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.58"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "33",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.08",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "12.35",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "36.2",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.182",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.083",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "360",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Status": "Discontinued",
+        "Z1k [ohm]": "7.8",
+        "Z10k [ohm]": "62",
+        "USPL [dB]": "96.2",
+        "BL²/Re": "30.02",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

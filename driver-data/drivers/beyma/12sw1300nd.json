@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "12SW1300Nd",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Beyma",
+          "model": "12SW1300Nd"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "12.07"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "45",
+          "unit": "l"
+        },
+        "re": {
+          "value": "4.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.25",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "25.3",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "118",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.106",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.77",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "550",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "95.9",
+        "BL²/Re": "130.63",
+        "Updated": "2016-03-01/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

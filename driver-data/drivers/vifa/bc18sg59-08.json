@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Vifa",
+  "model": "BC18SG59-08",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Vifa",
+          "model": "BC18SG59-08"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "50.01",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.43"
+        },
+        "qes": {
+          "value": "0.69"
+        },
+        "qts": {
+          "value": "0.57"
+        },
+        "vas": {
+          "value": "23.38",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.27",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.41",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "11.4",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.889",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.04",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "136.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.9",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "6.5",
+        "USPL [dB]": "89.8",
+        "BL²/Re": "5.23",
+        "Revision": "2",
+        "Updated": "2016-03-03/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

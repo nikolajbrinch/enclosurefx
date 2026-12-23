@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "CF1230F",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "CF1230F"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "56.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.33"
+        },
+        "qes": {
+          "value": "0.342"
+        },
+        "qts": {
+          "value": "0.317"
+        },
+        "vas": {
+          "value": "49.61",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.08",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.74",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "18.33",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "63.75",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.12",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.23",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "530.93",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "12",
+        "Beta": "0",
+        "USPL [dB]": "98.1",
+        "BL²/Re": "66.14",
+        "Updated": "2024-10-18/Celestion"
+      }
+    }
+  ],
+  "rejected": []
+}

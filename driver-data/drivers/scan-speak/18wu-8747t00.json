@@ -1,0 +1,97 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Scan-Speak",
+  "model": "18WU/8747T00",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Scan-Speak",
+          "model": "18WU/8747T00"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.72"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "36.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "6.57",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "18",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.1",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.1",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "154",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "6.5",
+        "Beta": "0",
+        "Leb [mH]": "0.074",
+        "Ke [sH]": "0.113",
+        "Rss [ohm]": "7",
+        "USPL [dB]": "89.3",
+        "BL²/Re": "9.44",
+        "Revision": "May 18, 2020",
+        "Updated": "2020-11-09/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,100 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "11 F-LGWD",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Seas 11 F-LGWD.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "110",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.1"
+        },
+        "qes": {
+          "value": "0.77"
+        },
+        "qts": {
+          "value": "0.563"
+        },
+        "vas": {
+          "value": "0.003",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0003",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "3.1958",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.003",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0006991",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.98548",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0055",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "12",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Seas of Norway",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "90-22000Hz",
+        "DateAdded": "20040404",
+        "DateModified": "20040404",
+        "Znom": "6",
+        "SPL": "89.18",
+        "no": "0.005043",
+        "Dd": "0.0835661671323343",
+        "EBP": "142.86",
+        "numVC": "1",
+        "SPLmax": "96.97",
+        "USPL": "92.42",
+        "gamma": "1067.29993",
+        "Rme": "2.68766",
+        "Mpow": "1.63941",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.1055"
+      }
+    }
+  ],
+  "rejected": []
+}

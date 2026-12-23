@@ -1,0 +1,184 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "15G350",
+  "aliases": [
+    "15 G350"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Beyma",
+          "model": "15G350"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "12.78"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "302",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "17.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "69.98",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.31",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.17",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "830",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "15",
+        "USPL [dB]": "99",
+        "BL²/Re": "49.17"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Beyma 15 G350.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "12.78"
+        },
+        "qes": {
+          "value": "0.304"
+        },
+        "qts": {
+          "value": "0.297"
+        },
+        "vas": {
+          "value": "0.302",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0008",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "17.71721",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0709",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000309",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.1852",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.083",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0045",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Acoustica Beyma",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "30-4000Hz",
+        "DateAdded": "20040331",
+        "DateModified": "20040331",
+        "Znom": "8",
+        "SPL": "97.95",
+        "Vd": "0.00037",
+        "no": "0.037972",
+        "Dd": "0.325120650241301",
+        "EBP": "111.84",
+        "numVC": "1",
+        "SPLmax": "118.93",
+        "SPLmaxLF": "92.01",
+        "USPL": "98.99",
+        "gamma": "249.87932",
+        "Rme": "49.82535",
+        "Mpow": "7.05871",
+        "Gloss": "0.047752",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.388"
+      }
+    }
+  ],
+  "rejected": []
+}

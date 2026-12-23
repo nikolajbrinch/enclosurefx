@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "SM-110",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Beyma",
+          "model": "SM-110"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.02"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "42",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.9",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "14.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "46.24",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.22",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.81",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "370",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "10",
+        "USPL [dB]": "94.2",
+        "BL²/Re": "35.33"
+      }
+    }
+  ],
+  "rejected": []
+}

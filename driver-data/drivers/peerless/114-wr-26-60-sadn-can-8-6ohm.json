@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "114 WR 26 60 SADN CAN 8 6ohm",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Peerless",
+          "model": "114 WR 26 60 SADN CAN 8 6ohm"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "109.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.32"
+        },
+        "qes": {
+          "value": "1.1"
+        },
+        "qts": {
+          "value": "0.88"
+        },
+        "vas": {
+          "value": "1.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "4.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "5.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.36",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.95",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "58",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "90",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "4.5",
+        "USPL [dB]": "86.6",
+        "BL²/Re": "3.71"
+      }
+    }
+  ],
+  "rejected": []
+}

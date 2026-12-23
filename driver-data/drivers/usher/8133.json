@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Usher",
+  "model": "8133",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Usher",
+          "model": "8133"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.26"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "79.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.73",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "29.14",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.2",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.14",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "214",
+          "unit": "cm2"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "91.2",
+        "BL²/Re": "19.74"
+      }
+    }
+  ],
+  "rejected": []
+}

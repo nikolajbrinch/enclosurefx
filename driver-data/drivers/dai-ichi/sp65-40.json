@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dai-Ichi",
+  "model": "SP65-40",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Dai-Ichi SP65-40.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "58",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.135"
+        },
+        "qes": {
+          "value": "0.724"
+        },
+        "qts": {
+          "value": "0.541"
+        },
+        "vas": {
+          "value": "0.00937",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "City South Electronics Pty Ltd Adelaide Australia",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "http://www4.tpgi.com.au/gadget69/index.html¤SSP65-60 WOOFER 6½\" HIGH POWER  POLYPROPYLENE MAGNETICALLY SHIELDED",
+        "DateAdded": "20040421",
+        "DateModified": "20040421",
+        "Znom": "8",
+        "SPL": "86.06",
+        "no": "0.002456",
+        "EBP": "80.11",
+        "numVC": "1",
+        "SPLmax": "100.84",
+        "USPL": "86.96",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Depth": "0.075",
+        "Outer": "0.165"
+      }
+    }
+  ],
+  "rejected": []
+}

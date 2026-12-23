@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "DELTA PRO 12A",
+  "aliases": [
+    "DELTA_PRO_12A"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "DELTA_PRO_12A"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "51",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.56"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "81.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.71",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.84",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "15.3",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "48",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.21",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.97",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "532.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "98.1",
+        "BL²/Re": "41",
+        "Updated": "2016-02-28/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

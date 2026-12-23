@@ -1,0 +1,109 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "P. Audio",
+  "model": "TM-12",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/P. Audio TM-12.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48.59",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.75"
+        },
+        "qes": {
+          "value": "0.551"
+        },
+        "qts": {
+          "value": "0.519"
+        },
+        "vas": {
+          "value": "0.01748",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00099",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "19.3",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1922",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "5.58E-5",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "6.70676",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.047",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.01",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020429",
+        "DateModified": "20020429",
+        "Znom": "4",
+        "SPL": "87.64",
+        "fLe": "1000",
+        "KLe": "0.078474",
+        "Vd": "0.00047",
+        "no": "0.003539",
+        "Dd": "0.245",
+        "EBP": "88.13",
+        "numVC": "1",
+        "Hc": "0.03",
+        "Hg": "0.01",
+        "SPLmax": "110.66",
+        "SPLmaxLF": "94.01",
+        "USPL": "91.24",
+        "gamma": "100.41623",
+        "Rme": "106.42571",
+        "Mpow": "10.31628",
+        "Mcost": "212.85142",
+        "Gloss": "0.010521",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

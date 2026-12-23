@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "DELTA 15B",
+  "aliases": [
+    "DELTA_15B"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "DELTA_15B"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.54"
+        },
+        "qes": {
+          "value": "0.67"
+        },
+        "qts": {
+          "value": "0.61"
+        },
+        "vas": {
+          "value": "204",
+          "unit": "l"
+        },
+        "re": {
+          "value": "11.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.35",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "17.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "64",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.19",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.85",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "856.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "USPL [dB]": "94.9",
+        "BL²/Re": "27.41",
+        "Updated": "2016-02-28/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

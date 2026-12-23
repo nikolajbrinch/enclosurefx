@@ -1,0 +1,102 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Precision Devices",
+  "model": "PD.186",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Precision Devices PD.186.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.75"
+        },
+        "qes": {
+          "value": "0.326"
+        },
+        "qts": {
+          "value": "0.313"
+        },
+        "vas": {
+          "value": "0.353",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "22.98942",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1847",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001882",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.04212",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.115",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.009",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "This splendid 18 inch, low frequency unit has a massive 125mm (5\") voice coil, capable of dissipating the tremendous heat build up when driven in concert conditions up to, and for short duration beyond, its 600 watt input. A further valuable consideration is the huge copper area and breathing arrangement of the voice coil which ensures superior power compression performance. A further advantage is the double suspension (dual spider) system, which maintains a pure piston action for the moving mass even when driven with the most complex programme input signals. This is an outstanding, very high power bass and sub bass drive unit suitable for all systems demanding the best possible L.F¤¤¤Upto 2Khz¤",
+        "DateAdded": "20040418",
+        "DateModified": "20040418",
+        "Znom": "8",
+        "SPL": "95.32",
+        "Vd": "0.00104",
+        "no": "0.020727",
+        "Dd": "0.382778765557531",
+        "EBP": "82.82",
+        "numVC": "1",
+        "SPLmax": "120.1",
+        "SPLmaxLF": "100.86",
+        "USPL": "96.95",
+        "gamma": "124.49754",
+        "Rme": "96.09332",
+        "Mpow": "9.80272",
+        "Gloss": "0.037861",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.457200914401829"
+      }
+    }
+  ],
+  "rejected": []
+}

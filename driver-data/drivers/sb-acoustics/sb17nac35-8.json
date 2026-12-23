@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Acoustics",
+  "model": "SB17NAC35-8",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "SB Acoustics",
+          "model": "SB17NAC35-8"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "33",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.15",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "6.2",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "15.2",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.689",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.5",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "118",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "6",
+        "USPL [dB]": "87.1",
+        "BL²/Re": "6.74",
+        "Updated": "2016-03-05/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,103 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Rockford Fosgate",
+  "model": "RFP 2412",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Rockford Fosgate RFP 2412.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.2"
+        },
+        "qes": {
+          "value": "0.519"
+        },
+        "qts": {
+          "value": "0.479"
+        },
+        "vas": {
+          "value": "0.12042",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0033",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "11.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.111",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002911",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.1494",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.054",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.008",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020324",
+        "DateModified": "20020324",
+        "Znom": "6",
+        "SPL": "89.1",
+        "Vd": "0.000432",
+        "no": "0.004953",
+        "Dd": "0.2622",
+        "EBP": "53.96",
+        "numVC": "1",
+        "SPLmax": "109.11",
+        "SPLmaxLF": "93.27",
+        "USPL": "92.46",
+        "gamma": "106.30631",
+        "Rme": "37.63243",
+        "Mpow": "6.13453",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

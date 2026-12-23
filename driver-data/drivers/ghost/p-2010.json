@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ghost",
+  "model": "P 2010",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Ghost",
+          "model": "P 2010"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "79.1",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.99"
+        },
+        "qes": {
+          "value": "1.8"
+        },
+        "qts": {
+          "value": "1.32"
+        },
+        "vas": {
+          "value": "22.09",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.26",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "3.31",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "11.32",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.36",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.13",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "210",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "50",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "93.4",
+        "BL²/Re": "3.13"
+      }
+    }
+  ],
+  "rejected": []
+}

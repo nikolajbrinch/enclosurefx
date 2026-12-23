@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Görlich",
+  "model": "TT130G Klang+Ton 4-2011",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Görlich",
+          "model": "TT130G Klang+Ton 4-2011"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.2"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "17.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "6.45",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "9.3",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.7",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.064",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "85",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "40",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "9.8",
+        "Z10k [ohm]": "27.7",
+        "USPL [dB]": "87.8",
+        "BL²/Re": "6.5",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

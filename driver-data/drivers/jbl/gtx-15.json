@@ -1,0 +1,103 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "GTX-15",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/JBL GTX-15.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.18"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.376"
+        },
+        "vas": {
+          "value": "0.3079",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00067",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "13.8963",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1607",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0003086",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.24165",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.08387",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.014",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020306",
+        "DateModified": "20020306",
+        "Znom": "4",
+        "SPL": "91.63",
+        "Vd": "0.001172",
+        "no": "0.008863",
+        "Dd": "0.3268",
+        "EBP": "57.95",
+        "numVC": "1",
+        "SPLmax": "112.61",
+        "SPLmaxLF": "101.94",
+        "USPL": "95.48",
+        "gamma": "86.47352",
+        "Rme": "58.51728",
+        "Mpow": "7.64966",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

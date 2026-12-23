@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Visaton",
+  "model": "BG13P",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Visaton",
+          "model": "BG13P"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "168",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.06"
+        },
+        "qes": {
+          "value": "1.58"
+        },
+        "qts": {
+          "value": "1.04"
+        },
+        "vas": {
+          "value": "2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "3.18",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "2.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.309",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.002",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "68",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.75",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "20",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "7",
+        "Z10k [ohm]": "12",
+        "USPL [dB]": "91.7",
+        "BL²/Re": "1.94",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

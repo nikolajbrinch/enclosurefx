@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JL Audio",
+  "model": "12W7",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/JL Audio 12W7.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27.23",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.807"
+        },
+        "qes": {
+          "value": "0.514"
+        },
+        "qts": {
+          "value": "0.482"
+        },
+        "vas": {
+          "value": "0.06598",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "2.471",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "13.32143",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2158",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001583",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.72833",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0542",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0292",
+          "unit": "m"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020223",
+        "DateModified": "20020223",
+        "Znom": "4",
+        "SPL": "86.17",
+        "Vd": "0.001583",
+        "no": "0.002521",
+        "Dd": "0.2627",
+        "EBP": "52.98",
+        "numVC": "1",
+        "SPLmaxLF": "104.55",
+        "USPL": "91.28",
+        "gamma": "61.73045",
+        "Rme": "71.8173",
+        "Mpow": "8.47451",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

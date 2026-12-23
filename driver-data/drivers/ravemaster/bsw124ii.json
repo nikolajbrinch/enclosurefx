@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ravemaster",
+  "model": "BSW124II",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Ravemaster",
+          "model": "BSW124II"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.8"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "91",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "16.32",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "123.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.261",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.732",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "499",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "220",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "10",
+        "Z10k [ohm]": "40",
+        "USPL [dB]": "94.5",
+        "BL²/Re": "80.71",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

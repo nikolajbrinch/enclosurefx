@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Max Fidelity",
+  "model": "AP130G8",
+  "aliases": [
+    "5.25in woofer AP130G8"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Max Fidelity 5.25in woofer AP130G8.wdr",
+        "sidecar": "sources/matt/Max Fidelity 5.25in woofer AP130G8_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "89",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.54"
+        },
+        "vas": {
+          "value": "0.00538019578249284",
+          "unit": "m3"
+        },
+        "xmax": {
+          "value": "0.004",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "mms",
+        "cms",
+        "sd"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20100722",
+        "DateModified": "20100722",
+        "Vd": "0.00023105760275869",
+        "Dd": "0.271197196217104",
+        "numVC": "1",
+        "SPLmaxLF": "87.8388858437937",
+        "Gloss": "0.00784008794317425",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "NEENNNNNNENCNNENCCEENCNENNNCNNNNNNNNNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

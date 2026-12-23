@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Monacor",
+  "model": "SP-382PA",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Monacor",
+          "model": "SP-382PA"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.03"
+        },
+        "qes": {
+          "value": "0.99"
+        },
+        "qts": {
+          "value": "0.75"
+        },
+        "vas": {
+          "value": "270",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "5.32",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10.87",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "73",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.26",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "8.08",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "825",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "Leb [mH]": "0.104",
+        "Ke [sH]": "0.109",
+        "Rss [ohm]": "392",
+        "USPL [dB]": "92.3",
+        "BL²/Re": "16.88",
+        "Updated": "2018-10-19/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

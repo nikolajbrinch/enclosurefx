@@ -1,0 +1,97 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Focal",
+  "model": "7K4412",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Focal 7K4412.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.331"
+        },
+        "vas": {
+          "value": "0.0405",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "8.64378",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0168",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0009144",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.71449",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.01767",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "90",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040421",
+        "DateModified": "20040421",
+        "Znom": "6",
+        "SPL": "90.92",
+        "no": "0.007531",
+        "Dd": "0.1501143002286",
+        "EBP": "116",
+        "numVC": "1",
+        "SPLmax": "107.47",
+        "USPL": "92.11",
+        "gamma": "514.35621",
+        "Rme": "12.24835",
+        "Mpow": "3.49976",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.005",
+        "Depth": "0.0745",
+        "Basket": "0.155",
+        "Outer": "0.179"
+      }
+    }
+  ],
+  "rejected": []
+}

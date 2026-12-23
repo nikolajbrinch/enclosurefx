@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Electro-Voice",
+  "model": "DL18W",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Electro-Voice DL18W.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.7"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "qts": {
+          "value": "0.267"
+        },
+        "vas": {
+          "value": "0.544",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "24.51869",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1786",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002269",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.92183",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.13",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0056",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020405",
+        "DateModified": "20020405",
+        "Znom": "8",
+        "SPL": "96.86",
+        "Vd": "0.000728",
+        "no": "0.029523",
+        "Dd": "0.4068",
+        "EBP": "89.29",
+        "numVC": "1",
+        "SPLmax": "119.88",
+        "SPLmaxLF": "97.81",
+        "USPL": "98.11",
+        "gamma": "137.2827",
+        "Rme": "100.19438",
+        "Mpow": "10.00971",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

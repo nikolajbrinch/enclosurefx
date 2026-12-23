@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dynavox",
+  "model": "FR88",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dynavox",
+          "model": "FR88"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "105",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.6"
+        },
+        "qes": {
+          "value": "0.78"
+        },
+        "qts": {
+          "value": "0.6"
+        },
+        "vas": {
+          "value": "1.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "3.23",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "2",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.175",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.496",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "27",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "15",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "6.8",
+        "Z10k [ohm]": "9.5",
+        "USPL [dB]": "85.5",
+        "BL²/Re": "1.66",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Monacor",
+  "model": "Raptor-15MK2",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Monacor",
+          "model": "Raptor-15MK2"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.5"
+        },
+        "qes": {
+          "value": "0.75"
+        },
+        "qts": {
+          "value": "0.69"
+        },
+        "vas": {
+          "value": "87",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "15.68",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "278.4",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.095",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "6.379",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "810",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "7",
+        "Z10k [ohm]": "50",
+        "USPL [dB]": "91.1",
+        "BL²/Re": "72.31",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

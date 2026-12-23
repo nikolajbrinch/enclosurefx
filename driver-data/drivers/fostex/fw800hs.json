@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fostex",
+  "model": "FW800HS",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fostex",
+          "model": "FW800HS"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "19"
+        },
+        "qes": {
+          "value": "0.71"
+        },
+        "qts": {
+          "value": "0.68"
+        },
+        "vas": {
+          "value": "1473",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "30.12",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "621.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.065",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.135",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "4015",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "30",
+        "Z10k [ohm]": "100",
+        "USPL [dB]": "97.9",
+        "BL²/Re": "137.46",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

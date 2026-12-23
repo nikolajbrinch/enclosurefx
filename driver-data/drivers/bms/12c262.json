@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "BMS",
+  "model": "12C262",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "BMS",
+          "model": "12C262"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "47.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.4"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "60.6",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "20.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "63",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.18",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.46",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "487",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "C",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "97.6",
+        "BL²/Re": "74.45",
+        "Revision": "2011-04",
+        "Updated": "2018-08-04/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

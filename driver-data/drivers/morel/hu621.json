@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Morel",
+  "model": "HU621",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Morel",
+          "model": "HU621"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "43",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.34"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "27",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.82",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "10.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.361",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.162",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "119",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8",
+        "Z10k [ohm]": "19",
+        "USPL [dB]": "90.3",
+        "BL²/Re": "6.05",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

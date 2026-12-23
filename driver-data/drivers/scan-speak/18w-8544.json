@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Scan-Speak",
+  "model": "18W/8544",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Scan-Speak",
+          "model": "18W/8544"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "0.45"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.19"
+        },
+        "vas": {
+          "value": "40",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.1",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "17",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.4",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "7.75",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "143",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Vintage",
+        "Size [in]": "6.5",
+        "Z1k [ohm]": "7",
+        "Z10k [ohm]": "11",
+        "USPL [dB]": "89.9",
+        "BL²/Re": "10.5"
+      }
+    }
+  ],
+  "rejected": []
+}

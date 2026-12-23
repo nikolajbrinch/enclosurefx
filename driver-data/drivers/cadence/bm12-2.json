@@ -1,0 +1,78 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Cadence",
+  "model": "BM12-2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Cadence BM12-2.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": null
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "13.04"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.322"
+        },
+        "vas": {
+          "value": "0.0767385819502926",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "0.87",
+          "unit": "ohm"
+        },
+        "xmax": {
+          "value": "0.0117",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040410",
+        "DateModified": "20040410",
+        "Znom": "2",
+        "SPL": "90.85",
+        "no": "0.00741",
+        "EBP": "96.97",
+        "numVC": "2",
+        "SPLmax": "119.61",
+        "USPL": "100.49",
+        "Gloss": "0.020734",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

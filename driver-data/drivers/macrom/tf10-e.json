@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Macrom",
+  "model": "TF10.E",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Macrom  TF10.E.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.2"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.376"
+        },
+        "vas": {
+          "value": "0.067",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00194",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "11.18891",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0763",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0003945",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.24358",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0346",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "4",
+        "SPL": "88.15",
+        "no": "0.003973",
+        "Dd": "0.209804419608839",
+        "EBP": "72.5",
+        "numVC": "1",
+        "SPLmax": "109.13",
+        "USPL": "91.62",
+        "gamma": "146.5658",
+        "Rme": "34.77547",
+        "Mpow": "5.89707",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Depth": "0.109",
+        "Outer": "0.262"
+      }
+    }
+  ],
+  "rejected": []
+}

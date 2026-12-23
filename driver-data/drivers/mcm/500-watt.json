@@ -1,0 +1,91 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "MCM",
+  "model": "500 watt",
+  "aliases": [
+    "15in 500 watt"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/mcm 15in pro 500 watt.wdr",
+        "sidecar": "sources/matt/mcm 15in pro 500 watt_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43.57",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.8939"
+        },
+        "qes": {
+          "value": "0.554"
+        },
+        "vas": {
+          "value": "0.12752",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "sd": {
+          "value": "0.0855",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.007",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "bl",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20111208",
+        "DateModified": "20111208",
+        "Znom": "10",
+        "SPL": "94.8296477368944",
+        "Vd": "0.0005985",
+        "no": "0.0185147446995161",
+        "Dd": "0.329942390539404",
+        "EBP": "78.6462093862816",
+        "numVC": "1",
+        "SPLmax": "118.819347780255",
+        "SPLmaxLF": "96.1057636748546",
+        "USPL": "95.7362428809517",
+        "gamma": "172.049593815071",
+        "Rme": "53.6193296934626",
+        "Mpow": "7.3225220855565",
+        "Gloss": "0.0186933776132742",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECENNNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "E110",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "JBL",
+          "model": "E110"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "63",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "45.3",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.4",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10.81",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "19.7",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.32",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.95",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "316",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "75",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "10",
+        "USPL [dB]": "97.8",
+        "BL²/Re": "19.48"
+      }
+    }
+  ],
+  "rejected": []
+}

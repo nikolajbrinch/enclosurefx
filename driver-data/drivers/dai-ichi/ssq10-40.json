@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dai-Ichi",
+  "model": "SSQ10-40",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Dai-Ichi SSQ10-40.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.09"
+        },
+        "qes": {
+          "value": "1.54"
+        },
+        "qts": {
+          "value": "1.119"
+        },
+        "vas": {
+          "value": "0.05855",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "pe": {
+          "value": "40",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "City South Electronics Pty Ltd Adelaide Australia",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "http://www4.tpgi.com.au/gadget69/index.htm¤40 - 4KHz (±6dB)l",
+        "DateAdded": "20040421",
+        "DateModified": "20040421",
+        "Znom": "8",
+        "SPL": "88.8",
+        "no": "0.004622",
+        "EBP": "32.47",
+        "numVC": "1",
+        "SPLmax": "101.82",
+        "USPL": "89.78",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Depth": "0.08",
+        "Outer": "0.275"
+      }
+    }
+  ],
+  "rejected": []
+}

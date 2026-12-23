@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Mach5Audio",
+  "model": "IXL 18.4",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Mach5Audio",
+          "model": "IXL 18.4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "17.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.59"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "274.1",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "20.52",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "434.3",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.18",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "8.69",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1029.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11",
+          "unit": "mm"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Size [in]": "18",
+        "USPL [dB]": "91.6",
+        "BL²/Re": "123.84"
+      }
+    }
+  ],
+  "rejected": []
+}

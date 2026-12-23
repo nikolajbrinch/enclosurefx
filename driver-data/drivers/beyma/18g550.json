@@ -1,0 +1,184 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "18G550",
+  "aliases": [
+    "18 G550"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Beyma",
+          "model": "18G550"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.88"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "210",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.4",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "24.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "190",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.104",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.5",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1200",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "900",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "18",
+        "Z1k [ohm]": "11",
+        "Z10k [ohm]": "50",
+        "USPL [dB]": "97.8",
+        "BL²/Re": "112.33",
+        "Updated": "2016-03-01/Datasheet Import"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Beyma 18 G550.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.47"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.348"
+        },
+        "vas": {
+          "value": "0.23",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0017",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "24.73952",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1946",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001126",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.97066",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.12",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.009",
+          "unit": "m"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Acoustica Beyma",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "25-1500Hz",
+        "DateAdded": "20040331",
+        "DateModified": "20040331",
+        "Znom": "8",
+        "SPL": "96.03",
+        "Vd": "0.00108",
+        "no": "0.024421",
+        "Dd": "0.390906781813564",
+        "EBP": "94.44",
+        "numVC": "1",
+        "SPLmaxLF": "101.23",
+        "USPL": "97.82",
+        "gamma": "127.12788",
+        "Rme": "115.48001",
+        "Mpow": "10.74616",
+        "Gloss": "0.023876",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.46"
+      }
+    }
+  ],
+  "rejected": []
+}

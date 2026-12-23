@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "DX15HE",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fane",
+          "model": "DX15HE"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "39.1",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.16"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "191",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.76",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "20.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "90",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.18",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.29",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "861.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.75",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "15",
+        "USPL [dB]": "97.8",
+        "BL²/Re": "76.52"
+      }
+    }
+  ],
+  "rejected": []
+}

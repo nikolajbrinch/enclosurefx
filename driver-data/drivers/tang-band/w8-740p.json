@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W8-740P",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Tang Band",
+          "model": "W8-740P"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.64"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "32.6",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.79",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8.48",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "43.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.48",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.856",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "120",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "8",
+        "USPL [dB]": "89.7",
+        "BL²/Re": "21.15",
+        "Revision": "Measured",
+        "Updated": "2017-06-09/Damian Demendecki"
+      }
+    }
+  ],
+  "rejected": []
+}

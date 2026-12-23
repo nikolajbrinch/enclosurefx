@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Synchron",
+  "model": "SYN-825A",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Synchron",
+          "model": "SYN-825A"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "39.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.74"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "50",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "9.13",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "19.7",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.81",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.83",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "210",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "92.7",
+        "BL²/Re": "13.89"
+      }
+    }
+  ],
+  "rejected": []
+}

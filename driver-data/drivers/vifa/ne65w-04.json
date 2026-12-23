@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Vifa",
+  "model": "NE65W-04",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Vifa",
+          "model": "NE65W-04"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "165",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.3"
+        },
+        "qes": {
+          "value": "0.74"
+        },
+        "qts": {
+          "value": "0.65"
+        },
+        "vas": {
+          "value": "0.17",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "2.85",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "1.7",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.562",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.324",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "14.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.75",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "20",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "4",
+        "Z10k [ohm]": "5.5",
+        "USPL [dB]": "85.7",
+        "BL²/Re": "2.32",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

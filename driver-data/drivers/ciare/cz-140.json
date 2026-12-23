@@ -1,0 +1,104 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ciare",
+  "model": "CZ 140",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Ciare CZ 140.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "159",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.8"
+        },
+        "qes": {
+          "value": "1.73"
+        },
+        "qts": {
+          "value": "1.379"
+        },
+        "vas": {
+          "value": "0.00229",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "2.72603",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0037",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002725",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.54017",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.00769677419354839",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0011",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "40",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "4",
+        "SPL": "89.29",
+        "Vd": "1E-5",
+        "no": "0.005175",
+        "Dd": "0.0990601981203962",
+        "EBP": "91.91",
+        "numVC": "1",
+        "SPLmax": "102.31",
+        "SPLmaxLF": "59.12",
+        "USPL": "92.89",
+        "gamma": "741.42757",
+        "Rme": "2.12321",
+        "Mpow": "1.45712",
+        "Gloss": "0.008933",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.0075",
+        "Depth": "0.036",
+        "Magnet": "0.072",
+        "Outer": "0.096"
+      }
+    }
+  ],
+  "rejected": []
+}

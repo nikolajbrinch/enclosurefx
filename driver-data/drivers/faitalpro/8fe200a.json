@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "FaitalPRO",
+  "model": "8FE200A",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "FaitalPRO",
+          "model": "8FE200A"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "80",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "13"
+        },
+        "qes": {
+          "value": "0.66"
+        },
+        "qts": {
+          "value": "0.63"
+        },
+        "vas": {
+          "value": "14",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "8.65",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "16.6",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.238",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.643",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "205",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "130",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "Z1k [ohm]": "9",
+        "Z10k [ohm]": "25",
+        "USPL [dB]": "93.7",
+        "BL²/Re": "12.68",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

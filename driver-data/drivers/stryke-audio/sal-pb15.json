@@ -1,0 +1,106 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Stryke Audio",
+  "model": "SAL-PB15",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Stryke Audio SAL-PB15.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "16.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.8"
+        },
+        "qes": {
+          "value": "0.371"
+        },
+        "qts": {
+          "value": "0.345"
+        },
+        "vas": {
+          "value": "0.4577",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0005",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "14.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.208",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004419",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.5197",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0855",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.014",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020331",
+        "DateModified": "20020331",
+        "Znom": "4",
+        "SPL": "89.55",
+        "Vd": "0.001197",
+        "no": "0.005488",
+        "Dd": "0.3299",
+        "EBP": "44.69",
+        "numVC": "1",
+        "Hc": "0.038",
+        "Hg": "0.01",
+        "SPLmax": "111.32",
+        "SPLmaxLF": "102.13",
+        "USPL": "93.02",
+        "gamma": "69.71154",
+        "Rme": "58.40278",
+        "Mpow": "7.64217",
+        "Mcost": "140.16667",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

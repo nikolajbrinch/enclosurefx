@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "V12",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "V12"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "12"
+        },
+        "qes": {
+          "value": "0.79"
+        },
+        "qts": {
+          "value": "0.74"
+        },
+        "vas": {
+          "value": "121",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.59",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "64.7",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.32",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.186",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "520",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "6",
+        "Z10k [ohm]": "30",
+        "USPL [dB]": "94.2",
+        "BL²/Re": "18",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

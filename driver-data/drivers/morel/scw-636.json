@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Morel",
+  "model": "SCW 636",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Morel",
+          "model": "SCW 636"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.8"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "18.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "4.5",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.41",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "17",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.933",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.37",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "119",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "7",
+        "Z10k [ohm]": "12",
+        "USPL [dB]": "89.8",
+        "BL²/Re": "12.2",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "BMS",
+  "model": "18S430",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "BMS",
+          "model": "18S430"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.8"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "247",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.82",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "24.26",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "195",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.12",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.93",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1213",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "18",
+        "USPL [dB]": "98.2",
+        "BL²/Re": "117.71"
+      }
+    }
+  ],
+  "rejected": []
+}

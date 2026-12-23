@@ -1,0 +1,164 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "CX2008",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Eminence CX2008.wdr",
+        "sidecar": "sources/matt/Eminence CX2008_meta.yml"
+      },
+      "parameters": {
+        "qms": {
+          "value": "9.8"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00062",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.024",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00033",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.02141",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.003",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20120807",
+        "DateModified": "20120807",
+        "Znom": "8",
+        "SPL": "91.8782324428931",
+        "Vd": "6.423E-5",
+        "no": "0.00938374502285298",
+        "Dd": "0.165106204161987",
+        "EBP": "140.599146871845",
+        "numVC": "1",
+        "SPLmax": "111.888532399533",
+        "SPLmaxLF": "76.719239020288",
+        "USPL": "93.5900235551493",
+        "gamma": "445.833333333333",
+        "Rme": "21.2018518518518",
+        "Mpow": "4.60454686715771",
+        "Gloss": "0.025889556",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "matt-measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Eminence CX2008.wdr",
+        "sidecar": "sources/matt/WT3 Eminence CX2008_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "10.46"
+        },
+        "re": {
+          "value": "5.52",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00158",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10.87",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.02821",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00024",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.02141",
+          "unit": "m2"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20120927",
+        "DateModified": "20120927",
+        "Znom": "8",
+        "SPL": "90.5158577029773",
+        "no": "0.00685707223532278",
+        "Dd": "0.165106204161987",
+        "EBP": "120.76387944078",
+        "numVC": "1",
+        "USPL": "92.1321956361711",
+        "gamma": "385.324353066288",
+        "Rme": "21.4052355072464",
+        "Mpow": "4.6265792446738",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCNCEENNENNEECCCEENCNCCENNNNCNNNCCCCNNNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

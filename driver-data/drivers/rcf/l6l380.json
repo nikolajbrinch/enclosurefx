@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "RCF",
+  "model": "L6L380",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "RCF",
+          "model": "L6L380"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "131.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "3.3",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "10.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "10",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.15",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.76",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "127",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "120",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "6.5",
+        "USPL [dB]": "96.3",
+        "BL²/Re": "20.05"
+      }
+    }
+  ],
+  "rejected": []
+}

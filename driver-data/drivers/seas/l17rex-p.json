@@ -1,0 +1,189 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "L17REX/P",
+  "aliases": [
+    "L17REX-P"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "L17REX/P"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.7"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "20.8",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.65",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "9.2",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "14.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.4",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "120",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Vintage",
+        "Size [in]": "6.5",
+        "USPL [dB]": "89.5",
+        "BL²/Re": "13.88"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Seas  L17REX-P.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.7"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.248"
+        },
+        "vas": {
+          "value": "0.0208",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0009",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "9.18142",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0164",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0010183",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.35743",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.012",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.008",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Seas of Norway",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "40-2500Hz",
+        "DateAdded": "20040403",
+        "DateModified": "20040403",
+        "Znom": "8",
+        "SPL": "88.32",
+        "Vd": "0.0001",
+        "no": "0.004138",
+        "Dd": "0.123698247396495",
+        "EBP": "134.48",
+        "numVC": "1",
+        "SPLmax": "105.32",
+        "SPLmaxLF": "80.21",
+        "USPL": "89.5",
+        "gamma": "561.39214",
+        "Rme": "13.81943",
+        "Mpow": "3.71745",
+        "Gloss": "0.020415",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.0038",
+        "Depth": "0.0677",
+        "Magnet": "0.11",
+        "Outer": "0.1704"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,102 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Precision Devices",
+  "model": "PD.1550",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Precision Devices PD.1550.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.55"
+        },
+        "qes": {
+          "value": "0.22"
+        },
+        "qts": {
+          "value": "0.212"
+        },
+        "vas": {
+          "value": "0.242",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "26.3334",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1224",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002154",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.295",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.089",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.008",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "The PD.1550 is a high power, high efficiency cone transducer designed specifically to provide powerful and accurate bass frequencies with minimal distortion and power compression.¤¤Research has resulted in the development of an advanced magnetic assembly which incorporates a composite alloy and steel pole piece giving a uniform and stable magnetic field, improving linear excursion and providing an efficient thermal path to dissipate the heat produced by the voice coil. The motor assembly generates a BL product of 26T/M which is exceptional for a transducer of this type. It is this approach which contributes to the speed, accuracy and fidelity of the unit and maintains control of the cone under the most demanding operating conditions.¤¤Manufacturing tolerances are extremely high and are combined with stringent quality control procedures whilst each component of the PD.1550 is selected to give exemplary electro-acoustic performance and long term reliability in all types of professional applications.¤¤The PD.1550 is suitable for both sound reinforcement and high power studio monitors in a variety of enclosure types since it allows enclosure designers considerably more freedom with specialised loading techniques without having to make the allowances for physical characteristics or power handling limitations which are typically the result of more traditional designs.",
+        "DateAdded": "20040418",
+        "DateModified": "20040418",
+        "Znom": "8",
+        "SPL": "97.19",
+        "Vd": "0.00071",
+        "no": "0.031869",
+        "Dd": "0.336550673101346",
+        "EBP": "140.91",
+        "numVC": "1",
+        "SPLmax": "121.18",
+        "SPLmaxLF": "97.61",
+        "USPL": "98.16",
+        "gamma": "215.17507",
+        "Rme": "108.35123",
+        "Mpow": "10.40919",
+        "Gloss": "0.032311",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.381000762001524"
+      }
+    }
+  ],
+  "rejected": []
+}

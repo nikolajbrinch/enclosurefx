@@ -1,0 +1,96 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "beefy",
+  "aliases": [
+    "12in beefy woofer"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt-measurement",
+  "datasets": [
+    {
+      "id": "matt-measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Eminence Magnum-12.wdr",
+        "sidecar": "sources/matt/WT3 Eminence Magnum-12_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "8.563"
+        },
+        "re": {
+          "value": "7.171",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0029",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "20.31",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.08717",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000231",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.05147",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.007",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "350",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20150712",
+        "DateModified": "20150712",
+        "Znom": "10",
+        "SPL": "92.628529664131",
+        "Vd": "0.00036029",
+        "no": "0.0111533651461144",
+        "Dd": "0.255995389348165",
+        "EBP": "105.025125691686",
+        "numVC": "1",
+        "SPLmax": "115.069210107634",
+        "SPLmaxLF": "91.6975247452945",
+        "USPL": "93.1084611495996",
+        "gamma": "232.993002179649",
+        "Rme": "57.5228141123971",
+        "Mpow": "7.5843796128884",
+        "Gloss": "0.0282099074565",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

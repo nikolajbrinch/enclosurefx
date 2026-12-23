@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "BMS",
+  "model": "12S305",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "BMS",
+          "model": "12S305"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.8"
+        },
+        "qes": {
+          "value": "0.278"
+        },
+        "qts": {
+          "value": "0.265"
+        },
+        "vas": {
+          "value": "82",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.7",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "20.14",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "95",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.218",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.6",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "515",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "800",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "94.7",
+        "BL²/Re": "75.11",
+        "Revision": "2013-04",
+        "Updated": "2018-06-26/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

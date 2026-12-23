@@ -1,0 +1,184 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "15K200",
+  "aliases": [
+    "15 K200"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Beyma",
+          "model": "15K200"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "27.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "13.71"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "345",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.7",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "20.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "106",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.32",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.33",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "880",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "15",
+        "USPL [dB]": "97.2",
+        "BL²/Re": "66.71"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Beyma 15 K200.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "9.01"
+        },
+        "qes": {
+          "value": "0.272"
+        },
+        "qts": {
+          "value": "0.264"
+        },
+        "vas": {
+          "value": "0.345",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0017",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "20.84989",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1106",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0003141",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.08311",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.088",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0075",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Acoustica Beyma",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "25-2000Hz",
+        "DateAdded": "20040331",
+        "DateModified": "20040331",
+        "Znom": "8",
+        "SPL": "96.01",
+        "Vd": "0.00066",
+        "no": "0.024279",
+        "Dd": "0.334772669545339",
+        "EBP": "99.26",
+        "numVC": "1",
+        "SPLmax": "117.78",
+        "SPLmaxLF": "96.96",
+        "USPL": "97.05",
+        "gamma": "188.45663",
+        "Rme": "69.00287",
+        "Mpow": "8.3068",
+        "Gloss": "0.045433",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.388"
+      }
+    }
+  ],
+  "rejected": []
+}

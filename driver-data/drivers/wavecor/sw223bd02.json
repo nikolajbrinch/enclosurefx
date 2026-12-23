@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Wavecor",
+  "model": "SW223BD02",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Wavecor",
+          "model": "SW223BD02"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.7"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "28",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "11",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "97",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.47",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.32",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "206",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11.7",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "8",
+        "USPL [dB]": "85.2",
+        "BL²/Re": "34.57",
+        "Updated": "2016-03-25/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

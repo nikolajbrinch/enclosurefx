@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "GS",
+  "model": "12S",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/GS 12S.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.91"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.495"
+        },
+        "vas": {
+          "value": "0.0671108631816213",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00137",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "13.51055",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1168",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001854",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "5.11172",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0505161290322581",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.007",
+          "unit": "m"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong",
+        "DateAdded": "20040127",
+        "DateModified": "20040127",
+        "Znom": "4",
+        "SPL": "88.92",
+        "Vd": "0.00035",
+        "no": "0.004747",
+        "Dd": "0.253492506985014",
+        "EBP": "62.18",
+        "numVC": "1",
+        "SPLmaxLF": "91.53",
+        "USPL": "91.93",
+        "gamma": "115.67253",
+        "Rme": "45.63375",
+        "Mpow": "6.75528",
+        "Gloss": "0.03034",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

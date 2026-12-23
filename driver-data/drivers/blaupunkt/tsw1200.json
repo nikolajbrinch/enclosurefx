@@ -1,0 +1,102 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Blaupunkt",
+  "model": "TSw1200",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Blaupunkt TSw1200.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.06"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.347"
+        },
+        "vas": {
+          "value": "0.118364307214843",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.69",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "13.88155",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1263",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0003208",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.88773",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.051",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0056",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Bosch",
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040325",
+        "DateModified": "20040325",
+        "Znom": "4",
+        "SPL": "88.91",
+        "Vd": "0.0003",
+        "no": "0.004733",
+        "Dd": "0.254762509525019",
+        "EBP": "65.79",
+        "numVC": "1",
+        "SPLmax": "108.92",
+        "SPLmaxLF": "89.68",
+        "USPL": "92.27",
+        "gamma": "109.88153",
+        "Rme": "52.22153",
+        "Mpow": "7.22645",
+        "Gloss": "0.070973",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.304800609601219"
+      }
+    }
+  ],
+  "rejected": []
+}

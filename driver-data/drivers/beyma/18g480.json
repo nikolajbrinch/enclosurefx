@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "18G480",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Beyma",
+          "model": "18G480"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.05"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "440",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "26.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "175",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.22",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.68",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1200",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "800",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Size [in]": "18",
+        "USPL [dB]": "97.5",
+        "BL²/Re": "107.22"
+      }
+    }
+  ],
+  "rejected": []
+}

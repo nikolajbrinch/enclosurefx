@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "ESS",
+  "model": "AMT1",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "ESS",
+          "model": "AMT1"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "1500",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10"
+        },
+        "qes": {
+          "value": "20"
+        },
+        "qts": {
+          "value": "6.67"
+        },
+        "vas": {
+          "value": "0.4",
+          "unit": "l"
+        },
+        "re": {
+          "value": "4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "0.56",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.068",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.157",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "65",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "20",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "4.1",
+        "Z10k [ohm]": "4.2",
+        "USPL [dB]": "103.3",
+        "BL²/Re": "0.08",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

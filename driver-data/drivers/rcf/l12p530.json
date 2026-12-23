@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "RCF",
+  "model": "L12P530",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "RCF",
+          "model": "L12P530"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "52",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.8"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "66",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.86",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "16.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "55.82",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.17",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.14",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "530",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "12",
+        "USPL [dB]": "98.1",
+        "BL²/Re": "50.83"
+      }
+    }
+  ],
+  "rejected": []
+}

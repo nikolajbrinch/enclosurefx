@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Acoustics",
+  "model": "SB29SWNRX-S75-6",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "SB Acoustics",
+          "model": "SB29SWNRX-S75-6"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "20",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.5"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "66",
+          "unit": "l"
+        },
+        "re": {
+          "value": "4.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "15.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "132",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.483",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.66",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "312",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "10",
+        "Beta": "0",
+        "USPL [dB]": "86.8",
+        "BL²/Re": "52.7",
+        "Updated": "2016-03-05/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

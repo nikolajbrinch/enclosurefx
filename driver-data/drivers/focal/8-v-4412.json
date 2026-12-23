@@ -1,0 +1,91 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Focal",
+  "model": "8 V 4412",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Focal",
+          "model": "8 V 4412"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "27.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.9"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "105.9",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.9",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "9.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "22",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.5",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.31",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "221.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "125",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "Beta": "0",
+        "USPL [dB]": "90.4",
+        "BL²/Re": "11.48"
+      }
+    }
+  ],
+  "rejected": []
+}

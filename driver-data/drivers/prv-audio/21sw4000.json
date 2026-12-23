@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PRV Audio",
+  "model": "21SW4000",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/PRV Audio 21SW4000.wdr",
+        "sidecar": "sources/matt/PRV Audio 21SW4000_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "13.918"
+        },
+        "qes": {
+          "value": "0.279"
+        },
+        "vas": {
+          "value": "0.2076",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "4.4",
+          "unit": "ohm"
+        },
+        "sd": {
+          "value": "0.1661",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.014",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "2000",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "bl",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130904",
+        "DateModified": "20130904",
+        "Znom": "6",
+        "SPL": "96.0256426745471",
+        "Vd": "0.0023254",
+        "no": "0.0243846890380253",
+        "Dd": "0.459875079103565",
+        "EBP": "115.770609318996",
+        "numVC": "1",
+        "SPLmax": "126.035942631187",
+        "SPLmaxLF": "107.894433942599",
+        "USPL": "98.626844620171",
+        "gamma": "83.6218055868382",
+        "Rme": "332.943062409289",
+        "Mpow": "18.2467274438264",
+        "Gloss": "0.0170070057490886",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECENNNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

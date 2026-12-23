@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "CD22RN4X",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "CD22RN4X"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "20",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.28"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "108",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.47",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "11.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "41.6",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.5",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.67",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "230",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "8",
+        "Z1k [ohm]": "18.7",
+        "Z10k [ohm]": "93",
+        "USPL [dB]": "88.4",
+        "BL²/Re": "21.3",
+        "Revision": "Jul 2007-1",
+        "Updated": "2016-02-27/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

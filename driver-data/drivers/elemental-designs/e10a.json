@@ -1,0 +1,106 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Elemental Designs",
+  "model": "e10a",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Elemental Designs e10a.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": null
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.615"
+        },
+        "qes": {
+          "value": "0.457"
+        },
+        "qts": {
+          "value": "0.406"
+        },
+        "vas": {
+          "value": "0.0201",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "1.65",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "10.8073",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.143",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001367",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "8.94767",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0322",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.015",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020523",
+        "DateModified": "20020523",
+        "Znom": "2",
+        "SPL": "85.16",
+        "Vd": "0.000483",
+        "no": "0.001996",
+        "Dd": "0.2025",
+        "EBP": "78.77",
+        "numVC": "2",
+        "SPLmax": "109.15",
+        "SPLmaxLF": "94.24",
+        "USPL": "92.02",
+        "gamma": "75.57553",
+        "Rme": "70.78652",
+        "Mpow": "8.41347",
+        "Gloss": "0.012778",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Basket": "0.235",
+        "Vcd": "0.063"
+      }
+    }
+  ],
+  "rejected": []
+}

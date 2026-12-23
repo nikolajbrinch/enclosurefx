@@ -1,0 +1,98 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Excedio",
+  "model": "ED-6015",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Excedio ED-6015.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52.56",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.606"
+        },
+        "qes": {
+          "value": "0.606"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "0.0150928650108878",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.20735",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0138",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0006634",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.84222",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0126645161290323",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "90",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "Myself measured.",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "4",
+        "SPL": "87.62",
+        "no": "0.003517",
+        "Dd": "0.127000254000508",
+        "EBP": "86.73",
+        "numVC": "1",
+        "SPLmax": "104.16",
+        "USPL": "91.09",
+        "gamma": "376.74569",
+        "Rme": "7.53236",
+        "Mpow": "2.74451",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.008",
+        "Depth": "0.0685",
+        "Magnet": "0.1",
+        "Outer": "0.165"
+      }
+    }
+  ],
+  "rejected": []
+}

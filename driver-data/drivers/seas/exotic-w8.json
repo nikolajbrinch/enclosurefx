@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "Exotic W8",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "Exotic W8"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.1"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "78",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.43",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "9.2",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "13.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.2",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.7",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "212",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "8",
+        "Z1k [ohm]": "8.8",
+        "Z10k [ohm]": "21.1",
+        "USPL [dB]": "94.9",
+        "BL²/Re": "14.11",
+        "Revision": "Dec 2008-1",
+        "Updated": "2016-02-27/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

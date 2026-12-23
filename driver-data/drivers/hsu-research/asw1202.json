@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "HSU Research",
+  "model": "ASW1202",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/HSU Research ASW1202.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.313"
+        },
+        "vas": {
+          "value": "0.14",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.25",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "13.20296",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1262",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0003794",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.55909",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.051",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.013",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020401",
+        "DateModified": "20020401",
+        "Znom": "4",
+        "SPL": "89.03",
+        "Vd": "0.000663",
+        "no": "0.004872",
+        "Dd": "0.2548",
+        "EBP": "67.65",
+        "numVC": "1",
+        "SPLmax": "110.01",
+        "SPLmaxLF": "96.99",
+        "USPL": "92.95",
+        "gamma": "104.62631",
+        "Rme": "53.63634",
+        "Mpow": "7.32368",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

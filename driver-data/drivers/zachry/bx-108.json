@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Zachry",
+  "model": "BX 108",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Zachry",
+          "model": "BX 108"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "40.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.42"
+        },
+        "qes": {
+          "value": "0.73"
+        },
+        "qts": {
+          "value": "0.6"
+        },
+        "vas": {
+          "value": "56.8",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.4",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.34",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "22.69",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.67",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.7",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "246",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "92.7",
+        "BL²/Re": "7.92"
+      }
+    }
+  ],
+  "rejected": []
+}

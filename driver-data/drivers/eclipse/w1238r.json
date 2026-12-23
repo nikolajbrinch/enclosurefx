@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eclipse",
+  "model": "W1238R",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eclipse",
+          "model": "W1238R"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "18",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.65"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "250",
+          "unit": "l"
+        },
+        "re": {
+          "value": "4.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.7",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.66",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "19.28",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "4.1",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.29",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "209.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "90.9",
+        "BL²/Re": "6.82"
+      }
+    }
+  ],
+  "rejected": []
+}

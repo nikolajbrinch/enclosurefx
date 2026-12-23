@@ -1,0 +1,180 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Zachry",
+  "model": "25 K 40",
+  "aliases": [
+    "25K40"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Zachry",
+          "model": "25 K 40"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.71"
+        },
+        "qes": {
+          "value": "0.95"
+        },
+        "qts": {
+          "value": "0.7"
+        },
+        "vas": {
+          "value": "102.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.42",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "4.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "22.74",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.63",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.21",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "340",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "10",
+        "USPL [dB]": "95",
+        "BL²/Re": "6.33"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Zachry 25K40.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42.36",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.72"
+        },
+        "qes": {
+          "value": "0.954"
+        },
+        "qts": {
+          "value": "0.706"
+        },
+        "vas": {
+          "value": "0.10194",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00025",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "4.501",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0227",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000622",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.22078",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.034",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0017",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020422",
+        "DateModified": "20020422",
+        "Znom": "4",
+        "SPL": "91.13",
+        "Vd": "5.9E-5",
+        "no": "0.007899",
+        "Dd": "0.2081",
+        "EBP": "44.39",
+        "numVC": "1",
+        "Hc": "0.0115",
+        "Hg": "0.008",
+        "SPLmax": "109.89",
+        "SPLmaxLF": "76.05",
+        "USPL": "95.11",
+        "gamma": "198.28194",
+        "Rme": "6.33094",
+        "Mpow": "2.51614",
+        "Mcost": "7.71583",
+        "Gloss": "0.079106",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

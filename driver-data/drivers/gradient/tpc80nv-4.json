@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Gradient",
+  "model": "TPC80NV-4",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Gradient",
+          "model": "TPC80NV-4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "93",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.63"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "1.9",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "3.66",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "2.6",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.108",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.588",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "35",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "4",
+        "Z10k [ohm]": "6",
+        "USPL [dB]": "91.9",
+        "BL²/Re": "4.06",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

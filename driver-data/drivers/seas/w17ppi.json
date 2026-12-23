@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "W17PPI",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "W17PPI"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.31"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "34.9",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "6.64",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "11",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.595",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.005",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "125",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "75",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "9",
+        "Z10k [ohm]": "20",
+        "USPL [dB]": "91",
+        "BL²/Re": "7.74",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,188 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "P14RC/TV",
+  "aliases": [
+    "P14RC-TV"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "P14RC/TV"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.35"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.21"
+        },
+        "vas": {
+          "value": "18.9",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "6.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "7.51",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "2.1",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.4",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "80",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Vintage",
+        "Size [in]": "5.25",
+        "Z1k [ohm]": "7.3",
+        "Z10k [ohm]": "22.2",
+        "USPL [dB]": "90.3",
+        "BL²/Re": "7.41"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Seas  P14RC-TV.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.35"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.211"
+        },
+        "vas": {
+          "value": "0.0189",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00065",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "6.60121",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0076",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0020818",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.41572",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.008",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.006",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Seas of Norway",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "45-4000Hz",
+        "DateAdded": "20040331",
+        "DateModified": "20040331",
+        "Znom": "8",
+        "SPL": "88.88",
+        "Vd": "5E-5",
+        "no": "0.004705",
+        "Dd": "0.100838201676403",
+        "EBP": "160",
+        "numVC": "1",
+        "SPLmax": "103.66",
+        "SPLmaxLF": "74.19",
+        "USPL": "90.36",
+        "gamma": "868.06332",
+        "Rme": "7.6449",
+        "Mpow": "2.76494",
+        "Gloss": "0.025876",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.1332"
+      }
+    }
+  ],
+  "rejected": []
+}

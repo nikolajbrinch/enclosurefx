@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "RCF",
+  "model": "L18/851K",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "RCF",
+          "model": "L18/851K"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "200",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "21.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "128",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.13",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.19",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1041",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "18",
+        "USPL [dB]": "98.3",
+        "BL²/Re": "82.61"
+      }
+    }
+  ],
+  "rejected": []
+}

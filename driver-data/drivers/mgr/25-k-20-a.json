@@ -1,0 +1,85 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "MGR",
+  "model": "25 K 20 A",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "MGR",
+          "model": "25 K 20 A"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.1",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.63"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "183.4",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.27",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "25.26",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.36",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "356",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "125",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "10",
+        "USPL [dB]": "94.6",
+        "BL²/Re": "10.98"
+      }
+    }
+  ],
+  "rejected": []
+}

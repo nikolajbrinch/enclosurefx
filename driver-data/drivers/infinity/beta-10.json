@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Infinity",
+  "model": "Beta 10",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Infinity Beta 10.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.08"
+        },
+        "qes": {
+          "value": "0.2"
+        },
+        "qts": {
+          "value": "0.195"
+        },
+        "vas": {
+          "value": "0.077",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "2.8",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "14.30922",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.097",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004534",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.81006",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0346",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.01",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020329",
+        "DateModified": "20020329",
+        "Znom": "4",
+        "SPL": "89.29",
+        "Vd": "0.000346",
+        "no": "0.005176",
+        "Dd": "0.2099",
+        "EBP": "120",
+        "numVC": "1",
+        "SPLmax": "110.27",
+        "SPLmaxLF": "91.35",
+        "USPL": "93.85",
+        "gamma": "147.53777",
+        "Rme": "73.12634",
+        "Mpow": "8.55139",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

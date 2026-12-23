@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W3-1364SA",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Tang Band",
+          "model": "W3-1364SA"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "105",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.48"
+        },
+        "qes": {
+          "value": "0.77"
+        },
+        "qts": {
+          "value": "0.59"
+        },
+        "vas": {
+          "value": "1.88",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.008",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "3.15",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "1.75",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.296",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.472",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "32",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "12",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "F",
+        "Status": "Active",
+        "Size [in]": "3",
+        "Beta": "0",
+        "USPL [dB]": "87.3",
+        "BL²/Re": "1.5",
+        "Updated": "2022-11-08/Janne Panu"
+      }
+    }
+  ],
+  "rejected": []
+}

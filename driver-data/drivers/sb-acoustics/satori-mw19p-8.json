@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Acoustics",
+  "model": "SATORI MW19P-8",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "SB Acoustics",
+          "model": "SATORI MW19P-8"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.06"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "48",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.2",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "17.49",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.371",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.88",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "158",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.7",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "WM",
+        "Status": "Active",
+        "Size [in]": "7.5",
+        "Beta": "0",
+        "USPL [dB]": "89.9",
+        "BL²/Re": "10.14",
+        "Updated": "2017-06-09/Damian Demendecki"
+      }
+    }
+  ],
+  "rejected": []
+}

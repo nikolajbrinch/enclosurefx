@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Vifa",
+  "model": "CSC 165 C",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Vifa CSC 165 C.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "71.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.46"
+        },
+        "qes": {
+          "value": "0.71"
+        },
+        "qts": {
+          "value": "0.589"
+        },
+        "vas": {
+          "value": "0.0083",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.81585",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0172",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002861",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.23896",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0143",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040408",
+        "DateModified": "20040408",
+        "Znom": "4",
+        "SPL": "88.4",
+        "no": "0.004208",
+        "Dd": "0.13487426974854",
+        "EBP": "101.13",
+        "numVC": "1",
+        "SPLmax": "107.16",
+        "USPL": "92.52",
+        "gamma": "338.6838",
+        "Rme": "10.91101",
+        "Mpow": "3.30318",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

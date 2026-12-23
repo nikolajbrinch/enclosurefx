@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "FTR15-3070E",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "FTR15-3070E"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "45.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.409"
+        },
+        "qes": {
+          "value": "0.426"
+        },
+        "qts": {
+          "value": "0.379"
+        },
+        "vas": {
+          "value": "145.75",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.52",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.21",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "17.87",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "85.53",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.14",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "7.23",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "855.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.75",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "Beta": "0",
+        "USPL [dB]": "98.8",
+        "BL²/Re": "57.85",
+        "Updated": "2024-10-18/Celestion"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W6-1674",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Tang Band",
+          "model": "W6-1674"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "47",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.72"
+        },
+        "qes": {
+          "value": "0.5"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "17.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.48",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "16",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.715",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.004",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "133",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8.5",
+        "Z10k [ohm]": "26",
+        "USPL [dB]": "89",
+        "BL²/Re": "9.48",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

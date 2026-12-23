@@ -1,0 +1,190 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "L15RLY/P",
+  "aliases": [
+    "L15RLY-P"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "L15RLY/P"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.1"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "12",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.84",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "8.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.6",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.12",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "75",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "80",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "5.25",
+        "Z1k [ohm]": "8.1",
+        "Z10k [ohm]": "22.1",
+        "USPL [dB]": "87.4",
+        "BL²/Re": "5.91",
+        "Revision": "Jul 2007-1",
+        "Updated": "2016-02-27/Datasheet Import"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Seas  L15RLY-P.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.51"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.364"
+        },
+        "vas": {
+          "value": "0.012",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00061",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "5.3177",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.008",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0015039",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.52356",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0075",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.01",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "80",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Seas of Norway",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "43-300Hz",
+        "DateAdded": "20040330",
+        "DateModified": "20040330",
+        "Znom": "8",
+        "SPL": "85.9",
+        "Vd": "8E-5",
+        "no": "0.002367",
+        "Dd": "0.0977901955803912",
+        "EBP": "95.83",
+        "numVC": "1",
+        "SPLmax": "101.93",
+        "SPLmaxLF": "78.07",
+        "USPL": "87.22",
+        "gamma": "668.07401",
+        "Rme": "4.79287",
+        "Mpow": "2.18926",
+        "Gloss": "0.011739",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.146"
+      }
+    }
+  ],
+  "rejected": []
+}

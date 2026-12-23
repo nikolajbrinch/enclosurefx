@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Focal",
+  "model": "6 W 4359",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Focal",
+          "model": "6 W 4359"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.9"
+        },
+        "qes": {
+          "value": "0.21"
+        },
+        "qts": {
+          "value": "0.2"
+        },
+        "vas": {
+          "value": "58",
+          "unit": "l"
+        },
+        "re": {
+          "value": "4.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "6.44",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "11.4",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "2.651",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.714",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "125",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.15",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "7",
+        "Z10k [ohm]": "24",
+        "USPL [dB]": "93.1",
+        "BL²/Re": "9.87",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

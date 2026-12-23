@@ -1,0 +1,102 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fostex",
+  "model": "F200A",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Fostex F200A.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.63"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.317"
+        },
+        "vas": {
+          "value": "0.09896",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "7.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.89681",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0163",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0017251",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.1693",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0201096774193548",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.002",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "27",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "fo-20Khz",
+        "DateAdded": "20040415",
+        "DateModified": "20040415",
+        "Znom": "8",
+        "SPL": "90.74",
+        "Vd": "2.83168199078571E-5",
+        "no": "0.007218",
+        "Dd": "0.16002032004064",
+        "EBP": "83.33",
+        "numVC": "1",
+        "SPLmax": "102.05",
+        "SPLmaxLF": "72.65",
+        "USPL": "91.14",
+        "gamma": "484.02733",
+        "Rme": "8.54241",
+        "Mpow": "2.92274",
+        "Gloss": "0.138003",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.213"
+      }
+    }
+  ],
+  "rejected": []
+}

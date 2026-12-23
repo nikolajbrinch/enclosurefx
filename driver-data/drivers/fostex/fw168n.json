@@ -1,0 +1,174 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fostex",
+  "model": "FW168N",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fostex",
+          "model": "FW168N"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "16"
+        },
+        "qes": {
+          "value": "0.17"
+        },
+        "qts": {
+          "value": "0.17"
+        },
+        "vas": {
+          "value": "14",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "15.51",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "27.6",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.574",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.433",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "132",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "34",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "10",
+        "Z10k [ohm]": "16",
+        "USPL [dB]": "90.5",
+        "BL²/Re": "40.77",
+        "Updated": "2017-07-01/Data import"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Fostex  FW168N.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "15.67"
+        },
+        "qes": {
+          "value": "0.17"
+        },
+        "qts": {
+          "value": "0.168"
+        },
+        "vas": {
+          "value": "0.01425",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "15.56699",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0278",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0005698",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.44559",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0132774193548387",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0005",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "34",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "fo-9Khz",
+        "DateAdded": "20040416",
+        "DateModified": "20040416",
+        "Znom": "8",
+        "SPL": "89.33",
+        "no": "0.005217",
+        "Dd": "0.13004826009652",
+        "EBP": "235.29",
+        "numVC": "1",
+        "SPLmax": "101.64",
+        "SPLmaxLF": "57.01",
+        "USPL": "90.66",
+        "gamma": "560.3229",
+        "Rme": "41.07307",
+        "Mpow": "6.40883",
+        "Gloss": "0.310507",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.19"
+      }
+    }
+  ],
+  "rejected": []
+}

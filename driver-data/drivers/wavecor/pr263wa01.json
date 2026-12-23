@@ -1,0 +1,68 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Wavecor",
+  "model": "PR263WA01",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Wavecor",
+          "model": "PR263WA01"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "18.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "26"
+        },
+        "vas": {
+          "value": "40.3",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "255",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.29",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.14",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "314",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "30",
+          "unit": "mm"
+        }
+      },
+      "extra": {
+        "Type": "PR",
+        "Status": "Active",
+        "Size [in]": "10",
+        "Updated": "2016-03-25/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

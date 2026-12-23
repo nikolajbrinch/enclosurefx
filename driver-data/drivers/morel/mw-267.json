@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Morel",
+  "model": "MW 267",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Morel",
+          "model": "MW 267"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.08"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "113",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.16",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "24",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.7",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.82",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "219",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "180",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "89.4",
+        "BL²/Re": "9.7"
+      }
+    }
+  ],
+  "rejected": []
+}

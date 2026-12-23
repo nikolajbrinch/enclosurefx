@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Kicker",
+  "model": "S12L72",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Kicker S12L72.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": null
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.319"
+        },
+        "qes": {
+          "value": "0.593"
+        },
+        "qts": {
+          "value": "0.561"
+        },
+        "vas": {
+          "value": "0.06887",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "0.906",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00194",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "8.1765",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2231",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001166",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.23835",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0645",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0132",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "750",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020324",
+        "DateModified": "20020324",
+        "Znom": "2",
+        "SPL": "87.51",
+        "Vd": "0.000851",
+        "no": "0.00343",
+        "Dd": "0.2866",
+        "EBP": "52.61",
+        "numVC": "2",
+        "SPLmax": "113.26",
+        "SPLmaxLF": "99.17",
+        "USPL": "96.97",
+        "gamma": "36.64948",
+        "Rme": "73.75294",
+        "Mpow": "8.58795",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "Ultimax UM12-22 DVC",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dayton Audio",
+          "model": "Ultimax UM12-22 DVC"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.62"
+        },
+        "qes": {
+          "value": "0.71"
+        },
+        "qts": {
+          "value": "0.59"
+        },
+        "vas": {
+          "value": "46.8",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.25",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "14.2",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "270",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.138",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "12.16",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "491",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "19",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "86.7",
+        "BL²/Re": "63.01",
+        "Updated": "2017-06-09/Damian Demendecki"
+      }
+    }
+  ],
+  "rejected": []
+}

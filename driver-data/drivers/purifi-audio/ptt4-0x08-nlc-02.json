@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Purifi Audio",
+  "model": "PTT4.0X08-NLC-02",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Purifi Audio",
+          "model": "PTT4.0X08-NLC-02"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.6"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "5.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.52",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "12",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.21",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.68",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "56.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "4",
+        "Beta": "0",
+        "USPL [dB]": "82.8",
+        "BL²/Re": "7.54",
+        "Revision": "(1.00) July 2022",
+        "Updated": "2023-05-06/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

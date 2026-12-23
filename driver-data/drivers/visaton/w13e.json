@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Visaton",
+  "model": "W13E",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Visaton",
+          "model": "W13E"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "83",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.52"
+        },
+        "qes": {
+          "value": "1.56"
+        },
+        "qts": {
+          "value": "1.08"
+        },
+        "vas": {
+          "value": "7.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "3.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "5.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.734",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.74",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "86.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "40",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "5.25",
+        "USPL [dB]": "86.7",
+        "BL²/Re": "1.68",
+        "Revision": "01.10.2015",
+        "Updated": "2016-03-04/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

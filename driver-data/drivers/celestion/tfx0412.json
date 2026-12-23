@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "TFX0412",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "TFX0412"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "95",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.184"
+        },
+        "qes": {
+          "value": "0.665"
+        },
+        "qts": {
+          "value": "0.589"
+        },
+        "vas": {
+          "value": "2.18",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.34",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "5.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.478",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.674",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "56.75",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "C",
+        "Status": "Active",
+        "Size [in]": "4",
+        "Beta": "0",
+        "USPL [dB]": "88",
+        "BL²/Re": "5.21",
+        "Updated": "2024-10-18/Celestion"
+      }
+    }
+  ],
+  "rejected": []
+}

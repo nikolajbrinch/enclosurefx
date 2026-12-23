@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Bravox",
+  "model": "EXS10D-2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Bravox EXS10D-2.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": null
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.75"
+        },
+        "qes": {
+          "value": "0.5"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "0.045",
+          "unit": "m3"
+        },
+        "mms": {
+          "value": "0.1169",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002407",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.83235",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0363",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.011",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040424",
+        "DateModified": "20040424",
+        "Znom": "2",
+        "SPL": "85.89",
+        "Vd": "0.0004",
+        "no": "0.002363",
+        "Dd": "0.21488442976886",
+        "EBP": "60",
+        "numVC": "2",
+        "SPLmax": "108.91",
+        "SPLmaxLF": "92.59",
+        "Gloss": "0.025091",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.254000508001016"
+      }
+    }
+  ],
+  "rejected": []
+}

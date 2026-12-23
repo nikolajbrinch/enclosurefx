@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "800GTI",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "JBL",
+          "model": "800GTI"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "67",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.8"
+        },
+        "qes": {
+          "value": "0.6"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "vas": {
+          "value": "7.8",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "9.54",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "40.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.139",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.554",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "200",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "4",
+        "Z10k [ohm]": "10",
+        "USPL [dB]": "91.9",
+        "BL²/Re": "28.44",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

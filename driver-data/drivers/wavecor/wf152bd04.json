@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Wavecor",
+  "model": "WF152BD04",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Wavecor",
+          "model": "WF152BD04"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "51",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.3"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "11.4",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.15",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.3",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "10.6",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.93",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.46",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "93",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "5.25",
+        "USPL [dB]": "88.8",
+        "BL²/Re": "8.46",
+        "Updated": "2016-03-25/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

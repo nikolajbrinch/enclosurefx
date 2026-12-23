@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Visaton",
+  "model": "W200-4",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Visaton",
+          "model": "W200-4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "49",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.81"
+        },
+        "qes": {
+          "value": "0.62"
+        },
+        "qts": {
+          "value": "0.51"
+        },
+        "vas": {
+          "value": "45",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "4.73",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "14.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.75",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.541",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "207",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "50",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "5",
+        "Z10k [ohm]": "16",
+        "USPL [dB]": "95.3",
+        "BL²/Re": "6.99",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

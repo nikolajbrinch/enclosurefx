@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Morel",
+  "model": "MW 144",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Morel",
+          "model": "MW 144"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.71"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "12.4",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "6.05",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "11.4",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.093",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.892",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "90",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "6",
+        "Z10k [ohm]": "15",
+        "USPL [dB]": "87.8",
+        "BL²/Re": "7.04",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

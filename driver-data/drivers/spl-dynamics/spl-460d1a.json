@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SPL Dynamics",
+  "model": "SPL-460D1A",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "SPL Dynamics",
+          "model": "SPL-460D1A"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.14",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.809"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.386"
+        },
+        "vas": {
+          "value": "145.6",
+          "unit": "l"
+        },
+        "re": {
+          "value": "1.5",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "16.92",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "437",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.0481",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "23.612",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1464",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "18",
+        "Beta": "0",
+        "USPL [dB]": "98.6",
+        "BL²/Re": "190.86",
+        "Updated": "2022-11-08/Janne Panu"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "15G40",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Beyma",
+          "model": "15G40"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "128",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.7",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "23.3",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "126",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.133",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.8",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "830",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "700",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "Z1k [ohm]": "20",
+        "Z10k [ohm]": "80",
+        "USPL [dB]": "96.6",
+        "BL²/Re": "92.02",
+        "Updated": "2016-03-01/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

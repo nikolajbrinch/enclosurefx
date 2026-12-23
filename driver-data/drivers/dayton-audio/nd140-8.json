@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "ND140-8",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dayton Audio",
+          "model": "ND140-8"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "56.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.01"
+        },
+        "qes": {
+          "value": "0.79"
+        },
+        "qts": {
+          "value": "0.68"
+        },
+        "vas": {
+          "value": "7.74",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.44",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "6.05",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "10.4",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.76",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.74",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "86.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "40",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "5.25",
+        "USPL [dB]": "84.6",
+        "BL²/Re": "4.69",
+        "Updated": "2017-11-09/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Gradient",
+  "model": "W148-8",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Gradient",
+          "model": "W148-8"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "53",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.13"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "12.6",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "6.4",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.406",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.003",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "80",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "40",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8",
+        "Z10k [ohm]": "14",
+        "USPL [dB]": "87.8",
+        "BL²/Re": "3.68",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

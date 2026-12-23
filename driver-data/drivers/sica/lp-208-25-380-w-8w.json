@@ -1,0 +1,110 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Sica",
+  "model": "LP 208.25/380 W 8W",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Sica LP 208.25_380 W 8W.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "49.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.2"
+        },
+        "qes": {
+          "value": "0.51"
+        },
+        "qts": {
+          "value": "0.464"
+        },
+        "vas": {
+          "value": "0.0298",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.23",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0018",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "9.2166",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0222",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004596",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.33727",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.02138",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.005",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "40",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "General Purpose Woofer¤Ref. # Z004290",
+        "DateAdded": "20040420",
+        "DateModified": "20040420",
+        "Znom": "8",
+        "SPL": "90.62",
+        "Vd": "0.00011",
+        "no": "0.007018",
+        "Dd": "0.16510033020066",
+        "EBP": "97.65",
+        "numVC": "1",
+        "SPLmax": "103.64",
+        "SPLmaxLF": "81.14",
+        "USPL": "91.71",
+        "gamma": "414.72141",
+        "Rme": "13.63494",
+        "Mpow": "3.69255",
+        "Gloss": "0.020032",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Depth": "0.0786",
+        "MagDepth": "0.032",
+        "Magnet": "0.086",
+        "Basket": "0.183",
+        "Outer": "0.208"
+      }
+    }
+  ],
+  "rejected": []
+}

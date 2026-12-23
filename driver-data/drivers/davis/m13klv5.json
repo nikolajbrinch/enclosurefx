@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Davis",
+  "model": "M13KLV5",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Davis",
+          "model": "M13KLV5"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "59",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.57"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "6.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.74",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "10",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.725",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.668",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "80",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "50",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8",
+        "Z10k [ohm]": "22",
+        "USPL [dB]": "89.1",
+        "BL²/Re": "10.33",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

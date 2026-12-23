@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W3-871SC",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Tang Band",
+          "model": "W3-871SC"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "110",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.4"
+        },
+        "qes": {
+          "value": "0.71"
+        },
+        "qts": {
+          "value": "0.59"
+        },
+        "vas": {
+          "value": "1.65",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.75",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "3.51",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "2",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.133",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.376",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "32",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "12",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "F",
+        "Status": "Active",
+        "Size [in]": "3",
+        "Beta": "0",
+        "USPL [dB]": "87.7",
+        "BL²/Re": "1.87",
+        "Updated": "2022-11-08/Janne Panu"
+      }
+    }
+  ],
+  "rejected": []
+}

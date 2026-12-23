@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Skaaning",
+  "model": "SK170-308",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Skaaning",
+          "model": "SK170-308"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "36.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.7"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "47.66",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.49",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.24",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.44",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "15.98",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.2",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.16",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "170",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "7.5",
+        "USPL [dB]": "91.8",
+        "BL²/Re": "10.08"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,109 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Soundstream",
+  "model": "SPL 10",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Soundstream SPL 10.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": null
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.31"
+        },
+        "qes": {
+          "value": "0.564"
+        },
+        "qts": {
+          "value": "0.528"
+        },
+        "vas": {
+          "value": "0.04238",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "1.53",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0012",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "7.11499",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.09",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002584",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.24561",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.034",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0066",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020324",
+        "DateModified": "20020324",
+        "Znom": "2",
+        "SPL": "86.35",
+        "fLe": "1000",
+        "KLe": "0.09512",
+        "Vd": "0.000224",
+        "no": "0.002626",
+        "Dd": "0.2081",
+        "EBP": "58.51",
+        "numVC": "2",
+        "SPLmax": "107.33",
+        "SPLmaxLF": "87.58",
+        "USPL": "93.54",
+        "gamma": "79.05545",
+        "Rme": "33.08699",
+        "Mpow": "5.75213",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

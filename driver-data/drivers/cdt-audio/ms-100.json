@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "CDT Audio",
+  "model": "MS-100",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/CDT Audio MS-100.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "15.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.95"
+        },
+        "qes": {
+          "value": "0.298"
+        },
+        "qts": {
+          "value": "0.281"
+        },
+        "vas": {
+          "value": "0.13145",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.25",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0022",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "12.04",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1382",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0007831",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.68353",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0344",
+          "unit": "m2"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020225",
+        "DateModified": "20020225",
+        "Znom": "4",
+        "SPL": "84.02",
+        "no": "0.001537",
+        "Dd": "0.2093",
+        "EBP": "51.37",
+        "numVC": "1",
+        "USPL": "87.94",
+        "gamma": "87.12012",
+        "Rme": "44.60357",
+        "Mpow": "6.67859",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

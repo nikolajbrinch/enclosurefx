@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "18P1200Nd/N",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Beyma",
+          "model": "18P1200Nd/N"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.39"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "198",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.3",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "26.3",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "199",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.093",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.5",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1225",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "18",
+        "Z1k [ohm]": "22",
+        "Z10k [ohm]": "70",
+        "USPL [dB]": "98.4",
+        "BL²/Re": "130.51",
+        "Updated": "2016-03-01/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,101 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fostex",
+  "model": "FW168",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Fostex  FW168.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.76"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.228"
+        },
+        "vas": {
+          "value": "0.02231",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "9.17936",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0316",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000892",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.24954",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0132774193548387",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0059",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "34",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040416",
+        "DateModified": "20040416",
+        "Znom": "4",
+        "SPL": "86.03",
+        "Vd": "8.49504597235712E-5",
+        "no": "0.00244",
+        "Dd": "0.13004826009652",
+        "EBP": "125",
+        "numVC": "1",
+        "SPLmax": "98.34",
+        "SPLmaxLF": "78.37",
+        "USPL": "89.75",
+        "gamma": "290.90839",
+        "Rme": "24.78256",
+        "Mpow": "4.97821",
+        "Gloss": "0.047181",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.19"
+      }
+    }
+  ],
+  "rejected": []
+}

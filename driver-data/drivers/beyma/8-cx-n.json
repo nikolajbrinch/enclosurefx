@@ -1,0 +1,100 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "8 CX-N",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Beyma 8 CX-N.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.68"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.417"
+        },
+        "vas": {
+          "value": "0.04",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "7",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "9.20659",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0189",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0005826",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.5465",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.022",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.003",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "80",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Acoustica Beyma",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "40-6000Hz",
+        "DateAdded": "20040331",
+        "DateModified": "20040331",
+        "Znom": "10",
+        "SPL": "91.77",
+        "Vd": "7E-5",
+        "no": "0.009153",
+        "Dd": "0.16738633477267",
+        "EBP": "102.13",
+        "numVC": "1",
+        "SPLmax": "107.8",
+        "SPLmaxLF": "76.96",
+        "USPL": "92.35",
+        "gamma": "487.89048",
+        "Rme": "12.10877",
+        "Mpow": "3.47977",
+        "Gloss": "0.035938",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.216"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Precision Devices",
+  "model": "PD.918",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Precision Devices PD.918.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.98",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.78"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.285"
+        },
+        "vas": {
+          "value": "0.41998",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.73",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "20.99409",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.105",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001972",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.99239",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.12254",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "Each component of the PD.918 is selected to give exemplary acoustic performance. Designed as a high power, full range speaker the PD.918 employs a 4\" copper voice coil and a dual suspension system, mounted on a rigid die cast aluminium chassis.¤¤40 to 3 KHz",
+        "DateAdded": "20040420",
+        "DateModified": "20040420",
+        "Znom": "8",
+        "SPL": "99.81",
+        "no": "0.058273",
+        "Dd": "0.39497078994158",
+        "EBP": "116.6",
+        "numVC": "1",
+        "SPLmax": "124.59",
+        "USPL": "101.26",
+        "gamma": "199.95667",
+        "Rme": "76.92007",
+        "Mpow": "8.77041",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.457200914401829"
+      }
+    }
+  ],
+  "rejected": []
+}

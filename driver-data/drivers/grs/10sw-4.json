@@ -1,0 +1,175 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "GRS",
+  "model": "10SW-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/GRS 10SW-4.wdr",
+        "sidecar": "sources/matt/GRS 10SW-4_meta.yml"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.38"
+        },
+        "qes": {
+          "value": "0.78"
+        },
+        "vas": {
+          "value": "0.0574831444129498",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "4.14",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00123",
+          "unit": "H"
+        },
+        "sd": {
+          "value": "0.0325",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0085",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "120",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "bl",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20150102",
+        "DateModified": "20150102",
+        "Znom": "6",
+        "SPL": "86.6521621965681",
+        "Vd": "0.00027625",
+        "no": "0.00281688536789014",
+        "Dd": "0.203421447256411",
+        "EBP": "43.5897435897436",
+        "numVC": "1",
+        "SPLmax": "104.443974657044",
+        "SPLmaxLF": "89.3905263138694",
+        "USPL": "89.5178874958449",
+        "gamma": "140.898256991891",
+        "Rme": "15.6429070701483",
+        "Mpow": "3.95511151172104",
+        "Gloss": "0.0252804138399687",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECEENNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "matt-measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 GRS 10SW-4.wdr",
+        "sidecar": "sources/matt/WT3 GRS 10SW-4_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "2.455"
+        },
+        "re": {
+          "value": "3.853",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.001162",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "9.415",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.08225",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000368",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0346",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0085",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20160602",
+        "DateModified": "20160602",
+        "Znom": "6",
+        "SPL": "85.7036062161009",
+        "Vd": "0.0002941",
+        "no": "0.00226419369054434",
+        "Dd": "0.209890657838401",
+        "EBP": "44.5169974540471",
+        "numVC": "1",
+        "SPLmax": "105.713906172741",
+        "SPLmaxLF": "89.9343810701474",
+        "USPL": "88.8813448364567",
+        "gamma": "114.468085106383",
+        "Rme": "23.0060277705684",
+        "Mpow": "4.79645992066737",
+        "Gloss": "0.0349209037882353",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

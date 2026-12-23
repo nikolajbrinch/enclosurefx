@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "2202H",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "JBL",
+          "model": "2202H"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.5"
+        },
+        "qes": {
+          "value": "0.17"
+        },
+        "qts": {
+          "value": "0.16"
+        },
+        "vas": {
+          "value": "87.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "21.37",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "44.92",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.23",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.03",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "527",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "101.7",
+        "BL²/Re": "83.03"
+      }
+    }
+  ],
+  "rejected": []
+}

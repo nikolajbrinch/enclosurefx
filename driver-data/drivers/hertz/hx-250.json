@@ -1,0 +1,85 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Hertz",
+  "model": "HX 250",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Hertz",
+          "model": "HX 250"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "44.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.08"
+        },
+        "qes": {
+          "value": "0.74"
+        },
+        "qts": {
+          "value": "0.63"
+        },
+        "vas": {
+          "value": "20.61",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.31",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "11.12",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "102.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.12",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "7.06",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "345",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10",
+          "unit": "mm"
+        }
+      },
+      "extra": {
+        "Size [in]": "10",
+        "USPL [dB]": "89.9",
+        "BL²/Re": "38.64"
+      }
+    }
+  ],
+  "rejected": []
+}

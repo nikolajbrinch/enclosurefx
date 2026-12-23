@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "DELTALITEII 2515",
+  "aliases": [
+    "DELTALITEII_2515"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "DELTALITEII_2515"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.56"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "204",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.29",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.15",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "15.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "72",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.2",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.16",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "856.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.8",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "USPL [dB]": "99.5",
+        "BL²/Re": "46.6",
+        "Updated": "2016-02-28/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

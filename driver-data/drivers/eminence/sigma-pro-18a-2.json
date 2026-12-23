@@ -1,0 +1,258 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "Sigma Pro 18A-2",
+  "aliases": [
+    "SIGMA_PRO_18A_2"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "SIGMA_PRO_18A_2"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.28"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "441.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.29",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.9",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "22.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "130",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.24",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.86",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1140",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "650",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "18",
+        "USPL [dB]": "98.1",
+        "BL²/Re": "77.65",
+        "Updated": "2016-02-28/Datasheet Import"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Eminence Sigma Pro 18A-2.wdr",
+        "sidecar": "sources/matt/Eminence Sigma Pro 18A-2_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "8.28"
+        },
+        "re": {
+          "value": "6.29",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0019",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "22.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.13",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00024",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.114",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0061",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "650",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20140131",
+        "DateModified": "20140131",
+        "Znom": "10",
+        "SPL": "97.3669549756042",
+        "Vd": "0.0006954",
+        "no": "0.0332084382519782",
+        "Dd": "0.380984655989987",
+        "EBP": "95.0628173602942",
+        "numVC": "1",
+        "SPLmax": "122.496088542033",
+        "SPLmaxLF": "97.4091743069508",
+        "USPL": "98.4161772316373",
+        "gamma": "170",
+        "Rme": "77.6486486486487",
+        "Mpow": "8.81184706225935",
+        "Gloss": "0.0501586032786885",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEEEEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "matt-2",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Eminence Sigma Pro 18A-2-subwoofer.wdr",
+        "sidecar": "sources/matt/Eminence Sigma Pro 18A-2-subwoofer_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "8"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0019",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "21",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.22",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00022",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.114",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.012",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "650",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20140131",
+        "DateModified": "20140131",
+        "Znom": "4",
+        "SPL": "95.1552758819468",
+        "Vd": "0.001368",
+        "no": "0.0199563238224808",
+        "Dd": "0.380984655989987",
+        "EBP": "96.6767629525149",
+        "numVC": "1",
+        "SPLmax": "120.284409448375",
+        "SPLmaxLF": "103.286202527688",
+        "USPL": "99.0058651936537",
+        "gamma": "95.4545454545455",
+        "Rme": "133.636363636364",
+        "Mpow": "11.5601195338268",
+        "Gloss": "0.0395534883333333",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEEEEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Re differs between the datasets. Probably different connections of two voice coils, or versions with different impedance."
+}

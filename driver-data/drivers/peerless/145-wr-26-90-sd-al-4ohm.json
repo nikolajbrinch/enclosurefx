@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "145 WR 26 90 SD AL 4ohm",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Peerless",
+          "model": "145 WR 26 90 SD AL 4ohm"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.91"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "11.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "10",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.99",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.65",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "91",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "110",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "5.25",
+        "USPL [dB]": "91.5",
+        "BL²/Re": "9.09"
+      }
+    }
+  ],
+  "rejected": []
+}

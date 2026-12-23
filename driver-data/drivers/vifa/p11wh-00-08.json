@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Vifa",
+  "model": "P11WH-00-08",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Vifa",
+          "model": "P11WH-00-08"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "51.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.1"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.21"
+        },
+        "vas": {
+          "value": "10.3",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.9",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.47",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "62",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "4.5",
+        "USPL [dB]": "91",
+        "BL²/Re": "6.23"
+      }
+    }
+  ],
+  "rejected": []
+}

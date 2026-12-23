@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dynavox",
+  "model": "FW146",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dynavox",
+          "model": "FW146"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.5"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "9.8",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "6.01",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "8.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.15",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.791",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "78",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "35",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8",
+        "Z10k [ohm]": "12",
+        "USPL [dB]": "87.5",
+        "BL²/Re": "6.02",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

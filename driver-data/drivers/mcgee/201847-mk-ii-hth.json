@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "McGee",
+  "model": "201847 Mk II HTH",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "McGee",
+          "model": "201847 Mk II HTH"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "88",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3"
+        },
+        "qes": {
+          "value": "1.2"
+        },
+        "qts": {
+          "value": "0.86"
+        },
+        "vas": {
+          "value": "7.6",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "8.37",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "25.3",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.129",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.668",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "205",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "9",
+        "Z10k [ohm]": "25",
+        "USPL [dB]": "89.6",
+        "BL²/Re": "11.68",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

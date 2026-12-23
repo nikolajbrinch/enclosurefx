@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Babb",
+  "model": "938",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Babb 938.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48.49",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.58"
+        },
+        "qes": {
+          "value": "1.66"
+        },
+        "qts": {
+          "value": "1.218"
+        },
+        "vas": {
+          "value": "0.03755",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.21",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "4.27",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.016",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0006735",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.06409",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0198258064516129",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "80",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "www.babbspeakers.com¤¤6x9\"",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "8",
+        "SPL": "86.15",
+        "no": "0.002508",
+        "Dd": "0.159004318008636",
+        "EBP": "29.21",
+        "numVC": "1",
+        "SPLmax": "102.18",
+        "USPL": "87.25",
+        "gamma": "266.92404",
+        "Rme": "2.93605",
+        "Mpow": "1.71349",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

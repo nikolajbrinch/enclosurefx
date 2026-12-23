@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "RCF",
+  "model": "MB12N405",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "RCF",
+          "model": "MB12N405"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "52",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6"
+        },
+        "qes": {
+          "value": "0.21"
+        },
+        "qts": {
+          "value": "0.2"
+        },
+        "vas": {
+          "value": "53",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "23.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "72.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.134",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.81",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "530",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "99.5",
+        "BL²/Re": "110.45",
+        "Updated": "2016-03-05/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

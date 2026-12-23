@@ -1,0 +1,85 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "MGR",
+  "model": "M 12 PP 5 A",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "MGR",
+          "model": "M 12 PP 5 A"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "540.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "9.57"
+        },
+        "qes": {
+          "value": "4.54"
+        },
+        "qts": {
+          "value": "3.08"
+        },
+        "vas": {
+          "value": "0.17",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.25",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "3.99",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "4.01",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.022",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.43",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "76",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "4.5",
+        "USPL [dB]": "91.5",
+        "BL²/Re": "3"
+      }
+    }
+  ],
+  "rejected": []
+}

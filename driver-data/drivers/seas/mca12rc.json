@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "MCA12RC",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "MCA12RC"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "68",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.42"
+        },
+        "qes": {
+          "value": "0.74"
+        },
+        "qts": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.31",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "4.2",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "4.58",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.2",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.85",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "55",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.9",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "110",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "M",
+        "Status": "Active",
+        "Size [in]": "4.5",
+        "Z1k [ohm]": "7.4",
+        "Z10k [ohm]": "14.5",
+        "USPL [dB]": "86.3",
+        "BL²/Re": "2.8",
+        "Revision": "Jul 2007-1",
+        "Updated": "2016-02-27/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

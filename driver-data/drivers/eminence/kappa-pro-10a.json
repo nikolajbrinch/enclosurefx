@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "KAPPA PRO 10A",
+  "aliases": [
+    "KAPPA_PRO_10A"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "KAPPA_PRO_10A"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.1"
+        },
+        "qes": {
+          "value": "0.2"
+        },
+        "qts": {
+          "value": "0.2"
+        },
+        "vas": {
+          "value": "52.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.15",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "18.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "38",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.31",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.11",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "344.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "10",
+        "USPL [dB]": "97",
+        "BL²/Re": "54.38",
+        "Updated": "2016-02-28/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

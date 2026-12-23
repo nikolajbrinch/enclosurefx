@@ -1,0 +1,85 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "KC12-200CT",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fane",
+          "model": "KC12-200CT"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "47.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.7"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "100",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "18",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "42",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.27",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.37",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "514.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "99.6",
+        "BL²/Re": "61.13"
+      }
+    }
+  ],
+  "rejected": []
+}

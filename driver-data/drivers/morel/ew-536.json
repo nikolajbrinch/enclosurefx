@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Morel",
+  "model": "EW 536",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Morel",
+          "model": "EW 536"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.16"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "10.3",
+          "unit": "l"
+        },
+        "re": {
+          "value": "4.5",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.74",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "13.2",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.95",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.21",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "88",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "7",
+        "Z10k [ohm]": "20",
+        "USPL [dB]": "89.8",
+        "BL²/Re": "13.31",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

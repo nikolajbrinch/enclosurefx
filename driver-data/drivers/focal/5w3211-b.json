@@ -1,0 +1,105 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Focal",
+  "model": "5W3211 B",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Focal 5W3211 B.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.23"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.357"
+        },
+        "vas": {
+          "value": "0.0132",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "6.82503",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0094",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0012408",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.65071",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.00866",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0035",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "50",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040422",
+        "DateModified": "20040422",
+        "Znom": "6",
+        "SPL": "87.38",
+        "Vd": "2.94967152457902E-5",
+        "no": "0.003331",
+        "Dd": "0.10490220980442",
+        "EBP": "119.49",
+        "numVC": "1",
+        "SPLmax": "101.37",
+        "SPLmaxLF": "70.2",
+        "USPL": "88.22",
+        "gamma": "726.00681",
+        "Rme": "7.05773",
+        "Mpow": "2.65664",
+        "Gloss": "0.032683",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.057",
+        "Depth": "0.079",
+        "Magnet": "0.096",
+        "Basket": "0.115",
+        "Outer": "0.136"
+      }
+    }
+  ],
+  "rejected": []
+}

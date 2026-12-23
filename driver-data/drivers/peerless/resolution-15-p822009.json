@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "Resolution 15 P822009",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Peerless Resolution 15 P822009.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.3",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "0.1839",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "17.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.255",
+          "unit": "kg"
+        },
+        "rms": {
+          "value": "7.1831492625786",
+          "unit": "kg/s"
+        },
+        "xmax": {
+          "value": "0.0114",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qms",
+        "qes",
+        "qts",
+        "cms",
+        "sd"
+      ],
+      "extra": {
+        "Manufacturer": "Peerless",
+        "ProvidedBy": "Administrator",
+        "DateAdded": "20040915",
+        "DateModified": "20040915",
+        "Znom": "4",
+        "SPL": "89.505946174881",
+        "Vd": "0.000918392257035354",
+        "no": "0.00543437115277555",
+        "Dd": "0.320270354439779",
+        "EBP": "61.1049658348773",
+        "numVC": "1",
+        "SPLmax": "116.505946174881",
+        "SPLmaxLF": "99.8249758704965",
+        "USPL": "93.4901751021677",
+        "gamma": "69.4117647058823",
+        "Rme": "97.903125",
+        "Mpow": "9.89460080043657",
+        "Gloss": "0.0438173755070963",
+        "VCCon": "1",
+        "c": "343.684120962152",
+        "roo": "1.20095217714682",
+        "Thick": "0.008",
+        "Vcd": "0.065",
+        "ParState": "CEECENNNEENCCCECECCENCCENNCCCNNNCCCCNCENNNNNENNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

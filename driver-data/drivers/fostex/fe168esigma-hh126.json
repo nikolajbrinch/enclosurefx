@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fostex",
+  "model": "FE168ESigma HH126",
+  "aliases": [
+    "FE168ESigma_HH126"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fostex",
+          "model": "FE168ESigma_HH126"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.6"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "24",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.63",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "8.3",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.442",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.428",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "109",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "27",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "9",
+        "Z10k [ohm]": "11",
+        "USPL [dB]": "91.9",
+        "BL²/Re": "8.56",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "MISCQ",
+  "model": "RRC15WF-4-4A",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/MISCQ RRC15WF-4-4A.wdr",
+        "sidecar": "sources/matt/MISCQ RRC15WF-4-4A_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.3"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "0.148",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "7.12",
+          "unit": "ohm"
+        },
+        "sd": {
+          "value": "0.0804",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0187",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "bl",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20131119",
+        "DateModified": "20131119",
+        "Znom": "10",
+        "SPL": "91.2025726462743",
+        "Vd": "0.00150348",
+        "no": "0.00803175068249264",
+        "Dd": "0.319950714011873",
+        "EBP": "89.2857142857143",
+        "numVC": "1",
+        "SPLmax": "112.973785193471",
+        "SPLmaxLF": "104.106433685705",
+        "USPL": "91.7135014203915",
+        "gamma": "126.122706436503",
+        "Rme": "140.869548231259",
+        "Mpow": "11.8688478055479",
+        "Gloss": "0.0212539333810937",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECENNNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "XLS-P835028",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Peerless",
+          "model": "XLS-P835028"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.11",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.8"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.51"
+        },
+        "vas": {
+          "value": "28.34",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.11",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.91",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "11.33",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "106.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.2044",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.36",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "314.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "160",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "10",
+        "USPL [dB]": "89.2",
+        "BL²/Re": "41.28",
+        "Revision": "2",
+        "Updated": "2016-03-03/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

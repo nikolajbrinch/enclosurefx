@@ -1,0 +1,85 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "KP12-300C",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fane",
+          "model": "KP12-300C"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "55.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.1"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "67",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "17",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "53",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.16",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.02",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "553.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "98.1",
+        "BL²/Re": "45.16"
+      }
+    }
+  ],
+  "rejected": []
+}

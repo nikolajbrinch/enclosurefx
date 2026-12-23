@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "mivoc",
+  "model": "AW3000",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "mivoc",
+          "model": "AW3000"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.1"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "97",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "14.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "128.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.269",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.336",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "507",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "15",
+        "Z10k [ohm]": "55",
+        "USPL [dB]": "93.9",
+        "BL²/Re": "66.27",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "RS100-4",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dayton Audio",
+          "model": "RS100-4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "80",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "3.17",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "3.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.043",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.636",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "37",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "3.5",
+        "Z10k [ohm]": "6.5",
+        "USPL [dB]": "88.8",
+        "BL²/Re": "3.35",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "HDS-P835026",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Peerless",
+          "model": "HDS-P835026"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.12",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.96"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "52.23",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.43",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.36",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "38",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.6888",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.5",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "232.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "75",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "8",
+        "USPL [dB]": "88.5",
+        "BL²/Re": "14.26",
+        "Revision": "2",
+        "Updated": "2016-03-03/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

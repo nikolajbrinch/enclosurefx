@@ -1,0 +1,178 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Vifa",
+  "model": "NE315W-04",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Vifa",
+          "model": "NE315W-04"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.94",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "15.6"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "201.66",
+          "unit": "l"
+        },
+        "re": {
+          "value": "2.78",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.38",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "11.12",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "113.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.5592",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.91",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "506.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "12",
+        "Z1k [ohm]": "10.4",
+        "Z10k [ohm]": "24",
+        "USPL [dB]": "93.6",
+        "BL²/Re": "44.48",
+        "Revision": "1.0",
+        "Updated": "2016-03-03/Datasheet Import"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Vifa NE315W-04.wdr",
+        "sidecar": "sources/matt/Vifa NE315W-04_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "15.6"
+        },
+        "re": {
+          "value": "2.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00038",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "11.12",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.11391",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0005592",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.05067",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.009",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20110717",
+        "DateModified": "20110717",
+        "Znom": "4",
+        "SPL": "89.0206824558848",
+        "Vd": "0.00045603",
+        "no": "0.00485983136741289",
+        "Dd": "0.253998125449246",
+        "EBP": "61.7035033769218",
+        "numVC": "1",
+        "SPLmax": "107.781595046442",
+        "SPLmaxLF": "93.7443488546059",
+        "USPL": "93.5848308529484",
+        "gamma": "97.6209288034413",
+        "Rme": "44.1622857142857",
+        "Mpow": "6.64547106789923",
+        "Gloss": "0.0694076244932",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

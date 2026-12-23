@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "CN0617M",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "CN0617M"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "197.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.641"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.501"
+        },
+        "vas": {
+          "value": "2.03",
+          "unit": "l"
+        },
+        "re": {
+          "value": "12.85",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "17.65",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "10.75",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.06",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.36",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "153.94",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.7",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "M",
+        "Status": "Active",
+        "Size [in]": "6.5",
+        "Beta": "0",
+        "USPL [dB]": "94.5",
+        "BL²/Re": "24.24",
+        "Updated": "2024-10-18/Celestion"
+      }
+    }
+  ],
+  "rejected": []
+}

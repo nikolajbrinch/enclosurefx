@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "FaitalPRO",
+  "model": "18XL1600",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "FaitalPRO",
+          "model": "18XL1600"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "9.3"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "184.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.45",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "26.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "240",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.1",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.2",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1124",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.92",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1600",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "18",
+        "USPL [dB]": "95.8",
+        "BL²/Re": "132.02",
+        "Revision": "June 17th, 2018",
+        "Updated": "2018-06-17/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

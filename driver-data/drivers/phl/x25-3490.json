@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PHL",
+  "model": "X25-3490",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHL",
+          "model": "X25-3490"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "54",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.9"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "39",
+          "unit": "l"
+        },
+        "re": {
+          "value": "4.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "13.15",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "32.7",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.265",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.883",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "324",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "5.5",
+        "Z10k [ohm]": "45",
+        "USPL [dB]": "98.4",
+        "BL²/Re": "41.17",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

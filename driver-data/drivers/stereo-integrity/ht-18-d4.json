@@ -1,0 +1,97 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Stereo Integrity",
+  "model": "HT 18 D4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Stereo Integrity HT 18 D4.wdr",
+        "sidecar": "sources/matt/Stereo Integrity HT 18 D4_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "3.554"
+        },
+        "re": {
+          "value": "1.81",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00167",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "9.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2879",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00023",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.1178",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0235",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130125",
+        "DateModified": "20130125",
+        "Znom": "2",
+        "SPL": "88.9130973993215",
+        "Vd": "0.0027683",
+        "no": "0.00474092073389283",
+        "Dd": "0.387282349675017",
+        "EBP": "28.1476639858243",
+        "numVC": "1",
+        "SPLmax": "115.913097399322",
+        "SPLmaxLF": "109.408743634462",
+        "USPL": "95.3720403611155",
+        "gamma": "33.344911427579",
+        "Rme": "50.9171270718232",
+        "Mpow": "7.1356238039728",
+        "Gloss": "0.0276326358744681",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,102 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Macrom",
+  "model": "Hi-Bass 69.13",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Macrom Hi-Bass 69.13.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.28"
+        },
+        "qes": {
+          "value": "0.49"
+        },
+        "qts": {
+          "value": "0.426"
+        },
+        "vas": {
+          "value": "0.0106",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "4.47568",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0089",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0009434",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.93517",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0089",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.005",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "80-10Khz",
+        "DateAdded": "20040418",
+        "DateModified": "20040418",
+        "Znom": "4",
+        "SPL": "87.6",
+        "Vd": "4E-5",
+        "no": "0.0035",
+        "Dd": "0.106426212852426",
+        "EBP": "112.24",
+        "numVC": "1",
+        "SPLmax": "102.38",
+        "SPLmaxLF": "73.53",
+        "USPL": "91.58",
+        "gamma": "504.23965",
+        "Rme": "6.25992",
+        "Mpow": "2.50198",
+        "Gloss": "0.016423",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.127000254000508"
+      }
+    }
+  ],
+  "rejected": []
+}

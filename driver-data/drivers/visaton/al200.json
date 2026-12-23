@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Visaton",
+  "model": "AL200",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Visaton",
+          "model": "AL200"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.73"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "77",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "21",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.176",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.13",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "216",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "120",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "8",
+        "Z1k [ohm]": "10.5",
+        "Z10k [ohm]": "38",
+        "USPL [dB]": "90.9",
+        "BL²/Re": "11.73",
+        "Revision": "01.10.2015",
+        "Updated": "2016-03-04/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,106 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Morel",
+  "model": "H5.1",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Morel H5.1.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.26"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.382"
+        },
+        "vas": {
+          "value": "0.022",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00053",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "4.85108",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0072",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0019147",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.85534",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.009",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0035",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Morel",
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040409",
+        "DateModified": "20040409",
+        "Znom": "8",
+        "SPL": "87.83",
+        "Vd": "3E-5",
+        "no": "0.003698",
+        "Dd": "0.106934213868428",
+        "EBP": "93.48",
+        "numVC": "1",
+        "SPLmax": "106.59",
+        "SPLmaxLF": "70.53",
+        "USPL": "89.39",
+        "gamma": "678.01561",
+        "Rme": "4.20232",
+        "Mpow": "2.04996",
+        "Gloss": "0.038385",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.144780289560579"
+      }
+    }
+  ],
+  "rejected": []
+}

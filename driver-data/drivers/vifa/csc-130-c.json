@@ -1,0 +1,97 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Vifa",
+  "model": "CSC 130 C",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Vifa CSC 130 C.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "92.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.99"
+        },
+        "qes": {
+          "value": "0.65"
+        },
+        "qts": {
+          "value": "0.534"
+        },
+        "vas": {
+          "value": "0.0037",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0006",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "5.2719",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0094",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000315",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.83089",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0091",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "110",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040408",
+        "DateModified": "20040408",
+        "Znom": "4",
+        "SPL": "88.54",
+        "no": "0.004353",
+        "Dd": "0.107696215392431",
+        "EBP": "142",
+        "numVC": "1",
+        "SPLmax": "105.95",
+        "USPL": "92.39",
+        "gamma": "558.48999",
+        "Rme": "8.42208",
+        "Mpow": "2.90208",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

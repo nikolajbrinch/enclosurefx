@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "HIIH",
+  "model": "18 B 300",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "HIIH",
+          "model": "18 B 300"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "406",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "19",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "120",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.23",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "7.69",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1134",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "18",
+        "USPL [dB]": "98.2",
+        "BL²/Re": "61.19"
+      }
+    }
+  ],
+  "rejected": []
+}

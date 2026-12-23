@@ -1,0 +1,170 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "DS175-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dayton Audio",
+          "model": "DS175-8"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "41",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.8"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "17",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "8.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "20.3",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.741",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.911",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "128",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "10",
+        "Z10k [ohm]": "30",
+        "USPL [dB]": "88.6",
+        "BL²/Re": "14.14",
+        "Updated": "2017-07-01/Data import"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Dayton Audio DS175-8.wdr",
+        "sidecar": "sources/matt/Dayton Audio DS175-8_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "1.82"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00112",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0205",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00074",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.01287",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.00525",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20120413",
+        "DateModified": "20120413",
+        "Znom": "8",
+        "SPL": "87.1658496114591",
+        "Vd": "6.75675E-5",
+        "no": "0.0031705741567451",
+        "Dd": "0.128010128274061",
+        "EBP": "112.295735108393",
+        "numVC": "1",
+        "SPLmax": "102.616830011602",
+        "SPLmaxLF": "77.1592375862129",
+        "USPL": "88.7196980518829",
+        "gamma": "439.024390243902",
+        "Rme": "14.4642857142857",
+        "Mpow": "3.80319414627832",
+        "Gloss": "0.0283365486666667",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

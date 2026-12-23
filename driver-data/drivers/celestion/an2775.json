@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "AN2775",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "AN2775"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "123.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.408"
+        },
+        "qes": {
+          "value": "1.166"
+        },
+        "qts": {
+          "value": "0.959"
+        },
+        "vas": {
+          "value": "3.57",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.26",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.07",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "2.56",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "2.68",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.62",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.38",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "28.27",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "20",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "F",
+        "Status": "Active",
+        "Size [in]": "2.75",
+        "Beta": "0",
+        "USPL [dB]": "91.4",
+        "BL²/Re": "1.25",
+        "Updated": "2024-10-18/Celestion"
+      }
+    }
+  ],
+  "rejected": []
+}

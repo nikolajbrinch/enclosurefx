@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "HIIH",
+  "model": "1501 B",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "HIIH",
+          "model": "1501 B"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.46"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "173",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.96",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "22.81",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "103",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.23",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "6.05",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "725.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "15",
+        "USPL [dB]": "97.2",
+        "BL²/Re": "87.3"
+      }
+    }
+  ],
+  "rejected": []
+}

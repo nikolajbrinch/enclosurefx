@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Visaton",
+  "model": "W100S-4",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Visaton",
+          "model": "W100S-4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "65",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.04"
+        },
+        "qes": {
+          "value": "0.54"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "4.49",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "3.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "5.3",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.139",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.71",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "53",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "4.5",
+        "Z1k [ohm]": "4.2",
+        "Z10k [ohm]": "12",
+        "USPL [dB]": "89.3",
+        "BL²/Re": "4.03",
+        "Revision": "01.10.2015",
+        "Updated": "2016-03-04/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

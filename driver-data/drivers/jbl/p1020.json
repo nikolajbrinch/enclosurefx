@@ -1,0 +1,106 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "P1020",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/JBL P1020.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27.86",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "9.69"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.448"
+        },
+        "vas": {
+          "value": "0.02618",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "1.84",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00089",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10.93053",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1743",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001872",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.14948",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0314",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.016",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "25-500Hz",
+        "DateAdded": "20040409",
+        "DateModified": "20040409",
+        "Znom": "2",
+        "SPL": "82.84",
+        "Vd": "0.0005",
+        "no": "0.001171",
+        "Dd": "0.1998983997968",
+        "EBP": "59.28",
+        "numVC": "1",
+        "SPLmax": "105.86",
+        "SPLmaxLF": "94.56",
+        "USPL": "89.23",
+        "gamma": "62.69601",
+        "Rme": "64.93282",
+        "Mpow": "8.05809",
+        "Gloss": "0.020065",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.254000508001016"
+      }
+    }
+  ],
+  "rejected": []
+}

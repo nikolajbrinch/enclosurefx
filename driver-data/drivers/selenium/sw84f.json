@@ -1,0 +1,106 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Selenium",
+  "model": "SW84F",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Selenium SW84F .wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48.45",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.55"
+        },
+        "qes": {
+          "value": "0.89"
+        },
+        "qts": {
+          "value": "0.767"
+        },
+        "vas": {
+          "value": "0.03543",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.20506",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0214",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0005041",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.17421",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0223",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0043",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040420",
+        "DateModified": "20040420",
+        "Znom": "4",
+        "SPL": "88.59",
+        "Vd": "0.0001",
+        "no": "0.004403",
+        "Dd": "0.168402336804674",
+        "EBP": "54.44",
+        "numVC": "1",
+        "SPLmax": "103.37",
+        "SPLmaxLF": "80.3",
+        "USPL": "91.95",
+        "gamma": "243.14202",
+        "Rme": "7.32232",
+        "Mpow": "2.70598",
+        "Gloss": "0.024327",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.009",
+        "Depth": "0.081",
+        "MagDepth": "0.03",
+        "Magnet": "0.102",
+        "Basket": "0.182",
+        "Outer": "0.205"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "RCF",
+  "model": "L5/090",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "RCF",
+          "model": "L5/090"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "60",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.5"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "8.4",
+          "unit": "l"
+        },
+        "re": {
+          "value": "4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "8.88",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.79",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.45",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "87",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "80",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "5.25",
+        "USPL [dB]": "91.2",
+        "BL²/Re": "7.56"
+      }
+    }
+  ],
+  "rejected": []
+}

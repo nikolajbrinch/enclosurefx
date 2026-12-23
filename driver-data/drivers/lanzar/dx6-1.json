@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lanzar",
+  "model": "DX6.1",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Lanzar DX6.1.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "63.1",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.166"
+        },
+        "qes": {
+          "value": "0.289"
+        },
+        "qts": {
+          "value": "0.255"
+        },
+        "vas": {
+          "value": "0.0104489065459993",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.87932",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0126",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0005061",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.30099",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0120645161290323",
+          "unit": "m2"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Lanzar",
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040216",
+        "DateModified": "20040216",
+        "Znom": "4",
+        "SPL": "91.62",
+        "no": "0.008834",
+        "Dd": "0.123952247904496",
+        "EBP": "218.34",
+        "numVC": "1",
+        "USPL": "95.09",
+        "gamma": "626.79419",
+        "Rme": "17.24548",
+        "Mpow": "4.15277",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,103 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Image Dynamics",
+  "model": "IDQ12 D4 V.2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Image Dynamics IDQ12 D4 V.2.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": null
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.4"
+        },
+        "qes": {
+          "value": "0.276"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "0.1648",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "1.75",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "11.12885",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1578",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004136",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.43935",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.053",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0137",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "350",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020324",
+        "DateModified": "20020324",
+        "Znom": "2",
+        "SPL": "88.63",
+        "Vd": "0.000726",
+        "no": "0.00444",
+        "Dd": "0.2598",
+        "EBP": "71.38",
+        "numVC": "2",
+        "SPLmax": "111.07",
+        "SPLmaxLF": "97.78",
+        "USPL": "95.24",
+        "gamma": "70.52202",
+        "Rme": "70.77218",
+        "Mpow": "8.41262",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "SP18R",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "SP18R"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "15"
+        },
+        "vas": {
+          "value": "41.5",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "21.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.74",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.235",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "130",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.5",
+          "unit": "mm"
+        }
+      },
+      "extra": {
+        "Type": "PR",
+        "Status": "Active",
+        "Size [in]": "6.5",
+        "Revision": "Jul 2007-1",
+        "Updated": "2016-02-27/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

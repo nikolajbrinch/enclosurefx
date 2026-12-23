@@ -1,0 +1,98 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "DCS450-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Dayton Audio DCS450-4.wdr",
+        "sidecar": "sources/matt/Dayton Audio DCS450-4_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "5.64"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0026",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "16.45",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2632",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00016",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.11341",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.00825",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "Manufacturer": "Dayton Audio",
+        "ProvidedBy": "Matt",
+        "DateAdded": "20090402",
+        "DateModified": "20090402",
+        "Znom": "4",
+        "SPL": "91.5655135482792",
+        "Vd": "0.0009356325",
+        "no": "0.00873181064263469",
+        "Dd": "0.379997495739662",
+        "EBP": "51.1347424582359",
+        "numVC": "1",
+        "SPLmax": "113.336726095476",
+        "SPLmaxLF": "99.9865865598393",
+        "USPL": "95.549742475566",
+        "gamma": "62.5",
+        "Rme": "84.56328125",
+        "Mpow": "9.19582955746789",
+        "Gloss": "0.0500578963393939",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

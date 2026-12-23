@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyond Audio",
+  "model": "15 X-ONE 2002",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Beyond Audio 15 X-ONE 2002.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.19",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.029"
+        },
+        "qes": {
+          "value": "0.348"
+        },
+        "qts": {
+          "value": "0.325"
+        },
+        "vas": {
+          "value": "0.237578119026921",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.73",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00449",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "18.14646",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2548",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00027",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "6.10904",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.07877",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.017",
+          "unit": "m"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "Comment": "Pe and Sd not specified. Sd calculated from other parameters.",
+        "DateAdded": "20020401",
+        "DateModified": "20020401",
+        "Znom": "4",
+        "SPL": "88.87",
+        "Vd": "0.001401",
+        "no": "0.004692",
+        "Dd": "0.3167",
+        "EBP": "55.14",
+        "numVC": "1",
+        "SPLmaxLF": "103.49",
+        "USPL": "92.19",
+        "gamma": "71.21845",
+        "Rme": "88.28258",
+        "Mpow": "9.39588",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

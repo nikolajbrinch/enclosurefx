@@ -1,0 +1,174 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fostex",
+  "model": "FX120",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fostex",
+          "model": "FX120"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "70",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "8.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.13",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "3.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.344",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.423",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "66",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "10",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "9",
+        "Z10k [ohm]": "14",
+        "USPL [dB]": "90.2",
+        "BL²/Re": "3.61",
+        "Updated": "2017-07-01/Data import"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Fostex  FX120.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "70",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.4"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.445"
+        },
+        "vas": {
+          "value": "0.00821",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "7.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.19068",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0039",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0013107",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.20651",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.00664516129032258",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.002",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "10",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "fo-20Khz",
+        "DateAdded": "20040416",
+        "DateModified": "20040416",
+        "Znom": "8",
+        "SPL": "89.81",
+        "no": "0.005827",
+        "Dd": "0.0919481838963678",
+        "EBP": "148.94",
+        "numVC": "1",
+        "SPLmax": "96.81",
+        "SPLmaxLF": "63.04",
+        "USPL": "90.21",
+        "gamma": "1316.0691",
+        "Rme": "3.69084",
+        "Mpow": "1.92116",
+        "Gloss": "0.025347",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.137"
+      }
+    }
+  ],
+  "rejected": []
+}

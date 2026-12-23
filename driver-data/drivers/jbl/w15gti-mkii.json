@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "W15GTi-MkII",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "JBL",
+          "model": "W15GTi-MkII"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.2"
+        },
+        "qes": {
+          "value": "0.51"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "132.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "2.95",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "15.39",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "260.67",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.153",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.726",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "780",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "20.32",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "800",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "15",
+        "Beta": "0",
+        "USPL [dB]": "92.5",
+        "BL²/Re": "80.29",
+        "Updated": "2022-11-08/Janne Panu"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,104 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Zachry",
+  "model": "BX-406",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Zachry BX-406.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45.02",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.52"
+        },
+        "qes": {
+          "value": "0.316"
+        },
+        "qts": {
+          "value": "0.295"
+        },
+        "vas": {
+          "value": "0.01567",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00103",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "7.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.02",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000625",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.25152",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0133",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0036",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020422",
+        "DateModified": "20020422",
+        "Znom": "4",
+        "SPL": "88.59",
+        "Vd": "4.8E-5",
+        "no": "0.004401",
+        "Dd": "0.1301",
+        "EBP": "142.4",
+        "numVC": "1",
+        "SPLmax": "108.6",
+        "SPLmaxLF": "74.17",
+        "USPL": "92.31",
+        "gamma": "390",
+        "Rme": "17.89412",
+        "Mpow": "4.23014",
+        "Gloss": "0.034045",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

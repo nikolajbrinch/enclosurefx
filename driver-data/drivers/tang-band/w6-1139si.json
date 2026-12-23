@@ -1,0 +1,174 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W6-1139SI",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Tang Band",
+          "model": "W6-1139SI"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.65"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "11.8",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.34",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8.67",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "39.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.429",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.684",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "140",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "50",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "6.5",
+        "USPL [dB]": "86.9",
+        "BL²/Re": "20.88",
+        "Updated": "2017-06-09/Damian Demendecki"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Tang Band W6-1139SI.wdr",
+        "sidecar": "sources/matt/Tang Band W6-1139SI_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.65"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "0.01178",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00034",
+          "unit": "H"
+        },
+        "sd": {
+          "value": "0.014",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.013",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "bl",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20131115",
+        "DateModified": "20131115",
+        "Znom": "6",
+        "SPL": "83.4173177692437",
+        "Vd": "0.000182",
+        "no": "0.00133747209957595",
+        "Dd": "0.133511623562491",
+        "EBP": "80.8510638297872",
+        "numVC": "1",
+        "SPLmax": "98.8682981693863",
+        "SPLmaxLF": "85.7659083397075",
+        "USPL": "86.8900214720566",
+        "gamma": "210.169554852634",
+        "Rme": "21.0326553853636",
+        "Mpow": "4.58613730555068",
+        "Gloss": "0.0132327587040024",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECEENNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Babb",
+  "model": "514",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Babb 514.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "61.93",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.93"
+        },
+        "qes": {
+          "value": "2.14"
+        },
+        "qts": {
+          "value": "1.492"
+        },
+        "vas": {
+          "value": "0.01208",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.84",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "2.49",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0089",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0007437",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.7009",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0107032258064516",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "50",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "www.babbspeakers.com",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "4",
+        "SPL": "83.31",
+        "no": "0.001304",
+        "Dd": "0.116840233680467",
+        "EBP": "28.94",
+        "numVC": "1",
+        "SPLmax": "97.3",
+        "USPL": "86.5",
+        "gamma": "280.41359",
+        "Rme": "1.61461",
+        "Mpow": "1.27067",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.133350266700533"
+      }
+    }
+  ],
+  "rejected": []
+}

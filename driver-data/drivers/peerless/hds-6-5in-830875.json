@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "HDS 6.5in 830875",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Peeless HDS 6.5in 830875.wdr",
+        "sidecar": "sources/matt/Peeless HDS 6.5in 830875_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "2.67"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0013",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "8.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0166",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00066",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0139",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0055",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "50",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20120328",
+        "DateModified": "20120328",
+        "Znom": "10",
+        "SPL": "88.4883062014415",
+        "Vd": "7.645E-5",
+        "no": "0.00429915966351971",
+        "Dd": "0.133033941803657",
+        "EBP": "105.703810095671",
+        "numVC": "1",
+        "SPLmax": "102.478006244802",
+        "SPLmaxLF": "78.2320303749728",
+        "USPL": "89.4622351720885",
+        "gamma": "506.024096385542",
+        "Rme": "11.025",
+        "Mpow": "3.3203915431768",
+        "Gloss": "0.0195348468",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

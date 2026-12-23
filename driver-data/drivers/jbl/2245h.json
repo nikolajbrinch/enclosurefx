@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "2245H",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "JBL",
+          "model": "2245H"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "20",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.2"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "821",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.4",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "22.14",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "181.65",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.35",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "10.38",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1297",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Size [in]": "18",
+        "USPL [dB]": "97.3",
+        "BL²/Re": "84.51"
+      }
+    }
+  ],
+  "rejected": []
+}

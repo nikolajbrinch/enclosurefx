@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eton",
+  "model": "4-203-25HEX",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eton",
+          "model": "4-203-25HEX"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "51",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4"
+        },
+        "qes": {
+          "value": "0.23"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "7.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.05",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "5.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.692",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.461",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "57",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8",
+        "Z10k [ohm]": "28",
+        "USPL [dB]": "89.6",
+        "BL²/Re": "8.02",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

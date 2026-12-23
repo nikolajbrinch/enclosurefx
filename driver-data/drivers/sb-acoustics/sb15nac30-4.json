@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Acoustics",
+  "model": "SB15NAC30-4",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "SB Acoustics",
+          "model": "SB15NAC30-4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.65"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "18.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.12",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "4.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "10.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.929",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.42",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "82",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "50",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "5",
+        "USPL [dB]": "90",
+        "BL²/Re": "7.43",
+        "Updated": "2016-03-05/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

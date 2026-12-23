@@ -1,0 +1,112 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "DLS",
+  "model": "X12",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/DLS X12.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": null
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.66",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.16"
+        },
+        "qes": {
+          "value": "0.387"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "0.05291",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "1.25",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00146",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10.035",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1393",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000143",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "6.04864",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0511",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.014",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020330",
+        "DateModified": "20020330",
+        "Znom": "2",
+        "SPL": "89.96",
+        "fLe": "1000",
+        "KLe": "0.115729",
+        "Vd": "0.000715",
+        "no": "0.006029",
+        "Dd": "0.2551",
+        "EBP": "92.04",
+        "numVC": "2",
+        "Hc": "0.04",
+        "Hg": "0.012",
+        "SPLmax": "113.95",
+        "SPLmaxLF": "97.66",
+        "USPL": "98.02",
+        "gamma": "72.03877",
+        "Rme": "80.56098",
+        "Mpow": "8.97558",
+        "Mcost": "174.54879",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

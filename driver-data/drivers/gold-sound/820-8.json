@@ -1,0 +1,80 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Gold Sound",
+  "model": "820-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Gold Sound 820-8.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.9"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.395"
+        },
+        "vas": {
+          "value": "0.0934455056959283",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0013",
+          "unit": "H"
+        },
+        "xmax": {
+          "value": "0.00508001016002032",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "4285 S. Broadway, Englewood CO 80110¤Phone: 303.789.5310 Fax: 303.762.0527 ¤E-mail Gold Sound Sales",
+        "DateAdded": "20040410",
+        "DateModified": "20040410",
+        "Znom": "8",
+        "SPL": "88.82",
+        "no": "0.004639",
+        "EBP": "65.12",
+        "numVC": "1",
+        "SPLmax": "105.82",
+        "USPL": "89.66",
+        "Gloss": "0.062371",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.203200406400813"
+      }
+    }
+  ],
+  "rejected": []
+}

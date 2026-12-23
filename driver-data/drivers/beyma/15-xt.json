@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "15 XT",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Beyma 15 XT.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.68"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.289"
+        },
+        "vas": {
+          "value": "0.27",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0012",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "19.91604",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0883",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002634",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.3837",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.085",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.005",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Acoustica Beyma",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "35-2500Hz",
+        "DateAdded": "20040331",
+        "DateModified": "20040331",
+        "Znom": "8",
+        "SPL": "97.13",
+        "Vd": "0.00043",
+        "no": "0.031454",
+        "Dd": "0.328930657861316",
+        "EBP": "110",
+        "numVC": "1",
+        "SPLmax": "117.14",
+        "SPLmaxLF": "93.13",
+        "USPL": "98.04",
+        "gamma": "225.57086",
+        "Rme": "61.02285",
+        "Mpow": "7.81171",
+        "Gloss": "0.045621",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.386"
+      }
+    }
+  ],
+  "rejected": []
+}

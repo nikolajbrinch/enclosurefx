@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "SDS 5.25\" 830879",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Peerless",
+          "model": "SDS 5.25\" 830879"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "57.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.16"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "10.4",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "7.7",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.67",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "87",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "5.25",
+        "USPL [dB]": "90",
+        "BL²/Re": "5.91"
+      }
+    }
+  ],
+  "rejected": []
+}

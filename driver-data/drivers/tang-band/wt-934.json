@@ -1,0 +1,103 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "WT-934",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/TangBand WT-934.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.09"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.354"
+        },
+        "vas": {
+          "value": "0.076",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "11.5427",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1095",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004374",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.10835",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.035",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.012",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "TB Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "23-1.3K Hz",
+        "DateAdded": "20040326",
+        "DateModified": "20040326",
+        "Znom": "4",
+        "SPL": "85.9",
+        "Vd": "0.00042",
+        "no": "0.002367",
+        "Dd": "0.211074422148844",
+        "EBP": "60.53",
+        "numVC": "1",
+        "SPLmax": "104.66",
+        "SPLmaxLF": "93.03",
+        "USPL": "89.88",
+        "gamma": "105.43062",
+        "Rme": "41.63558",
+        "Mpow": "6.45256",
+        "Gloss": "0.039131",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.254000508001016"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Sledghammer",
+  "model": "8252R",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Sledghammer",
+          "model": "8252R"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.06"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "68",
+          "unit": "l"
+        },
+        "re": {
+          "value": "8.88",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "9.43",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "25.17",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.2",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.19",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "197.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "75",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "87",
+        "BL²/Re": "10.01"
+      }
+    }
+  ],
+  "rejected": []
+}

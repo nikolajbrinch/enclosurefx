@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "KEF",
+  "model": "B110-B",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "KEF",
+          "model": "B110-B"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.44"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "23.6",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.45",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "9.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "2",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.91",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "92",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "50",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "5.25",
+        "USPL [dB]": "88",
+        "BL²/Re": "7.1"
+      }
+    }
+  ],
+  "rejected": []
+}

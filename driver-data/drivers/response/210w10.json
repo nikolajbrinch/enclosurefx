@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Response",
+  "model": "210W10",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Response",
+          "model": "210W10"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.58"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "57.76",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "8.06",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "25.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.971",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.985",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "206",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "80",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Size [in]": "8",
+        "USPL [dB]": "89.6",
+        "BL²/Re": "10.83",
+        "Updated": "2017-08-31"
+      }
+    }
+  ],
+  "rejected": []
+}

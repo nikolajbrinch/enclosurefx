@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "HDS Nomex woofer 830869",
+  "aliases": [
+    "8in HDS Nomex woofer 830869"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Peerless 8in HDS 830869.wdr",
+        "sidecar": "sources/matt/Peerless 8in HDS 830869_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "5.7"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0018",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "9.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0306",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00092",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0235",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0045",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "75",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20111110",
+        "DateModified": "20111110",
+        "Znom": "8",
+        "SPL": "88.7856224215655",
+        "Vd": "0.00010575",
+        "no": "0.0046037867259722",
+        "Dd": "0.17297725082009",
+        "EBP": "73.0011124262759",
+        "numVC": "1",
+        "SPLmax": "104.536235055483",
+        "SPLmaxLF": "81.0500881009476",
+        "USPL": "90.1128310156299",
+        "gamma": "297.385620915033",
+        "Rme": "14.035593220339",
+        "Mpow": "3.74641071164641",
+        "Gloss": "0.0613504024",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

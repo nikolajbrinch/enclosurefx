@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "FTR18-4080FD",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "FTR18-4080FD"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.75"
+        },
+        "qes": {
+          "value": "0.304"
+        },
+        "qts": {
+          "value": "0.286"
+        },
+        "vas": {
+          "value": "408.72",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.62",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "22.81",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "177.81",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.23",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.92",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1134.12",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "18",
+        "Beta": "0",
+        "USPL [dB]": "96.9",
+        "BL²/Re": "92.58",
+        "Updated": "2024-10-18/Celestion"
+      }
+    }
+  ],
+  "rejected": []
+}

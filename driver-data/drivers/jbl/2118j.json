@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "2118J",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "JBL",
+          "model": "2118J"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "85",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.4"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "14",
+          "unit": "l"
+        },
+        "re": {
+          "value": "10.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "15",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "16.66",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.21",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.71",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "218",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "94.1",
+        "BL²/Re": "21.84"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "SDS-P830656",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Peerless",
+          "model": "SDS-P830656"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "57.23",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.6"
+        },
+        "qes": {
+          "value": "0.7"
+        },
+        "qts": {
+          "value": "0.59"
+        },
+        "vas": {
+          "value": "8.77",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.06",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.37",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.36",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "9.3",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.8332",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.93",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "86.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "5.25",
+        "Z1k [ohm]": "10",
+        "Z10k [ohm]": "32",
+        "USPL [dB]": "86.9",
+        "BL²/Re": "4.74",
+        "Revision": "1",
+        "Updated": "2016-03-03/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

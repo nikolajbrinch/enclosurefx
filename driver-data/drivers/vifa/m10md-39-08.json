@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Vifa",
+  "model": "M10MD-39-08",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Vifa",
+          "model": "M10MD-39-08"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "110",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "0.71"
+        },
+        "qes": {
+          "value": "0.64"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "1.38",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "4.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "2.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.72",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.83",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "37",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.65",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "80",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "M",
+        "Size [in]": "4.5",
+        "USPL [dB]": "88.3",
+        "BL²/Re": "3.11"
+      }
+    }
+  ],
+  "rejected": []
+}

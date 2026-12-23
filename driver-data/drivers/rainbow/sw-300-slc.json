@@ -1,0 +1,100 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Rainbow",
+  "model": "SW 300 SLC",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Rainbow SW 300 SLC.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.17",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.85"
+        },
+        "qes": {
+          "value": "0.309"
+        },
+        "qts": {
+          "value": "0.286"
+        },
+        "vas": {
+          "value": "0.11438",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.23",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "14.37",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1116",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000286",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "5.13105",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.05309",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.016",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020501",
+        "DateModified": "20020501",
+        "Znom": "4",
+        "SPL": "91.21",
+        "Vd": "0.000849",
+        "no": "0.008047",
+        "Dd": "0.26",
+        "EBP": "91.17",
+        "numVC": "1",
+        "SPLmax": "112.98",
+        "SPLmaxLF": "99.15",
+        "USPL": "95.15",
+        "gamma": "128.76344",
+        "Rme": "63.93093",
+        "Mpow": "7.99568",
+        "Gloss": "0.019564",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "SLS-P830669",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Peerless",
+          "model": "SLS-P830669"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.48",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.07"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "qts": {
+          "value": "0.54"
+        },
+        "vas": {
+          "value": "132.42",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.12",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "11.88",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "74.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.345",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.07",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "522.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "12",
+        "Z1k [ohm]": "14.5",
+        "Z10k [ohm]": "54",
+        "USPL [dB]": "92.1",
+        "BL²/Re": "25.2",
+        "Revision": "1.0",
+        "Updated": "2016-03-03/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

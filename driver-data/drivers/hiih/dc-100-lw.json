@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "HIIH",
+  "model": "DC 100 LW",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "HIIH",
+          "model": "DC 100 LW"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "57.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.51"
+        },
+        "qes": {
+          "value": "0.64"
+        },
+        "qts": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "56.6",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "12.84",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "40.4",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.19",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.25",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "463.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "94.8",
+        "BL²/Re": "22.9"
+      }
+    }
+  ],
+  "rejected": []
+}

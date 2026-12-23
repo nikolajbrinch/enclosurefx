@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dynaudio",
+  "model": "24 W-100",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dynaudio",
+          "model": "24 W-100"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.64"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "62",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.73",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8.13",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "30",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.91",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.5",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "350",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "89.7",
+        "BL²/Re": "12.71"
+      }
+    }
+  ],
+  "rejected": []
+}

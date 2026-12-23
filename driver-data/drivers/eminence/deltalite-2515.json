@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "DeltaLite 2515",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Eminence  DeltaLite 2515.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.71"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.517"
+        },
+        "vas": {
+          "value": "0.2841",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.07",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00068",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "11.44584",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0552",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002731",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.63167",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.08563",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0029",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Eminence Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "40Hz - 3.5kHz",
+        "DateAdded": "20040408",
+        "DateModified": "20040408",
+        "Znom": "8",
+        "SPL": "97.55",
+        "Vd": "0.00025",
+        "no": "0.034622",
+        "Dd": "0.330200660401321",
+        "EBP": "74.55",
+        "numVC": "1",
+        "SPLmax": "119.32",
+        "SPLmaxLF": "88.46",
+        "USPL": "99.53",
+        "gamma": "207.4728",
+        "Rme": "25.83971",
+        "Mpow": "5.08328",
+        "Gloss": "0.050956",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.381"
+      }
+    }
+  ],
+  "rejected": []
+}

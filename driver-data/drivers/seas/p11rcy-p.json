@@ -1,0 +1,111 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "P11RCY-P",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Seas  P11RCY-P.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "58",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.79"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.219"
+        },
+        "vas": {
+          "value": "0.0045",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00065",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "7.02173",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0059",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0012689",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.20809",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.005",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.006",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "75",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Seas of Norway",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "45-4000Hz",
+        "DateAdded": "20040404",
+        "DateModified": "20040404",
+        "Znom": "8",
+        "SPL": "87.49",
+        "Vd": "3E-5",
+        "no": "0.003415",
+        "Dd": "0.079756159512319",
+        "EBP": "232",
+        "numVC": "1",
+        "SPLmax": "103.24",
+        "SPLmaxLF": "70.11",
+        "USPL": "88.97",
+        "gamma": "1183.31058",
+        "Rme": "8.64994",
+        "Mpow": "2.94108",
+        "Gloss": "0.012307",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.0044",
+        "Depth": "0.0551",
+        "Magnet": "0.093",
+        "Basket": "0.0958",
+        "Outer": "0.1094"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,255 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "PK165-8",
+  "aliases": [
+    "PK165-8 #1",
+    "PK165-8 #2"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Dayton Audio PK165-8.wdr",
+        "sidecar": "sources/matt/Dayton Audio PK165-8_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "8.82"
+        },
+        "re": {
+          "value": "7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.001",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "7.25",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0081",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00035",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.01131",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0015",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130713",
+        "DateModified": "20130713",
+        "Znom": "10",
+        "SPL": "91.2617174279754",
+        "Vd": "1.6965E-5",
+        "no": "0.00814187999698729",
+        "Dd": "0.120001413537319",
+        "EBP": "147.541123390966",
+        "numVC": "1",
+        "SPLmax": "108.261717427975",
+        "SPLmaxLF": "65.1555578596288",
+        "USPL": "91.8464657383186",
+        "gamma": "895.061728395062",
+        "Rme": "7.50892857142857",
+        "Mpow": "2.7402424293169",
+        "Gloss": "0.0185345685",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "matt-measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Dayton Audio PK165-8 #1.wdr",
+        "sidecar": "sources/matt/WT3 Dayton Audio PK165-8 #1_meta.yml"
+      },
+      "parameters": {
+        "qms": {
+          "value": "9.226"
+        },
+        "re": {
+          "value": "7.09",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00085",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "7.45",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.01031",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00022",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.01131",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0015",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130721",
+        "DateModified": "20130721",
+        "Znom": "10",
+        "SPL": "89.3471278717359",
+        "Vd": "1.6965E-5",
+        "no": "0.00523920921653119",
+        "Dd": "0.120001413537319",
+        "EBP": "120.844746962059",
+        "numVC": "1",
+        "SPLmax": "106.347127871736",
+        "SPLmaxLF": "65.1555578596288",
+        "USPL": "89.8763942303911",
+        "gamma": "722.599418040737",
+        "Rme": "7.82827926657264",
+        "Mpow": "2.79790622905283",
+        "Gloss": "0.0148289623533333",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "matt-measurement-2",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Dayton Audio PK165-8 #2.wdr",
+        "sidecar": "sources/matt/WT3 Dayton Audio PK165-8 #2_meta.yml"
+      },
+      "parameters": {
+        "qms": {
+          "value": "10.41"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00085",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "6.97",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.00914",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00022",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.01131",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0015",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130721",
+        "DateModified": "20130721",
+        "Znom": "10",
+        "SPL": "89.748044757242",
+        "Vd": "1.6965E-5",
+        "no": "0.0057458916195174",
+        "Dd": "0.120001413537319",
+        "EBP": "117.491648049676",
+        "numVC": "1",
+        "SPLmax": "106.748044757242",
+        "SPLmaxLF": "65.1555578596288",
+        "USPL": "90.2104485034151",
+        "gamma": "762.582056892779",
+        "Rme": "6.74734722222222",
+        "Mpow": "2.59756563386226",
+        "Gloss": "0.0131461412133333",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

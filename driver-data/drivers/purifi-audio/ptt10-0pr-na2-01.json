@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Purifi Audio",
+  "model": "PTT10.0PR-NA2-01",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Purifi Audio",
+          "model": "PTT10.0PR-NA2-01"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "19",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.1"
+        },
+        "vas": {
+          "value": "82",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "161",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.44",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.681",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "360",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "25",
+          "unit": "mm"
+        }
+      },
+      "extra": {
+        "Type": "PR",
+        "Status": "Active",
+        "Size [in]": "10",
+        "Revision": "(1.00) August 2024",
+        "Updated": "2025-09-28/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

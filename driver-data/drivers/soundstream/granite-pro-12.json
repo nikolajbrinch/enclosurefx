@@ -1,0 +1,105 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Soundstream",
+  "model": "Granite Pro 12",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Soundstream Granite Pro 12.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.21",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.55"
+        },
+        "qes": {
+          "value": "0.565"
+        },
+        "qts": {
+          "value": "0.526"
+        },
+        "vas": {
+          "value": "0.09836",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0007",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10.51",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.088",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000246",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.50487",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0531",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.005",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020330",
+        "DateModified": "20020330",
+        "Znom": "4",
+        "SPL": "90.47",
+        "fLe": "1000",
+        "KLe": "0.055487",
+        "Vd": "0.000266",
+        "no": "0.006778",
+        "Dd": "0.26",
+        "EBP": "60.54",
+        "numVC": "1",
+        "SPLmax": "109.23",
+        "SPLmaxLF": "89.05",
+        "USPL": "94.32",
+        "gamma": "119.43182",
+        "Rme": "33.47276",
+        "Mpow": "5.78556",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

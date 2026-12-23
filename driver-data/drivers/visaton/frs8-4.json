@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Visaton",
+  "model": "FRS8-4",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Visaton",
+          "model": "FRS8-4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "115",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.61"
+        },
+        "qes": {
+          "value": "0.85"
+        },
+        "qts": {
+          "value": "0.69"
+        },
+        "vas": {
+          "value": "1",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "2.77",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "2.6",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.743",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.516",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "31",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "4",
+        "Z10k [ohm]": "9",
+        "USPL [dB]": "88.1",
+        "BL²/Re": "2.19",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

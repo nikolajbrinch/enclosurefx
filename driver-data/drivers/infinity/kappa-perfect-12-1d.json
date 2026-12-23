@@ -1,0 +1,108 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Infinity",
+  "model": "Kappa Perfect 12.1d",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Infinity Kappa Perfect 12.1d.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23.67",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "12.7"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.378"
+        },
+        "vas": {
+          "value": "0.08739",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "2.12",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00192",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "12.93",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.207",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002185",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.42307",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0531",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0141",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "350",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020129",
+        "DateModified": "20020129",
+        "Znom": "4",
+        "SPL": "86.76",
+        "fLe": "1000",
+        "KLe": "0.152192",
+        "Vd": "0.000751",
+        "no": "0.002887",
+        "Dd": "0.26",
+        "EBP": "60.63",
+        "numVC": "1",
+        "Hc": "0.0381",
+        "Hg": "0.0098",
+        "SPLmax": "109.2",
+        "SPLmaxLF": "98.08",
+        "USPL": "92.53",
+        "gamma": "62.46377",
+        "Rme": "78.8608",
+        "Mpow": "8.88036",
+        "Mcost": "192.72614",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

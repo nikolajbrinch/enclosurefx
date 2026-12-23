@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Audience",
+  "model": "NERO-21SW1100D",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "SB Audience",
+          "model": "NERO-21SW1100D"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.92"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "312.6",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.29",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "30",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "309.3",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.08",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.67",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1654.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "21",
+        "Beta": "0",
+        "USPL [dB]": "98.7",
+        "BL²/Re": "176.47",
+        "Updated": "2020-11-27/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

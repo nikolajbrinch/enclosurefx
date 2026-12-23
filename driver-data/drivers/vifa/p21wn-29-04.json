@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Vifa",
+  "model": "P21WN-29-04",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Vifa",
+          "model": "P21WN-29-04"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "50.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.8"
+        },
+        "qes": {
+          "value": "0.8"
+        },
+        "qts": {
+          "value": "0.62"
+        },
+        "vas": {
+          "value": "30",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "23",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.43",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.6",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "222",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "92.8",
+        "BL²/Re": "9.11"
+      }
+    }
+  ],
+  "rejected": []
+}

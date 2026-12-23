@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "VMAX1000",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "VMAX1000"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "13"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "351",
+          "unit": "l"
+        },
+        "re": {
+          "value": "4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "13.03",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "102.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.339",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.338",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "860",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "6",
+        "Z10k [ohm]": "25",
+        "USPL [dB]": "97.3",
+        "BL²/Re": "42.45",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

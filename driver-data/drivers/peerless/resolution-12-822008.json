@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "Resolution 12 822008",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Peerless Resolution 12 822008 NEW.wdr"
+      },
+      "parameters": {
+        "qms": {
+          "value": "8.24"
+        },
+        "qts": {
+          "value": "0.426780268528125"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0053",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "15.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1665",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00017",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0466",
+          "unit": "m2"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "jahonen",
+        "DateAdded": "20060428",
+        "DateModified": "20060428",
+        "Znom": "4",
+        "SPL": "86.9675620961366",
+        "no": "0.00302908101039107",
+        "Dd": "0.243583584801313",
+        "EBP": "66.4640874317351",
+        "numVC": "1",
+        "USPL": "90.5626103631196",
+        "gamma": "93.6936936936937",
+        "Rme": "69.5314285714286",
+        "Mpow": "8.33855074766764",
+        "VCCon": "1",
+        "c": "343.684120962152",
+        "roo": "1.20095217714682",
+        "Vcd": "0.051",
+        "ParState": "ECNCEENNENNEECCCEENCNCCENNNNCNNNCCCCNNNNNNNNENNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

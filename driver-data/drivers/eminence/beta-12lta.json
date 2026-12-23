@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "BETA 12LTA",
+  "aliases": [
+    "BETA_12LTA"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "BETA_12LTA"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.44"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.51"
+        },
+        "vas": {
+          "value": "136.3",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.37",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.83",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "11.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "36",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.34",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.62",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "532.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "225",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "95.9",
+        "BL²/Re": "18.57",
+        "Updated": "2016-02-28/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "HIIH",
+  "model": "1201 B",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "HIIH",
+          "model": "1201 B"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.88"
+        },
+        "qes": {
+          "value": "0.18"
+        },
+        "qts": {
+          "value": "0.17"
+        },
+        "vas": {
+          "value": "61.1",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "23.06",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "56.23",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.21",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.25",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "459.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.85",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "98.8",
+        "BL²/Re": "91.68"
+      }
+    }
+  ],
+  "rejected": []
+}

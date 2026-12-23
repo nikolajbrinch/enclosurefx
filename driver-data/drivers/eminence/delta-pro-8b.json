@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "DELTA PRO 8B",
+  "aliases": [
+    "DELTA_PRO_8B"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "DELTA_PRO_8B"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "71",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.47"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "18.28",
+          "unit": "l"
+        },
+        "re": {
+          "value": "10.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.9",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "17.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "18",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.27",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.11",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "218.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "225",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "8",
+        "USPL [dB]": "94.7",
+        "BL²/Re": "29.5",
+        "Updated": "2016-02-28/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

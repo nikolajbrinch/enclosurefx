@@ -1,0 +1,96 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Sound Splinter",
+  "model": "RL-M12",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Sound Splinter RL-M12.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.61",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.17"
+        },
+        "qes": {
+          "value": "0.68"
+        },
+        "qts": {
+          "value": "0.601"
+        },
+        "vas": {
+          "value": "0.06985",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.03",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "11.88724",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2232",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000222",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "6.13392",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0471",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0244",
+          "unit": "m"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040421",
+        "DateModified": "20040421",
+        "Znom": "4",
+        "SPL": "82.78",
+        "Vd": "0.00115",
+        "no": "0.001155",
+        "Dd": "0.244856489712979",
+        "EBP": "33.25",
+        "numVC": "1",
+        "SPLmaxLF": "101.77",
+        "USPL": "87",
+        "gamma": "53.25165",
+        "Rme": "46.63581",
+        "Mpow": "6.82904",
+        "Gloss": "0.019915",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.304800609601219"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Vifa",
+  "model": "P22WO03-08",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Vifa",
+          "model": "P22WO03-08"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.49"
+        },
+        "qes": {
+          "value": "0.64"
+        },
+        "qts": {
+          "value": "0.51"
+        },
+        "vas": {
+          "value": "33.35",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.31",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8.75",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "27.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.417",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.28",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "237.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.7",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "80",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "8",
+        "USPL [dB]": "90.5",
+        "BL²/Re": "12.76",
+        "Revision": "1",
+        "Updated": "2016-03-03/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

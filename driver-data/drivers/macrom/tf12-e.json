@@ -1,0 +1,106 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Macrom",
+  "model": "TF12.E",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Macrom  TF12.E.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.2"
+        },
+        "qes": {
+          "value": "0.64"
+        },
+        "qts": {
+          "value": "0.594"
+        },
+        "vas": {
+          "value": "0.114",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00195",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10.53082",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1053",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002861",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.33931",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.053",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.01",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "30-900Hz",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "6",
+        "SPL": "88.41",
+        "Vd": "0.00053",
+        "no": "0.004225",
+        "Dd": "0.259842519685039",
+        "EBP": "45.31",
+        "numVC": "1",
+        "SPLmax": "110.18",
+        "SPLmaxLF": "95.05",
+        "USPL": "91.77",
+        "gamma": "100.03167",
+        "Rme": "29.97247",
+        "Mpow": "5.47471",
+        "Gloss": "0.029537",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.31"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "KAPPALITE 3010MB",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "KAPPALITE 3010MB"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "51",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.83"
+        },
+        "qes": {
+          "value": "0.21"
+        },
+        "qts": {
+          "value": "0.2"
+        },
+        "vas": {
+          "value": "52.1",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.01",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.68",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "16.51",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "36",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.28",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.63",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "366.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "10",
+        "USPL [dB]": "99.2",
+        "BL²/Re": "54.41",
+        "Updated": "2016-02-28/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

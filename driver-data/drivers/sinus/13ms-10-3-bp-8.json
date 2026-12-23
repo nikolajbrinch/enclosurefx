@@ -1,0 +1,85 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Sinus",
+  "model": "13MS 10.3 BP-8",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Sinus",
+          "model": "13MS 10.3 BP-8"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "80",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "7.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "3.99",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.99",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "72",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "5",
+        "USPL [dB]": "94",
+        "BL²/Re": "6.01"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "RCF",
+  "model": "LF21N451",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "RCF",
+          "model": "LF21N451"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.1"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "375",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "34.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "315",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.089",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "9.77",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1730",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "21",
+        "USPL [dB]": "99.3",
+        "BL²/Re": "212.54",
+        "Updated": "2016-03-05/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

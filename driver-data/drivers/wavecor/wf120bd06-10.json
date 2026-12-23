@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Wavecor",
+  "model": "WF120BD06/10",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Wavecor",
+          "model": "WF120BD06/10"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7"
+        },
+        "qes": {
+          "value": "0.5"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "6.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.16",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.2",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "6.7",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.5",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.3",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "54",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "4.5",
+        "USPL [dB]": "84.9",
+        "BL²/Re": "4.23",
+        "Updated": "2016-03-25/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

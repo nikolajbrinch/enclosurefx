@@ -1,0 +1,97 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "RCF",
+  "model": "LF15X400",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/RCF LF15X400.wdr",
+        "sidecar": "sources/matt/RCF LF15X400_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.9"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0021",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "24",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.13",
+          "unit": "kg"
+        },
+        "sd": {
+          "value": "0.091",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.008",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "800",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qes",
+        "qts",
+        "vas",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130206",
+        "DateModified": "20130206",
+        "Znom": "8",
+        "SPL": "97.1228715669191",
+        "Vd": "0.000728",
+        "no": "0.0313935270266704",
+        "Dd": "0.340389186918298",
+        "EBP": "141.03576495528",
+        "numVC": "1",
+        "SPLmax": "123.153771436838",
+        "SPLmaxLF": "97.8071081662668",
+        "USPL": "99.1689002340447",
+        "gamma": "184.615384615385",
+        "Rme": "115.2",
+        "Mpow": "10.733126291999",
+        "Gloss": "0.0226812770627769",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECEENNEENCECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

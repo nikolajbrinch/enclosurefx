@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "LEGEND BP102-8",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "LEGEND BP102-8"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.36"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "91.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.59",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.83",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "38",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.54",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.6",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "334.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "10",
+        "Beta": "0",
+        "USPL [dB]": "92.8",
+        "BL²/Re": "17.89"
+      }
+    }
+  ],
+  "rejected": []
+}

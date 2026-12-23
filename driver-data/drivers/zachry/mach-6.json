@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Zachry",
+  "model": "MACH 6",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Zachry",
+          "model": "MACH 6"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.45"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "15.3",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.58",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.95",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "19.76",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.59",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.9",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "136",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "6.5",
+        "USPL [dB]": "91.7",
+        "BL²/Re": "16.63"
+      }
+    }
+  ],
+  "rejected": []
+}

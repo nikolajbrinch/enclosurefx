@@ -1,0 +1,106 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Focal",
+  "model": "11V7511",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Focal 11V7511.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.62"
+        },
+        "qes": {
+          "value": "0.415"
+        },
+        "qts": {
+          "value": "0.358"
+        },
+        "vas": {
+          "value": "0.09512",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00116",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "11.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0515",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0005185",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.80381",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.03597",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.009",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "175",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020302",
+        "DateModified": "20020302",
+        "Znom": "8",
+        "SPL": "90.29",
+        "Vd": "0.000324",
+        "no": "0.006513",
+        "Dd": "0.214",
+        "EBP": "74.19",
+        "numVC": "1",
+        "Hc": "0.026",
+        "Hg": "0.008",
+        "SPLmax": "109.72",
+        "SPLmaxLF": "90.77",
+        "USPL": "91.69",
+        "gamma": "229.12621",
+        "Rme": "24.0069",
+        "Mpow": "4.89968",
+        "Mcost": "51.01466",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

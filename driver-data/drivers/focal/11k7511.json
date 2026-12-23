@@ -1,0 +1,102 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Focal",
+  "model": "11K7511",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Focal 11K7511.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.48"
+        },
+        "qes": {
+          "value": "0.379"
+        },
+        "qts": {
+          "value": "0.328"
+        },
+        "vas": {
+          "value": "0.12968",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "11.3",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0483",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0007194",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.30396",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.03563",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.009",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "175",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020302",
+        "DateModified": "20020302",
+        "Znom": "8",
+        "SPL": "90.32",
+        "Vd": "0.000321",
+        "no": "0.00655",
+        "Dd": "0.213",
+        "EBP": "71.31",
+        "numVC": "1",
+        "Hc": "0.026",
+        "Hg": "0.008",
+        "SPLmax": "109.75",
+        "SPLmaxLF": "90.69",
+        "USPL": "91.64",
+        "gamma": "233.95445",
+        "Rme": "21.64237",
+        "Mpow": "4.65214",
+        "Mcost": "45.99004",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

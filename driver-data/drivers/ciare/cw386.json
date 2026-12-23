@@ -1,0 +1,101 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ciare",
+  "model": "CW386",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Ciare CW386.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "11.41"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.358"
+        },
+        "vas": {
+          "value": "0.12",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.08",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0011",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "15.85829",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1068",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001171",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.64776",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0850064516129032",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "4",
+        "SPL": "96.74",
+        "no": "0.028742",
+        "Dd": "0.328930657861316",
+        "EBP": "121.62",
+        "numVC": "1",
+        "SPLmax": "119.76",
+        "USPL": "100.89",
+        "gamma": "148.41749",
+        "Rme": "81.65107",
+        "Mpow": "9.0361",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.012",
+        "Depth": "0.155",
+        "Magnet": "0.18",
+        "Outer": "0.388"
+      }
+    }
+  ],
+  "rejected": []
+}

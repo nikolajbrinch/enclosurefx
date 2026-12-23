@@ -1,0 +1,97 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "UM15-22",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Dayton Audio UM15-22.wdr",
+        "sidecar": "sources/matt/Dayton Audio UM15-22_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "2.4"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00131",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "14.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2794",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00024",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.08146",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.019",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "800",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130131",
+        "DateModified": "20130131",
+        "Znom": "6",
+        "SPL": "86.5703391378834",
+        "Vd": "0.00154774",
+        "no": "0.00276431078412663",
+        "Dd": "0.322052935577564",
+        "EBP": "33.3083437577369",
+        "numVC": "1",
+        "SPLmax": "112.601239007803",
+        "SPLmaxLF": "104.358440714062",
+        "USPL": "90.2912786779466",
+        "gamma": "50.4652827487473",
+        "Rme": "58.4735294117647",
+        "Mpow": "7.64679863810763",
+        "Gloss": "0.0346102485473684",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

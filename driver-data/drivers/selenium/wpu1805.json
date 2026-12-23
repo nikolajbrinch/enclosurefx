@@ -1,0 +1,110 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Selenium",
+  "model": "WPU1805",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Selenium WPU1805.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "15.43"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.447"
+        },
+        "vas": {
+          "value": "0.316",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00131",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "20.81849",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1393",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001573",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.92848",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.119",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0043",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "450",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040421",
+        "DateModified": "20040421",
+        "Znom": "8",
+        "SPL": "96.35",
+        "Vd": "0.00051",
+        "no": "0.026258",
+        "Dd": "0.389128778257557",
+        "EBP": "73.91",
+        "numVC": "1",
+        "SPLmax": "119.88",
+        "SPLmaxLF": "94.74",
+        "USPL": "97.12",
+        "gamma": "149.46053",
+        "Rme": "64.68799",
+        "Mpow": "8.04288",
+        "Gloss": "0.049973",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.014",
+        "Depth": "0.188",
+        "MagDepth": "0.046",
+        "Magnet": "0.208",
+        "Basket": "0.422",
+        "Outer": "0.455"
+      }
+    }
+  ],
+  "rejected": []
+}

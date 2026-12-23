@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Image Dynamics",
+  "model": "ID10 4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Image Dynamics ID10 4.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.1"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.422"
+        },
+        "vas": {
+          "value": "0.0818356095337069",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "9.159",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0598",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004709",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.74753",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.035",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.01",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020329",
+        "DateModified": "20020329",
+        "Znom": "4",
+        "SPL": "88.76",
+        "Vd": "0.00035",
+        "no": "0.004572",
+        "Dd": "0.2111",
+        "EBP": "63.83",
+        "numVC": "1",
+        "SPLmax": "107.52",
+        "SPLmaxLF": "91.45",
+        "USPL": "92.36",
+        "gamma": "153.16056",
+        "Rme": "23.9678",
+        "Mpow": "4.89569",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

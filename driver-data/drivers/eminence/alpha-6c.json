@@ -1,0 +1,180 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "Alpha-6C",
+  "aliases": [
+    "Alpha-6C #1",
+    "Alpha-6C #2"
+  ],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt-measurement",
+  "datasets": [
+    {
+      "id": "matt-measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Eminence Alpha-6C #1.wdr",
+        "sidecar": "sources/matt/WT3 Eminence Alpha-6C #1_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "6.463"
+        },
+        "re": {
+          "value": "3.75",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00056",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "6.68",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.01216",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00025",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.01267",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0035",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130721",
+        "DateModified": "20130721",
+        "Znom": "6",
+        "SPL": "90.7184633469302",
+        "Vd": "4.4345E-5",
+        "no": "0.00718454532463334",
+        "Dd": "0.127011594084141",
+        "EBP": "155.742884487364",
+        "numVC": "1",
+        "SPLmax": "107.71846334693",
+        "SPLmaxLF": "73.5013737646804",
+        "USPL": "94.0138793801388",
+        "gamma": "549.342105263158",
+        "Rme": "11.8993066666667",
+        "Mpow": "3.44953716702207",
+        "Gloss": "0.008517776",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "matt-measurement-2",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Eminence Alpha-6C #2.wdr",
+        "sidecar": "sources/matt/WT3 Eminence Alpha-6C #2_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "6.118"
+        },
+        "re": {
+          "value": "3.81",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00057",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.01162",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00031",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.01267",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0035",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130721",
+        "DateModified": "20130721",
+        "Znom": "6",
+        "SPL": "91.4505067558735",
+        "Vd": "4.4345E-5",
+        "no": "0.00850361579270774",
+        "Dd": "0.127011594084141",
+        "EBP": "176.150997951375",
+        "numVC": "1",
+        "SPLmax": "108.450506755874",
+        "SPLmaxLF": "73.5013737646804",
+        "USPL": "94.6769857096031",
+        "gamma": "602.409638554217",
+        "Rme": "12.8608923884514",
+        "Mpow": "3.58620863704992",
+        "Gloss": "0.01009300418",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,85 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ghost",
+  "model": "P 3850",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Ghost",
+          "model": "P 3850"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "12.54"
+        },
+        "qes": {
+          "value": "0.6"
+        },
+        "qts": {
+          "value": "0.57"
+        },
+        "vas": {
+          "value": "370.3",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.15",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "12.67",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "70.43",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.38",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.08",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "830",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "15",
+        "USPL [dB]": "95",
+        "BL²/Re": "22.61"
+      }
+    }
+  ],
+  "rejected": []
+}

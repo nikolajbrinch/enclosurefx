@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Morel",
+  "model": "MW 1275",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Morel",
+          "model": "MW 1275"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.73"
+        },
+        "qes": {
+          "value": "1.07"
+        },
+        "qts": {
+          "value": "0.83"
+        },
+        "vas": {
+          "value": "276.29",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.62",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "55",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.78",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.25",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "503",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "88.7",
+        "BL²/Re": "7.88"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "RCF",
+  "model": "L10CX1AK",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "RCF",
+          "model": "L10CX1AK"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "67.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4"
+        },
+        "qes": {
+          "value": "0.69"
+        },
+        "qts": {
+          "value": "0.59"
+        },
+        "vas": {
+          "value": "33",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "23",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.24",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.45",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "314",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "120",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "C",
+        "Size [in]": "10",
+        "USPL [dB]": "95.7",
+        "BL²/Re": "14.17"
+      }
+    }
+  ],
+  "rejected": []
+}

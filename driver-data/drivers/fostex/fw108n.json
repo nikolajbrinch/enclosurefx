@@ -1,0 +1,171 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fostex",
+  "model": "FW108N",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fostex",
+          "model": "FW108N"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.8"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "4.1",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.59",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "7.2",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.171",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.281",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "50",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.9",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "17",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "9",
+        "Z10k [ohm]": "18",
+        "USPL [dB]": "87.1",
+        "BL²/Re": "9.14",
+        "Updated": "2017-07-01/Data import"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Fostex  FW108N.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.8"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.262"
+        },
+        "vas": {
+          "value": "0.00409",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.93773",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0078",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0010716",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.30686",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.00518709677419355",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0019",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "17",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "fo-10Khz",
+        "DateAdded": "20040416",
+        "DateModified": "20040416",
+        "Znom": "10",
+        "SPL": "86.05",
+        "no": "0.002451",
+        "Dd": "0.0812801625603251",
+        "EBP": "203.7",
+        "numVC": "1",
+        "SPLmax": "95.35",
+        "SPLmaxLF": "60.44",
+        "USPL": "87.09",
+        "gamma": "1015.83415",
+        "Rme": "10.00121",
+        "Mpow": "3.16247",
+        "Gloss": "0.04322",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.128"
+      }
+    }
+  ],
+  "rejected": []
+}

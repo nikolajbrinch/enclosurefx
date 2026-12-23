@@ -1,0 +1,108 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Soundstream",
+  "model": "Rubicon 15",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Soundstream Rubicon 15.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.93",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.8"
+        },
+        "qes": {
+          "value": "0.488"
+        },
+        "qts": {
+          "value": "0.455"
+        },
+        "vas": {
+          "value": "0.15778",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.35",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0035",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "14.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.178",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00017",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.75898",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0809",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0063",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020330",
+        "DateModified": "20020330",
+        "Znom": "4",
+        "SPL": "90.97",
+        "fLe": "1000",
+        "KLe": "0.277433",
+        "Vd": "0.000514",
+        "no": "0.007613",
+        "Dd": "0.3209",
+        "EBP": "59.26",
+        "numVC": "1",
+        "Hc": "0.025",
+        "Hg": "0.0124",
+        "SPLmax": "112.74",
+        "SPLmaxLF": "94.78",
+        "USPL": "94.76",
+        "gamma": "83.70787",
+        "Rme": "66.27164",
+        "Mpow": "8.14074",
+        "Mcost": "99.94191",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

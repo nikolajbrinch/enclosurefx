@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Purifi Audio",
+  "model": "PTT4.0M04-NLC-02",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Purifi Audio",
+          "model": "PTT4.0M04-NLC-02"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.2"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "4.6",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.26",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "10.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.02",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.61",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "56.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.9",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "M",
+        "Status": "Active",
+        "Size [in]": "4",
+        "Beta": "0",
+        "USPL [dB]": "88.4",
+        "BL²/Re": "10.24",
+        "Revision": "(0.90) September 2022",
+        "Updated": "2023-05-06/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

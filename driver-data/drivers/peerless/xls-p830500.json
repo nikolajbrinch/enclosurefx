@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "XLS-P830500",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Peerless",
+          "model": "XLS-P830500"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "20.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.44"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "103.86",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.57",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.7",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "18.53",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "193.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.3169",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.57",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "483.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "90.7",
+        "BL²/Re": "96.18",
+        "Revision": "1.0",
+        "Updated": "2016-03-03/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

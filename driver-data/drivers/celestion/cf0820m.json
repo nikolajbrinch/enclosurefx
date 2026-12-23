@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "CF0820M",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "CF0820M"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "202",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.784"
+        },
+        "qes": {
+          "value": "0.831"
+        },
+        "qts": {
+          "value": "0.567"
+        },
+        "vas": {
+          "value": "2.12",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.39",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.12",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "13.27",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "21.38",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.03",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "15.21",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "226.98",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "M",
+        "Status": "Active",
+        "Size [in]": "8",
+        "Beta": "0",
+        "USPL [dB]": "96.9",
+        "BL²/Re": "32.67",
+        "Updated": "2024-10-18/Celestion"
+      }
+    }
+  ],
+  "rejected": []
+}

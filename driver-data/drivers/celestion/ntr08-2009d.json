@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "NTR08-2009D",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "NTR08-2009D"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "71.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.035"
+        },
+        "qes": {
+          "value": "0.236"
+        },
+        "qts": {
+          "value": "0.211"
+        },
+        "vas": {
+          "value": "11.65",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.48",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "18.03",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "31.06",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.16",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "6.85",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "226.98",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "8",
+        "Beta": "0",
+        "USPL [dB]": "96.2",
+        "BL²/Re": "59.11",
+        "Updated": "2024-10-18/Celestion"
+      }
+    }
+  ],
+  "rejected": []
+}

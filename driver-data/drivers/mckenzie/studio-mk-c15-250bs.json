@@ -1,0 +1,106 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Mckenzie",
+  "model": "Studio MK C15.250BS",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Mckenzie  Studio MK C15.250BS.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.78"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.317"
+        },
+        "vas": {
+          "value": "0.16",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00191",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "21.20762",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1014",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001561",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "5.33192",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.085",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0005",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "Studio",
+        "DateAdded": "20040420",
+        "DateModified": "20040420",
+        "Znom": "8",
+        "SPL": "96.82",
+        "Vd": "4E-5",
+        "no": "0.02929",
+        "Dd": "0.328930657861316",
+        "EBP": "117.65",
+        "numVC": "1",
+        "SPLmax": "117.8",
+        "SPLmaxLF": "73.13",
+        "USPL": "98.08",
+        "gamma": "209.13191",
+        "Rme": "74.96051",
+        "Mpow": "8.65797",
+        "Gloss": "0.310507",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.381000762001524"
+      }
+    }
+  ],
+  "rejected": []
+}

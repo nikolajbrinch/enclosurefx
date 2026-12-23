@@ -1,0 +1,110 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Stryke Audio",
+  "model": "SAE1503",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Stryke Audio SAE1503.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": null
+      },
+      "parameters": {
+        "fs": {
+          "value": "16.75",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "15.6"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.437"
+        },
+        "vas": {
+          "value": "0.34365",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.24",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0024",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "13.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.244",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00037",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.64619",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0809",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0143",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020331",
+        "DateModified": "20020331",
+        "Znom": "4",
+        "SPL": "87.58",
+        "Vd": "0.001157",
+        "no": "0.00349",
+        "Dd": "0.3209",
+        "EBP": "37.24",
+        "numVC": "2",
+        "Hc": "0.0381",
+        "Hg": "0.0095",
+        "SPLmax": "109.35",
+        "SPLmaxLF": "101.83",
+        "USPL": "91.51",
+        "gamma": "55.7377",
+        "Rme": "57.08642",
+        "Mpow": "7.55556",
+        "Mcost": "143.0165",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

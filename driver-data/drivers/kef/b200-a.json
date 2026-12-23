@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "KEF",
+  "model": "B200-A",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "KEF",
+          "model": "B200-A"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.7"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "131.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.42",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "24",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.7",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.79",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "232",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "50",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "88.3",
+        "BL²/Re": "7.1"
+      }
+    }
+  ],
+  "rejected": []
+}

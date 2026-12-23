@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Isophon",
+  "model": "MTS120",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Isophon",
+          "model": "MTS120"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "150",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.3"
+        },
+        "qes": {
+          "value": "0.72"
+        },
+        "qts": {
+          "value": "0.66"
+        },
+        "vas": {
+          "value": "1.8",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.89",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "4.4",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.255",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.501",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "71",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8",
+        "Z10k [ohm]": "12",
+        "USPL [dB]": "92.5",
+        "BL²/Re": "5.78",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

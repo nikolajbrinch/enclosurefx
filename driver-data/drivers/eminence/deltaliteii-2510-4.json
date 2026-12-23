@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "DELTALITEII 2510 4",
+  "aliases": [
+    "DELTALITEII_2510_4"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "DELTALITEII_2510_4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.92"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "54.45",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.46",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.3",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8.84",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "27",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.32",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.14",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "350.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "10",
+        "USPL [dB]": "99.2",
+        "BL²/Re": "22.59",
+        "Updated": "2016-02-28/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

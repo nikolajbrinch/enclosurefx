@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "BMS",
+  "model": "12N804",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "BMS",
+          "model": "12N804"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.6"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "71",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.66",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "20.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "92",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.179",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.96",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "531",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "M",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "94.8",
+        "BL²/Re": "73.01",
+        "Revision": "2012-01",
+        "Updated": "2016-03-02/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

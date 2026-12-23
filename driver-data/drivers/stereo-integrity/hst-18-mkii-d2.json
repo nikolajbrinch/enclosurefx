@@ -1,0 +1,97 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Stereo Integrity",
+  "model": "HST-18 mkII D2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Stereo Integrity HST-18 mkII D2.wdr",
+        "sidecar": "sources/matt/Stereo Integrity HST-18 mkII D2_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "5"
+        },
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0042",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "27.3",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.712",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000146",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.11784",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.038",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "2000",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20171023",
+        "DateModified": "20171023",
+        "Znom": "6",
+        "SPL": "86.9080577543633",
+        "Vd": "0.00447792",
+        "no": "0.00298784958038201",
+        "Dd": "0.387348096615424",
+        "EBP": "43.8411396869303",
+        "numVC": "1",
+        "SPLmax": "116.918357711003",
+        "SPLmaxLF": "113.586007189034",
+        "USPL": "90.145950498681",
+        "gamma": "38.3426966292135",
+        "Rme": "196.128947368421",
+        "Mpow": "14.0046045059624",
+        "Gloss": "0.0268268652842105",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

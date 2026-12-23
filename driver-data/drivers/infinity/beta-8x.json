@@ -1,0 +1,102 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Infinity",
+  "model": "Beta 8X",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Infinity Beta 8X.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.64",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.8"
+        },
+        "qes": {
+          "value": "0.347"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "0.03372",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "2.9",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "9.09",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0497",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000509",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.45331",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0216",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0095",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020324",
+        "DateModified": "20020324",
+        "Znom": "4",
+        "SPL": "86.92",
+        "Vd": "0.000205",
+        "no": "0.002993",
+        "Dd": "0.1658",
+        "EBP": "91.24",
+        "numVC": "1",
+        "Hc": "0.027",
+        "Hg": "0.008",
+        "SPLmax": "106.93",
+        "SPLmaxLF": "86.81",
+        "USPL": "91.33",
+        "gamma": "182.89738",
+        "Rme": "28.49245",
+        "Mpow": "5.33783",
+        "Mcost": "62.32723",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

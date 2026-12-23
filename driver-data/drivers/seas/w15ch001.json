@@ -1,0 +1,192 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "W15CH001",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "W15CH001"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.58"
+        },
+        "qes": {
+          "value": "0.5"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "14",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.49",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "9.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.8",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.91",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "75",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "5.25",
+        "Z1k [ohm]": "6.9",
+        "Z10k [ohm]": "16.3",
+        "USPL [dB]": "85.5",
+        "BL²/Re": "4.73",
+        "Revision": "Jul 2007-1",
+        "Updated": "2016-02-27/Datasheet Import"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Seas W15CH001.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.443"
+        },
+        "vas": {
+          "value": "0.012",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00046",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "5.22499",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.01",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0015039",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.86038",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0075",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.008",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Seas of Norway",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "50-3000Hz",
+        "DateAdded": "20040403",
+        "DateModified": "20040403",
+        "Znom": "8",
+        "SPL": "84.05",
+        "Vd": "6E-5",
+        "no": "0.001547",
+        "Dd": "0.0977901955803912",
+        "EBP": "78.85",
+        "numVC": "1",
+        "SPLmax": "99.5",
+        "SPLmaxLF": "76.13",
+        "USPL": "85.68",
+        "gamma": "521.48029",
+        "Rme": "4.96372",
+        "Mpow": "2.22794",
+        "Gloss": "0.018472",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.0042",
+        "Depth": "0.0758",
+        "Magnet": "0.049",
+        "Basket": "0.146",
+        "Outer": "0.146"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "Alnico 12-30",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fane",
+          "model": "Alnico 12-30"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "82.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.87"
+        },
+        "qes": {
+          "value": "0.75"
+        },
+        "qts": {
+          "value": "0.65"
+        },
+        "vas": {
+          "value": "25",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "24.2",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "53",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.07",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.65",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "505.1",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "95.6",
+        "BL²/Re": "90.1"
+      }
+    }
+  ],
+  "rejected": []
+}

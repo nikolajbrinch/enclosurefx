@@ -1,0 +1,177 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "BMS",
+  "model": "12S320",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "BMS",
+          "model": "12S320"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "45.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.2"
+        },
+        "qes": {
+          "value": "0.21"
+        },
+        "qts": {
+          "value": "0.2"
+        },
+        "vas": {
+          "value": "69.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.75",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "23.3",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "69",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.176",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.742",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "531",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "M",
+        "Status": "Active",
+        "Size [in]": "12",
+        "Beta": "0",
+        "USPL [dB]": "98.4",
+        "BL²/Re": "95.24",
+        "Revision": "2011-04",
+        "Updated": "2016-03-02/Datasheet Import"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/BMS 12S320.wdr",
+        "sidecar": "sources/matt/BMS 12S320_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "4.2"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00075",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "23.3",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.069",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00016",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0531",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0045",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130207",
+        "DateModified": "20130207",
+        "Znom": "8",
+        "SPL": "97.1196644464417",
+        "Vd": "0.00023895",
+        "no": "0.0313703525077056",
+        "Dd": "0.260017345239577",
+        "EBP": "219.688855975487",
+        "numVC": "1",
+        "SPLmax": "121.109364489802",
+        "SPLmaxLF": "88.1306212771423",
+        "USPL": "98.5966446002026",
+        "gamma": "337.68115942029",
+        "Rme": "95.2438596491228",
+        "Mpow": "9.7592960631965",
+        "Gloss": "0.0240589813333333",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

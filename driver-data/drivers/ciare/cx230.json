@@ -1,0 +1,101 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ciare",
+  "model": "CX230",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Ciare CX230.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "60",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.17"
+        },
+        "qes": {
+          "value": "0.63"
+        },
+        "qts": {
+          "value": "0.526"
+        },
+        "vas": {
+          "value": "0.048",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.1182",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0129",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0005465",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.53122",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0248838709677419",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0015",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "6X9\"",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "6",
+        "SPL": "94.2",
+        "Vd": "4E-5",
+        "no": "0.016005",
+        "Dd": "0.178054356108712",
+        "EBP": "95.24",
+        "numVC": "1",
+        "SPLmax": "108.98",
+        "SPLmaxLF": "72",
+        "USPL": "97.92",
+        "gamma": "397.51344",
+        "Rme": "7.70471",
+        "Mpow": "2.77574",
+        "Gloss": "0.046001",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

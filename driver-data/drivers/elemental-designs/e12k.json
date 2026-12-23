@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Elemental Designs",
+  "model": "e12k",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Elemental Designs e12k.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.26"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.481"
+        },
+        "vas": {
+          "value": "0.07",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "13.06666",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.125",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001979",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.77809",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.04994",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020513",
+        "DateModified": "20020513",
+        "Znom": "4",
+        "SPL": "88.4",
+        "no": "0.004209",
+        "Dd": "0.2522",
+        "EBP": "60.38",
+        "numVC": "1",
+        "SPLmax": "110.17",
+        "USPL": "91.87",
+        "gamma": "104.53329",
+        "Rme": "47.42712",
+        "Mpow": "6.88674",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Basket": "0.281",
+        "Vcd": "0.0501"
+      }
+    }
+  ],
+  "rejected": []
+}

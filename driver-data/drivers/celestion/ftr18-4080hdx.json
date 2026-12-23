@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "FTR18-4080HDX",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "FTR18-4080HDX"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "39.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.387"
+        },
+        "qes": {
+          "value": "0.466"
+        },
+        "qts": {
+          "value": "0.429"
+        },
+        "vas": {
+          "value": "174.88",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.79",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "21.29",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "171.75",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.1",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "7.85",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1134.12",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "18",
+        "Beta": "0",
+        "USPL [dB]": "97.6",
+        "BL²/Re": "90.65",
+        "Updated": "2024-10-18/Celestion"
+      }
+    }
+  ],
+  "rejected": []
+}

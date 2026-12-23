@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "HDS-P831001",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Peerless",
+          "model": "HDS-P831001"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "81.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.94"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "2.34",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.04",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.13",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "6.3",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.5972",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.68",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "52.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.8",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "20",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "4.5",
+        "USPL [dB]": "90.8",
+        "BL²/Re": "7.97",
+        "Revision": "1",
+        "Updated": "2016-03-03/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

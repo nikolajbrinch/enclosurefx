@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Sledghammer",
+  "model": "15258DVC",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Sledghammer",
+          "model": "15258DVC"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.82"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "qts": {
+          "value": "0.52"
+        },
+        "vas": {
+          "value": "310.87",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.36",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "14.34",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "133.75",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.37",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.28",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "777",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.75",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "15",
+        "USPL [dB]": "91.2",
+        "BL²/Re": "33.71"
+      }
+    }
+  ],
+  "rejected": []
+}

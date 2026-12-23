@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "CW30FY001",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Seas CW30FY001.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "13.69"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.341"
+        },
+        "vas": {
+          "value": "0.123",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "14.33197",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1683",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0003763",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.54453",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.048",
+          "unit": "m2"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Seas of Norway",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "25-900Hz",
+        "DateAdded": "20040404",
+        "DateModified": "20040404",
+        "Znom": "6",
+        "SPL": "86.52",
+        "no": "0.002734",
+        "Dd": "0.247142494284989",
+        "EBP": "57.14",
+        "numVC": "1",
+        "USPL": "90.24",
+        "gamma": "85.17553",
+        "Rme": "60.41335",
+        "Mpow": "7.7726",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.012",
+        "Depth": "0.143",
+        "Magnet": "0.18",
+        "Basket": "0.2785",
+        "Outer": "0.315"
+      }
+    }
+  ],
+  "rejected": []
+}

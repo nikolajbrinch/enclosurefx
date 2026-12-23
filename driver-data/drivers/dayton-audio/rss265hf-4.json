@@ -1,0 +1,176 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "RSS265HF-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dayton Audio",
+          "model": "RSS265HF-4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.06"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "54",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.96",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "11.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "120",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.304",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "6.683",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "356",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "350",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "10",
+        "USPL [dB]": "87.9",
+        "BL²/Re": "37.13",
+        "Updated": "2017-06-09/Damian Demendecki"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Dayton Audio RSS265HF-4.wdr",
+        "sidecar": "sources/matt/Dayton Audio RSS265HF-4_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "3.26"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00105",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "12.48",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1459",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00025",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.03563",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0123",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "350",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "Manufacturer": "Dayton Audio",
+        "ProvidedBy": "Matt",
+        "DateAdded": "20090208",
+        "DateModified": "20090208",
+        "Znom": "4",
+        "SPL": "84.1006799128973",
+        "Vd": "0.000438249",
+        "no": "0.00156539041411233",
+        "Dd": "0.212991842517299",
+        "EBP": "51.4849233566784",
+        "numVC": "1",
+        "SPLmax": "106.5413603564",
+        "SPLmaxLF": "93.3988302756491",
+        "USPL": "87.9512692246043",
+        "gamma": "85.5380397532557",
+        "Rme": "47.1970909090909",
+        "Mpow": "6.87001389438849",
+        "Gloss": "0.0290811023373984",
+        "VCCon": "1",
+        "c": "343.684120962152",
+        "roo": "1.20095217714682",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

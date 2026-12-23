@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyond Audio",
+  "model": "Quad 15 INHUMAN (double spider)",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Beyond Audio Quad 15 INHUMAN (double spider).wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.102"
+        },
+        "qes": {
+          "value": "0.614"
+        },
+        "qts": {
+          "value": "0.571"
+        },
+        "vas": {
+          "value": "0.0356791930838999",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.65",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00609",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "24.17893",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.364",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "3.76E-5",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "12.13829",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.08175",
+          "unit": "m2"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "Comment": "Sd, Pe and Xmax not specified, Sd calculated from other parameters.¤Number of voice coils?",
+        "DateAdded": "20020401",
+        "DateModified": "20020401",
+        "Znom": "4",
+        "SPL": "88.68",
+        "no": "0.004493",
+        "Dd": "0.3226",
+        "EBP": "70.03",
+        "numVC": "1",
+        "USPL": "92.09",
+        "gamma": "66.42564",
+        "Rme": "160.17006",
+        "Mpow": "12.65583",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

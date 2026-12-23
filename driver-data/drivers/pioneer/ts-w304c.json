@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Pioneer",
+  "model": "TS-W304C",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Pioneer TS-W304C.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.219"
+        },
+        "qes": {
+          "value": "0.282"
+        },
+        "qts": {
+          "value": "0.275"
+        },
+        "vas": {
+          "value": "0.13404",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0024",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "14.037",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1324",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0003848",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.81496",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0496",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.011",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020514",
+        "DateModified": "20020514",
+        "Znom": "4",
+        "SPL": "89.25",
+        "Vd": "0.000546",
+        "no": "0.005126",
+        "Dd": "0.2513",
+        "EBP": "78.95",
+        "numVC": "1",
+        "Hc": "0.032",
+        "Hg": "0.01",
+        "SPLmax": "111.02",
+        "SPLmaxLF": "95.3",
+        "USPL": "93.52",
+        "gamma": "106.01964",
+        "Rme": "65.67912",
+        "Mpow": "8.10427",
+        "Mcost": "137.92615",
+        "Gloss": "0.045411",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

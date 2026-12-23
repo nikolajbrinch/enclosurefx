@@ -1,0 +1,68 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Acoustics",
+  "model": "SB29NRX-00",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "SB Acoustics",
+          "model": "SB29NRX-00"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "10.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.8"
+        },
+        "vas": {
+          "value": "66",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "505",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.48",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "312",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "17",
+          "unit": "mm"
+        }
+      },
+      "extra": {
+        "Type": "PR",
+        "Status": "Active",
+        "Size [in]": "10",
+        "Updated": "2024-07-25/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

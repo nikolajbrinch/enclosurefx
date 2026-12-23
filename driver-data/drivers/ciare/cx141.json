@@ -1,0 +1,103 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ciare",
+  "model": "CX141",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Ciare CX141.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "105",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.96"
+        },
+        "qes": {
+          "value": "0.62"
+        },
+        "qts": {
+          "value": "0.513"
+        },
+        "vas": {
+          "value": "0.0042",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "4.0177",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0046",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004998",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.02457",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.00769677419354839",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0006",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "50",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "4",
+        "SPL": "90.98",
+        "no": "0.007626",
+        "Dd": "0.0990601981203962",
+        "EBP": "169.35",
+        "numVC": "1",
+        "SPLmax": "104.97",
+        "SPLmaxLF": "53.85",
+        "USPL": "94.83",
+        "gamma": "874.00527",
+        "Rme": "4.89149",
+        "Mpow": "2.21167",
+        "Gloss": "0.037552",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.007",
+        "Depth": "0.053",
+        "Magnet": "0.072",
+        "Outer": "0.096"
+      }
+    }
+  ],
+  "rejected": []
+}

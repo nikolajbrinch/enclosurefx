@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "RS225P-8A",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dayton Audio",
+          "model": "RS225P-8A"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.25"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "68.8",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.02",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "23.6",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.07",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.7",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "213.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "120",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "8",
+        "Beta": "0",
+        "USPL [dB]": "89.3",
+        "BL²/Re": "10.18",
+        "Updated": "2022-11-08/Janne Panu"
+      }
+    }
+  ],
+  "rejected": []
+}

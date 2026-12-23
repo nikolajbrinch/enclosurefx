@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SoundLevel",
+  "model": "QS-216 by REW",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "SoundLevel",
+          "model": "QS-216 by REW"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "60.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "23.412"
+        },
+        "qes": {
+          "value": "0.708"
+        },
+        "qts": {
+          "value": "0.688"
+        },
+        "vas": {
+          "value": "9.91",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.876",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.824",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.537",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "14.74",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.47",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.239",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "122",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "6.5",
+        "Beta": "0",
+        "Ke [sH]": "0.0761",
+        "Rss [ohm]": "166",
+        "USPL [dB]": "90.1",
+        "BL²/Re": "7.91"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,167 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Radian",
+  "model": "5210 10in coaxial",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Radian 5210 10in coaxial.wdr",
+        "sidecar": "sources/matt/Radian 5210 10in coaxial_meta.yml"
+      },
+      "parameters": {
+        "fs": {
+          "value": "67",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "9.718"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "0.01677",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "sd": {
+          "value": "0.0295",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.00465",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "375",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "bl",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20150409",
+        "DateModified": "20150409",
+        "Znom": "8",
+        "SPL": "92.528785114918",
+        "Vd": "0.000137175",
+        "no": "0.0109001246830922",
+        "Dd": "0.193805486428241",
+        "EBP": "148.888888888889",
+        "numVC": "1",
+        "SPLmax": "115.269097792195",
+        "SPLmaxLF": "83.3099799573684",
+        "USPL": "94.5748137820436",
+        "gamma": "335.569857237328",
+        "Rme": "38.8587147834961",
+        "Mpow": "6.23367586448767",
+        "Gloss": "0.011900312898269",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECENNNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "matt-measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Radian 5210 10in coaxial.wdr",
+        "sidecar": "sources/matt/WT3 Radian 5210 10in coaxial_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "7.426"
+        },
+        "re": {
+          "value": "4.883",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "14.46",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.04025",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000148",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0295",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.00465",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "375",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20150409",
+        "DateModified": "20150409",
+        "Znom": "8",
+        "SPL": "93.2240072175765",
+        "Vd": "0.000137175",
+        "no": "0.0127924484626842",
+        "Dd": "0.193805486428241",
+        "EBP": "169.318381551884",
+        "numVC": "1",
+        "SPLmax": "115.964319894854",
+        "SPLmaxLF": "83.3099799573683",
+        "USPL": "95.372868685221",
+        "gamma": "359.254658385093",
+        "Rme": "42.8203153798894",
+        "Mpow": "6.54372335753044",
+        "Gloss": "0.0125630567849462",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECENNNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

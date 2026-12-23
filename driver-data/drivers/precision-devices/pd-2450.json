@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Precision Devices",
+  "model": "PD.2450",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Precision Devices  PD.2450.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.48",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.89"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.333"
+        },
+        "vas": {
+          "value": "0.56537",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.58",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "32.48861",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.3457",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "7.89E-5",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "9.60897",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.2248",
+          "unit": "m2"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "The unique PD.2450 is a high power 24\" cone transducer, designed specifically to provide powerful bass, sub bass frequencies.¤¤This splendid unit has a 6\" voice coil capable of dissipating heat build up when driven to its 1000 Watt input. A further advantage is the double suspension system, which maintains a pure piston action for the moving mass.¤¤The PD.2450 offers a fast responsive sound and is an outstanding drive unit, suitable for all systems.   ¤30 - 1 kHz",
+        "DateAdded": "20040420",
+        "DateModified": "20040420",
+        "Znom": "8",
+        "SPL": "98.64",
+        "no": "0.044485",
+        "Dd": "0.53492506985014",
+        "EBP": "87.09",
+        "numVC": "1",
+        "USPL": "100.21",
+        "gamma": "93.97879",
+        "Rme": "189.15948",
+        "Mpow": "13.75353",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.609601219202439"
+      }
+    }
+  ],
+  "rejected": []
+}

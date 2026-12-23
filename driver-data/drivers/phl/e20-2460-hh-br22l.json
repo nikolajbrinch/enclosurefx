@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PHL",
+  "model": "E20-2460 HH BR22l",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHL",
+          "model": "E20-2460 HH BR22l"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "91",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.3"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "vas": {
+          "value": "11",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "9.92",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "19.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.157",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.108",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "224",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "160",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "7",
+        "Z10k [ohm]": "20",
+        "USPL [dB]": "95.3",
+        "BL²/Re": "18.92",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

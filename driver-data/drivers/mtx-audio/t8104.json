@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "MTX Audio",
+  "model": "T8104",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/MTX Audio T8104.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.15",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.37"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.446"
+        },
+        "vas": {
+          "value": "0.04704",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.75",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0023",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "14.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1872",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000232",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.45939",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0378",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0107",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020422",
+        "DateModified": "20020422",
+        "Znom": "4",
+        "SPL": "83.43",
+        "Vd": "0.000404",
+        "no": "0.001342",
+        "Dd": "0.2194",
+        "EBP": "50.33",
+        "numVC": "1",
+        "Hc": "0.0313",
+        "Hg": "0.01",
+        "SPLmax": "106.45",
+        "SPLmaxLF": "92.7",
+        "USPL": "86.73",
+        "gamma": "79.59402",
+        "Rme": "59.20267",
+        "Mpow": "7.69433",
+        "Mcost": "122.54952",
+        "Gloss": "0.039804",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

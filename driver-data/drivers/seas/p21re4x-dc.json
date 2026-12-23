@@ -1,0 +1,114 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "P21RE4X-DC",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Seas  P21RE4X-DC.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": null
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.58"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.311"
+        },
+        "vas": {
+          "value": "0.0664",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "2.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0005",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "6.91241",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0298",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0008849",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.62068",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.023",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.006",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "90",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Seas of Norway",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "32-2500Hz",
+        "DateAdded": "20040404",
+        "DateModified": "20040404",
+        "Znom": "4",
+        "SPL": "89.68",
+        "Vd": "0.00014",
+        "no": "0.005658",
+        "Dd": "0.171196342392685",
+        "EBP": "91.18",
+        "numVC": "2",
+        "SPLmax": "106.22",
+        "SPLmaxLF": "83.36",
+        "USPL": "94.25",
+        "gamma": "232.05524",
+        "Rme": "17.06477",
+        "Mpow": "4.13095",
+        "Gloss": "0.043081",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.0047",
+        "Depth": "0.0753",
+        "Magnet": "0.11",
+        "Outer": "0.216"
+      }
+    }
+  ],
+  "rejected": []
+}

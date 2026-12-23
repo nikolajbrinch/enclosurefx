@@ -1,0 +1,110 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Rockford Fosgate",
+  "model": "PCH 124",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Rockford Fosgate PCH 124.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.79"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.291"
+        },
+        "vas": {
+          "value": "0.133004103107205",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00178",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "13.40243",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0769",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0003215",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.22917",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.054",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0047",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "32-25Hz",
+        "DateAdded": "20040424",
+        "DateModified": "20040424",
+        "Znom": "4",
+        "SPL": "93.51",
+        "Vd": "0.00025",
+        "no": "0.013673",
+        "Dd": "0.262128524257049",
+        "EBP": "103.23",
+        "numVC": "1",
+        "SPLmax": "110.51",
+        "SPLmaxLF": "88.65",
+        "USPL": "96.99",
+        "gamma": "174.21567",
+        "Rme": "49.89585",
+        "Mpow": "7.0637",
+        "Gloss": "0.051613",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.0111",
+        "Depth": "0.1302",
+        "Magnet": "0.1286",
+        "Basket": "0.2794",
+        "Outer": "0.308"
+      }
+    }
+  ],
+  "rejected": []
+}

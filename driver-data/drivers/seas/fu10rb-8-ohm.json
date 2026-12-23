@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "FU10RB, 8 ohm",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "FU10RB, 8 ohm"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "102",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.25"
+        },
+        "qes": {
+          "value": "1.36"
+        },
+        "qts": {
+          "value": "0.96"
+        },
+        "vas": {
+          "value": "1",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.42",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.16",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "3.56",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "4.05",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.6",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.83",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "38.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "40",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "F",
+        "Status": "Active",
+        "Size [in]": "4",
+        "Z1k [ohm]": "7.8",
+        "Z10k [ohm]": "10.3",
+        "USPL [dB]": "81.9",
+        "BL²/Re": "1.97",
+        "Revision": "Aug 2011-1",
+        "Updated": "2016-02-27/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

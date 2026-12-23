@@ -1,0 +1,68 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Acoustics",
+  "model": "SB15SFCR-00",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "SB Acoustics",
+          "model": "SB15SFCR-00"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "21",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.7"
+        },
+        "vas": {
+          "value": "41.8",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "62",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.93",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.48",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "178",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11",
+          "unit": "mm"
+        }
+      },
+      "extra": {
+        "Type": "PR",
+        "Status": "Active",
+        "Size [in]": "7",
+        "Updated": "2024-07-25/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

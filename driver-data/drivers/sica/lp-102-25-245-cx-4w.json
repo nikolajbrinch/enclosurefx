@@ -1,0 +1,104 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Sica",
+  "model": "LP 102.25/245 Cx 4W",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Sica LP 102.25_245 Cx 4W.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "109",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.966"
+        },
+        "qes": {
+          "value": "0.496"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "0.0014",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "4.17",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0043",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000497",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.32767",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.00442",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.002",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "35",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "4",
+        "SPL": "87.66",
+        "Vd": "1E-5",
+        "no": "0.003553",
+        "Dd": "0.0749301498602997",
+        "EBP": "219.65",
+        "numVC": "1",
+        "SPLmax": "100.1",
+        "SPLmaxLF": "59.49",
+        "USPL": "91.92",
+        "gamma": "992.85714",
+        "Rme": "5.7963",
+        "Mpow": "2.40755",
+        "Gloss": "0.010454",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Depth": "0.0435",
+        "MagDepth": "0.02",
+        "Magnet": "0.072",
+        "Outer": "0.1"
+      }
+    }
+  ],
+  "rejected": []
+}

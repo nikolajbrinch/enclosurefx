@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "CF1840H",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "CF1840H"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.921"
+        },
+        "qes": {
+          "value": "0.385"
+        },
+        "qts": {
+          "value": "0.351"
+        },
+        "vas": {
+          "value": "196.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.04",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.95",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "17.41",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "158.7",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.11",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "9.76",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1134.12",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "18",
+        "Beta": "0",
+        "USPL [dB]": "100.8",
+        "BL²/Re": "99.71",
+        "Updated": "2024-10-18/Celestion"
+      }
+    }
+  ],
+  "rejected": []
+}

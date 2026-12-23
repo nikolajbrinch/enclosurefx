@@ -1,0 +1,108 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ciare",
+  "model": "CW200 C",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Ciare  CW200 C.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.18"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.363"
+        },
+        "vas": {
+          "value": "0.03543",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.57",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00055",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "7.98157",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0245",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0005334",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.82897",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0216387096774194",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.004",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "120",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "4",
+        "SPL": "91.03",
+        "Vd": "9E-5",
+        "no": "0.007724",
+        "Dd": "0.165862331724663",
+        "EBP": "115.79",
+        "numVC": "1",
+        "SPLmax": "108.82",
+        "SPLmaxLF": "79.31",
+        "USPL": "94.54",
+        "gamma": "325.4083",
+        "Rme": "17.84468",
+        "Mpow": "4.2243",
+        "Gloss": "0.032077",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.012",
+        "Depth": "0.088",
+        "Magnet": "0.12",
+        "Outer": "0.208"
+      }
+    }
+  ],
+  "rejected": []
+}

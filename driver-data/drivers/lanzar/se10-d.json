@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Lanzar",
+  "model": "SE10-D",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Lanzar SE10-D.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36.88",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.62"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.353"
+        },
+        "vas": {
+          "value": "0.05712",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "1.92",
+          "unit": "ohm"
+        },
+        "xmax": {
+          "value": "0.0056",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040422",
+        "DateModified": "20040422",
+        "Znom": "6",
+        "SPL": "90.92",
+        "no": "0.007531",
+        "EBP": "99.68",
+        "numVC": "1",
+        "SPLmax": "110.93",
+        "USPL": "97.13",
+        "Gloss": "0.032613",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.254000508001016"
+      }
+    }
+  ],
+  "rejected": []
+}

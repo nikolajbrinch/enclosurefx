@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Monacor",
+  "model": "Sonic-12",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Monacor",
+          "model": "Sonic-12"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "11.2"
+        },
+        "qes": {
+          "value": "0.49"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "51",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "18.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "249.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.139",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.774",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "511",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "700",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "20",
+        "Z10k [ohm]": "100",
+        "USPL [dB]": "88.3",
+        "BL²/Re": "86.21",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

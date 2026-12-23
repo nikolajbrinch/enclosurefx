@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "Vintage 30",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fane",
+          "model": "Vintage 30"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "81.1",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7"
+        },
+        "qes": {
+          "value": "0.83"
+        },
+        "qts": {
+          "value": "0.74"
+        },
+        "vas": {
+          "value": "42",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "15.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "35",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.11",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.55",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "522.2",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "75",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "97.4",
+        "BL²/Re": "40.78"
+      }
+    }
+  ],
+  "rejected": []
+}

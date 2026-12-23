@@ -1,0 +1,183 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "W21EX-001",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "W21EX-001"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.73"
+        },
+        "qes": {
+          "value": "0.49"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "63.8",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.32",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "27.99",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.94",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "120",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Vintage",
+        "Size [in]": "8",
+        "USPL [dB]": "88.8",
+        "BL²/Re": "11.12"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Seas W21EX-001.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.73"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.408"
+        },
+        "vas": {
+          "value": "0.0638",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00032",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "8.58277",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0284",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0009293",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.02374",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.022",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.012",
+          "unit": "m"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Seas of Norway",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "30-3000Hz",
+        "DateAdded": "20040403",
+        "DateModified": "20040403",
+        "Znom": "8",
+        "SPL": "88.01",
+        "Vd": "0.00026",
+        "no": "0.003851",
+        "Dd": "0.16738633477267",
+        "EBP": "64.58",
+        "numVC": "1",
+        "SPLmaxLF": "89",
+        "USPL": "88.98",
+        "gamma": "302.58866",
+        "Rme": "11.51",
+        "Mpow": "3.39264",
+        "Gloss": "0.021541",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.0047",
+        "MagDepth": "0.0753",
+        "Magnet": "0.11",
+        "Basket": "0.1868",
+        "Outer": "0.2154"
+      }
+    }
+  ],
+  "rejected": []
+}

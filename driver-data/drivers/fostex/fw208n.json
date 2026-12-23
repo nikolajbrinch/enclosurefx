@@ -1,0 +1,175 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fostex",
+  "model": "FW208N",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fostex",
+          "model": "FW208N"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "13"
+        },
+        "qes": {
+          "value": "0.21"
+        },
+        "qts": {
+          "value": "0.21"
+        },
+        "vas": {
+          "value": "43",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "14.47",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "41.6",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.724",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.583",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "206",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "34",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "10",
+        "Z10k [ohm]": "16",
+        "USPL [dB]": "90.4",
+        "BL²/Re": "36.1",
+        "Updated": "2017-07-01/Data import"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Fostex  FW208N.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "13.2"
+        },
+        "qes": {
+          "value": "0.21"
+        },
+        "qts": {
+          "value": "0.207"
+        },
+        "vas": {
+          "value": "0.04342",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "14.50933",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0418",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00072",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.57745",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0206193548387097",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0065",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "34",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "fo-5Khz",
+        "DateAdded": "20040416",
+        "DateModified": "20040416",
+        "Znom": "8",
+        "SPL": "89.06",
+        "Vd": "0.000141584099539285",
+        "no": "0.004904",
+        "Dd": "0.162052324104648",
+        "EBP": "138.1",
+        "numVC": "1",
+        "SPLmax": "101.37",
+        "SPLmaxLF": "83.11",
+        "USPL": "90.46",
+        "gamma": "346.84806",
+        "Rme": "36.29666",
+        "Mpow": "6.02467",
+        "Gloss": "0.045441",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.23"
+      }
+    }
+  ],
+  "rejected": []
+}

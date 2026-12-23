@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "BMS",
+  "model": "18N840",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "BMS",
+          "model": "18N840"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.66"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "288",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.87",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "24.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "222",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.14",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.97",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1213",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "18",
+        "USPL [dB]": "97.1",
+        "BL²/Re": "119.07"
+      }
+    }
+  ],
+  "rejected": []
+}

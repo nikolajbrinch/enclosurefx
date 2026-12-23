@@ -1,0 +1,100 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Cerwin-Vega",
+  "model": "Stroker 18S",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Cerwin-vega Stroker 18S.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.923"
+        },
+        "qes": {
+          "value": "0.196"
+        },
+        "qts": {
+          "value": "0.191"
+        },
+        "vas": {
+          "value": "0.163671219067414",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "31.27522",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2737",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "9.63E-5",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "6.72888",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.1094",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.019",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1600",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Cerwin-Vega",
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20011230",
+        "DateModified": "20011230",
+        "Znom": "6",
+        "SPL": "95.86",
+        "Vd": "0.002079",
+        "no": "0.024193",
+        "Dd": "0.3733",
+        "EBP": "158.16",
+        "numVC": "1",
+        "SPLmax": "124.9",
+        "SPLmaxLF": "106.92",
+        "USPL": "99.33",
+        "gamma": "114.26408",
+        "Rme": "271.70532",
+        "Mpow": "16.48349",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

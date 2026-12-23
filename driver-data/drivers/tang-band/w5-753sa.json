@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W5-753SA",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/TangBand W5-753SA.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.2"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.374"
+        },
+        "vas": {
+          "value": "0.0155",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00024",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "4.32666",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0068",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0012366",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.06363",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0094",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.003",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "40",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "TB Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "55-6K Hz",
+        "DateAdded": "20040326",
+        "DateModified": "20040326",
+        "Znom": "4",
+        "SPL": "89.62",
+        "Vd": "3E-5",
+        "no": "0.005573",
+        "Dd": "0.109474218948438",
+        "EBP": "122.22",
+        "numVC": "1",
+        "SPLmax": "102.64",
+        "SPLmaxLF": "69.57",
+        "USPL": "93.09",
+        "gamma": "638.96946",
+        "Rme": "5.19999",
+        "Mpow": "2.28035",
+        "Gloss": "0.027372",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.127000254000508"
+      }
+    }
+  ],
+  "rejected": []
+}

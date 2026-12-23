@@ -1,0 +1,106 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Mckenzie",
+  "model": "Studio MK 12.100TC",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Mckenzie  Studio MK 12.100TC.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "59",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "13.8"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.445"
+        },
+        "vas": {
+          "value": "0.036",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0006",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "16.47393",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0581",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001253",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.55971",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.045",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.002",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "60-12K",
+        "DateAdded": "20040420",
+        "DateModified": "20040420",
+        "Znom": "8",
+        "SPL": "94.09",
+        "Vd": "9E-5",
+        "no": "0.015631",
+        "Dd": "0.239268478536957",
+        "EBP": "128.26",
+        "numVC": "1",
+        "SPLmax": "111.09",
+        "SPLmaxLF": "79.65",
+        "USPL": "95.5",
+        "gamma": "283.72978",
+        "Rme": "46.79142",
+        "Mpow": "6.84043",
+        "Gloss": "0.03568",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.304800609601219"
+      }
+    }
+  ],
+  "rejected": []
+}

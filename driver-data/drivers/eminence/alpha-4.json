@@ -1,0 +1,97 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "Alpha 4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Eminence Alpha 4.wdr",
+        "sidecar": "sources/matt/Eminence Alpha 4_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "6.41"
+        },
+        "re": {
+          "value": "3.42",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00018",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "4.12",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.005",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00038",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.00577",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0026",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "55",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20161203",
+        "DateModified": "20161203",
+        "Znom": "6",
+        "SPL": "87.8081854122576",
+        "Vd": "1.5002E-5",
+        "no": "0.00367596608155098",
+        "Dd": "0.0857122638431741",
+        "EBP": "157.985945381232",
+        "numVC": "1",
+        "SPLmax": "102.2118123072",
+        "SPLmaxLF": "64.087463802537",
+        "USPL": "91.503653062182",
+        "gamma": "824",
+        "Rme": "4.96327485380117",
+        "Mpow": "2.22784085019581",
+        "Gloss": "0.00716639807692308",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

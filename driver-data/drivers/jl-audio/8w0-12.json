@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JL Audio",
+  "model": "8W0-12",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "12",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/JL Audio 8W0-12.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "9.029"
+        },
+        "qes": {
+          "value": "0.484"
+        },
+        "qts": {
+          "value": "0.459"
+        },
+        "vas": {
+          "value": "0.0289",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "10.23",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "15.98749",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0627",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004287",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.33934",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0218",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.007",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "75",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020401",
+        "DateModified": "20020401",
+        "Znom": "12",
+        "SPL": "84.41",
+        "Vd": "0.000153",
+        "no": "0.00168",
+        "Dd": "0.1666",
+        "EBP": "63.43",
+        "numVC": "1",
+        "SPLmax": "100.16",
+        "SPLmaxLF": "84.24",
+        "USPL": "83.35",
+        "gamma": "255.01646",
+        "Rme": "24.98532",
+        "Mpow": "4.99853",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

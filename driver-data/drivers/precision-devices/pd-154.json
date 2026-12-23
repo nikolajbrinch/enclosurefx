@@ -1,0 +1,102 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Precision Devices",
+  "model": "PD.154",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Precision Devices PD.154.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.32"
+        },
+        "qes": {
+          "value": "0.216"
+        },
+        "qts": {
+          "value": "0.206"
+        },
+        "vas": {
+          "value": "0.149",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "29.72079",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1256",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001326",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "7.12359",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.089",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0065",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "Designed for bass guitar, this unit is similar in character to model PD 152 but has a 101mm (4\") voice coil, more powerful magnet system and power handling uprated to 400 watts. Other bass applications in tuned enclosures would be P.A., concert sound reinforcement and disco.¤¤Designed for bass guitar, this unit is similar in character to model PD 152 but has a 101mm (4\") voice coil, more powerful magnet system and power handling uprated to 400 watts. Other bass applications in tuned enclosures would be P.A., concert sound reinforcement and disco.",
+        "DateAdded": "20040418",
+        "DateModified": "20040418",
+        "Znom": "8",
+        "SPL": "98.15",
+        "Vd": "0.00058",
+        "no": "0.039795",
+        "Dd": "0.336550673101346",
+        "EBP": "180.56",
+        "numVC": "1",
+        "SPLmax": "121.17",
+        "SPLmaxLF": "95.81",
+        "USPL": "99.26",
+        "gamma": "236.65849",
+        "Rme": "142.47182",
+        "Mpow": "11.93616",
+        "Gloss": "0.025126",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.381000762001524"
+      }
+    }
+  ],
+  "rejected": []
+}

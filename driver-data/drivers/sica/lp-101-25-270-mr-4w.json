@@ -1,0 +1,106 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Sica",
+  "model": "LP 101.25/270 MR 4W",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Sica LP 101.25_270 MR 4W.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "104",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.78"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.369"
+        },
+        "vas": {
+          "value": "0.002",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00014",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "4.18258",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0032",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0007217",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.44362",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.00442",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.001",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "35",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "4",
+        "SPL": "89.53",
+        "no": "0.00547",
+        "Dd": "0.0749301498602997",
+        "EBP": "260",
+        "numVC": "1",
+        "SPLmax": "101.97",
+        "SPLmaxLF": "53.47",
+        "USPL": "93.38",
+        "gamma": "1288.91059",
+        "Rme": "5.30121",
+        "Mpow": "2.30244",
+        "Gloss": "0.022966",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Depth": "0.0443",
+        "Magnet": "0.086",
+        "Outer": "0.1"
+      }
+    }
+  ],
+  "rejected": []
+}

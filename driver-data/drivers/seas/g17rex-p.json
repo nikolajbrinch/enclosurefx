@@ -1,0 +1,181 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "G17REX/P",
+  "aliases": [
+    "G17REX-P"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "G17REX/P"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "33.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.76"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "27.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "16.74",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.4",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.99",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "120",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Vintage",
+        "Size [in]": "6.5",
+        "USPL [dB]": "88.5",
+        "BL²/Re": "11.84"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Seas  G17REX-P.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.76"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.256"
+        },
+        "vas": {
+          "value": "0.0275",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0006",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "8.53471",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0173",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0013463",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.03543",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.012",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.006",
+          "unit": "m"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Seas of Norway",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "38-3000Hz",
+        "DateAdded": "20040331",
+        "DateModified": "20040331",
+        "Znom": "8",
+        "SPL": "87.21",
+        "Vd": "7E-5",
+        "no": "0.003204",
+        "Dd": "0.123698247396495",
+        "EBP": "110",
+        "numVC": "1",
+        "SPLmaxLF": "77.71",
+        "USPL": "88.39",
+        "gamma": "493.98457",
+        "Rme": "11.94121",
+        "Mpow": "3.4556",
+        "Gloss": "0.038017",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.1704"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Blueprint Drivers",
+  "model": "1203",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Blueprint Drivers 1203.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.42",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.2"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.288"
+        },
+        "vas": {
+          "value": "0.04456",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "22.09326",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.22",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000133",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "5.64928",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0486",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0259",
+          "unit": "m"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020217",
+        "DateModified": "20020217",
+        "Znom": "6",
+        "SPL": "87.81",
+        "Vd": "0.001256",
+        "no": "0.003678",
+        "Dd": "0.2488",
+        "EBP": "98.07",
+        "numVC": "1",
+        "SPLmaxLF": "102.55",
+        "USPL": "91.28",
+        "gamma": "100.4239",
+        "Rme": "135.58668",
+        "Mpow": "11.64417",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,112 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Infinity",
+  "model": "Beta 10X DVC",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Infinity Beta 10X DVC.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": null
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.51",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.25"
+        },
+        "qes": {
+          "value": "0.337"
+        },
+        "qts": {
+          "value": "0.312"
+        },
+        "vas": {
+          "value": "0.04585",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "2.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0022",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10.47",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0811",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002622",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.13822",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0351",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0101",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020324",
+        "DateModified": "20020324",
+        "Znom": "4",
+        "SPL": "89.51",
+        "fLe": "1000",
+        "KLe": "0.174386",
+        "Vd": "0.000353",
+        "no": "0.005438",
+        "Dd": "0.2114",
+        "EBP": "102.44",
+        "numVC": "2",
+        "Hc": "0.0281",
+        "Hg": "0.008",
+        "SPLmax": "110.49",
+        "SPLmaxLF": "91.51",
+        "USPL": "95.32",
+        "gamma": "129.09988",
+        "Rme": "52.20043",
+        "Mpow": "7.22499",
+        "Mcost": "117.77722",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

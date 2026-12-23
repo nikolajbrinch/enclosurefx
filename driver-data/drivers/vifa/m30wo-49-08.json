@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Vifa",
+  "model": "M30WO-49-08",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Vifa",
+          "model": "M30WO-49-08"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "21",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.3"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "400",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.1",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "12.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "52.91",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.1",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.04",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "513",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "12",
+        "Z1k [ohm]": "14",
+        "Z10k [ohm]": "50",
+        "USPL [dB]": "95.2",
+        "BL²/Re": "28.3"
+      }
+    }
+  ],
+  "rejected": []
+}

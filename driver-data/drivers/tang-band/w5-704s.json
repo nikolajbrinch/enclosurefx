@@ -1,0 +1,101 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W5-704S",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/TangBand W5-704S.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.52"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "qts": {
+          "value": "0.471"
+        },
+        "vas": {
+          "value": "0.01295",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.43",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0091",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0011169",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.13093",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.00903870967741935",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.003",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "40",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "TB Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040326",
+        "DateModified": "20040326",
+        "Znom": "8",
+        "SPL": "86.49",
+        "Vd": "3E-5",
+        "no": "0.002714",
+        "Dd": "0.107188214376429",
+        "EBP": "86.21",
+        "numVC": "1",
+        "SPLmax": "99.51",
+        "SPLmaxLF": "69.23",
+        "USPL": "87.75",
+        "gamma": "598.5126",
+        "Rme": "4.91415",
+        "Mpow": "2.21679",
+        "Gloss": "0.033121",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

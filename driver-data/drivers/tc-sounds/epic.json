@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "TC Sounds",
+  "model": "Epic",
+  "aliases": [
+    "Epic 12in"
+  ],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/TC Sounds Epic 12in.wdr",
+        "sidecar": "sources/matt/TC Sounds Epic 12in_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "7.8"
+        },
+        "re": {
+          "value": "3.66",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0032",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "14.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.163",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000269",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0490322580645161",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0229",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20120111",
+        "DateModified": "20120111",
+        "Znom": "6",
+        "SPL": "86.9426952238478",
+        "Vd": "0.00112283870967742",
+        "no": "0.00301177467142453",
+        "Dd": "0.249859580435495",
+        "EBP": "58.4352454571872",
+        "numVC": "1",
+        "SPLmax": "110.932395267208",
+        "SPLmaxLF": "101.570828109014",
+        "USPL": "90.3436130803895",
+        "gamma": "90.7975460122699",
+        "Rme": "59.8469945355191",
+        "Mpow": "7.73608392764189",
+        "Gloss": "0.0187769512030568",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEEEEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

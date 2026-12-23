@@ -1,0 +1,175 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "RS180-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dayton Audio",
+          "model": "RS180-4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.13"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "21.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.45",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "4.71",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "17.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.967",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.012",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "125",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "7",
+        "USPL [dB]": "89.2",
+        "BL²/Re": "7.16",
+        "Updated": "2017-06-09/Damian Demendecki"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Dayton Audio RS180-4.wdr",
+        "sidecar": "sources/matt/Dayton Audio RS180-4_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "2.66"
+        },
+        "re": {
+          "value": "2.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00051",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "4.26",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.01432",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00109",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.01267",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.006",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20120725",
+        "DateModified": "20120725",
+        "Znom": "4",
+        "SPL": "86.5072699170589",
+        "Vd": "7.602E-5",
+        "no": "0.00272445692534631",
+        "Dd": "0.127011594084141",
+        "EBP": "69.550188914816",
+        "numVC": "1",
+        "SPLmax": "101.288782420895",
+        "SPLmaxLF": "78.1830378853477",
+        "USPL": "90.9190186485551",
+        "gamma": "297.486033519553",
+        "Rme": "6.25779310344828",
+        "Mpow": "2.50155813513264",
+        "Gloss": "0.0255116730866667",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

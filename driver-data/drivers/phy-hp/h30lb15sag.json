@@ -1,0 +1,85 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PHY-HP",
+  "model": "H30LB15SAG",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHY-HP",
+          "model": "H30LB15SAG"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.6"
+        },
+        "qes": {
+          "value": "0.62"
+        },
+        "qts": {
+          "value": "0.59"
+        },
+        "vas": {
+          "value": "224",
+          "unit": "l"
+        },
+        "re": {
+          "value": "13.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10.19",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "23.2",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.87",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.71",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "430",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "90.4",
+        "BL²/Re": "7.52"
+      }
+    }
+  ],
+  "rejected": []
+}

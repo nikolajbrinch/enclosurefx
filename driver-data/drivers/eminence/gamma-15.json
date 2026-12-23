@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "Gamma 15",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Eminence  Gamma 15.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.13"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.301"
+        },
+        "vas": {
+          "value": "0.3141",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.98",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00173",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "17.27577",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.077",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000302",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.11319",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.08563",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.003",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Eminence Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "40Hz - 4kHz",
+        "DateAdded": "20040406",
+        "DateModified": "20040406",
+        "Znom": "8",
+        "SPL": "97.51",
+        "Vd": "0.00026",
+        "no": "0.034305",
+        "Dd": "0.330200660401321",
+        "EBP": "103.13",
+        "numVC": "1",
+        "SPLmax": "119.28",
+        "SPLmaxLF": "88.76",
+        "USPL": "98.78",
+        "gamma": "224.28882",
+        "Rme": "49.9084",
+        "Mpow": "7.06459",
+        "Gloss": "0.076035",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.381"
+      }
+    }
+  ],
+  "rejected": []
+}

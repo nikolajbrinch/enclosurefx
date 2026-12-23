@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "CDT Audio",
+  "model": "CDT-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/CDT Audio CDT-4.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "89.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.08"
+        },
+        "qes": {
+          "value": "0.515"
+        },
+        "qts": {
+          "value": "0.413"
+        },
+        "vas": {
+          "value": "0.00298",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.12",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00037",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "4.22",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0052",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0006027",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.4122",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0059",
+          "unit": "m2"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020225",
+        "DateModified": "20020225",
+        "Znom": "4",
+        "SPL": "88.27",
+        "no": "0.004087",
+        "Dd": "0.0867",
+        "EBP": "174.7",
+        "numVC": "1",
+        "USPL": "92.36",
+        "gamma": "813.10212",
+        "Rme": "5.70782",
+        "Mpow": "2.3891",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

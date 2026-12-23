@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "KC8-75C",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fane",
+          "model": "KC8-75C"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "97.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.8"
+        },
+        "qes": {
+          "value": "0.23"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "12",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "15",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "14",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.19",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.26",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "212.4",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "75",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "100.1",
+        "BL²/Re": "37.5"
+      }
+    }
+  ],
+  "rejected": []
+}

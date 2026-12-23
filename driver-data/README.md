@@ -22,6 +22,7 @@ together with the import code. Until then, `sources/...` paths in the JSON files
 | Field | Meaning |
 |---|---|
 | `status` | Assessment of the data. It does not decide whether the driver is in the application. |
+| `nominalImpedance` | `null` when no source states it. The collected VituixCAD file does not. |
 | `verifiedBy` | What confirms the values, see below. |
 | `default` | The dataset to use. `null` when none can be chosen. |
 | `datasets` | Every known set of values, each from one source. |
@@ -29,7 +30,7 @@ together with the import code. Until then, `sources/...` paths in the JSON files
 
 `status` is one of:
 
-- `unreviewed`: not looked at yet.
+- `unreviewed`: not started. The file only holds the values of the original records, and the driver still has to be checked.
 - `verified`: agrees with a published source.
 - `unverified`: reviewed, but no usable source was found.
 - `conflict`: the sources or the values contradict each other and it cannot be resolved.

@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dynaudio",
+  "model": "D-28/2",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dynaudio",
+          "model": "D-28/2"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "629.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "0.31"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.18"
+        },
+        "vas": {
+          "value": "0.01",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.07",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.04",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.53",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.12",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "6.69",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "7.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.15",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "130",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "T",
+        "Size [in]": "1.25",
+        "USPL [dB]": "91.5",
+        "BL²/Re": "4.88"
+      }
+    }
+  ],
+  "rejected": []
+}

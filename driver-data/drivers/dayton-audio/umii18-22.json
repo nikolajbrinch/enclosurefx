@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "UMII18-22",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dayton Audio",
+          "model": "UMII18-22"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "22",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.53"
+        },
+        "qes": {
+          "value": "0.67"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "vas": {
+          "value": "248.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "4.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.15",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "19.2",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "420",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.124",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "23.06",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1184",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "28",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "18",
+        "Beta": "0",
+        "USPL [dB]": "90.8",
+        "BL²/Re": "87.77",
+        "Updated": "2024-10-25/K Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

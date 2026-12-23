@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "NTR06-17X",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "NTR06-17X"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "60.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.247"
+        },
+        "qes": {
+          "value": "0.335"
+        },
+        "qts": {
+          "value": "0.321"
+        },
+        "vas": {
+          "value": "13.19",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.36",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.28",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10.36",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "17.68",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.39",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.93",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "153.94",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "6.5",
+        "Beta": "0",
+        "USPL [dB]": "93.1",
+        "BL²/Re": "20.02",
+        "Updated": "2024-10-18/Celestion"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,184 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "M15CH001",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "M15CH001"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "54",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.1"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "10.9",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.44",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "6.3",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.384",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.936",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "75",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "6.5",
+        "Z10k [ohm]": "15",
+        "USPL [dB]": "89.7",
+        "BL²/Re": "5.19",
+        "Updated": "2017-07-01/Data import"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Seas M15CH001.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "54",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.1"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.299"
+        },
+        "vas": {
+          "value": "0.0109",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00031",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "5.47676",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0064",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0013661",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.96139",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0075",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.002",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Seas of Norway",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "150-3000Hz",
+        "DateAdded": "20040403",
+        "DateModified": "20040403",
+        "Znom": "8",
+        "SPL": "88.25",
+        "Vd": "2E-5",
+        "no": "0.004071",
+        "Dd": "0.0977901955803912",
+        "EBP": "131.71",
+        "numVC": "1",
+        "SPLmax": "105.25",
+        "SPLmaxLF": "64.09",
+        "USPL": "89.73",
+        "gamma": "861.27374",
+        "Rme": "5.26226",
+        "Mpow": "2.29396",
+        "Gloss": "0.042594",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.0042",
+        "Depth": "0.0878",
+        "Magnet": "0.063",
+        "Basket": "0.112",
+        "Outer": "0.146"
+      }
+    }
+  ],
+  "rejected": []
+}

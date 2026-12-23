@@ -1,0 +1,100 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Plus One",
+  "model": "MLF12-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Plus One MLF12-8.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.03"
+        },
+        "qes": {
+          "value": "0.182"
+        },
+        "qts": {
+          "value": "0.179"
+        },
+        "vas": {
+          "value": "0.1284",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.9",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "17.97017",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0391",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0005385",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.84923",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.041",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0042",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040412",
+        "DateModified": "20040412",
+        "Znom": "8",
+        "SPL": "96.73",
+        "Vd": "0.00017",
+        "no": "0.028667",
+        "Dd": "0.228600457200914",
+        "EBP": "190.66",
+        "numVC": "1",
+        "SPLmax": "118.5",
+        "SPLmaxLF": "85.35",
+        "USPL": "97.38",
+        "gamma": "459.9756",
+        "Rme": "46.80103",
+        "Mpow": "6.84113",
+        "Gloss": "0.048771",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "Legend B102",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Eminence  Legend B102.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.07"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.232"
+        },
+        "vas": {
+          "value": "0.0735",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.66",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00067",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "13.83798",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0287",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004356",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.14847",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.03449",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.003",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Eminence Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "40Hz - 9kHz",
+        "DateAdded": "20040408",
+        "DateModified": "20040408",
+        "Znom": "8",
+        "SPL": "96.49",
+        "Vd": "0.0001",
+        "no": "0.02714",
+        "Dd": "0.209550419100838",
+        "EBP": "187.5",
+        "numVC": "1",
+        "SPLmax": "116.5",
+        "SPLmaxLF": "80.86",
+        "USPL": "98",
+        "gamma": "481.86449",
+        "Rme": "33.83209",
+        "Mpow": "5.81654",
+        "Gloss": "0.04089",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.2604"
+      }
+    }
+  ],
+  "rejected": []
+}

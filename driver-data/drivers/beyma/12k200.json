@@ -1,0 +1,184 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "12K200",
+  "aliases": [
+    "12 K200"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Beyma",
+          "model": "12K200"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "11.17"
+        },
+        "qes": {
+          "value": "0.23"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "135",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "17.72",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "54",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.4",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.04",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "490",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "96.8",
+        "BL²/Re": "50.64"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Beyma 12 K200.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "11.17"
+        },
+        "qes": {
+          "value": "0.229"
+        },
+        "qts": {
+          "value": "0.224"
+        },
+        "vas": {
+          "value": "0.16",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0008",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "17.51002",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0515",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004015",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.01383",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.053",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0045",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Acoustica Beyma",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "35-4000Hz",
+        "DateAdded": "20040331",
+        "DateModified": "20040331",
+        "Znom": "8",
+        "SPL": "96.8",
+        "Vd": "0.00024",
+        "no": "0.029133",
+        "Dd": "0.259842519685039",
+        "EBP": "152.84",
+        "numVC": "1",
+        "SPLmax": "117.78",
+        "SPLmaxLF": "88.11",
+        "USPL": "97.91",
+        "gamma": "340.03011",
+        "Rme": "49.45177",
+        "Mpow": "7.03219",
+        "Gloss": "0.045062",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.32"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ghost",
+  "model": "M 6530",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Ghost",
+          "model": "M 6530"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "124",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.81"
+        },
+        "qes": {
+          "value": "0.98"
+        },
+        "qts": {
+          "value": "0.81"
+        },
+        "vas": {
+          "value": "4.29",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.36",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.27",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "9.08",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.18",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.47",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "130",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "6.5",
+        "USPL [dB]": "91.6",
+        "BL²/Re": "7.24"
+      }
+    }
+  ],
+  "rejected": []
+}

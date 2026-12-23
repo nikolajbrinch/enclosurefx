@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "RSS265HF-8",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dayton Audio",
+          "model": "RSS265HF-8"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.68"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "52.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.57",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "15",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "131",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.313",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "7.62",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14.3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "350",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Status": "Active",
+        "Size [in]": "10",
+        "USPL [dB]": "84.3",
+        "BL²/Re": "34.62",
+        "Updated": "2017-06-09/Damian Demendecki"
+      }
+    }
+  ],
+  "rejected": []
+}

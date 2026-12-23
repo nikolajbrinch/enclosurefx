@@ -1,0 +1,104 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Focal",
+  "model": "Audiom 6WM",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Focal Audiom 6WM.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "116.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.84"
+        },
+        "qes": {
+          "value": "0.54"
+        },
+        "qts": {
+          "value": "0.486"
+        },
+        "vas": {
+          "value": "0.0061",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.56941",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0071",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002596",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.08348",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.01287",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0021",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040422",
+        "DateModified": "20040422",
+        "Znom": "6",
+        "SPL": "94.6",
+        "Vd": "2.62193024407024E-5",
+        "no": "0.01755",
+        "Dd": "0.128016256032512",
+        "EBP": "216.48",
+        "numVC": "1",
+        "SPLmax": "111.6",
+        "SPLmaxLF": "69.2",
+        "USPL": "95.92",
+        "gamma": "1060.20621",
+        "Rme": "9.71119",
+        "Mpow": "3.11628",
+        "Gloss": "0.008656",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.004",
+        "Depth": "0.07",
+        "Basket": "0.141",
+        "Outer": "0.1655"
+      }
+    }
+  ],
+  "rejected": []
+}

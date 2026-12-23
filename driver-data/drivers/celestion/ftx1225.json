@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "FTX1225",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "FTX1225"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "47.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.214"
+        },
+        "qes": {
+          "value": "0.437"
+        },
+        "qts": {
+          "value": "0.396"
+        },
+        "vas": {
+          "value": "84.59",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.39",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.36",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "14",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "53.501",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.212",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.77",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "530.93",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "C",
+        "Status": "Active",
+        "Size [in]": "12",
+        "Beta": "0",
+        "USPL [dB]": "96.8",
+        "BL²/Re": "36.36",
+        "Updated": "2024-10-18/Celestion"
+      }
+    }
+  ],
+  "rejected": []
+}

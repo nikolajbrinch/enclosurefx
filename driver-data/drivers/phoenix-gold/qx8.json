@@ -1,0 +1,105 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Phoenix Gold",
+  "model": "QX8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Phoenix Gold QX8.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "53.14",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.33"
+        },
+        "qes": {
+          "value": "0.839"
+        },
+        "qts": {
+          "value": "0.67"
+        },
+        "vas": {
+          "value": "0.02184",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.07",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00037",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "5.87",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0282",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000318",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.82831",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.022",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.013",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "125",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020324",
+        "DateModified": "20020324",
+        "Znom": "4",
+        "SPL": "87.95",
+        "fLe": "1000",
+        "KLe": "0.029329",
+        "Vd": "0.000286",
+        "no": "0.003799",
+        "Dd": "0.1674",
+        "EBP": "63.34",
+        "numVC": "1",
+        "SPLmax": "105.92",
+        "SPLmaxLF": "89.69",
+        "USPL": "92.12",
+        "gamma": "208.15603",
+        "Rme": "11.22375",
+        "Mpow": "3.35019",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

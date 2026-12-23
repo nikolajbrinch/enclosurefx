@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Visaton",
+  "model": "FRS7W",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Visaton",
+          "model": "FRS7W"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "160",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.08"
+        },
+        "qes": {
+          "value": "0.91"
+        },
+        "qts": {
+          "value": "0.63"
+        },
+        "vas": {
+          "value": "0.78",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "2.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.151",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.416",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "22",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "8",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8",
+        "Z10k [ohm]": "13",
+        "USPL [dB]": "88.3",
+        "BL²/Re": "0.95",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

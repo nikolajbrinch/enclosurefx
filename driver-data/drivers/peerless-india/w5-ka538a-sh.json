@@ -1,0 +1,180 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless India",
+  "model": "W5-KA538A-SH",
+  "aliases": [
+    "W5-KA538A-SH #1",
+    "W5-KA538A-SH #2"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt-measurement",
+  "datasets": [
+    {
+      "id": "matt-measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Peerless India W5-KA538A-SH #1.wdr",
+        "sidecar": "sources/matt/WT3 Peerless India W5-KA538A-SH #1_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "2.014"
+        },
+        "re": {
+          "value": "3.22",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00057",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "3.66",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.008733",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000616",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0081",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0035",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20150106",
+        "DateModified": "20150106",
+        "Znom": "4",
+        "SPL": "85.1438801410954",
+        "Vd": "2.835E-5",
+        "no": "0.00199040277428636",
+        "Dd": "0.101554125038596",
+        "EBP": "75.8163671204247",
+        "numVC": "1",
+        "SPLmax": "96.915092688292",
+        "SPLmaxLF": "69.6155418445845",
+        "USPL": "89.1010501346229",
+        "gamma": "419.099965647544",
+        "Rme": "4.16012422360248",
+        "Mpow": "2.03963825802579",
+        "Gloss": "0.0150728995032",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "matt-measurement-2",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Peerless India W5-KA538A-SH #2.wdr",
+        "sidecar": "sources/matt/WT3 Peerless India W5-KA538A-SH #2_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "1.976"
+        },
+        "re": {
+          "value": "3.24",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00055",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "3.23",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.00803",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000583",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0081",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0035",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20150106",
+        "DateModified": "20150106",
+        "Znom": "4",
+        "SPL": "84.7603757923173",
+        "Vd": "2.835E-5",
+        "no": "0.00182217688633813",
+        "Dd": "0.101554125038596",
+        "EBP": "63.821149308282",
+        "numVC": "1",
+        "SPLmax": "96.5315883395139",
+        "SPLmaxLF": "69.6155418445845",
+        "USPL": "88.690654400737",
+        "gamma": "402.241594022416",
+        "Rme": "3.22003086419753",
+        "Mpow": "1.79444444444444",
+        "Gloss": "0.013117066831",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

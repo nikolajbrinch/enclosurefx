@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PHL",
+  "model": "M25-3860FLH",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHL",
+          "model": "M25-3860FLH"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "75",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.9"
+        },
+        "qes": {
+          "value": "0.18"
+        },
+        "qts": {
+          "value": "0.17"
+        },
+        "vas": {
+          "value": "25",
+          "unit": "l"
+        },
+        "re": {
+          "value": "4.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "20.56",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "35.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.128",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.241",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "373",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "7",
+        "Z10k [ohm]": "59",
+        "USPL [dB]": "102.1",
+        "BL²/Re": "91.89",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

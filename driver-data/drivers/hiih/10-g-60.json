@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "HIIH",
+  "model": "10 G 60",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "HIIH",
+          "model": "10 G 60"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "60.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4"
+        },
+        "qes": {
+          "value": "0.7"
+        },
+        "qts": {
+          "value": "0.6"
+        },
+        "vas": {
+          "value": "58",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "8.21",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "20",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.35",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.9",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "10",
+        "USPL [dB]": "95.7",
+        "BL²/Re": "10.87"
+      }
+    }
+  ],
+  "rejected": []
+}

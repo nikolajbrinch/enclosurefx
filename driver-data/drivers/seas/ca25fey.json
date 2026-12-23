@@ -1,0 +1,91 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "CA25FEY",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "CA25FEY"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.83"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "150.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10.3",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "29.7",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.88",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.18",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "350",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "80",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Vintage",
+        "Size [in]": "10",
+        "USPL [dB]": "94.7",
+        "BL²/Re": "17.68"
+      }
+    }
+  ],
+  "rejected": []
+}

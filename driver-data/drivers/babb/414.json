@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Babb",
+  "model": "414",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Babb 414.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "67.84",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.37"
+        },
+        "qes": {
+          "value": "1.53"
+        },
+        "qts": {
+          "value": "1.133"
+        },
+        "vas": {
+          "value": "0.00606",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.84",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "2.51",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0059",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0009343",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.57459",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.00676129032258065",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "50",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "www.babbspeakers.com",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "4",
+        "SPL": "82.96",
+        "no": "0.001203",
+        "Dd": "0.0927101854203709",
+        "EBP": "44.34",
+        "numVC": "1",
+        "SPLmax": "96.95",
+        "USPL": "86.15",
+        "gamma": "426.21799",
+        "Rme": "1.64065",
+        "Mpow": "1.28088",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.101600203200406"
+      }
+    }
+  ],
+  "rejected": []
+}

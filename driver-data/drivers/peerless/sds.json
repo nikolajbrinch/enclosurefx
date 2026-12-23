@@ -1,0 +1,177 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "SDS",
+  "aliases": [
+    "SDS 6.5in #1",
+    "SDS 6.5in #2"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt-measurement",
+  "datasets": [
+    {
+      "id": "matt-measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Peerless SDS 6.5in #1.wdr",
+        "sidecar": "sources/matt/WT3 Peerless SDS 6.5in #1_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "2.42"
+        },
+        "re": {
+          "value": "7.16",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00137",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "7.37",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.01685",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00102",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0141",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.006",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130321",
+        "DateModified": "20130321",
+        "Znom": "10",
+        "SPL": "86.8589896588249",
+        "Vd": "8.46E-5",
+        "no": "0.00295428180768277",
+        "Dd": "0.13398760233979",
+        "EBP": "71.6542871577024",
+        "numVC": "1",
+        "SPLmax": "101.640502162661",
+        "SPLmaxLF": "79.1118878407865",
+        "USPL": "87.3455881462322",
+        "gamma": "437.388724035608",
+        "Rme": "7.58615921787709",
+        "Mpow": "2.75429831679088",
+        "Gloss": "0.028091148925",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "matt-measurement-2",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Peerless SDS 6.5in #2.wdr",
+        "sidecar": "sources/matt/WT3 Peerless SDS 6.5in #2_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "2.47"
+        },
+        "re": {
+          "value": "7.07",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00137",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "7.15",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.01615",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00103",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0141",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.006",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130321",
+        "DateModified": "20130321",
+        "Znom": "10",
+        "SPL": "87.0192443935798",
+        "Vd": "8.46E-5",
+        "no": "0.0030653311150534",
+        "Dd": "0.13398760233979",
+        "EBP": "71.2590904595392",
+        "numVC": "1",
+        "SPLmax": "101.800756897416",
+        "SPLmaxLF": "79.1118878407865",
+        "USPL": "87.5607789660966",
+        "gamma": "442.724458204334",
+        "Rme": "7.23090523338048",
+        "Mpow": "2.68903425663945",
+        "Gloss": "0.0271881199041667",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

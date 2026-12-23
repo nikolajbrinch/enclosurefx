@@ -1,0 +1,97 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Sony",
+  "model": "5.25 Neo woofer buyout",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "12",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt-measurement",
+  "datasets": [
+    {
+      "id": "matt-measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Sony 5.25 Neo woofer buyout.wdr",
+        "sidecar": "sources/matt/WT3 Sony 5.25 Neo woofer buyout_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "5.97"
+        },
+        "re": {
+          "value": "7.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00146",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "5.91",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.00928",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00046",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.00935483870967742",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.003",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "20",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20110810",
+        "DateModified": "20110810",
+        "Znom": "12",
+        "SPL": "86.2429948985787",
+        "Vd": "2.80645161290323E-5",
+        "no": "0.00256361287534027",
+        "Dd": "0.109137301504942",
+        "EBP": "77.7958431455445",
+        "numVC": "1",
+        "SPLmax": "96.2532948552185",
+        "SPLmaxLF": "69.5276317556929",
+        "USPL": "86.4138163573397",
+        "gamma": "636.853448275862",
+        "Rme": "4.53611688311688",
+        "Mpow": "2.1298161618123",
+        "Gloss": "0.0139542091733333",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

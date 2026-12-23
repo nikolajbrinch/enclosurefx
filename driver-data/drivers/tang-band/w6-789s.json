@@ -1,0 +1,102 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W6-789S",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/TangBand W6-789S.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.38"
+        },
+        "qes": {
+          "value": "0.5"
+        },
+        "qts": {
+          "value": "0.457"
+        },
+        "vas": {
+          "value": "0.037",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.36",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0085",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0014773",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.44501",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0132903225806452",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.004",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "TB Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040326",
+        "DateModified": "20040326",
+        "Znom": "8",
+        "SPL": "90.32",
+        "Vd": "5E-5",
+        "no": "0.006558",
+        "Dd": "0.13004826009652",
+        "EBP": "90",
+        "numVC": "1",
+        "SPLmax": "102.09",
+        "SPLmaxLF": "75.08",
+        "USPL": "91.58",
+        "gamma": "633.00747",
+        "Rme": "4.78827",
+        "Mpow": "2.18821",
+        "Gloss": "0.030667",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.16510033020066"
+      }
+    }
+  ],
+  "rejected": []
+}

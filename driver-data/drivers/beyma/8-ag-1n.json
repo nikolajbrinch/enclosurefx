@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "8 AG-1N",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Beyma 8 AG-1N.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "94",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.49"
+        },
+        "qes": {
+          "value": "2.53"
+        },
+        "qts": {
+          "value": "1.891"
+        },
+        "vas": {
+          "value": "0.012",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0005",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "5.13464",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0179",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001599",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.41357",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.023",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.001",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Acoustica Beyma",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "70-15000Hz",
+        "DateAdded": "20040331",
+        "DateModified": "20040331",
+        "Znom": "8",
+        "SPL": "87.99",
+        "Vd": "2E-5",
+        "no": "0.003831",
+        "Dd": "0.171196342392685",
+        "EBP": "37.15",
+        "numVC": "1",
+        "SPLmax": "99.76",
+        "SPLmaxLF": "67.8",
+        "USPL": "89.03",
+        "gamma": "286.42944",
+        "Rme": "4.18485",
+        "Mpow": "2.04569",
+        "Gloss": "0.028113",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.205"
+      }
+    }
+  ],
+  "rejected": []
+}

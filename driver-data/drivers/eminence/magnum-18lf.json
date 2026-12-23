@@ -1,0 +1,91 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "Magnum 18LF",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Eminence  Magnum 18LF.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.33"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.316"
+        },
+        "vas": {
+          "value": "0.254",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00265",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "26.91903",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.195",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001269",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "5.34809",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.1188",
+          "unit": "m2"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Eminence Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "28Hz - 1.6kHz",
+        "DateAdded": "20040407",
+        "DateModified": "20040407",
+        "Znom": "10",
+        "SPL": "96.05",
+        "no": "0.024528",
+        "Dd": "0.388874777749556",
+        "EBP": "96.97",
+        "numVC": "1",
+        "USPL": "97.23",
+        "gamma": "138.06589",
+        "Rme": "118.79245",
+        "Mpow": "10.89919",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

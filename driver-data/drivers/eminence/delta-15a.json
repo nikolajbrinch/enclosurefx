@@ -1,0 +1,174 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "Delta-15A",
+  "aliases": [
+    "DELTA_15A"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "DELTA_15A"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.05"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "vas": {
+          "value": "270.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.64",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "13.2",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "62",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.26",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.9",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "864.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.7",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "USPL [dB]": "97.9",
+        "BL²/Re": "27.66",
+        "Updated": "2016-02-28/Datasheet Import"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Eminence Delta-15A.wdr",
+        "sidecar": "sources/matt/Eminence Delta-15A_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "8.05"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00064",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "13.2",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.062",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00026",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.08646",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0027",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20120512",
+        "DateModified": "20120512",
+        "Znom": "10",
+        "SPL": "96.9129299393308",
+        "Vd": "0.000233442",
+        "no": "0.0299120341634913",
+        "Dd": "0.331789528222037",
+        "EBP": "70.9963064114998",
+        "numVC": "1",
+        "SPLmax": "119.93352985261",
+        "SPLmaxLF": "87.9280604871384",
+        "USPL": "97.9552531552807",
+        "gamma": "212.903225806452",
+        "Rme": "27.6571428571429",
+        "Mpow": "5.25900588107133",
+        "Gloss": "0.0585493325925926",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEEEEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

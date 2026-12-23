@@ -1,0 +1,99 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Macrom",
+  "model": "TF8.E",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Macrom  TF8.E.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.544"
+        },
+        "vas": {
+          "value": "0.0228",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00194",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "8.18937",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0398",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0003291",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.57019",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0221",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "40-600Hz",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "4",
+        "SPL": "87.21",
+        "no": "0.003201",
+        "Dd": "0.167640335280671",
+        "EBP": "74.58",
+        "numVC": "1",
+        "SPLmax": "105.97",
+        "USPL": "90.68",
+        "gamma": "205.98353",
+        "Rme": "18.62939",
+        "Mpow": "4.31618",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.21"
+      }
+    }
+  ],
+  "rejected": []
+}

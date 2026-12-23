@@ -1,0 +1,108 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "DLS",
+  "model": "W612",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/DLS W612.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.14",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.93"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.252"
+        },
+        "vas": {
+          "value": "0.07878",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00153",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "15.98",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.118",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000271",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "5.31049",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.04523",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.009",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "210",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020330",
+        "DateModified": "20020330",
+        "Znom": "4",
+        "SPL": "90.16",
+        "fLe": "1000",
+        "KLe": "0.121278",
+        "Vd": "0.000407",
+        "no": "0.006323",
+        "Dd": "0.24",
+        "EBP": "104.37",
+        "numVC": "1",
+        "Hc": "0.022",
+        "Hg": "0.004",
+        "SPLmax": "110.38",
+        "SPLmaxLF": "92.76",
+        "USPL": "94.01",
+        "gamma": "135.42373",
+        "Rme": "77.38194",
+        "Mpow": "8.7967",
+        "Mcost": "251.4913",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

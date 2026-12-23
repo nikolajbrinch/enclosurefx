@@ -1,0 +1,108 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Infinity",
+  "model": "Beta 10X",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Infinity Beta 10X.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.62",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.4"
+        },
+        "qes": {
+          "value": "0.367"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "0.04978",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "2.89",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00224",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10.67",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0596",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000285",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.9542",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0351",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0101",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020324",
+        "DateModified": "20020324",
+        "Znom": "4",
+        "SPL": "90.96",
+        "fLe": "1000",
+        "KLe": "0.177557",
+        "Vd": "0.000353",
+        "no": "0.007599",
+        "Dd": "0.2114",
+        "EBP": "105.2",
+        "numVC": "1",
+        "Hc": "0.0281",
+        "Hg": "0.008",
+        "SPLmax": "111.94",
+        "SPLmaxLF": "91.51",
+        "USPL": "95.39",
+        "gamma": "179.02685",
+        "Rme": "39.39408",
+        "Mpow": "6.27647",
+        "Mcost": "88.88289",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,68 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "RSS210-PR",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Dayton Audio",
+          "model": "RSS210-PR"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.7"
+        },
+        "vas": {
+          "value": "39.2",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "110",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.61",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.25",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "213",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "20",
+          "unit": "mm"
+        }
+      },
+      "extra": {
+        "Type": "PR",
+        "Status": "Active",
+        "Size [in]": "8",
+        "Updated": "2024-07-14/Kimmo Saunisto"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Sinuslive",
+  "model": "SW250D Reihe",
+  "aliases": [
+    "SW250D_Reihe"
+  ],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Sinuslive",
+          "model": "SW250D_Reihe"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "22",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.2"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "159",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "12.78",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "49",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.068",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.302",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "326",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "10",
+        "Z10k [ohm]": "30",
+        "USPL [dB]": "90.2",
+        "BL²/Re": "23.33",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}
