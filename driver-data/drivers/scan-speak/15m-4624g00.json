@@ -4,11 +4,41 @@
   "manufacturer": "Scan-Speak",
   "model": "15M/4624G00",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://hificompass.com/en/speakers/measurements/scan-speak/scanspeak-15m4624g00?page=2",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "100",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "3.7",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
