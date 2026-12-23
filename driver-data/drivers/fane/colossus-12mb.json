@@ -8,10 +8,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.fane-international.com/view-product/colossus-12mb",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.56",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.05"
+        },
+        "qes": {
+          "value": "0.333"
+        },
+        "qts": {
+          "value": "0.286"
+        },
+        "vas": {
+          "value": "56",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "59",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
