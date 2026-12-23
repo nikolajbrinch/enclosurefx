@@ -2,13 +2,58 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Monacor",
-  "model": "SP-10A-302PA",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "SP-10A/302PA",
+  "aliases": [
+    "SP-10A-302PA"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.monacor.com/products/components/speaker-technology/pa-bass-speakers/sp-10a-302pa?r=pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.44"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "40",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "35",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

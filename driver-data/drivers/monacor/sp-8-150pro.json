@@ -2,13 +2,58 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Monacor",
-  "model": "SP-8-150PRO",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "SP-8/150PRO",
+  "aliases": [
+    "SP-8-150PRO"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.monacor.com/media/FLE/SP-8_150PRO@G0100710AT-EN.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "56",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "1.52"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "22",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "22.8",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
