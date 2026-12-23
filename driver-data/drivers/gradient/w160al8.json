@@ -4,11 +4,62 @@
   "manufacturer": "Gradient",
   "model": "W160AL8",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/gradient_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.18",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.13"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "21",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "125",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "13",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

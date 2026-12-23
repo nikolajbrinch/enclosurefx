@@ -2,13 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Gradient",
-  "model": "GDS182",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "GDS 182",
+  "aliases": [
+    "GDS182"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/gradient_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.36",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.73"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "29.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "137",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "15.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

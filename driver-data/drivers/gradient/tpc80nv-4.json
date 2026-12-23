@@ -4,11 +4,59 @@
   "manufacturer": "Gradient",
   "model": "TPC80NV-4",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/gradient_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "93",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.63"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "1.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "35",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "2.5",
+          "unit": "g"
+        }
+      },
+      "note": "The dealer names the model TPC80NV."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

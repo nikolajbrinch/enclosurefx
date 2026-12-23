@@ -4,11 +4,58 @@
   "manufacturer": "Gradient",
   "model": "MDS12DVC",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/gradient_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.56"
+        },
+        "qes": {
+          "value": "0.5"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "72",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "491",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "15",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "133",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

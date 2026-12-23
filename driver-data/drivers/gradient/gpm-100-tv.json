@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Gradient",
+  "model": "GPM 100 TV",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/gradient_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "71",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.4",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "1.966"
+        },
+        "qes": {
+          "value": "0.927"
+        },
+        "qts": {
+          "value": "0.63"
+        },
+        "vas": {
+          "value": "5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "46.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.3",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

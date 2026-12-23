@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Gradient",
+  "model": "GCP 312/8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/gradient_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.16",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.06"
+        },
+        "qes": {
+          "value": "0.49"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "194",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "460",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "57",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.7",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

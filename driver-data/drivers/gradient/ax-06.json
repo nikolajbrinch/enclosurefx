@@ -4,11 +4,62 @@
   "manufacturer": "Gradient",
   "model": "AX-06",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/gradient_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55.94",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.31"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "28.29",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "137",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "7.48",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.79",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,7 +131,8 @@
         "USPL [dB]": "92.9",
         "BL²/Re": "5.26",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.49 against 0.46, Qms 6.77 against 7.31."
     }
   ],
   "rejected": []
