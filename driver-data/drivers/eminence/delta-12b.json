@@ -6,11 +6,62 @@
   "aliases": [
     "DELTA_12B"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eminence.com/speakers/speaker-detail/?model=Delta_12B",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "58",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "11.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.77",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.04"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "sd": {
+          "value": "519.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "32",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

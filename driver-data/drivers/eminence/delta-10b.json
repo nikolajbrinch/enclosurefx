@@ -2,15 +2,55 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "DELTA 10B",
+  "model": "Delta-10B",
   "aliases": [
-    "DELTA_10B"
+    "DELTA_10B",
+    "DELTA 10B"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eminence.com/products/delta_10b",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "65",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "11.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.79",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.34"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

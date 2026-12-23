@@ -2,15 +2,63 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "DELTA 15B",
+  "model": "Delta-15B",
   "aliases": [
-    "DELTA_15B"
+    "DELTA_15B",
+    "DELTA 15B"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eminence.com/speakers/speaker-detail/?model=Delta_15B",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "11.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.35",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.54"
+        },
+        "qes": {
+          "value": "0.67"
+        },
+        "qts": {
+          "value": "0.61"
+        },
+        "vas": {
+          "value": "204",
+          "unit": "l"
+        },
+        "bl": {
+          "value": "17.6",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

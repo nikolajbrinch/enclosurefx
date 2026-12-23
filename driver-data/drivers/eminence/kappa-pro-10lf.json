@@ -10,10 +10,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eminence.com/products/kappa_pro_10lf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.47",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.97",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.97"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "72.97",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "376.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "46",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.46",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

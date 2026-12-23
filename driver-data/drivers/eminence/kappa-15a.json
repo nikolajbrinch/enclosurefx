@@ -2,15 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "KAPPA 15A",
+  "model": "Kappa-15A",
   "aliases": [
-    "KAPPA_15A"
+    "KAPPA_15A",
+    "KAPPA 15A"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eminence.com/speakers/speaker-detail/?model=Kappa_15A",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.22",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.05",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.9"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "321.3",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "76",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -2,18 +2,59 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "Lab 12C",
+  "model": "LAB 12C",
   "aliases": [
-    "LAB_12C"
+    "LAB_12C",
+    "Lab 12C"
   ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eminence.com/speakers/speaker-detail/?model=LAB_12C",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.11",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.09",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.7"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "128.31",
+          "unit": "l"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

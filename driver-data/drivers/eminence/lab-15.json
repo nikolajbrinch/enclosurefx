@@ -2,18 +2,63 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "LAB15",
+  "model": "LAB 15",
   "aliases": [
-    "LAB_15"
+    "LAB_15",
+    "LAB15"
   ],
   "nominalImpedance": {
-    "value": "8",
+    "value": "6",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eminence.com/products/lab_15",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.23",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.36"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "sd": {
+          "value": "823.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11.8",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
