@@ -1,4 +1,4 @@
-package org.enclosurefx.application.tools.catalog;
+package org.enclosurefx.application.services;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -13,7 +13,6 @@ import javax.sql.DataSource;
 import org.enclosurefx.domain.catalog.DriverCatalogEntry;
 import org.enclosurefx.domain.catalog.DriverSource;
 import org.enclosurefx.domain.loudspeaker.DriverId;
-import org.enclosurefx.application.services.DriverService;
 import org.enclosurefx.persistence.v1.V1DatabaseInitializer;
 import org.enclosurefx.persistence.v1.repositories.V1RepositoryFactory;
 import org.enclosurefx.driver.io.bundle.DriverBundleCodec;
@@ -21,7 +20,7 @@ import org.enclosurefx.test.domain.TestDrivers;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-class BundledDriverCatalogImporterIntegrationTest {
+class DriverBundleServiceIntegrationTest {
   private DataSource dataSource;
   private V1RepositoryFactory factory;
   private DriverService repository;
@@ -54,8 +53,8 @@ class BundledDriverCatalogImporterIntegrationTest {
   private void importCatalog(List<DriverCatalogEntry> entries) throws Exception {
     var output = new ByteArrayOutputStream();
     new DriverBundleCodec().write(output, entries);
-    var importer = new BundledDriverCatalogImporter(repository);
-    importer.importFrom(new ByteArrayInputStream(output.toByteArray()));
+    new DriverBundleService(repository)
+        .importSystem(new ByteArrayInputStream(output.toByteArray()));
   }
 
   @Test
@@ -108,4 +107,44 @@ class BundledDriverCatalogImporterIntegrationTest {
     assertEquals(1, repository.count());
     assertTrue(repository.findById(oldSystemId).isPresent());
   }
+  @Test
+  void exportsOnlyUserDriversThroughTheSharedBundleReader() throws Exception {
+    var driver = TestDrivers.eighteenSound10NW650Supplied();
+    repository.save(new DriverCatalogEntry(DriverId.create(), DriverSource.USER, driver));
+    repository.save(new DriverCatalogEntry(DriverId.create(), DriverSource.SYSTEM, driver));
+
+    var output = new ByteArrayOutputStream();
+    new DriverBundleService(repository).exportUsersCompressed(output);
+    var restored = new DriverBundleCodec()
+        .readCompressed(new ByteArrayInputStream(output.toByteArray()));
+    assertEquals(1, restored.size());
+    assertEquals(DriverSource.USER, restored.getFirst().source());
+    assertEquals(driver, restored.getFirst().driver());
+  }
+
+  @Test
+  void importsIndividualWinIsdAndVituixCadFilesIntoUserDatabase() throws Exception {
+    var service = new DriverFileImportService(repository);
+    try (var source = DriverBundleServiceIntegrationTest.class
+        .getResourceAsStream("/drivers/winisd-test/Adire Audio AV3.wdr")) {
+      assertNotNull(source);
+      var id = service.importWinIsd(source);
+      var entry = repository.findById(id).orElseThrow();
+      assertEquals(DriverSource.USER, entry.source());
+      assertEquals("AV3", entry.driver().model());
+    }
+
+    var tsv = """
+        Manufacturer\tModel\tType\tStatus\tSize [in]\tRe [ohm]\tfs [Hz]\tQms\tQes\tQts\tRms [Ns/m]\tMms [g]\tCms [mm/N]\tVas [l]\tSd [cm2]\tBL [Tm]\tPmax [W]\tXmax [mm]\tLe [mH]
+        Eighteen Sound\t10NW650\tW\tActive\t10\t5\t51\t8\t0.29\t0.28\t1.375\t34\t0.2838\t48\t346\t13.706\t300\t7\t0.7
+        """;
+    var ids = service.importVituixCad(new ByteArrayInputStream(
+        tsv.getBytes(java.nio.charset.StandardCharsets.UTF_8)));
+    assertEquals(1, ids.size());
+    var entry = repository.findById(ids.getFirst()).orElseThrow();
+    assertEquals(DriverSource.USER, entry.source());
+    assertEquals("10NW650", entry.driver().model());
+    assertEquals(2, repository.findBySource(DriverSource.USER).size());
+  }
+
 }

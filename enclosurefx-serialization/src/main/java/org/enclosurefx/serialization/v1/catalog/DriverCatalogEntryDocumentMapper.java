@@ -1,11 +1,11 @@
-package org.enclosurefx.driver.io.bundle.v1;
+package org.enclosurefx.serialization.v1.catalog;
 
 
 import java.util.Objects;
 import org.enclosurefx.domain.catalog.DriverCatalogEntry;
 import org.enclosurefx.domain.catalog.DriverSource;
 import org.enclosurefx.domain.loudspeaker.DriverId;
-import org.enclosurefx.driver.io.bundle.v1.driver.DriverDocumentMapper;
+import org.enclosurefx.serialization.v1.driver.DriverDocumentMapper;
 
 public final class DriverCatalogEntryDocumentMapper {
 

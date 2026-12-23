@@ -1,8 +1,8 @@
-package org.enclosurefx.driver.io.bundle.v1;
+package org.enclosurefx.serialization.v1.catalog;
 
 
 import java.util.UUID;
-import org.enclosurefx.driver.io.bundle.v1.driver.DriverDocument;
+import org.enclosurefx.serialization.v1.driver.DriverDocument;
 
 public record DriverCatalogEntryDocument(
     UUID id,

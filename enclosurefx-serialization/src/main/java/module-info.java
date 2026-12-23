@@ -8,6 +8,7 @@ module org.enclosurefx.serialization {
   requires static java.compiler;
 
   exports org.enclosurefx.serialization.v1.serialization;
+  exports org.enclosurefx.serialization.v1.catalog;
   exports org.enclosurefx.serialization.v1.driver;
   opens org.enclosurefx.serialization.v1.driver;
   opens org.enclosurefx.serialization.v1.enclosure;
@@ -18,5 +19,6 @@ module org.enclosurefx.serialization {
   opens org.enclosurefx.serialization.v1.port;
   opens org.enclosurefx.serialization.v1.quantity;
   opens org.enclosurefx.serialization.v1.workspace;
+  opens org.enclosurefx.serialization.v1.catalog;
   exports org.enclosurefx.serialization.v1;
 }

@@ -26,5 +26,4 @@ module org.enclosurefx.application {
   exports org.enclosurefx.application.workspace;
   exports org.enclosurefx.application.command;
   exports org.enclosurefx.application.history;
-  opens org.enclosurefx.application.tools.catalog;
 }

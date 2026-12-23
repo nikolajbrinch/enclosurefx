@@ -1,30 +1,36 @@
-# Driver bundle generator
+# Offline driver bundle generator
 
-An **offline command-line tool**. It imports the WinISD and VituixCAD
-source files through `enclosurefx-driver-io`, applies the currently
-implemented duplicate-quality rules in memory, and writes a candidate
-`bundled-drivers.json.gz`. No application service, database, or workspace
-serializer is used by the generator.
+This module has its own `DriverBundleGeneratorMain.main()`. It reads the
+WinISD and VituixCAD source collections (optionally Matt .wdr), maps them to
+the existing `org.enclosurefx.domain.driver.Driver` model, applies the
+existing quality-based duplicate policy in memory, and writes one
+`bundled-drivers.json.gz` **candidate**.
 
-The Matt .wdr collection can be included explicitly by passing
-`--include-matt` as the second CLI argument. Its separate YAML metadata
-is not interpreted yet. The default source selection remains unchanged.
+It does not depend on `enclosurefx-application` or `enclosurefx-app`,
+start HSQLDB, or change the shipped bundle. Canonical manufacturer-data
+review is a separate project and is not included here.
 
-Run with JDK 27 from the repository root:
+Use JDK 27:
 
 ```sh
 sh scripts/generate-driver-catalog.sh
-# Optionally: sh scripts/generate-driver-catalog.sh /tmp/candidate.json.gz --include-matt
+# Or:
+sh scripts/generate-driver-catalog.sh /tmp/bundle-candidate.json.gz --include-matt
 ```
 
-This command writes only a **candidate** in `target/` by default.
-It **never** replaces the application resource. The existing bundle
-is a historical artifact and is **not equivalent** to re-running the
-current duplicate-selection policy. Compare the candidate with the
-existing bundle before considering a replacement.
+The default path is `target/bundled-drivers-candidate.json.gz`. Always
+review the candidate before replacing the shipped bundle. The historical
+catalog is not reproduced exactly by current duplicate selection.
 
-The app reads the shipped bundle with the same
-`enclosurefx-driver-io` bundle reader and can import individual
-WinISD and VituixCAD files through `DriverFileImportService`.
-The actual JavaFX file chooser is a separate UI task. DATS
-measurements and canonical manufacturer-data work are out of scope.
+## Shared I/O
+
+`enclosurefx-driver-io` owns the WinISD/VituixCAD parsers and
+`DriverBundleCodec`, which reads and writes the existing versioned
+JSON and GZIP format. The app uses that same library for system bundle
+loading, exporting USER drivers, and individual external-file imports.
+
+The existing driver-value serializers are **reused** from
+`enclosurefx-serialization`; none of its workspace classes are moved,
+duplicated or altered. This does not make the generator dependent on the
+application. DATS measurement import and JavaFX file pickers are outside
+this refactor.

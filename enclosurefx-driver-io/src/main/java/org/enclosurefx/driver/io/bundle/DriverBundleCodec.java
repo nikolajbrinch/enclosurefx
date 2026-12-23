@@ -8,54 +8,57 @@ import java.util.Objects;
 import java.util.zip.GZIPInputStream;
 import java.util.zip.GZIPOutputStream;
 import org.enclosurefx.domain.catalog.DriverCatalogEntry;
-import org.enclosurefx.driver.io.bundle.v1.BundledDriverCatalogDocument;
-import org.enclosurefx.driver.io.bundle.v1.DriverCatalogEntryMapperFactory;
+import org.enclosurefx.serialization.v1.catalog.BundledDriverCatalogDocument;
+import org.enclosurefx.serialization.v1.catalog.DriverCatalogEntryDocumentMapper;
+import org.enclosurefx.serialization.v1.catalog.DriverCatalogEntryMapperFactory;
+import org.enclosurefx.serialization.v1.serialization.ObjectMapperFactory;
 import tools.jackson.databind.ObjectMapper;
 
 /**
- * Shared wire format for bundled drivers, independent of workspace serialization.
- *
- * <p>Accepts the existing enclosurefx-driver-catalog v1 JSON unchanged.
- * The application and the offline generator both use this codec.
+ * Shared driver-bundle I/O for the offline generator and the application.
+ * Reuses the existing Driver serializer; does not copy or move workspace DTOs.
  */
 public final class DriverBundleCodec {
   public static final String FORMAT = "enclosurefx-driver-catalog";
   public static final int VERSION = 1;
 
-  private final ObjectMapper objectMapper = new ObjectMapper();
-  private final org.enclosurefx.driver.io.bundle.v1.DriverCatalogEntryDocumentMapper entries =
+  private final ObjectMapper objectMapper = ObjectMapperFactory.create();
+  private final DriverCatalogEntryDocumentMapper mapper =
       DriverCatalogEntryMapperFactory.create();
 
+  /** Read an uncompressed versioned driver bundle. */
   public List<DriverCatalogEntry> read(InputStream input) throws IOException {
     var document = objectMapper.readValue(Objects.requireNonNull(input),
         BundledDriverCatalogDocument.class);
     if (!FORMAT.equals(document.format())) {
-      throw new IllegalArgumentException("Unsupported driver bundle format: " + document.format());
+      throw new IllegalArgumentException("Unexpected driver bundle format: " + document.format());
     }
-    if (VERSION != document.version()) {
+    if (document.version() != VERSION) {
       throw new IllegalArgumentException("Unsupported driver bundle version: " + document.version());
     }
-    return document.drivers().stream().map(entries::toDomain).toList();
+    return document.drivers().stream().map(mapper::toDomain).toList();
   }
 
-  public void write(OutputStream output, List<DriverCatalogEntry> drivers) throws IOException {
+  /** Write an uncompressed versioned driver bundle. */
+  public void write(OutputStream output, List<DriverCatalogEntry> entries) throws IOException {
     var document = new BundledDriverCatalogDocument(FORMAT, VERSION,
-        List.copyOf(drivers).stream().map(entries::toDocument).toList());
+        List.copyOf(entries).stream().map(mapper::toDocument).toList());
     objectMapper.writerWithDefaultPrettyPrinter()
         .writeValue(Objects.requireNonNull(output), document);
   }
 
-  /** Read an application-bundled .json.gz directly. Closes the supplied stream. */
-  public List<DriverCatalogEntry> readGzip(InputStream input) throws IOException {
+  /** Read .json.gz. The input stream is closed after reading. */
+  public List<DriverCatalogEntry> readCompressed(InputStream input) throws IOException {
     try (var gzip = new GZIPInputStream(Objects.requireNonNull(input))) {
       return read(gzip);
     }
   }
 
-  /** Write a compressed distribution bundle. Closes the supplied stream. */
-  public void writeGzip(OutputStream output, List<DriverCatalogEntry> drivers) throws IOException {
+  /** Write .json.gz. The output stream is closed after writing. */
+  public void writeCompressed(OutputStream output, List<DriverCatalogEntry> entries)
+      throws IOException {
     try (var gzip = new GZIPOutputStream(Objects.requireNonNull(output))) {
-      write(gzip, drivers);
+      write(gzip, entries);
     }
   }
 }

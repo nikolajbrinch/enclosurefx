@@ -1,4 +1,4 @@
-package org.enclosurefx.driver.io.bundle.v1;
+package org.enclosurefx.serialization.v1.catalog;
 
 import java.util.List;
 

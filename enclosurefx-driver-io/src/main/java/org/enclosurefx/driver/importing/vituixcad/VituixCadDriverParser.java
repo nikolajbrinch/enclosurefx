@@ -20,7 +20,7 @@ public final class VituixCadDriverParser
 
   private final Supplier<InputStream> source;
 
-  /** Constructor for user-provided data streams, without a bundled resource. */
+  /** For parsing one user-provided file with parse(InputStream). */
   public VituixCadDriverParser() {
     this(() -> null);
   }

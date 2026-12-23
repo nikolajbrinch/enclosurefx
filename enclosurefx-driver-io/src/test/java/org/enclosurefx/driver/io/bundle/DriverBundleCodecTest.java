@@ -18,26 +18,24 @@ final class DriverBundleCodecTest {
   private final DriverBundleCodec codec = new DriverBundleCodec();
 
   @Test
-  void roundTripsExistingV1DocumentAndGzip() throws Exception {
-    var entry = new DriverCatalogEntry(DriverId.create(), DriverSource.SYSTEM,
-        TestDrivers.eighteenSound10NW650Supplied());
-    var entries = List.of(entry);
-
-    var bytes = new ByteArrayOutputStream();
-    codec.write(bytes, entries);
-    assertTrue(bytes.toString(StandardCharsets.UTF_8)
+  void roundTripsJsonAndCompressedBundle() throws Exception {
+    var entries = List.of(new DriverCatalogEntry(DriverId.create(), DriverSource.SYSTEM,
+        TestDrivers.eighteenSound10NW650Supplied()));
+    var json = new ByteArrayOutputStream();
+    codec.write(json, entries);
+    assertTrue(json.toString(StandardCharsets.UTF_8)
         .contains("\"enclosurefx-driver-catalog\""));
-    assertEquals(entries, codec.read(new ByteArrayInputStream(bytes.toByteArray())));
+    assertEquals(entries, codec.read(new ByteArrayInputStream(json.toByteArray())));
 
-    var zipped = new ByteArrayOutputStream();
-    codec.writeGzip(zipped, entries);
-    assertEquals(entries, codec.readGzip(new ByteArrayInputStream(zipped.toByteArray())));
+    var gzip = new ByteArrayOutputStream();
+    codec.writeCompressed(gzip, entries);
+    assertEquals(entries, codec.readCompressed(new ByteArrayInputStream(gzip.toByteArray())));
   }
 
   @Test
-  void rejectsUnexpectedFormat() {
-    var json = "{\"format\":\"enclosurefx-workspace\",\"version\":1,\"drivers\":[]}";
-    assertThrows(IllegalArgumentException.class, () -> codec.read(
-        new ByteArrayInputStream(json.getBytes(StandardCharsets.UTF_8))));
+  void rejectsWrongEnvelope() {
+    var wrong = "{\"format\":\"enclosurefx-workspace\",\"version\":1,\"drivers\":[]}";
+    assertThrows(IllegalArgumentException.class,
+        () -> codec.read(new ByteArrayInputStream(wrong.getBytes(StandardCharsets.UTF_8))));
   }
 }

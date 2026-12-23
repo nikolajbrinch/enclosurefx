@@ -23,7 +23,7 @@ public final class WinIsdDriverParser
   private final String directory;
   private final String indexResource;
 
-  /** Constructor for a user-selected single WDR file. */
+  /** For importing one user-provided .wdr, without any catalog index. */
   public WinIsdDriverParser() {
     this(WinIsdDriverParser.class, "", "");
   }

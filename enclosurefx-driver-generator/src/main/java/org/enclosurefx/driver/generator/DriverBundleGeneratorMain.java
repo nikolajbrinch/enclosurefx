@@ -20,7 +20,7 @@ public final class DriverBundleGeneratorMain {
     }
     var entries = new DriverBundleGenerator().collect(args.length == 2);
     try (var stream = Files.newOutputStream(output)) {
-      new DriverBundleCodec().writeGzip(stream, entries);
+      new DriverBundleCodec().writeCompressed(stream, entries);
     }
     System.out.println("Generated candidate bundle with " + entries.size()
         + " drivers: " + output);

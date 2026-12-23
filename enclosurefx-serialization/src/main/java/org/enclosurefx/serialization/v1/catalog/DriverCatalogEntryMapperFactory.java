@@ -1,6 +1,6 @@
-package org.enclosurefx.driver.io.bundle.v1;
+package org.enclosurefx.serialization.v1.catalog;
 
-import org.enclosurefx.driver.io.bundle.v1.driver.DriverDocumentMapperFactory;
+import org.enclosurefx.serialization.v1.driver.DriverDocumentMapperFactory;
 
 public final class DriverCatalogEntryMapperFactory {
 

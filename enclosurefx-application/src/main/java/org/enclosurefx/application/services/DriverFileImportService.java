@@ -14,10 +14,7 @@ import org.enclosurefx.driver.importing.vituixcad.VituixCadDriverParser;
 import org.enclosurefx.driver.importing.winisd.WinIsdDriverParser;
 import org.enclosurefx.persistence.identity.ManufacturerNormalizer;
 
-/**
- * Application-facing import of individual driver files into the USER catalog.
- * Parser logic and bundle I/O are shared; persistence stays in the application.
- */
+/** Import individual external driver files as user-owned database entries. */
 public final class DriverFileImportService {
   private final DriverService drivers;
   private final DriverMapper mapper;
@@ -29,16 +26,17 @@ public final class DriverFileImportService {
         new DriverLimitsResolver());
   }
 
-  /** WinISD and Matt .wdr files use the same underlying driver format. */
-  public DriverId importWinIsd(InputStream input) throws IOException {
+  /** WinISD and Matt .wdr files use the same underlying parser. */
+  public DriverId importWinIsd(InputStream source) throws IOException {
     return drivers.save(DriverSource.USER,
-        mapper.toDomain(new WinIsdDriverParser().parseSingle(Objects.requireNonNull(input))));
+        mapper.toDomain(new WinIsdDriverParser().parseSingle(Objects.requireNonNull(source))));
   }
 
-  /** A VituixCAD tabular export can contain several drivers. */
-  public List<DriverId> importVituixCad(InputStream input) throws IOException {
-    var rows = new VituixCadDriverParser().parse(Objects.requireNonNull(input));
-    return rows.stream().map(mapper::toDomain)
-        .map(driver -> drivers.save(DriverSource.USER, driver)).toList();
+  /** VituixCAD table exports can contain multiple drivers. */
+  public List<DriverId> importVituixCad(InputStream source) throws IOException {
+    return new VituixCadDriverParser().parse(Objects.requireNonNull(source)).stream()
+        .map(mapper::toDomain)
+        .map(driver -> drivers.save(DriverSource.USER, driver))
+        .toList();
   }
 }
