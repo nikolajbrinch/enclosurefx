@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AW1008X",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AW1008X.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.3"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.433"
+        },
+        "vas": {
+          "value": "0.00849504597235712",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "1.05",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00075",
+          "unit": "H"
+        },
+        "xmax": {
+          "value": "0.021",
+          "unit": "m"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040414",
+        "DateModified": "20040414",
+        "Znom": "2",
+        "SPL": "78.88",
+        "no": "0.000471",
+        "EBP": "64.57",
+        "numVC": "1",
+        "USPL": "87.7",
+        "Gloss": "0.01341",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.276098552197104"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found."
+}

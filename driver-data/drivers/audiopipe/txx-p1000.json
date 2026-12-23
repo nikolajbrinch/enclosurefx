@@ -1,0 +1,80 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiopipe",
+  "model": "TXX-P1000",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Audiopipe TXX-P1000.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.73"
+        },
+        "qes": {
+          "value": "0.63"
+        },
+        "qts": {
+          "value": "0.556"
+        },
+        "vas": {
+          "value": "0.0359623612829785",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00542",
+          "unit": "H"
+        },
+        "xmax": {
+          "value": "0.014",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "¤RNL Audio • 5035 NW 37th Avenue • Fort Lauderdale, FL 33309¤PH: 954.535.2218 • FAX: 954.535.2219 • Toll Free Ph: (866) RNL-AUDIO or (866) 765-2834¤mailto:rnlaudio@aol.com",
+        "DateAdded": "20040420",
+        "DateModified": "20040420",
+        "Znom": "4",
+        "SPL": "83.01",
+        "no": "0.001219",
+        "EBP": "44.44",
+        "numVC": "1",
+        "SPLmax": "107.79",
+        "USPL": "87",
+        "Gloss": "0.022632",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found. The record has no Bl, Mms or Sd."
+}

@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AWC10X",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AWC10X.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.6"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.384"
+        },
+        "vas": {
+          "value": "0.0792870957419998",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00094",
+          "unit": "H"
+        },
+        "xmax": {
+          "value": "0.007",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "25-800Hz",
+        "DateAdded": "20040414",
+        "DateModified": "20040414",
+        "Znom": "4",
+        "SPL": "86.42",
+        "no": "0.00267",
+        "EBP": "57.21",
+        "numVC": "1",
+        "SPLmax": "106.43",
+        "USPL": "90.14",
+        "Gloss": "0.05864",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.260350520701041"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found."
+}

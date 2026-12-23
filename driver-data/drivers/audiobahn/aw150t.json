@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AW150T",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AW150T.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.92"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.537"
+        },
+        "vas": {
+          "value": "0.095",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0021",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "15.39269",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2272",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001191",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "7.3792",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.075",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.01",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "800",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "18-500Hz",
+        "DateAdded": "20040415",
+        "DateModified": "20040415",
+        "Znom": "4",
+        "SPL": "88.67",
+        "Vd": "0.000736237317604284",
+        "no": "0.004487",
+        "Dd": "0.309118618237237",
+        "EBP": "51.86",
+        "numVC": "1",
+        "SPLmax": "114.7",
+        "SPLmaxLF": "98.07",
+        "USPL": "92.66",
+        "gamma": "67.74617",
+        "Rme": "74.04216",
+        "Mpow": "8.60478",
+        "Gloss": "0.026529",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.393700787401575"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published values found for this model. The values equal those the manufacturer gives for the AW150Q."
+}

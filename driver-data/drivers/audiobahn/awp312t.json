@@ -1,0 +1,97 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AWP312T",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AWP312T.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.98",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.2"
+        },
+        "qes": {
+          "value": "0.469"
+        },
+        "qts": {
+          "value": "0.387"
+        },
+        "vas": {
+          "value": "0.0499",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "1.7",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "8.28135",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.131",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0003661",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "8.6001",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.031",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.018",
+          "unit": "m"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040414",
+        "DateModified": "20040414",
+        "Znom": "2",
+        "SPL": "83.14",
+        "Vd": "0.000566336398157141",
+        "no": "0.001256",
+        "Dd": "0.198628397256795",
+        "EBP": "49",
+        "numVC": "1",
+        "SPLmaxLF": "95.5",
+        "USPL": "89.87",
+        "gamma": "63.1982",
+        "Rme": "40.34164",
+        "Mpow": "6.35151",
+        "Gloss": "0.026133",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.314198628397257"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found. Sd 0.031 m2 is a 10 inch value, but the model number indicates 12 inch."
+}

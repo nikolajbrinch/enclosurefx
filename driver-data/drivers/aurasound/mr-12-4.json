@@ -1,0 +1,102 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "AuraSound",
+  "model": "MR-12.4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/AuraSound MR-12.4.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.8"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "0.0888",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "14.00318",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1666",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002639",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.22101",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0487",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0508001016002032",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040411",
+        "DateModified": "20040411",
+        "Znom": "4",
+        "SPL": "86.8",
+        "Vd": "0.00247",
+        "no": "0.002912",
+        "Dd": "0.248920497840996",
+        "EBP": "58.54",
+        "numVC": "1",
+        "SPLmax": "114.59",
+        "SPLmaxLF": "108.43",
+        "USPL": "90.78",
+        "gamma": "84.04861",
+        "Rme": "61.27784",
+        "Mpow": "7.82802",
+        "Gloss": "0.008489",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.304800609601219"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found. Xmax 50.8 mm is the total mechanical travel peak to peak, not linear Xmax."
+}

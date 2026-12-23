@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AW1000X",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AW1000X.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.9"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.387"
+        },
+        "vas": {
+          "value": "0.0212376149308928",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00116",
+          "unit": "H"
+        },
+        "xmax": {
+          "value": "0.012",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "23-500Hz",
+        "DateAdded": "20040414",
+        "DateModified": "20040414",
+        "Znom": "4",
+        "SPL": "84.55",
+        "no": "0.001735",
+        "EBP": "78.1",
+        "numVC": "1",
+        "SPLmax": "106.32",
+        "USPL": "88.53",
+        "Gloss": "0.019241",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.276098552197104"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found."
+}

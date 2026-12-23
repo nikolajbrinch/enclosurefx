@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AWISD-15",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AWISD-15.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.182"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.414"
+        },
+        "vas": {
+          "value": "0.08887",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "2.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00095",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "17.52153",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2587",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "8.47E-5",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "10.66397",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.086",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0292",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "2000",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "20-700Hz",
+        "DateAdded": "20040415",
+        "DateModified": "20040415",
+        "Znom": "4",
+        "SPL": "90.93",
+        "Vd": "0.00252019697179928",
+        "no": "0.007549",
+        "Dd": "0.330962661925324",
+        "EBP": "75.56",
+        "numVC": "1",
+        "SPLmax": "120.94",
+        "SPLmaxLF": "108.55",
+        "USPL": "95.99",
+        "gamma": "67.73519",
+        "Rme": "122.80156",
+        "Mpow": "11.08159",
+        "Gloss": "0.007367",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.393700787401575"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found."
+}

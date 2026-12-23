@@ -1,0 +1,161 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AW1005Q",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": "2002-11-07",
+        "url": "https://www.the12volt.com/installbay/uploads/2002Wooferpecs.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.2",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qms": {
+          "value": "7.03"
+        },
+        "vas": {
+          "value": "13",
+          "unit": "l"
+        },
+        "re": {
+          "value": "2.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.05",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "16",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "900",
+          "unit": "W"
+        },
+        "sd": {
+          "value": "0.030",
+          "unit": "m2"
+        }
+      },
+      "extra": {
+        "Mmd [g]": "202"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AW1005Q.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.03"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.441"
+        },
+        "vas": {
+          "value": "0.0127425689585357",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00105",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "13.88399",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2048",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "9.98E-5",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "6.44379",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.03",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.016",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "900",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "25-700Hz",
+        "DateAdded": "20040414",
+        "DateModified": "20040414",
+        "Znom": "4",
+        "SPL": "82.76",
+        "Vd": "0.00048138593843357",
+        "no": "0.00115",
+        "Dd": "0.195326390652781",
+        "EBP": "74.89",
+        "numVC": "1",
+        "SPLmax": "109.3",
+        "SPLmaxLF": "94.19",
+        "USPL": "88.79",
+        "gamma": "67.78606",
+        "Rme": "96.38259",
+        "Mpow": "9.81746",
+        "Gloss": "0.01253",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.276098552197104"
+      }
+    }
+  ],
+  "rejected": []
+}

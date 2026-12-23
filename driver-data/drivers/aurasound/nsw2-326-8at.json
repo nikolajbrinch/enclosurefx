@@ -1,0 +1,151 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "AuraSound",
+  "model": "NSW2-326-8AT",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/pdf/printcatalog/aurasound.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "250",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.72"
+        },
+        "qes": {
+          "value": "0.80"
+        },
+        "qts": {
+          "value": "0.68"
+        },
+        "vas": {
+          "value": "0.1",
+          "unit": "l"
+        },
+        "bl": {
+          "value": "3.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "1.04",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.390",
+          "unit": "mm/N"
+        },
+        "sd": {
+          "value": "13.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "15",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "AuraSound",
+          "model": "NSW2-326-8AT"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "188",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.5"
+        },
+        "qes": {
+          "value": "0.9"
+        },
+        "qts": {
+          "value": "0.79"
+        },
+        "vas": {
+          "value": "0.16",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "2.96",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "1.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.656",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.199",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "13.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.8",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "6.8",
+        "Z10k [ohm]": "13.1",
+        "USPL [dB]": "83.9",
+        "BL²/Re": "1.44",
+        "Updated": "2017-07-01/Data import"
+      },
+      "note": "Differs from the published values. Probably a measurement."
+    }
+  ],
+  "rejected": []
+}

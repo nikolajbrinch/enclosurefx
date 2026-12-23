@@ -1,0 +1,100 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AW121T",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AW121T.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.89"
+        },
+        "qes": {
+          "value": "0.69"
+        },
+        "qts": {
+          "value": "0.64"
+        },
+        "vas": {
+          "value": "0.0484217620424356",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00242",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "12.40243",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1533",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001482",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.61782",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.048",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "550",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "26-1Khz",
+        "DateAdded": "20040415",
+        "DateModified": "20040415",
+        "Znom": "4",
+        "SPL": "86.21",
+        "no": "0.002543",
+        "Dd": "0.247142494284989",
+        "EBP": "48.41",
+        "numVC": "1",
+        "SPLmax": "110.61",
+        "USPL": "90.06",
+        "gamma": "80.92529",
+        "Rme": "46.61223",
+        "Mpow": "6.82732",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.323850647701295"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found."
+}

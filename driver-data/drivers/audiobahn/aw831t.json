@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AW831T",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AW831T.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.72"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.361"
+        },
+        "vas": {
+          "value": "0.0125",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00075",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "12.42611",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0772",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002203",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "5.03122",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.02",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.007",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "30-1Khz",
+        "DateAdded": "20040415",
+        "DateModified": "20040415",
+        "Znom": "4",
+        "SPL": "84.58",
+        "Vd": "0.000141584099539285",
+        "no": "0.001748",
+        "Dd": "0.159512319024638",
+        "EBP": "96.5",
+        "numVC": "1",
+        "SPLmax": "104.59",
+        "SPLmaxLF": "83.49",
+        "USPL": "88.43",
+        "gamma": "161.0223",
+        "Rme": "46.79035",
+        "Mpow": "6.84035",
+        "Gloss": "0.023817",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.21259842519685"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published values found for this model. The values equal those the manufacturer gives for the AW831Q."
+}

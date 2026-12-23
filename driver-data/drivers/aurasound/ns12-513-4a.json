@@ -1,0 +1,91 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "AuraSound",
+  "model": "NS12-513-4A",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "AuraSound",
+          "model": "NS12-513-4A"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.9"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "145.4",
+          "unit": "l"
+        },
+        "re": {
+          "value": "2.86",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "11.71",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "136.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.41",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.305",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "503",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8.2",
+        "Z10k [ohm]": "16.1",
+        "USPL [dB]": "92.1",
+        "BL²/Re": "47.95",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "The datasheet at http://madisound.com/pdf/aurasound/NS12-513-4A.pdf gives Fs 23 Hz against 21.3 Hz here. The other parameters have not been compared yet."
+}

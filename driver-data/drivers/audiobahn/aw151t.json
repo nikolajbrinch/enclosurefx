@@ -1,0 +1,100 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AW151T",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AW151T.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.852"
+        },
+        "qes": {
+          "value": "0.973"
+        },
+        "qts": {
+          "value": "0.877"
+        },
+        "vas": {
+          "value": "0.0747564045567427",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.31",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.01254",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "13.65942",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2606",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "8.66E-5",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "6.19595",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.078",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "650",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "22-1Khz",
+        "DateAdded": "20040415",
+        "DateModified": "20040415",
+        "Znom": "4",
+        "SPL": "86.64",
+        "no": "0.002809",
+        "Dd": "0.315214630429261",
+        "EBP": "34.43",
+        "numVC": "1",
+        "SPLmax": "111.77",
+        "USPL": "90.48",
+        "gamma": "52.42126",
+        "Rme": "56.36853",
+        "Mpow": "7.5079",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.393700787401575"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found. Le 12.54 mH is high next to the 2.1-2.6 mH of the other 15 inch models, so it may be a decimal-point error."
+}

@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "ALUM10X",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn Alum10X.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.5"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.383"
+        },
+        "vas": {
+          "value": "0.038227706875607",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00116",
+          "unit": "H"
+        },
+        "xmax": {
+          "value": "0.013",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "20-500X",
+        "DateAdded": "20040414",
+        "DateModified": "20040414",
+        "Znom": "8",
+        "SPL": "83.09",
+        "no": "0.001241",
+        "EBP": "56.51",
+        "numVC": "1",
+        "SPLmax": "106.11",
+        "USPL": "84.64",
+        "Gloss": "0.03236",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.276098552197104"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found."
+}

@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AW1006T",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AW1006T.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.93"
+        },
+        "qes": {
+          "value": "0.89"
+        },
+        "qts": {
+          "value": "0.726"
+        },
+        "vas": {
+          "value": "0.012",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0013",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "13.15807",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2322",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "8.8E-5",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "13.06955",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.031",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.019",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "900",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "22-500Hz",
+        "DateAdded": "20040415",
+        "DateModified": "20040415",
+        "Znom": "4",
+        "SPL": "79.73",
+        "Vd": "0.000594653218064998",
+        "no": "0.000572",
+        "Dd": "0.198628397256795",
+        "EBP": "39.55",
+        "numVC": "1",
+        "SPLmax": "106.27",
+        "SPLmaxLF": "95.97",
+        "USPL": "83.99",
+        "gamma": "56.65805",
+        "Rme": "57.71159",
+        "Mpow": "7.59681",
+        "Gloss": "0.010552",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.260350520701041"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published values found for this model. The values equal those the manufacturer gives for the AW1006Q."
+}

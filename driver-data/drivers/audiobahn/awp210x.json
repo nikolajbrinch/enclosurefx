@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AWP210X",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AWP210X.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.9"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.397"
+        },
+        "vas": {
+          "value": "0.0283168199078571",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00085",
+          "unit": "H"
+        },
+        "xmax": {
+          "value": "0.015",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "175",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "23-500Hz",
+        "DateAdded": "20040414",
+        "DateModified": "20040414",
+        "Znom": "6",
+        "SPL": "84.46",
+        "no": "0.001699",
+        "EBP": "66.3",
+        "numVC": "1",
+        "SPLmax": "103.89",
+        "USPL": "88.18",
+        "Gloss": "0.017802",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.273050546101092"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found."
+}

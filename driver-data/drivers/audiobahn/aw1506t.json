@@ -1,0 +1,107 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AW1506T",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AW1506T.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.74"
+        },
+        "qes": {
+          "value": "0.71"
+        },
+        "qts": {
+          "value": "0.597"
+        },
+        "vas": {
+          "value": "0.067",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0025",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "17.33634",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.3308",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "8.4E-5",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "16.78119",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.075",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.019",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "18-500Hz",
+        "DateAdded": "20040416",
+        "DateModified": "20040416",
+        "Znom": "6",
+        "SPL": "86.18",
+        "Vd": "0.00141584099539285",
+        "no": "0.002528",
+        "Dd": "0.309118618237237",
+        "EBP": "42.54",
+        "numVC": "1",
+        "SPLmax": "114.32",
+        "SPLmaxLF": "103.64",
+        "USPL": "89.9",
+        "gamma": "52.41432",
+        "Rme": "88.39669",
+        "Mpow": "9.40195",
+        "Gloss": "0.014335",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.390398780797562"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published values found for this model. The values equal those the manufacturer gives for the AW1506Q."
+}

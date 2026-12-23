@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AWP310X",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AWP310X.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.7"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.343"
+        },
+        "vas": {
+          "value": "0.0141584099539285",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "2.05",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00081",
+          "unit": "H"
+        },
+        "xmax": {
+          "value": "0.015",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "22-500Hz",
+        "DateAdded": "20040414",
+        "DateModified": "20040414",
+        "Znom": "4",
+        "SPL": "80.9",
+        "no": "0.000749",
+        "EBP": "73.51",
+        "numVC": "1",
+        "SPLmax": "104.89",
+        "USPL": "86.82",
+        "Gloss": "0.022384",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.276098552197104"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found."
+}

@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiopipe",
+  "model": "TS-M12",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "cp1252",
+        "file": "sources/winisd/Audiopipe TS-M12.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.51"
+        },
+        "qes": {
+          "value": "0.49"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "0.086366300718964",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.003",
+          "unit": "H"
+        },
+        "xmax": {
+          "value": "0.0075",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "375",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "¤RNL Audio • 5035 NW 37th Avenue • Fort Lauderdale, FL 33309¤PH: 954.535.2218 • FAX: 954.535.2219 • Toll Free Ph: (866) RNL-AUDIO or (866) 765-2834¤mailto:rnlaudio@aol.com",
+        "DateAdded": "20040420",
+        "DateModified": "20040420",
+        "Znom": "4",
+        "SPL": "87.44",
+        "no": "0.003374",
+        "EBP": "55.1",
+        "numVC": "1",
+        "SPLmax": "110.18",
+        "USPL": "90.91",
+        "Gloss": "0.045433",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.304800609601219"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found. The record has no Bl, Mms or Sd."
+}

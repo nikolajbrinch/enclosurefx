@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AW100XS",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AW100XS.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.4"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.324"
+        },
+        "vas": {
+          "value": "0.0283168199078571",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0027",
+          "unit": "H"
+        },
+        "xmax": {
+          "value": "0.01",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "29-1Khz",
+        "DateAdded": "20040414",
+        "DateModified": "20040414",
+        "Znom": "4",
+        "SPL": "85.64",
+        "no": "0.002232",
+        "EBP": "87.14",
+        "numVC": "1",
+        "SPLmax": "105.65",
+        "USPL": "89.49",
+        "Gloss": "0.026703",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.260350520701041"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found."
+}

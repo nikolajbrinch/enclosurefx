@@ -1,0 +1,155 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiomobile",
+  "model": "MASS 2012 S4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiomobile MASS 2012 S4.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.4"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.481"
+        },
+        "vas": {
+          "value": "0.091",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "12.47301",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1866",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002566",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.21351",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.05",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0238",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "650",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020401",
+        "DateModified": "20020401",
+        "Znom": "4",
+        "SPL": "85.32",
+        "Vd": "0.00119",
+        "no": "0.002071",
+        "Dd": "0.2523",
+        "EBP": "44.23",
+        "numVC": "1",
+        "SPLmax": "110.45",
+        "SPLmaxLF": "102.08",
+        "USPL": "89.58",
+        "gamma": "66.84278",
+        "Rme": "51.85863",
+        "Mpow": "7.20129",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    },
+    {
+      "id": "published",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.avsforum.com/threads/audiomobile-mass-in-a-folded-horn-how-does-this-design-look.1217088/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.2"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "78",
+          "unit": "l"
+        },
+        "cms": {
+          "value": "0.26",
+          "unit": "mm/N"
+        },
+        "mms": {
+          "value": "157",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.0",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "19",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "note": "Quoted in a forum post. Bl 19 does not fit Qes 0.46, which needs about 13."
+    }
+  ],
+  "rejected": [],
+  "note": "The published values differ and contradict themselves."
+}

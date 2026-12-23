@@ -1,0 +1,128 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AWT12X",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": "2002-11-07",
+        "url": "https://www.the12volt.com/installbay/uploads/2002Wooferpecs.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.7",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qms": {
+          "value": "6.2"
+        },
+        "vas": {
+          "value": "18",
+          "unit": "l"
+        },
+        "re": {
+          "value": "1.95",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "20",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "2000",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AWT12X.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.2"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.358"
+        },
+        "vas": {
+          "value": "0.018",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "1.95",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0011",
+          "unit": "H"
+        },
+        "xmax": {
+          "value": "0.02",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "2000",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "20-500Hz",
+        "DateAdded": "20040415",
+        "DateModified": "20040415",
+        "Znom": "2",
+        "SPL": "82.97",
+        "no": "0.001207",
+        "EBP": "78.16",
+        "numVC": "1",
+        "SPLmax": "112.98",
+        "USPL": "89.11",
+        "Gloss": "0.01408",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.339598679197358"
+      }
+    }
+  ],
+  "rejected": []
+}

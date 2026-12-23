@@ -1,0 +1,104 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiomobile",
+  "model": "MASS 2010 S24",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiomobile MASS 2010 S24.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.5"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.395"
+        },
+        "vas": {
+          "value": "0.039",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "1.9",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "11.00413",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1704",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002378",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.11807",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.034",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0218",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "650",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020401",
+        "DateModified": "20020401",
+        "Znom": "2",
+        "SPL": "83.65",
+        "Vd": "0.000741",
+        "no": "0.001411",
+        "Dd": "0.2081",
+        "EBP": "59.52",
+        "numVC": "2",
+        "SPLmax": "108.78",
+        "SPLmaxLF": "97.96",
+        "USPL": "89.9",
+        "gamma": "64.57563",
+        "Rme": "63.73199",
+        "Mpow": "7.98323",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found."
+}

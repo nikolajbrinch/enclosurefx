@@ -1,0 +1,106 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiobahn",
+  "model": "AW1051T",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audiobahn AW1051T.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.64"
+        },
+        "qes": {
+          "value": "0.96"
+        },
+        "qts": {
+          "value": "0.82"
+        },
+        "vas": {
+          "value": "0.02",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0014",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "9.48499",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1073",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001295",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "5.1044",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.033",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.013",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040415",
+        "DateModified": "20040415",
+        "Znom": "4",
+        "SPL": "84.13",
+        "Vd": "0.000424752298617856",
+        "no": "0.001577",
+        "Dd": "0.20497840995682",
+        "EBP": "44.48",
+        "numVC": "1",
+        "SPLmax": "105.9",
+        "SPLmaxLF": "93.21",
+        "USPL": "88.4",
+        "gamma": "88.39363",
+        "Rme": "29.98833",
+        "Mpow": "5.47616",
+        "Gloss": "0.01048",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.260350520701041"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published values found for this model. The values equal those the manufacturer gives for the AW1051Q."
+}
