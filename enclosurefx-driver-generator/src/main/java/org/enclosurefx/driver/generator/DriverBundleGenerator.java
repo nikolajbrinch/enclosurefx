@@ -1,11 +1,15 @@
 package org.enclosurefx.driver.generator;
 
+import java.io.BufferedReader;
 import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.UUID;
 import org.enclosurefx.domain.catalog.DriverCatalogEntry;
 import org.enclosurefx.domain.catalog.DriverSource;
@@ -13,6 +17,7 @@ import org.enclosurefx.domain.loudspeaker.DriverId;
 import org.enclosurefx.driver.importing.DriverLimitsResolver;
 import org.enclosurefx.driver.importing.DriverMapper;
 import org.enclosurefx.driver.importing.DriverParser;
+import org.enclosurefx.driver.importing.DriverRow;
 import org.enclosurefx.driver.importing.NominalDiameterResolver;
 import org.enclosurefx.driver.importing.NominalImpedanceResolver;
 import org.enclosurefx.driver.importing.vituixcad.VituixCadDriverParser;
@@ -33,7 +38,7 @@ public final class DriverBundleGenerator {
         new NominalDiameterResolver(), new NominalImpedanceResolver(),
         new DriverLimitsResolver());
     var sources = new ArrayList<DriverParser>();
-    sources.add(new WinIsdDriverParser(DriverBundleGenerator.class,
+    sources.add(() -> parseWinIsdResources(
         "/drivers/winisd", "/drivers/winisd/index.txt"));
     sources.add(new VituixCadDriverParser(() -> DriverBundleGenerator.class
         .getResourceAsStream("/drivers/vituixcad/VituixCAD_Drivers.txt")));
@@ -41,7 +46,7 @@ public final class DriverBundleGenerator {
     // Matt's WDR source can be opted into explicitly. Never silently change
     // the shipped bundle or the source precedence.
     if (includeMatt) {
-      sources.add(new WinIsdDriverParser(DriverBundleGenerator.class,
+      sources.add(() -> parseWinIsdResources(
           "/drivers/matt", "/drivers/matt/index.txt"));
     }
 
@@ -84,5 +89,41 @@ public final class DriverBundleGenerator {
                 Comparator.nullsFirst(String.CASE_INSENSITIVE_ORDER))
             .thenComparing(e -> e.id().value()))
         .toList();
+  }
+
+  /**
+   * Source discovery belongs to the generator, not the reusable parser.
+   * In JPMS, resources in this module must be opened by code in this
+   * module rather than by a parser in org.enclosurefx.driver.io.
+   */
+  private static List<DriverRow> parseWinIsdResources(String directory, String index)
+      throws IOException {
+    var rows = new ArrayList<DriverRow>();
+    var parser = new WinIsdDriverParser();
+
+    try (var indexStream = openResource(index);
+         var reader = new BufferedReader(new InputStreamReader(
+             indexStream, StandardCharsets.UTF_8))) {
+      String fileName;
+      while ((fileName = reader.readLine()) != null) {
+        fileName = fileName.trim();
+        if (fileName.isBlank()
+            || !fileName.toLowerCase(Locale.ROOT).endsWith(".wdr")) {
+          continue;
+        }
+        try (var stream = openResource(directory + "/" + fileName)) {
+          rows.add(parser.parseSingle(stream));
+        }
+      }
+    }
+    return List.copyOf(rows);
+  }
+
+  private static InputStream openResource(String name) throws IOException {
+    var stream = DriverBundleGenerator.class.getResourceAsStream(name);
+    if (stream == null) {
+      throw new IOException("Missing generator resource: " + name);
+    }
+    return stream;
   }
 }
