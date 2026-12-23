@@ -8,10 +8,62 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://speakersandamps.com/collections/12-inch/products/p-audio-tm-10-10-woofer",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "9.26"
+        },
+        "qes": {
+          "value": "0.61"
+        },
+        "qts": {
+          "value": "0.57"
+        },
+        "vas": {
+          "value": "9.94",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "340",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "140.92",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.91",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
