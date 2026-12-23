@@ -5,10 +5,32 @@
   "model": "RSS210-PR",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://daytonaudio.com/product/1906/rss210-pr-8-aluminum-cone-passive-radiator",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.70"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -64,5 +86,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Passive radiator."
 }

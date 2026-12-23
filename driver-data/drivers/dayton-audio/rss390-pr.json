@@ -1,0 +1,53 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "RSS390-PR",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-504--rss390-pr-specification-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.07"
+        },
+        "vas": {
+          "value": "212.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "829.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "30",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "400",
+          "unit": "g"
+        }
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Passive radiator."
+}
