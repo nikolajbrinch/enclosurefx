@@ -2,7 +2,7 @@
 
 - **Status:** Proposed — documents established design direction; does not approve new implementation
 - **Date:** 2026-11-29
-- **Scope:** Driver and design domain boundaries, physical calculations, provenance and potential equation composition
+- **Scope:** Driver and design domain boundaries, physical calculations, provenance and model-directed composition
 
 ## Context
 
@@ -71,12 +71,6 @@ Retain the distinction between exact/symbolic domain values and backend evaluati
 
 Physics changes require unit-aware formula derivations and independent numeric or measured fixtures. Tests that derive expected values from the same implementation under test are not independent validation. Measurement curves should retain instrument/source provenance and, when available, both impedance magnitude and phase.
 
-## Proposed extension: declarative mathematical expressions
-
-A possible future step is to describe selected mathematical functions with **versioned expressions** (potentially parsed with ANTLR), compile them into callable operations and compose them using the same execution model as Java-defined calculations. This should not move the physical speaker domain into strings, and **is not an approved or implemented feature**.
-
-Before proposing implementation, define a grammar, types and units, safe evaluation, reproducibility, error reporting, expression provenance, versioning/migration and debugger/source mapping. Avoid creating two unrelated calculation runtimes. See the relevant [backlog stories](../../backlog.md) for priorities.
-
 ## Persistence and UI implications
 
 The persistence document/DTO boundary is separate from the domain. Polymorphic port geometries and terminations require explicit serialization conventions and migration tests. First-run driver catalogue import, versioned updates and routine selector reads are separate lifecycle operations; a UI dialog should not trigger a full catalogue rebuild as normal behavior.
@@ -87,5 +81,5 @@ Programmatic JavaFX refresh should not be interpreted as a user edit. Editing, f
 
 - Clear responsibility boundaries make alternative acoustic calculations and precise testing feasible.
 - Measurement provenance, units and reference conventions are part of correctness, not optional metadata.
-- Any future expression engine or model extension must demonstrate a specific benefit without degrading the existing physical calculation path.
+- Any future model extension must demonstrate a specific benefit without degrading the existing physical calculation path.
 - This ADR intentionally contains **no project status report or feature delivery promise**; [backlog.md](../../backlog.md) remains authoritative for outstanding work.

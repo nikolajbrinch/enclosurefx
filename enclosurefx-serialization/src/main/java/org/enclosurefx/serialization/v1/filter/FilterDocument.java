@@ -11,7 +11,7 @@ import com.fasterxml.jackson.annotation.JsonTypeInfo;
 @JsonSubTypes({
     @JsonSubTypes.Type(
         value = BesselFilterDocument.class,
-        name = "butterworth-filter"
+        name = "bessel-filter"
     ),
     @JsonSubTypes.Type(
         value = ButterworthFilterDocument.class,

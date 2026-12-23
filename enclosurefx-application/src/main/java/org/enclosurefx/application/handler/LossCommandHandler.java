@@ -7,6 +7,8 @@ import org.enclosurefx.application.command.UpdateQpCommand;
 import org.enclosurefx.domain.enclosure.VentedEnclosure;
 import org.enclosurefx.domain.loudspeaker.LoudspeakerDesignId;
 import org.enclosurefx.domain.parameter.ParameterValue;
+import org.enclosurefx.domain.parameter.SuppliedValue;
+import org.enclosurefx.domain.parameter.Parameters;
 import org.enclosurefx.domain.quantity.QFactor;
 import org.enclosurefx.workspace.Workspace;
 
@@ -54,7 +56,7 @@ public final class LossCommandHandler {
       // A single undoable mode change can seed Qb from the current
       // detailed model. Never overwrite an explicitly supplied Qb.
       if (command.mode() == org.enclosurefx.domain.enclosure.EnclosureLossMode.COMBINED
-          && losses.qb().optional().isEmpty()) {
+          && !(losses.qb() instanceof SuppliedValue<?>)) {
         var qp = enclosure instanceof VentedEnclosure vented
             ? vented.qp()
             : org.enclosurefx.domain.parameter.Parameters.<QFactor>missing();
@@ -63,12 +65,12 @@ public final class LossCommandHandler {
         // combined value, rather than failing an otherwise reversible switch.
         try {
           var equivalent = losses.detailedEquivalentQb(qp);
-          if (equivalent.isPresent()) {
-            losses = losses.withQb(
-                org.enclosurefx.domain.parameter.Parameters.calculated(equivalent.orElseThrow()));
-          }
+          losses = losses.withQb(equivalent
+              .<ParameterValue<QFactor>>map(Parameters::calculated)
+              .orElseGet(Parameters::missing));
         } catch (ArithmeticException | IllegalArgumentException invalidDetailedLoss) {
-          // An explicit positive Qb remains required before physics can run.
+          // Never reuse a stale calculated Qb when the detailed inputs are invalid.
+          losses = losses.withQb(Parameters.missing());
         }
       }
       return design.withLoudspeaker(speaker.withEnclosure(

@@ -2,9 +2,9 @@ name: Build
 
 on:
   push:
-    branches: [develop]
+    branches: [main]
   pull_request:
-    branches: [develop]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -48,6 +48,22 @@ jobs:
       - name: Clean verify with Maven Wrapper
         shell: bash
         run: sh scripts/enclosurefx.sh verify
+      - name: Verify aggregate coverage report
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          test -s enclosurefx-coverage/target/site/jacoco-aggregate/jacoco.xml
+          test -s enclosurefx-coverage/target/site/jacoco-aggregate/index.html
+      - name: Upload JaCoCo reports
+        if: runner.os == 'Linux'
+        uses: actions/upload-artifact@v6
+        with:
+          name: jacoco-coverage-linux-x64
+          path: |
+            enclosurefx-coverage/target/site/jacoco-aggregate/
+            enclosurefx-*/target/site/jacoco/
+          if-no-files-found: error
+          retention-days: 14
       - name: Smoke-test release version override across reactor
         if: runner.os == 'Linux'
         shell: bash

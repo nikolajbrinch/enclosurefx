@@ -11,6 +11,7 @@ import javafx.scene.control.TextField;
 import javafx.scene.control.Tooltip;
 import javafx.util.StringConverter;
 import org.enclosurefx.ui.i18n.Messages;
+import org.enclosurefx.physics.calculations.PhysicalInputValidation;
 import org.enclosurefx.application.command.UpdateQaCommand;
 import org.enclosurefx.application.command.UpdateQbCommand;
 import org.enclosurefx.application.command.UpdateEnclosureLossModeCommand;
@@ -244,6 +245,16 @@ public final class LossesPaneController {
         qpField.clear();
       }
 
+      markPositive(qbField, lossMode == EnclosureLossMode.COMBINED
+          && PhysicalInputValidation.nonPositive(enclosure.losses().qb(), QFactor::value));
+      markPositive(qaField, lossMode == EnclosureLossMode.DETAILED
+          && PhysicalInputValidation.nonPositive(enclosure.losses().qa(), QFactor::value));
+      markPositive(qlField, lossMode == EnclosureLossMode.DETAILED
+          && PhysicalInputValidation.nonPositive(enclosure.losses().ql(), QFactor::value));
+      markPositive(qpField, lossMode == EnclosureLossMode.DETAILED
+          && enclosure instanceof VentedEnclosure vented
+          && PhysicalInputValidation.nonPositive(vented.qp(), QFactor::value));
+
     } finally {
       refreshing = false;
       qbCommit.synchronize();
@@ -290,6 +301,22 @@ public final class LossesPaneController {
 
     qpSelector.setValue(null);
     qpField.clear();
+    markPositive(qbField, false);
+    markPositive(qaField, false);
+    markPositive(qlField, false);
+    markPositive(qpField, false);
+  }
+
+  /** Invalid values are highlighted only when their loss model is active. */
+  private void markPositive(TextField field, boolean invalid) {
+    field.getStyleClass().remove("validation-error");
+    if (invalid) {
+      field.getStyleClass().add("validation-error");
+      field.setTooltip(new Tooltip(Messages.get("validation_positive_loss_parameter")));
+    } else {
+      field.setTooltip(field == qbField
+          ? new Tooltip(Messages.get("losses_qb_help")) : null);
+    }
   }
 
   private void showCombined(boolean visible, boolean missingQb) {
