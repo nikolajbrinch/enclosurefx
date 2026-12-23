@@ -8,10 +8,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualshelf.com/manual/dls/reference-200/specifications-english/page-5.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.7",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.42",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.72",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.47"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "vas": {
+          "value": "106",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "452.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "77.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.14",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

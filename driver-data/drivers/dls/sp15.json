@@ -8,10 +8,42 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://130.com.ua/manuals/en/Manual-Car-subwoofer-DLS-Ultimate-SP12i.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33.2",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "191.7",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "12",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "8.49",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -105,7 +137,8 @@
         "Mcost": "115.32816",
         "c": "343.68",
         "roo": "1.20095"
-      }
+      },
+      "note": "Differs from the published values: Xmax 14 against 12."
     }
   ],
   "rejected": []
