@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Selenium",
+  "model": "15SW3A",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/selenium_alt_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.04",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "5.112",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "16.32"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "76.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "840",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "182.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives the excursion partly as damage limit, partly as linear excursion, so Xmax is left out."
+    }
+  ],
+  "rejected": []
+}

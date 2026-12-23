@@ -3,15 +3,71 @@
   "version": 1,
   "manufacturer": "Selenium",
   "model": "12PW3CE",
-  "aliases": [],
+  "aliases": [
+    "12PW3",
+    "12PW3-SLF"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/selenium_alt_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.611",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.95"
+        },
+        "qes": {
+          "value": "0.75"
+        },
+        "qts": {
+          "value": "0.69"
+        },
+        "vas": {
+          "value": "97",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "510",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "36.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.9",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives the excursion partly as damage limit, partly as linear excursion, so Xmax is left out. The dealer names the model 12PW3."
+    },
     {
       "id": "winisd",
       "kind": "database",

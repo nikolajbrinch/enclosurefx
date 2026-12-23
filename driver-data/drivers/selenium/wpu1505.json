@@ -8,10 +8,46 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://pdfcoffee.com/wpu1505-p-pdf-pdf-free.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.7",
+          "unit": "ohm"
+        },
+        "vas": {
+          "value": "163",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "108.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

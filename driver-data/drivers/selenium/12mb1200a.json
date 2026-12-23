@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Selenium",
+  "model": "12MB1200A",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/selenium_alt_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "66",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.07",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.12",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.21"
+        },
+        "qes": {
+          "value": "0.6"
+        },
+        "qts": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "35",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "64.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives the excursion partly as damage limit, partly as linear excursion, so Xmax is left out."
+    }
+  ],
+  "rejected": []
+}

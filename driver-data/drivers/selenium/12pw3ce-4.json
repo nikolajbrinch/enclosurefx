@@ -3,15 +3,66 @@
   "version": 1,
   "manufacturer": "Selenium",
   "model": "12PW3CE-4",
-  "aliases": [],
+  "aliases": [
+    "12PW3-4"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.eletropecas.com/_uploads/ProdutoDownload/produto_6442.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.0",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.85"
+        },
+        "qes": {
+          "value": "0.64"
+        },
+        "qts": {
+          "value": "0.59"
+        },
+        "vas": {
+          "value": "86",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "510",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.25",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "8.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page. The sheet names the model 12PW3-4."
+    },
     {
       "id": "winisd",
       "kind": "database",
