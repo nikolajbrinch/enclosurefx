@@ -1,0 +1,184 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "HM210C0",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer",
+    "database"
+  ],
+  "default": "database",
+  "datasets": [
+    {
+      "id": "database",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.0",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "83.0",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.50",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.170"
+        },
+        "qes": {
+          "value": "0.420"
+        },
+        "sd": {
+          "value": "232.0",
+          "unit": "cm2"
+        },
+        "le": {
+          "value": "0.42",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "4.2",
+          "unit": "mm"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "mms",
+        "bl"
+      ]
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/speaker-audax-hm210c0-8-ohm-8-27-x-8-27-inch.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.17"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "83",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "23.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "HM210C0"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.5"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "100",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "9.23",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "22.3",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.449",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.462",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "222",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "10",
+        "Z10k [ohm]": "37",
+        "USPL [dB]": "91.8",
+        "BL²/Re": "13.52",
+        "Updated": "2017-07-01/Data import"
+      },
+      "note": "Differs from the other sources. May be another edition."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,190 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "PR380M2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "database",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23.8",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "376.0",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.80",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "1.390"
+        },
+        "qes": {
+          "value": "0.170"
+        },
+        "sd": {
+          "value": "917.8",
+          "unit": "cm2"
+        },
+        "le": {
+          "value": "0.75",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "mms",
+        "bl"
+      ]
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "PR380M2"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "23.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.39"
+        },
+        "qes": {
+          "value": "0.18"
+        },
+        "qts": {
+          "value": "0.16"
+        },
+        "vas": {
+          "value": "376",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.75",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "25.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "136",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.33",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "14.6",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "900",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "350",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "15",
+        "Z1k [ohm]": "13",
+        "Z10k [ohm]": "60",
+        "USPL [dB]": "97.8",
+        "BL²/Re": "114.77"
+      }
+    },
+    {
+      "id": "database-2009",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.0",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "380.0",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.80",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "12.000"
+        },
+        "qes": {
+          "value": "0.194"
+        },
+        "sd": {
+          "value": "900.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        }
+      },
+      "note": "Version from 2009, with Qms 12 against 1.4.",
+      "calculatedInSource": [
+        "qts",
+        "mms",
+        "bl"
+      ]
+    }
+  ],
+  "rejected": [],
+  "note": "The version from 2009 has other parameters."
+}

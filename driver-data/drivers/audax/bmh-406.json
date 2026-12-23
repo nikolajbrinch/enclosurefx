@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "BMH 406",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "BMH 406"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.52"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "82",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.85",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "24.4",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.5",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.16",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "200",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "40",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "88.6",
+        "BL²/Re": "10.47"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found."
+}

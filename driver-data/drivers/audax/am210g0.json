@@ -1,0 +1,139 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "AM210G0",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "conflict",
+  "verifiedBy": [],
+  "default": null,
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "AM210G0"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.2"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "103",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "8.73",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "21.6",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.492",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.19",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "222",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "10",
+        "Z10k [ohm]": "38",
+        "USPL [dB]": "92.3",
+        "BL²/Re": "13.14",
+        "Updated": "2017-07-01/Data import"
+      }
+    },
+    {
+      "id": "database",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.0",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "71.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.96",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.430"
+        },
+        "qes": {
+          "value": "0.500"
+        },
+        "sd": {
+          "value": "227.0",
+          "unit": "cm2"
+        },
+        "le": {
+          "value": "1.10",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "4.4",
+          "unit": "mm"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "mms",
+        "bl"
+      ]
+    }
+  ],
+  "rejected": [],
+  "note": "Fs 28 Hz and Vas 103 l against 35 Hz and 72 l. Both sets are internally consistent, and no datasheet was found to decide."
+}

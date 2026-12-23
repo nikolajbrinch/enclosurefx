@@ -1,0 +1,196 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "HM130Z12",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer",
+    "database"
+  ],
+  "default": "database",
+  "datasets": [
+    {
+      "id": "database",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "54.9",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "10.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.28",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.780"
+        },
+        "qes": {
+          "value": "0.440"
+        },
+        "sd": {
+          "value": "83.4",
+          "unit": "cm2"
+        },
+        "le": {
+          "value": "0.33",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "3.1",
+          "unit": "mm"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "mms",
+        "bl"
+      ]
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/speaker-audax-hm130z12-8-ohm-5-35-x-5-35-inch.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "54.94",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.28",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.33",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.78"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "10.69",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "7.65",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.11",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "3.1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "50",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "HM130Z12"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.1"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "12",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "7.2",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.408",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.551",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "78",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "9",
+        "Z10k [ohm]": "28",
+        "USPL [dB]": "88.8",
+        "BL²/Re": "5.51",
+        "Updated": "2017-07-01/Data import"
+      },
+      "note": "Differs from the other sources. May be another edition."
+    }
+  ],
+  "rejected": []
+}

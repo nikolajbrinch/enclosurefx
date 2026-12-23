@@ -1,0 +1,142 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "LFH 508",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "database",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.0",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "232.0",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.20",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.750"
+        },
+        "qes": {
+          "value": "0.300"
+        },
+        "sd": {
+          "value": "491.0",
+          "unit": "cm2"
+        },
+        "le": {
+          "value": "0.60",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "mms",
+        "bl"
+      ]
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "LFH 508"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.75"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "232",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "11.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "41.15",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.69",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.81",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "491",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "120",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "97",
+        "BL²/Re": "25.43"
+      }
+    }
+  ],
+  "rejected": []
+}

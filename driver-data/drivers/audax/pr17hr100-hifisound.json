@@ -1,0 +1,91 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "PR17HR100 Hifisound",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "PR17HR100 Hifisound"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "150",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.22"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "qts": {
+          "value": "0.5"
+        },
+        "vas": {
+          "value": "6.3",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.66",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "5.6",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.2",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.258",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "150",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8",
+        "Z10k [ohm]": "13",
+        "USPL [dB]": "98.8",
+        "BL²/Re": "9.31",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found. The PR17HR100 1AK7 is a different version (Fs 125 Hz)."
+}

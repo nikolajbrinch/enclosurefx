@@ -1,0 +1,116 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "HM130C0",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "database",
+    "transcription"
+  ],
+  "default": "database",
+  "datasets": [
+    {
+      "id": "database",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.0",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "18.1",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.20",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.600"
+        },
+        "qes": {
+          "value": "0.340"
+        },
+        "sd": {
+          "value": "85.0",
+          "unit": "cm2"
+        },
+        "le": {
+          "value": "0.39",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "3.0",
+          "unit": "mm"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "mms",
+        "bl"
+      ]
+    },
+    {
+      "id": "published",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://ampslab-spk.com/thiele-small-parameters/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.0",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.60"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "18.10",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "6.90",
+          "unit": "g"
+        }
+      },
+      "note": "Manufacturer's figures quoted next to the site's own measurement."
+    }
+  ],
+  "rejected": [
+    {
+      "origin": {
+        "format": "vituixcad-drivers",
+        "version": "2025-10-31",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "HM130C0"
+        }
+      },
+      "reason": "Every value equals the HM130Z10 record, a different driver. The other sources have Fs 46 Hz and Vas 18.1 l."
+    }
+  ]
+}

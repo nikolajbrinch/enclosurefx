@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "LFH 506",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "LFH 506"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "15.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.62"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "708",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.84",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "55.45",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.8",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.43",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "530",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "90",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "94.3",
+        "BL²/Re": "21.61"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found."
+}

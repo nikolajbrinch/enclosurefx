@@ -1,0 +1,150 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "HM210Z0",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "conflict",
+  "verifiedBy": [],
+  "default": null,
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.axiomedia.it/it/midwoofer/1426/hm210z0-210mm-midwoofer-audax-hda-cone-prestige-series-8-ohm.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.45"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "108",
+          "unit": "l"
+        },
+        "cms": {
+          "value": "1.41",
+          "unit": "mm/N"
+        },
+        "mms": {
+          "value": "21.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.7",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "4.25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "note": "Same values as the Audax datasheet at mobile.datasheets.pl."
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "HM210Z0"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.43"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "108",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.47",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "21",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.5",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.59",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "230",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "91.1",
+        "BL²/Re": "9.41"
+      },
+      "note": "Qes 0.40 fits Bl and Re."
+    }
+  ],
+  "rejected": [],
+  "note": "The manufacturer's datasheet contradicts itself: Re 6.3, Bl 7.7 and Mms 21.1 g give Qes 0.42, but it states 0.32. Qts is therefore either 0.31 or about 0.39. A measurement is needed."
+}

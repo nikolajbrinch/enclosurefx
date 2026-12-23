@@ -1,0 +1,179 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "PR170M0",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.falconacoustics.co.uk/audax-pr170m0-17cm-midrange-mhd-17hr37rsm-17hr37tsm-pr-17hr37-pr17hr60-pr17hr70-pr17hr100.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "117",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.7"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "6.5",
+          "unit": "l"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "PR170M0"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "125",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.7"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "6.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "8.36",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "6.7",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.24",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.963",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "139",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8",
+        "Z10k [ohm]": "18",
+        "USPL [dB]": "97.4",
+        "BL²/Re": "11.27",
+        "Updated": "2017-07-01/Data import"
+      }
+    },
+    {
+      "id": "database",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "117.0",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "5.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.20",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.160"
+        },
+        "qes": {
+          "value": "0.610"
+        },
+        "sd": {
+          "value": "139.0",
+          "unit": "cm2"
+        },
+        "le": {
+          "value": "0.73",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "0.5",
+          "unit": "mm"
+        }
+      },
+      "note": "Differs in Vas and Qes. Probably another edition.",
+      "calculatedInSource": [
+        "qts",
+        "mms",
+        "bl"
+      ]
+    }
+  ],
+  "rejected": []
+}

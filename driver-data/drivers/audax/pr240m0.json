@@ -1,0 +1,269 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "PR240M0",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer",
+    "database"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/speaker-audax-pr240m0-8-ohm-275-mm.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.33",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.13"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "vas": {
+          "value": "188",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "358",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "24",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.15",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "PR240M0"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.13"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "vas": {
+          "value": "188",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.11",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "23.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.036",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.783",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "360",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "9",
+        "Z10k [ohm]": "27",
+        "USPL [dB]": "93.4",
+        "BL²/Re": "8.29",
+        "Updated": "2017-07-01/Data import"
+      }
+    },
+    {
+      "id": "database",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.0",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "188.0",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.10",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.130"
+        },
+        "qes": {
+          "value": "0.580"
+        },
+        "sd": {
+          "value": "357.7",
+          "unit": "cm2"
+        },
+        "le": {
+          "value": "0.33",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "4.0",
+          "unit": "mm"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "mms",
+        "bl"
+      ]
+    },
+    {
+      "id": "vituixcad-rev",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "PR240M0_rev"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.62"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "118",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "9.96",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "33.7",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.65",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.748",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "360",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "9",
+        "Z10k [ohm]": "27",
+        "USPL [dB]": "93.2",
+        "BL²/Re": "16",
+        "Updated": "2017-07-01/Data import"
+      },
+      "note": "Record named PR240M0_rev: a revised version with other parameters. No published source found for it."
+    }
+  ],
+  "rejected": []
+}

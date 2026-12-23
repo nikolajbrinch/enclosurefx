@@ -1,0 +1,142 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "HM100Z0",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "conflict",
+  "verifiedBy": [],
+  "default": null,
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "HM100Z0"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "213.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.65"
+        },
+        "qes": {
+          "value": "0.97"
+        },
+        "qts": {
+          "value": "0.77"
+        },
+        "vas": {
+          "value": "0.84",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.19",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "4.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "2.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.22",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.92",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "52",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.25",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "40",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "M",
+        "Size [in]": "4",
+        "USPL [dB]": "92.2",
+        "BL²/Re": "3.45"
+      }
+    },
+    {
+      "id": "database",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "250.0",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "0.8",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.40",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.260"
+        },
+        "qes": {
+          "value": "0.990"
+        },
+        "sd": {
+          "value": "52.0",
+          "unit": "cm2"
+        },
+        "le": {
+          "value": "0.19",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "1.0",
+          "unit": "mm"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "mms",
+        "bl"
+      ]
+    }
+  ],
+  "rejected": [],
+  "note": "Fs 214 Hz against 250 Hz. No readable datasheet found to decide."
+}

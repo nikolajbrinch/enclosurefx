@@ -1,0 +1,136 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audax",
+  "model": "HT240G4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "database",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.0",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "67.0",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.00",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "11.800"
+        },
+        "qes": {
+          "value": "0.310"
+        },
+        "sd": {
+          "value": "324.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.0",
+          "unit": "mm"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "mms",
+        "bl"
+      ]
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audax",
+          "model": "HT240G4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "11.8"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "67",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "10.99",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "70.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.456",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.057",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "324",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "11",
+        "Z10k [ohm]": "49",
+        "USPL [dB]": "93",
+        "BL²/Re": "40.26",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}
