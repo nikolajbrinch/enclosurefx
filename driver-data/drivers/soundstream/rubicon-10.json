@@ -8,10 +8,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/1182311/Soundstream-Rubicon-10.html?page=3",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.60",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.90",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.5"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "45.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "391",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "104",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.38",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

@@ -8,10 +8,63 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://manualsdump.com/en/manuals/soundstream_technologies-subwoofers/1981/3",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.53",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.77"
+        },
+        "qes": {
+          "value": "0.391"
+        },
+        "qts": {
+          "value": "0.362"
+        },
+        "vas": {
+          "value": "91",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "490",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.6",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "9.26",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -102,7 +155,8 @@
         "Mpow": "7.54229",
         "c": "343.68",
         "roo": "1.20095"
-      }
+      },
+      "note": "Differs from the published values: Vas 81.23 against 91."
     }
   ],
   "rejected": []

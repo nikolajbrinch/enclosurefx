@@ -8,10 +8,63 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://manualsdump.com/en/manuals/soundstream_technologies-subwoofers/1981/3",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.60",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.80",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.22"
+        },
+        "qes": {
+          "value": "0.380"
+        },
+        "qts": {
+          "value": "0.360"
+        },
+        "vas": {
+          "value": "278",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "924",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.6",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "11.20",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

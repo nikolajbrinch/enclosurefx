@@ -8,10 +8,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/322998/Soundstream-Reference-Series-Ss-10r.html?page=2",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.74",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.332",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.475"
+        },
+        "qes": {
+          "value": "0.504"
+        },
+        "qts": {
+          "value": "0.476"
+        },
+        "vas": {
+          "value": "113.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "531",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "68",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.897",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

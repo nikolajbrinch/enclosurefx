@@ -7,13 +7,46 @@
     "SPL170"
   ],
   "nominalImpedance": {
-    "value": "4",
+    "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/164052/Soundstream-Spl-170.html?page=4",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.43"
+        },
+        "qes": {
+          "value": "0.390"
+        },
+        "qts": {
+          "value": "0.371"
+        },
+        "vas": {
+          "value": "180",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Vas is stated as 6.36 cubic feet."
+    },
     {
       "id": "winisd",
       "kind": "database",
