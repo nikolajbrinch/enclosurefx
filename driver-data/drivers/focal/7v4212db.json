@@ -2,13 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Focal",
-  "model": "7V4212 DB",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "model": "7 V 4212 DB",
+  "aliases": [
+    "7V4212 DB"
+  ],
+  "nominalImpedance": {
+    "value": "3",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://site.diy-loudspeakers.com/images/datasheets/loudspeakers/focal/recent_focal_drivers/FOCAL_WOOFER_7V4212DB.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "49.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.48",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.99"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "27.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "165.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "14.77",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.55",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -97,5 +158,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The driver has two 3 ohm voice coils. The values are for one of them."
 }

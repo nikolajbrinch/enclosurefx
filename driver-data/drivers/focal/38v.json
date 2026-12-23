@@ -2,13 +2,13 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Focal",
-  "model": "5 WS",
+  "model": "38 V",
   "aliases": [],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "winisd",
   "datasets": [
@@ -20,60 +20,56 @@
         "variant": "plain",
         "version": null,
         "encoding": "ascii",
-        "file": "sources/winisd/Focal 5 WS.wdr"
+        "file": "sources/winisd/Focal 38 V.wdr"
       },
       "parameters": {
         "fs": {
-          "value": "44.64",
+          "value": "20.06",
           "unit": "Hz"
         },
         "qms": {
-          "value": "5.51"
+          "value": "17.2"
         },
         "qes": {
-          "value": "0.384"
+          "value": "0.433"
         },
         "qts": {
-          "value": "0.359"
+          "value": "0.422"
         },
         "vas": {
-          "value": "0.00914",
+          "value": "0.40262",
           "unit": "m3"
         },
         "re": {
-          "value": "5.2",
+          "value": "3",
           "unit": "ohm"
         },
-        "le": {
-          "value": "0.00105",
-          "unit": "H"
-        },
         "bl": {
-          "value": "7.5",
+          "value": "11.9",
           "unit": "Tm"
         },
         "mms": {
-          "value": "0.0148",
+          "value": "0.1622",
           "unit": "kg"
         },
         "cms": {
-          "value": "0.000859",
+          "value": "0.000388",
           "unit": "m/N"
         },
         "rms": {
-          "value": "0.75327",
+          "value": "1.18886",
           "unit": "kg/s"
         },
         "sd": {
-          "value": "0.00866",
+          "value": "0.08553",
           "unit": "m2"
         },
         "xmax": {
-          "value": "0.0077",
+          "value": "0.007",
           "unit": "m"
         },
         "pe": {
-          "value": "80",
+          "value": "350",
           "unit": "W"
         }
       },
@@ -82,25 +78,26 @@
         "DateAdded": "20020412",
         "DateModified": "20020412",
         "Znom": "4",
-        "SPL": "85.29",
-        "Vd": "6.7E-5",
-        "no": "0.00206",
-        "Dd": "0.105",
-        "EBP": "116.33",
+        "SPL": "90.79",
+        "Vd": "0.000599",
+        "no": "0.0073",
+        "Dd": "0.33",
+        "EBP": "46.32",
         "numVC": "1",
-        "Hc": "0.0215",
-        "Hg": "0.006",
-        "SPLmax": "101.32",
-        "SPLmaxLF": "77.1",
-        "USPL": "87.17",
-        "gamma": "506.75676",
-        "Rme": "10.81731",
-        "Mpow": "3.28897",
-        "Mcost": "24.78967",
+        "Hc": "0.024",
+        "Hg": "0.01",
+        "SPLmax": "113.23",
+        "SPLmaxLF": "96.11",
+        "USPL": "95.05",
+        "gamma": "73.36621",
+        "Rme": "47.20333",
+        "Mpow": "6.87047",
+        "Mcost": "80.24566",
         "c": "343.68",
         "roo": "1.20095"
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No data sheet that could be read was found."
 }
