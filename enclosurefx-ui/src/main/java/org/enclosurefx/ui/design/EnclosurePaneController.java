@@ -12,6 +12,11 @@ import javafx.scene.Node;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
+import javafx.scene.control.Tooltip;
+import org.enclosurefx.physics.formulas.AcousticConstants;
+import org.enclosurefx.physics.vented.calculations.PortCalculator;
+import org.enclosurefx.math.function.BigDecimalEvaluator;
+import org.enclosurefx.math.DecimalMath;
 import javafx.util.StringConverter;
 import org.enclosurefx.ui.i18n.Messages;
 
@@ -36,6 +41,9 @@ public final class EnclosurePaneController {
 
   private final ValueFormatter formatter =
       new ValueFormatter();
+
+  private final PortCalculator portCalculator = new PortCalculator();
+  private final BigDecimalEvaluator evaluator = new BigDecimalEvaluator(DecimalMath.MC);
 
   @FXML
   private ComboBox<ChangeEnclosureTypeCommand.Type> enclosureType;
@@ -153,6 +161,7 @@ public final class EnclosurePaneController {
           enclosureType.setValue(ChangeEnclosureTypeCommand.Type.SEALED);
 
           showTuning(false);
+          markTuningError(null);
 
           setVolume(
               sealed.netVolume()
@@ -174,6 +183,7 @@ public final class EnclosurePaneController {
               Frequency::hertz,
               1
           );
+          updateTuningValidation(vented);
         }
       }
 
@@ -198,11 +208,41 @@ public final class EnclosurePaneController {
     }
   }
 
+  /** Distinguish an unavailable tuning from a physically unrealizable port. */
+  private void updateTuningValidation(VentedEnclosure enclosure) {
+    var volume = enclosure.netVolume().optional();
+    var tuning = enclosure.tuning().optional();
+
+    if (volume.isEmpty() || tuning.isEmpty()) {
+      markTuningError(null);
+      return;
+    }
+    if (evaluator.apply(volume.orElseThrow().cubicMetres()).signum() <= 0
+        || evaluator.apply(tuning.orElseThrow().hertz()).signum() <= 0) {
+      markTuningError(Messages.get("validation_positive_enclosure_dimensions"));
+      return;
+    }
+
+    if (portCalculator.requiredPhysicalLength(enclosure.port(),
+        volume.orElseThrow(), tuning.orElseThrow(),
+        AcousticConstants.SPEED_OF_SOUND).isEmpty()) {
+      markTuningError(Messages.get("validation_unrealizable_port"));
+      return;
+    }
+    markTuningError(null);
+  }
+
+  private void markTuningError(String message) {
+    tuningField.setTooltip(message == null ? null : new Tooltip(message));
+    tuningField.setStyle(message == null ? "" : "-fx-border-color: firebrick; -fx-border-width: 1.5;");
+  }
+
   private void clearControls() {
     enclosureType.setValue(null);
 
     volumeField.setQuantity(null);
     tuningField.clear();
+    markTuningError(null);
 
     showTuning(false);
   }

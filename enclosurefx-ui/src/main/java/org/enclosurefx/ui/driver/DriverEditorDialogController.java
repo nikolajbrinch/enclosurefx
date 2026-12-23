@@ -541,10 +541,10 @@ public final class DriverEditorDialogController {
   private void showQDerivationErrors(ThieleSmallParameters parameters) {
     showQDerivationError(qesField, qesOriginLabel,
         ThieleSmallQValidation.cannotDeriveQes(parameters),
-        "Qes cannot be calculated: Qts must be smaller than Qms.");
+        org.enclosurefx.ui.i18n.Messages.get("validation_qes_not_derivable"));
     showQDerivationError(qmsField, qmsOriginLabel,
         ThieleSmallQValidation.cannotDeriveQms(parameters),
-        "Qms cannot be calculated: Qts must be smaller than Qes.");
+        org.enclosurefx.ui.i18n.Messages.get("validation_qms_not_derivable"));
   }
 
   private void showQDerivationError(TextField field, Label originLabel,
