@@ -2,13 +2,15 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "CW165 C",
-  "aliases": [],
+  "model": "PM202",
+  "aliases": [
+    "PM 202"
+  ],
   "nominalImpedance": {
-    "value": "4",
+    "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "winisd",
   "datasets": [
@@ -20,56 +22,52 @@
         "variant": "plain",
         "version": null,
         "encoding": "ascii",
-        "file": "sources/winisd/Ciare  CW165 C.wdr"
+        "file": "sources/winisd/Ciare PM 202.wdr"
       },
       "parameters": {
         "fs": {
-          "value": "49",
+          "value": "494",
           "unit": "Hz"
         },
         "qms": {
-          "value": "2"
+          "value": "6.47"
         },
         "qes": {
-          "value": "0.31"
+          "value": "1.63"
         },
         "qts": {
-          "value": "0.268"
+          "value": "1.302"
         },
         "vas": {
-          "value": "0.02036",
+          "value": "0.0006",
           "unit": "m3"
         },
         "re": {
-          "value": "3.28",
+          "value": "5.2",
           "unit": "ohm"
         },
-        "le": {
-          "value": "0.0005",
-          "unit": "H"
-        },
         "bl": {
-          "value": "6.49379",
+          "value": "10.28499",
           "unit": "Tm"
         },
         "mms": {
-          "value": "0.0129",
+          "value": "0.0107",
           "unit": "kg"
         },
         "cms": {
-          "value": "0.000815",
+          "value": "9.7E-6",
           "unit": "m/N"
         },
         "rms": {
-          "value": "1.99276",
+          "value": "5.12493",
           "unit": "kg/s"
         },
         "sd": {
-          "value": "0.0132709677419355",
+          "value": "0.0208645161290323",
           "unit": "m2"
         },
         "xmax": {
-          "value": "0.0035",
+          "value": "0.0005",
           "unit": "m"
         },
         "pe": {
@@ -79,30 +77,31 @@
       },
       "extra": {
         "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040418",
-        "DateModified": "20040418",
-        "Znom": "4",
-        "SPL": "90.91",
-        "Vd": "5E-5",
-        "no": "0.007515",
-        "Dd": "0.13004826009652",
-        "EBP": "158.06",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "8",
+        "SPL": "98.5",
+        "Vd": "1E-5",
+        "no": "0.043156",
+        "Dd": "0.163068326136652",
+        "EBP": "303.07",
         "numVC": "1",
-        "SPLmax": "107.91",
-        "SPLmaxLF": "73.9",
-        "USPL": "94.79",
-        "gamma": "501.63701",
-        "Rme": "12.85651",
-        "Mpow": "3.5856",
-        "Gloss": "0.02956",
+        "SPLmax": "115.5",
+        "SPLmaxLF": "60.93",
+        "USPL": "100.38",
+        "gamma": "962.76142",
+        "Rme": "20.3425",
+        "Mpow": "4.51027",
+        "Gloss": "0.002036",
         "c": "343.68",
         "roo": "1.20095",
         "Thick": "0.007",
-        "Depth": "0.073",
-        "Magnet": "0.102",
-        "Outer": "0.162"
+        "Depth": "0.079",
+        "Magnet": "0.134",
+        "Outer": "5.28321056642113"
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "A dealer catalogue confirms that the driver existed, but no source for its values was found."
 }

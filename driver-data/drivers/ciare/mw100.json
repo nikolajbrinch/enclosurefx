@@ -2,13 +2,15 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "PX 250",
-  "aliases": [],
+  "model": "MW100",
+  "aliases": [
+    "MW 100"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "winisd",
   "datasets": [
@@ -20,60 +22,60 @@
         "variant": "plain",
         "version": null,
         "encoding": "ascii",
-        "file": "sources/winisd/Ciare PX 250.wdr"
+        "file": "sources/winisd/Ciare MW 100.wdr"
       },
       "parameters": {
         "fs": {
-          "value": "46",
+          "value": "68",
           "unit": "Hz"
         },
         "qms": {
-          "value": "2.91"
+          "value": "1.87"
         },
         "qes": {
-          "value": "0.38"
+          "value": "0.68"
         },
         "qts": {
-          "value": "0.336"
+          "value": "0.499"
         },
         "vas": {
-          "value": "0.074",
+          "value": "0.00428",
           "unit": "m3"
         },
         "re": {
-          "value": "5.85",
+          "value": "6.3",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.00069",
+          "value": "0.0004",
           "unit": "H"
         },
         "bl": {
-          "value": "11.06621",
+          "value": "4.26061",
           "unit": "Tm"
         },
         "mms": {
-          "value": "0.0275",
+          "value": "0.0046",
           "unit": "kg"
         },
         "cms": {
-          "value": "0.0004349",
+          "value": "0.0011945",
           "unit": "m/N"
         },
         "rms": {
-          "value": "2.73359",
+          "value": "1.04778",
           "unit": "kg/s"
         },
         "sd": {
-          "value": "0.0346322580645161",
+          "value": "0.0050258064516129",
           "unit": "m2"
         },
         "xmax": {
-          "value": "0.0013",
+          "value": "0.0018",
           "unit": "m"
         },
         "pe": {
-          "value": "150",
+          "value": "50",
           "unit": "W"
         }
       },
@@ -82,27 +84,28 @@
         "DateAdded": "20040419",
         "DateModified": "20040419",
         "Znom": "8",
-        "SPL": "94.81",
-        "Vd": "4E-5",
-        "no": "0.018434",
-        "Dd": "0.21005842011684",
-        "EBP": "121.05",
+        "SPL": "85",
+        "Vd": "1E-5",
+        "no": "0.001925",
+        "Dd": "0.0800101600203201",
+        "EBP": "100",
         "numVC": "1",
-        "SPLmax": "113.57",
-        "SPLmaxLF": "73.29",
-        "USPL": "96.17",
-        "gamma": "402.07865",
-        "Rme": "20.93351",
-        "Mpow": "4.57532",
-        "Gloss": "0.093915",
+        "SPLmax": "98.99",
+        "SPLmaxLF": "59.45",
+        "USPL": "86.04",
+        "gamma": "929.0699",
+        "Rme": "2.8814",
+        "Mpow": "1.69747",
+        "Gloss": "0.030698",
         "c": "343.68",
         "roo": "1.20095",
-        "Thick": "0.011",
-        "Depth": "0.13",
-        "Magnet": "0.12",
-        "Outer": "0.266"
+        "Thick": "0.005",
+        "Depth": "0.058",
+        "Magnet": "0.0796",
+        "Outer": "0.102"
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found."
 }

@@ -2,13 +2,15 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "MW 100",
-  "aliases": [],
+  "model": "PW454",
+  "aliases": [
+    "PW 454"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "winisd",
   "datasets": [
@@ -20,60 +22,60 @@
         "variant": "plain",
         "version": null,
         "encoding": "ascii",
-        "file": "sources/winisd/Ciare MW 100.wdr"
+        "file": "sources/winisd/Ciare PW 454.wdr"
       },
       "parameters": {
         "fs": {
-          "value": "68",
+          "value": "35",
           "unit": "Hz"
         },
         "qms": {
-          "value": "1.87"
+          "value": "14.99"
         },
         "qes": {
-          "value": "0.68"
+          "value": "0.31"
         },
         "qts": {
-          "value": "0.499"
+          "value": "0.304"
         },
         "vas": {
-          "value": "0.00428",
+          "value": "0.32",
           "unit": "m3"
         },
         "re": {
-          "value": "6.3",
+          "value": "5.2",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.0004",
+          "value": "0.0014",
           "unit": "H"
         },
         "bl": {
-          "value": "4.26061",
+          "value": "21.40621",
           "unit": "Tm"
         },
         "mms": {
-          "value": "0.0046",
+          "value": "0.1242",
           "unit": "kg"
         },
         "cms": {
-          "value": "0.0011945",
+          "value": "0.0001665",
           "unit": "m/N"
         },
         "rms": {
-          "value": "1.04778",
+          "value": "1.82237",
           "unit": "kg/s"
         },
         "sd": {
-          "value": "0.0050258064516129",
+          "value": "0.116412903225806",
           "unit": "m2"
         },
         "xmax": {
-          "value": "0.0018",
+          "value": "0.0043",
           "unit": "m"
         },
         "pe": {
-          "value": "50",
+          "value": "400",
           "unit": "W"
         }
       },
@@ -82,27 +84,28 @@
         "DateAdded": "20040419",
         "DateModified": "20040419",
         "Znom": "8",
-        "SPL": "85",
-        "Vd": "1E-5",
-        "no": "0.001925",
-        "Dd": "0.0800101600203201",
-        "EBP": "100",
+        "SPL": "98.49",
+        "Vd": "0.00049",
+        "no": "0.043042",
+        "Dd": "0.38506477012954",
+        "EBP": "112.9",
         "numVC": "1",
-        "SPLmax": "98.99",
-        "SPLmaxLF": "59.45",
-        "USPL": "86.04",
-        "gamma": "929.0699",
-        "Rme": "2.8814",
-        "Mpow": "1.69747",
-        "Gloss": "0.030698",
+        "SPLmax": "121.51",
+        "SPLmaxLF": "94.45",
+        "USPL": "100.37",
+        "gamma": "172.32562",
+        "Rme": "88.12033",
+        "Mpow": "9.38724",
+        "Gloss": "0.047713",
         "c": "343.68",
         "roo": "1.20095",
-        "Thick": "0.005",
-        "Depth": "0.058",
-        "Magnet": "0.0796",
-        "Outer": "0.102"
+        "Thick": "0.015",
+        "Depth": "0.162",
+        "Magnet": "0.192",
+        "Outer": "0.46"
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "A dealer catalogue confirms that the driver existed, but no source for its values was found."
 }

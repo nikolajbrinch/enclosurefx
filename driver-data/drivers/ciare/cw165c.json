@@ -2,13 +2,15 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "PW 454",
-  "aliases": [],
+  "model": "CW165C",
+  "aliases": [
+    "CW165 C"
+  ],
   "nominalImpedance": {
-    "value": "8",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "winisd",
   "datasets": [
@@ -20,89 +22,90 @@
         "variant": "plain",
         "version": null,
         "encoding": "ascii",
-        "file": "sources/winisd/Ciare PW 454.wdr"
+        "file": "sources/winisd/Ciare  CW165 C.wdr"
       },
       "parameters": {
         "fs": {
-          "value": "35",
+          "value": "49",
           "unit": "Hz"
         },
         "qms": {
-          "value": "14.99"
+          "value": "2"
         },
         "qes": {
           "value": "0.31"
         },
         "qts": {
-          "value": "0.304"
+          "value": "0.268"
         },
         "vas": {
-          "value": "0.32",
+          "value": "0.02036",
           "unit": "m3"
         },
         "re": {
-          "value": "5.2",
+          "value": "3.28",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.0014",
+          "value": "0.0005",
           "unit": "H"
         },
         "bl": {
-          "value": "21.40621",
+          "value": "6.49379",
           "unit": "Tm"
         },
         "mms": {
-          "value": "0.1242",
+          "value": "0.0129",
           "unit": "kg"
         },
         "cms": {
-          "value": "0.0001665",
+          "value": "0.000815",
           "unit": "m/N"
         },
         "rms": {
-          "value": "1.82237",
+          "value": "1.99276",
           "unit": "kg/s"
         },
         "sd": {
-          "value": "0.116412903225806",
+          "value": "0.0132709677419355",
           "unit": "m2"
         },
         "xmax": {
-          "value": "0.0043",
+          "value": "0.0035",
           "unit": "m"
         },
         "pe": {
-          "value": "400",
+          "value": "100",
           "unit": "W"
         }
       },
       "extra": {
         "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040419",
-        "DateModified": "20040419",
-        "Znom": "8",
-        "SPL": "98.49",
-        "Vd": "0.00049",
-        "no": "0.043042",
-        "Dd": "0.38506477012954",
-        "EBP": "112.9",
+        "DateAdded": "20040418",
+        "DateModified": "20040418",
+        "Znom": "4",
+        "SPL": "90.91",
+        "Vd": "5E-5",
+        "no": "0.007515",
+        "Dd": "0.13004826009652",
+        "EBP": "158.06",
         "numVC": "1",
-        "SPLmax": "121.51",
-        "SPLmaxLF": "94.45",
-        "USPL": "100.37",
-        "gamma": "172.32562",
-        "Rme": "88.12033",
-        "Mpow": "9.38724",
-        "Gloss": "0.047713",
+        "SPLmax": "107.91",
+        "SPLmaxLF": "73.9",
+        "USPL": "94.79",
+        "gamma": "501.63701",
+        "Rme": "12.85651",
+        "Mpow": "3.5856",
+        "Gloss": "0.02956",
         "c": "343.68",
         "roo": "1.20095",
-        "Thick": "0.015",
-        "Depth": "0.162",
-        "Magnet": "0.192",
-        "Outer": "0.46"
+        "Thick": "0.007",
+        "Depth": "0.073",
+        "Magnet": "0.102",
+        "Outer": "0.162"
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found."
 }

@@ -2,16 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "CW320 C",
-  "aliases": [],
+  "model": "CW320C",
+  "aliases": [
+    "CW320 C"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprecher-shop.de/auto/ciare_a_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.05",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.66",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.34"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "130.33",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "516.906",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "61.97",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.77",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,8 +159,10 @@
         "Depth": "0.12",
         "Magnet": "0.18",
         "Outer": "0.315"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.37 against 0.44, Bl 10.8056 against 9.77."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "WinISD states Qes 0.37, which is the published Qts. The published Qes is 0.44."
 }
