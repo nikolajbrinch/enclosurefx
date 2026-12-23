@@ -10,10 +10,66 @@
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://site.diy-loudspeakers.com/images/datasheets/loudspeakers/focal/recent_focal_drivers/FOCAL_WOOFER_AUDIOM_13WX.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.25",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.15",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.83"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "89",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "551.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "108.05",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.41",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
