@@ -4,11 +4,66 @@
   "manufacturer": "Monacor",
   "model": "SPH-380TC",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.monacor.com/media/FLE/SPH-380TC@G0103260AT-EN.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.81"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "275",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "199.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,8 +135,10 @@
         "USPL [dB]": "94.9",
         "BL²/Re": "86.83",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Re 3.6 against 7.2, Bl 17.68 against 25."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Dual voice coil, 2 x 4 ohm. The manufacturer states both coils in series (Re 7.2 ohm, Bl 25 Tm). Sd and Xmax could not be read from its document. VituixCAD has the Re of one coil with a matching Bl, which gives the same response per watt, and it is complete, so it is the default."
 }

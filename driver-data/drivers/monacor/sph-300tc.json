@@ -4,11 +4,49 @@
   "manufacturer": "Monacor",
   "model": "SPH-300TC",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/monacor_woofer_fr.htm",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "vas": {
+          "value": "290",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "495",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "68",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -22,6 +60,10 @@
           "manufacturer": "Monacor",
           "model": "SPH-300TC"
         }
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {
@@ -80,7 +122,8 @@
         "USPL [dB]": "97.3",
         "BL²/Re": "32.13",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Mms 57.8 against 68."
     }
   ],
   "rejected": []

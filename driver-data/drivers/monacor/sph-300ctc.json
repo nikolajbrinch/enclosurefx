@@ -4,11 +4,74 @@
   "manufacturer": "Monacor",
   "model": "SPH-300CTC",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/haut-parleur-monacor-sph-300ctc-8-8-ohm-308-mm.html",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.5"
+        },
+        "qes": {
+          "value": "0.2"
+        },
+        "qts": {
+          "value": "0.19"
+        },
+        "vas": {
+          "value": "225",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "495",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "100",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.1",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -22,6 +85,10 @@
           "manufacturer": "Monacor",
           "model": "SPH-300CTC"
         }
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {
@@ -80,7 +147,8 @@
         "USPL [dB]": "94.4",
         "BL²/Re": "67.4",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Mms 119.2 against 100, Bl 14.22 against 12.1."
     }
   ],
   "rejected": []
