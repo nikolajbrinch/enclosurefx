@@ -8,10 +8,62 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://bluearan.co.uk/index.php?browsemode=manufacturer&id=PDIPD154-8",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44.94",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "20.44"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "114.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "907.92",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "126.62",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "29.44",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -95,7 +147,8 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.381000762001524"
-      }
+      },
+      "note": "Differs from the published values: Fs 39 against 44.94, Qes 0.216 against 0.27, Qms 4.32 against 20.44, Vas 149 against 114.9, Xmax 6.5 against 7.7."
     }
   ],
   "rejected": []
