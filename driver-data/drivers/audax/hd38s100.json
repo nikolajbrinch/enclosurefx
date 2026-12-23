@@ -8,10 +8,53 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "conflict",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": null,
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://lautsprecher-manufaktur.de/index.php?Itemid=66&catid=57%3Aaudax-sicken&id=2600%3Aaudax--hd-38-s100-&option=com_content&view=article",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.97"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "348",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "119",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -86,8 +129,10 @@
         "USPL [dB]": "97.7",
         "BL²/Re": "84.28",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Fs 15 against 26.5, Qes 0.13 against 0.25, Qms 4.39 against 6.97, Vas 980 against 348."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Fs 15 Hz and Vas 980 l against 26.5 Hz and 348 l, with the same motor and moving mass. No readable datasheet found to decide."
 }
