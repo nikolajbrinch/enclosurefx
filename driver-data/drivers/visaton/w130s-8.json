@@ -2,13 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "W130S-8",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "model": "W 130 S",
+  "aliases": [
+    "W130S-8"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/bass-midranges/w-130-s-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.26"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "12",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "74",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 8.5 mm - pole plate 4 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -88,7 +150,8 @@
         "BL²/Re": "3.53",
         "Revision": "01.10.2015",
         "Updated": "2016-03-04/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Xmax 8 against 2.25."
     }
   ],
   "rejected": []

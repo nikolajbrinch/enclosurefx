@@ -2,13 +2,68 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "R10S-8",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "R 10 S",
+  "aliases": [
+    "R10S-8"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/fullrange-systems/r-10-s-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "160",
+          "unit": "Hz"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "qes": {
+          "value": "2.92"
+        },
+        "qts": {
+          "value": "1.99"
+        },
+        "vas": {
+          "value": "1.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "56",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 4 mm - pole plate 3 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,8 +135,10 @@
         "USPL [dB]": "88.3",
         "BL²/Re": "0.75",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Fs 188 against 160, Mms 1.9 against 2, Bl 2.32 against 2."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Visaton states Fs 160 Hz, but its own Vas, Sd and Mms give about 180 Hz, as in VituixCAD, so that dataset is the default."
 }

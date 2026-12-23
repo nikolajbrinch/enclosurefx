@@ -2,13 +2,59 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "SC13",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "SC 13",
+  "aliases": [
+    "SC13"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/fullrange-systems/sc-13-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "le": {
+          "value": "0.7",
+          "unit": "mH"
+        },
+        "qes": {
+          "value": "0.94"
+        },
+        "qts": {
+          "value": "0.71"
+        },
+        "vas": {
+          "value": "7.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "79",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "4.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.2",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

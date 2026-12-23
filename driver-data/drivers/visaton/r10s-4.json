@@ -2,13 +2,68 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "R10S-4",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "R 10 S",
+  "aliases": [
+    "R10S-4"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/fullrange-systems/r-10-s-4-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "160",
+          "unit": "Hz"
+        },
+        "le": {
+          "value": "0.2",
+          "unit": "mH"
+        },
+        "qes": {
+          "value": "1.96"
+        },
+        "qts": {
+          "value": "1.45"
+        },
+        "vas": {
+          "value": "1.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "56",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "1.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "1.9",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 4 mm - pole plate 3 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,8 +135,10 @@
         "USPL [dB]": "93.2",
         "BL²/Re": "1.04",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Fs 180 against 160, Mms 1.8 against 1.9."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Visaton states Fs 160 Hz, but its own Vas, Sd and Mms give about 180 Hz, as in VituixCAD, so that dataset is the default."
 }

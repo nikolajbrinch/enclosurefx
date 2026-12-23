@@ -2,13 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "W130SC",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "W 130 SC",
+  "aliases": [
+    "W130SC"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/archive/w-130-sc-4-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "49",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.13"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "14",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "74",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "7.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.2",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 8.5 mm - pole plate 4 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,8 +142,10 @@
         "USPL [dB]": "92.2",
         "BL²/Re": "4.68",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Mms 5.8 against 7.3, Bl 3.93 against 4.2."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Visaton states Mms 7.3 g, but its own Fs, Vas and Sd give 5.9 g, as in VituixCAD."
 }

@@ -2,13 +2,67 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "WSP21S",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "model": "WSP 21 S",
+  "aliases": [
+    "WSP21S"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/archive/wsp-21-s-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.86"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "80",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "213",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "26",
+          "unit": "g"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 16 mm - pole plate 8 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,7 +134,8 @@
         "USPL [dB]": "91.6",
         "BL²/Re": "15.95",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Fs 23 against 28, Qes 0.23 against 0.3, Qms 4.5 against 3.86, Vas 121 against 80, Xmax 3.5 against 4."
     }
   ],
   "rejected": []

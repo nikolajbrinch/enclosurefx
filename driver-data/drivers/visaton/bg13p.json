@@ -2,13 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "BG13P",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "BG 13 P",
+  "aliases": [
+    "BG13P"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/fullrange-systems/bg-13-p-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.65",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.06"
+        },
+        "qes": {
+          "value": "1.58"
+        },
+        "qts": {
+          "value": "1.04"
+        },
+        "vas": {
+          "value": "2.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "68",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "3.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.2",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 4.5 mm - pole plate 3 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

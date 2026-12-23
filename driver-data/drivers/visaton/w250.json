@@ -2,13 +2,68 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "W250",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "W 250",
+  "aliases": [
+    "W250"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/woofers/w-250-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.57"
+        },
+        "qts": {
+          "value": "0.78"
+        },
+        "vas": {
+          "value": "135",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "360",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "27",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 12 mm - pole plate 6 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,8 +135,10 @@
         "USPL [dB]": "91.1",
         "BL²/Re": "5.78",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Fs 37 against 45, Mms 24.9 against 27."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Visaton states Fs 45 Hz, but its own Vas, Sd, Mms and Bl only fit about 37 Hz, as in VituixCAD, so that dataset is the default."
 }
