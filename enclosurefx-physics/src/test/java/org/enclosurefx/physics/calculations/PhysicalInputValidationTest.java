@@ -3,6 +3,7 @@ package org.enclosurefx.physics.calculations;
 import static org.enclosurefx.domain.parameter.Parameters.missing;
 import static org.enclosurefx.domain.parameter.Parameters.supplied;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.enclosurefx.domain.enclosure.EnclosureLossMode;
@@ -66,13 +67,20 @@ final class PhysicalInputValidationTest {
 
   @Test
   void combinedQbMustBePositiveButInactiveDetailedLossesAreIgnored() {
+    // Qb itself is validated by the domain record before the physics layer runs.
+    for (var value : java.util.List.of("0", "-5")) {
+      assertThrows(IllegalArgumentException.class, () -> new EnclosureLosses(
+          supplied(QFactor.of("-5")), supplied(QFactor.of("0")),
+          supplied(QFactor.of(value)), EnclosureLossMode.COMBINED));
+    }
+
     var losses = new EnclosureLosses(
         supplied(QFactor.of("-5")), supplied(QFactor.of("0")),
-        supplied(QFactor.of("0")), EnclosureLossMode.COMBINED);
+        supplied(QFactor.of("7")), EnclosureLossMode.COMBINED);
     var enclosure = new SealedEnclosure(supplied(Volume.litres("30")), losses);
-    assertTrue(PhysicalInputValidation.invalidLosses(enclosure));
-    assertFalse(PhysicalInputValidation.invalidLosses(
-        enclosure.withLosses(losses.withQb(supplied(QFactor.of("7"))))));
+    assertFalse(PhysicalInputValidation.invalidLosses(enclosure));
+    assertTrue(PhysicalInputValidation.invalidLosses(
+        enclosure.withLosses(losses.withMode(EnclosureLossMode.DETAILED))));
   }
 
   @Test
