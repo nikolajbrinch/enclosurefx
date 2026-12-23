@@ -4,11 +4,68 @@
   "manufacturer": "Vifa",
   "model": "NE123W-04",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "conflict",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": null,
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.wagneronline.com.au/attachments/audio-speakers-pa/vifa/ne123w-04.pdf/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "156.35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.35",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.04",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.94"
+        },
+        "qes": {
+          "value": "0.80"
+        },
+        "qts": {
+          "value": "0.67"
+        },
+        "vas": {
+          "value": "0.67",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "54.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.09",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -83,5 +140,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The data sheet gives Fs 156 Hz and Vas 0.67 l, while VituixCAD gives 66 Hz and 3.81 l. The 8 ohm version is published with 61 Hz and 5.89 l, which supports VituixCAD."
 }

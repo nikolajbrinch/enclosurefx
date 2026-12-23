@@ -4,11 +4,63 @@
   "manufacturer": "Vifa",
   "model": "NE265W-08-HS",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/264-1518--tymphany-ne265w-08-specifications.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.97",
+          "unit": "Hz"
+        },
+        "le": {
+          "value": "0.53",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.33"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "vas": {
+          "value": "97.21",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "326.9",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "74.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "This sheet is for the NE265W-08."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

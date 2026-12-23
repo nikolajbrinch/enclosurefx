@@ -2,13 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Vifa",
-  "model": "M17WG09-08",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "model": "M17WG-09-08",
+  "aliases": [
+    "M17WG09-08"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sharksystems.narod.ru/vifa/data/m17wg-09-08e.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.77"
+        },
+        "qes": {
+          "value": "0.56"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "34",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "143",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page states no Xmax. Xmax here is (winding height 10 mm - gap height 6 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -86,7 +148,8 @@
         "BL²/Re": "4.58",
         "Revision": "1.0",
         "Updated": "2016-03-03/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Fs 56.34 against 44, Qes 0.9 against 0.56, Qms 3.84 against 2.77, Vas 19.59 against 34, Xmax 3.9 against 2, Mms 11.7 against 11, Bl 5.05 against 5.6."
     }
   ],
   "rejected": []
