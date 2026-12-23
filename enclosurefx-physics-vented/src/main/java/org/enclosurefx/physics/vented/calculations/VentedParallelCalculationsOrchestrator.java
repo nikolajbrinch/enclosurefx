@@ -7,6 +7,8 @@ import org.enclosurefx.domain.port.PortGeometryAreaCalculator;
 import org.enclosurefx.kernel.Kernel;
 import org.enclosurefx.physics.EffectiveDriver;
 import org.enclosurefx.physics.FrequencySweeps;
+import org.enclosurefx.physics.calculations.CalculationInputs;
+import org.enclosurefx.physics.calculations.ThieleSmallQValidation;
 import org.enclosurefx.physics.calculations.CalculationsOrchestrator;
 import org.enclosurefx.physics.calculations.DesignCalculation;
 import org.enclosurefx.physics.calculations.EffectiveDriverResolver;
@@ -57,6 +59,11 @@ public final class VentedParallelCalculationsOrchestrator<T> implements Calculat
       return DesignCalculation.empty();
     }
 
+    // Reject physically inconsistent Q inputs before either numerical backend evaluates them.
+    if (ThieleSmallQValidation.cannotDeriveQes(loudspeaker.driver().driver().parameters())) {
+      return DesignCalculation.empty();
+    }
+
     var driver = configuredDriverResolver.resolve(loudspeaker.driver(), loudspeaker.driverConfiguration());
 
     if (loudspeaker.enclosure() instanceof VentedEnclosure vented) {
@@ -92,15 +99,26 @@ public final class VentedParallelCalculationsOrchestrator<T> implements Calculat
     var filters = design.filters().stream().filter(FilterEntry::enabled).map(FilterEntry::filter).toList();
 
     var effective = values.orElseThrow();
-    var voltage = design.signal().value().voltage().value();
+    var voltage = CalculationInputs.voltage(design);
     var response = kernel.submit(context -> ventedFrequencyResponseCalculator.calculate(effective, filters, FrequencySweeps.AUDIO));
     var groupDelay = kernel.submit(context -> ventedGroupDelayCalculator.calculate(effective, filters, FrequencySweeps.AUDIO));
-    var impedance = kernel.submit(context -> ventedImpedanceCalculator.calculate(effective, voltage, FrequencySweeps.AUDIO));
-    var current = kernel.submit(context -> ventedCurrentCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
-    var power = kernel.submit(context -> ventedPowerCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
-    var excursion = kernel.submit(context -> ventedExcursionCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
-    var spl = kernel.submit(context -> ventedSplCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
-    var portVelocity = kernel.submit(context -> ventedPortVelocityCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
+    var impedance = kernel.submit(context -> ventedImpedanceCalculator.calculate(effective, FrequencySweeps.AUDIO));
+    var current = voltage.<org.enclosurefx.kernel.Execution<org.enclosurefx.physics.CurrentResult>>map(
+        supplied -> kernel.submit(context -> ventedCurrentCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
+        .orElse(null);
+    var power = voltage.<org.enclosurefx.kernel.Execution<org.enclosurefx.physics.PowerResult>>map(
+        supplied -> kernel.submit(context -> ventedPowerCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
+        .orElse(null);
+    var excursion = voltage.<org.enclosurefx.kernel.Execution<org.enclosurefx.physics.ExcursionResult>>map(
+        supplied -> kernel.submit(context -> ventedExcursionCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
+        .orElse(null);
+    var spl = voltage.filter(supplied -> !CalculationInputs.isZero(supplied))
+        .<org.enclosurefx.kernel.Execution<org.enclosurefx.physics.SplResult>>map(
+            supplied -> kernel.submit(context -> ventedSplCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
+        .orElse(null);
+    var portVelocity = voltage.<org.enclosurefx.kernel.Execution<org.enclosurefx.physics.PortVelocityResult>>map(
+        supplied -> kernel.submit(context -> ventedPortVelocityCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
+        .orElse(null);
 
     return new DesignCalculation(response, impedance, current, power, excursion, spl, groupDelay, portVelocity,
         driver.limits().xmax().value(), driver.limits().aesPower().value(), driver.limits().programPower().value());

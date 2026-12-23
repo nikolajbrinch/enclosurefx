@@ -50,6 +50,31 @@ class ThieleSmallValidatorTest {
   }
 
   @Test
+  void rejectsNonPhysicalQtsQmsWhenQesMustBeDerived() {
+    var source = new ThieleSmallParameters(
+        new SuppliedValue<>(Frequency.hertz("50")),
+        new MissingValue<>(),
+        new SuppliedValue<>(QFactor.of("5.0")),
+        new SuppliedValue<>(QFactor.of("5.0")),
+        new SuppliedValue<>(Volume.litres("30")),
+        new SuppliedValue<>(Resistance.ohms("5.5")),
+        new MissingValue<>(),
+        new SuppliedValue<>(Area.squareCentimetres("340")),
+        new MissingValue<>(),
+        new MissingValue<>(),
+        new MissingValue<>(),
+        new MissingValue<>());
+
+    for (var qts : java.util.List.of("5.0", "6.0")) {
+      var parameters = source.withQts(new SuppliedValue<>(QFactor.of(qts)));
+      var result = validator.apply(parameters);
+      assertTrue(result.issues().stream().anyMatch(issue ->
+          issue.parameter().equals("Qes")
+              && issue.severity() == ValidationSeverity.ERROR));
+    }
+  }
+
+  @Test
   void acceptsConsistentParameters() {
     var parameters = new ThieleSmallParameters(
         new SuppliedValue<>(Frequency.hertz("50")),

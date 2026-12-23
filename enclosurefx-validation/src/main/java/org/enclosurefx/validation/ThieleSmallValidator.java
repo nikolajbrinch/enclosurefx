@@ -17,6 +17,7 @@ import org.enclosurefx.domain.quantity.Volume;
 import org.enclosurefx.math.Value;
 import org.enclosurefx.math.Values;
 import org.enclosurefx.physics.formulas.ThieleSmallFormulas;
+import org.enclosurefx.physics.calculations.ThieleSmallQValidation;
 
 public final class ThieleSmallValidator
     implements Function<ThieleSmallParameters, ValidationResult> {
@@ -89,6 +90,14 @@ public final class ThieleSmallValidator
         parameters.sd().optional()
             .map(Area::squareMetres)
     );
+
+    if (ThieleSmallQValidation.cannotDeriveQes(parameters)) {
+      issues.add(new ValidationIssue(
+          ValidationSeverity.ERROR,
+          "Qes",
+          "Qes cannot be derived: Qts must be strictly less than Qms"
+      ));
+    }
 
     validateQtsConsistency(
         issues,
