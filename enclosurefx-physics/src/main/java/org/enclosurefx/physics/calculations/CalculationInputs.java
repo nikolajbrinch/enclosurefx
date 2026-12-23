@@ -18,6 +18,11 @@ public final class CalculationInputs {
     return design.signal().optional().flatMap(signal -> signal.voltage().optional());
   }
 
+  /** Validate dimensions before the selected numerical backend evaluates them. */
+  public static boolean positive(org.enclosurefx.math.Value value) {
+    return EVALUATOR.apply(value).signum() > 0;
+  }
+
   public static boolean isZero(Voltage voltage) {
     return EVALUATOR.apply(voltage.volts()).signum() == 0;
   }

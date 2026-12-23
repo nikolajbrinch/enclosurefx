@@ -71,7 +71,7 @@ public final class SealedParallelCalculationsOrchestrator<T> implements Calculat
 
     var volume = enclosure.netVolume().optional();
 
-    if (volume.isEmpty()) {
+    if (volume.isEmpty() || !CalculationInputs.positive(volume.orElseThrow().cubicMetres())) {
       return DesignCalculation.empty();
     }
 

@@ -4,6 +4,9 @@ import org.enclosurefx.domain.enclosure.VentedEnclosure;
 import org.enclosurefx.domain.filter.FilterEntry;
 import org.enclosurefx.domain.loudspeaker.LoudspeakerDesign;
 import org.enclosurefx.domain.port.PortGeometryAreaCalculator;
+import org.enclosurefx.domain.port.CircularPortGeometry;
+import org.enclosurefx.domain.port.RectangularPortGeometry;
+import org.enclosurefx.physics.formulas.AcousticConstants;
 import org.enclosurefx.kernel.Kernel;
 import org.enclosurefx.physics.EffectiveDriver;
 import org.enclosurefx.physics.FrequencySweeps;
@@ -81,6 +84,34 @@ public final class VentedParallelCalculationsOrchestrator<T> implements Calculat
 
     if (volume.isEmpty() || tuning.isEmpty() || portArea.isEmpty()) {
       return DesignCalculation.empty();
+    }
+    if (!CalculationInputs.positive(volume.orElseThrow().cubicMetres())
+        || !CalculationInputs.positive(tuning.orElseThrow().hertz())
+        || !CalculationInputs.positive(portArea.orElseThrow().squareMetres())) {
+      return DesignCalculation.empty();
+    }
+    var geometry = enclosure.port().geometry();
+    if (geometry instanceof CircularPortGeometry circular
+        && (circular.diameter().optional().isEmpty()
+            || !CalculationInputs.positive(circular.diameter().value().metres()))) {
+      return DesignCalculation.empty();
+    }
+    if (geometry instanceof RectangularPortGeometry rectangular
+        && (rectangular.width().optional().isEmpty() || rectangular.height().optional().isEmpty()
+            || !CalculationInputs.positive(rectangular.width().value().metres())
+            || !CalculationInputs.positive(rectangular.height().value().metres()))) {
+      return DesignCalculation.empty();
+    }
+    if (enclosure.port().length().optional().isPresent()
+        && !CalculationInputs.positive(enclosure.port().length().value().metres())) {
+      return DesignCalculation.empty();
+    }
+    if (enclosure.tuning() instanceof org.enclosurefx.domain.parameter.SuppliedValue<?>) {
+      var physicalLength = new PortCalculator().requiredPhysicalLength(
+          enclosure.port(), volume.orElseThrow(), tuning.orElseThrow(), AcousticConstants.SPEED_OF_SOUND);
+      if (physicalLength.isEmpty()) {
+        return DesignCalculation.empty();
+      }
     }
 
     var values = ventedValuesResolver.resolve(driver, volume.orElseThrow(), tuning.orElseThrow(), portArea.orElseThrow(),

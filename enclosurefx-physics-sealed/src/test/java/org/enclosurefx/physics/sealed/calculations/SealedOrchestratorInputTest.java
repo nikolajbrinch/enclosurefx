@@ -142,6 +142,46 @@ final class SealedOrchestratorInputTest {
   }
 
   @Test
+  void zeroOrNegativeVolumeDoesNotScheduleAnyCurve() {
+    verifyInvalidVolume(new DoubleEvaluator());
+    verifyInvalidVolume(new BigDecimalEvaluator(MathContext.DECIMAL128));
+  }
+
+  private static <T> void verifyInvalidVolume(ValueEvaluator<T> evaluator) {
+    try (var kernel = new DefaultKernel(Executors.newVirtualThreadPerTaskExecutor())) {
+      var orchestrator = SealedParallelCalculationsOrchestratorFactory.create(kernel, evaluator);
+      var signal = supplied(new Signal(supplied(Voltage.volts("2.83"))));
+      for (var volume : List.of("0", "-1")) {
+        assertEmpty(orchestrator.calculate(design(signal, List.of(),
+            defaultEnclosure().withNetVolume(supplied(Volume.litres(volume))), referenceDriver())));
+      }
+    }
+  }
+
+  @Test
+  void qtsAtOrAboveQesWithoutQmsDoesNotScheduleCurves() {
+    verifyQtsQes(new DoubleEvaluator());
+    verifyQtsQes(new BigDecimalEvaluator(MathContext.DECIMAL128));
+  }
+
+  private static <T> void verifyQtsQes(ValueEvaluator<T> evaluator) {
+    try (var kernel = new DefaultKernel(Executors.newVirtualThreadPerTaskExecutor())) {
+      var orchestrator = SealedParallelCalculationsOrchestratorFactory.create(kernel, evaluator);
+      var signal = supplied(new Signal(supplied(Voltage.volts("2.83"))));
+      var source = TestDrivers.eighteenSound10NW650Supplied();
+      for (var qts : List.of("0.4", "0.5")) {
+        var parameters = source.parameters().withQms(missing())
+            .withQes(supplied(QFactor.of("0.4")))
+            .withQts(supplied(QFactor.of(qts)));
+        var invalid = new LoudspeakerDriver(source.manufacturer(), source.model(), source.active(),
+            source.nominalDiameter(), source.nominalImpedance(), parameters,
+            source.limits(), source.characteristics());
+        assertEmpty(orchestrator.calculate(design(signal, List.of(), defaultEnclosure(), invalid)));
+      }
+    }
+  }
+
+  @Test
   void disabledFilterDoesNotAffectCalculatedFrequencyResponse() {
     verifyDisabledFilter(new DoubleEvaluator());
     verifyDisabledFilter(new BigDecimalEvaluator(MathContext.DECIMAL128));
