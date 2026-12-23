@@ -8,10 +8,34 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.scribd.com/document/801088569/w610",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.8",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "58.8",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

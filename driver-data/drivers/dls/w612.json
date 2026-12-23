@@ -8,10 +8,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualshelf.com/manual/dls/reference-200/specifications-english/page-5.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.30",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.53",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.93"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "vas": {
+          "value": "77.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "452.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "118.03",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.66",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,7 +157,8 @@
         "Mcost": "251.4913",
         "c": "343.68",
         "roo": "1.20095"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.27 against 0.32, Bl 15.98 against 14.66."
     }
   ],
   "rejected": []

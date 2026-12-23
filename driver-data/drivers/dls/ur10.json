@@ -8,10 +8,45 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://130.com.ua/manuals/en/Manual-Car-subwoofer-DLS-Ultimate-SP12i.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42.3",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "13.9",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "14",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -105,8 +140,10 @@
         "Mcost": "101.0651",
         "c": "343.68",
         "roo": "1.20095"
-      }
+      },
+      "note": "Differs from the published values: Fs 34.46 against 42.3, Vas 23.16 against 13.9."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "DLS revised the data for this model in 2003. The complete WinISD set is kept as default."
 }

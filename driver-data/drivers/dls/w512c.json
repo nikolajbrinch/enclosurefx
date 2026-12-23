@@ -8,10 +8,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualshelf.com/manual/dls/reference-200/specifications-english/page-5.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.31",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.68",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.63"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "109",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "452.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "88.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.07",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,8 +157,10 @@
         "Mcost": "129.02182",
         "c": "343.68",
         "roo": "1.20095"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.329 against 0.31, Vas 89.4 against 109."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The Vas stated by DLS does not fit its own Fs, piston area and moving mass. The WinISD set does and is default."
 }
