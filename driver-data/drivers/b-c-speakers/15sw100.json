@@ -1,0 +1,96 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "B&C Speakers",
+  "model": "15SW100",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "B&C Speakers",
+          "model": "15SW100"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.8"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "110",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.2",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "25.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "176",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.107",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "8.38",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "USPL [dB]": "95.9",
+        "BL²/Re": "121.36",
+        "Updated": "2016-03-01/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Not yet compared with the manufacturer."
+}

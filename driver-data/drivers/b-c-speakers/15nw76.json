@@ -1,0 +1,143 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "B&C Speakers",
+  "model": "15NW76",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://old.bcspeakers.com/en/products/lf-driver/15-0/8/15nw76",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.23"
+        },
+        "qms": {
+          "value": "4.3"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "130.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.0",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "B&C Speakers",
+          "model": "15NW76"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.3"
+        },
+        "qes": {
+          "value": "0.23"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "130",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.25",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "25.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "104",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.127",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "6.94",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "USPL [dB]": "100",
+        "BL²/Re": "122.69",
+        "Updated": "2016-03-01/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

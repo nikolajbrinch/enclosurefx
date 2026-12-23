@@ -1,0 +1,155 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "B&C Speakers",
+  "model": "15NDL88",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://old.bcspeakers.com/en/products/lf-driver/15-0/8/15ndl88",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.0",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qms": {
+          "value": "6.1"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "126.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "102.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.1",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "1.25",
+          "unit": "mH"
+        },
+        "pe": {
+          "value": "700",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "B&C Speakers",
+          "model": "15NDL88"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.1"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "126",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.25",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "20.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "102",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.123",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.71",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "700",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "15",
+        "USPL [dB]": "99.1",
+        "BL²/Re": "80.8",
+        "Updated": "2016-03-01/Datasheet Import"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,240 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "B&C Speakers",
+  "model": "8PS21",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://old.bcspeakers.com/en/products/lf-driver/8-0/8/8ps21-8",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "73",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qms": {
+          "value": "4.2"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "14.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "220.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.0",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/B&C 8PS21 8in woofer.wdr",
+        "sidecar": "sources/matt/B&C 8PS21 8in woofer_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "4.2"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0005",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "12.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.023",
+          "unit": "kg"
+        },
+        "rms": {
+          "value": "2.52",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.022",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.005",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qts",
+        "vas",
+        "cms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20111113",
+        "DateModified": "20111113",
+        "Znom": "8",
+        "SPL": "93.9037561759758",
+        "Vd": "0.00011",
+        "no": "0.0149598959129927",
+        "Dd": "0.16736567743768",
+        "EBP": "203.441535952249",
+        "numVC": "1",
+        "SPLmax": "113.914056132616",
+        "SPLmaxLF": "81.3923342831705",
+        "USPL": "95.6155472882319",
+        "gamma": "547.826086956522",
+        "Rme": "29.4",
+        "Mpow": "5.42217668469038",
+        "Gloss": "0.00926204061136507",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENCEECCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "matt-measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 B&C 8PS21 8_ woofer.wdr",
+        "sidecar": "sources/matt/WT3 B&C 8PS21 8_ woofer_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "7.39"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00123",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "12.46",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.02732",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00014",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.022",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.005",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20111113",
+        "DateModified": "20111113",
+        "Znom": "8",
+        "SPL": "92.4755531021312",
+        "Vd": "0.00011",
+        "no": "0.0107673359705333",
+        "Dd": "0.16736567743768",
+        "EBP": "173.929071143468",
+        "numVC": "1",
+        "SPLmax": "112.485853058771",
+        "SPLmaxLF": "81.3923342831705",
+        "USPL": "94.351248376269",
+        "gamma": "456.076134699854",
+        "Rme": "29.8560769230769",
+        "Mpow": "5.46407146028279",
+        "Gloss": "0.007501694984",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "origin": {
+        "format": "vituixcad-drivers",
+        "version": "2025-10-31",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "B&C Speakers",
+          "model": "8PS21"
+        }
+      },
+      "reason": "Re 8 is the nominal impedance (the manufacturer states 5.4), and Sd 22 cm² is ten times too small, which also makes Cms wrong."
+    }
+  ]
+}

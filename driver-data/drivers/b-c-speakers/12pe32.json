@@ -1,0 +1,235 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "B&C Speakers",
+  "model": "12PE32",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://old.bcspeakers.com/en/products/lf-driver/12-0/8/12pe32-8",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "51",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.19"
+        },
+        "qms": {
+          "value": "7.6"
+        },
+        "qts": {
+          "value": "0.18"
+        },
+        "vas": {
+          "value": "101.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "522.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "37.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.1",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "B&C Speakers",
+          "model": "12PE32"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "51",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.6"
+        },
+        "qes": {
+          "value": "0.19"
+        },
+        "qts": {
+          "value": "0.18"
+        },
+        "vas": {
+          "value": "101",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "19.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "37",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.264",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.56",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "522",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.8",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "101.9",
+        "BL²/Re": "62.9",
+        "Updated": "2016-03-01/Datasheet Import"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/B&C  12PE32.wdr",
+        "sidecar": "sources/matt/B&C  12PE32_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "51",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.6"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0012",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "19.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.037",
+          "unit": "kg"
+        },
+        "sd": {
+          "value": "0.0522",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0028",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qes",
+        "qts",
+        "vas",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130203",
+        "DateModified": "20130203",
+        "Znom": "8",
+        "SPL": "100.582148963793",
+        "Vd": "0.00014616",
+        "no": "0.0696254236294207",
+        "Dd": "0.257804391419494",
+        "EBP": "270.555986902863",
+        "numVC": "1",
+        "SPLmax": "124.571849007153",
+        "SPLmaxLF": "83.8610512668956",
+        "USPL": "101.983597738649",
+        "gamma": "516.216216216216",
+        "Rme": "62.898275862069",
+        "Mpow": "7.93084332603217",
+        "Gloss": "0.0341084948634499",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECEENNEENCECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,176 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "B&C Speakers",
+  "model": "12TBX100",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "B&C Speakers",
+          "model": "12TBX100"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.9"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "37.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.6",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "25.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "119",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.095",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.78",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "531",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "94.1",
+        "BL²/Re": "127.5",
+        "Updated": "2016-03-01/Datasheet Import"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/B&C 12TBX100.wdr",
+        "sidecar": "sources/matt/B&C 12TBX100_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.9"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0016",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "25.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.119",
+          "unit": "kg"
+        },
+        "sd": {
+          "value": "0.0531",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.009",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qes",
+        "qts",
+        "vas",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20131021",
+        "DateModified": "20131021",
+        "Znom": "8",
+        "SPL": "93.7384407348597",
+        "Vd": "0.0004779",
+        "no": "0.0144011451510553",
+        "Dd": "0.260017345239577",
+        "EBP": "173.933616379",
+        "numVC": "1",
+        "SPLmax": "120.73844073486",
+        "SPLmaxLF": "94.1512211904219",
+        "USPL": "95.7844694019853",
+        "gamma": "214.285714285714",
+        "Rme": "130.05",
+        "Mpow": "11.4039466852489",
+        "Gloss": "0.0156465952627572",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECEENNEENCECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Not yet compared with the manufacturer. The two copies agree."
+}

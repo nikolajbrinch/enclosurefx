@@ -1,0 +1,151 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "B&C Speakers",
+  "model": "12HPL64",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://old.bcspeakers.com/en/products/lf-driver/archive/12hpl64.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.0",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qms": {
+          "value": "3.3"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "xmax": {
+          "value": "4.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "42.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.9",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/B&C 12HPL64.wdr",
+        "sidecar": "sources/matt/B&C 12HPL64_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.3"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0011",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "14.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.042",
+          "unit": "kg"
+        },
+        "sd": {
+          "value": "0.0522",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0045",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qes",
+        "qts",
+        "vas",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20150218",
+        "DateModified": "20150218",
+        "Znom": "8",
+        "SPL": "97.1770230922583",
+        "Vd": "0.0002349",
+        "no": "0.0317874187756822",
+        "Dd": "0.257804391419494",
+        "EBP": "140.214241729491",
+        "numVC": "1",
+        "SPLmax": "117.187323048898",
+        "SPLmaxLF": "87.9821409155581",
+        "USPL": "98.4312392989076",
+        "gamma": "354.761904761905",
+        "Rme": "37.0016666666667",
+        "Mpow": "6.08289952791156",
+        "Gloss": "0.0204146405647216",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECEENNEENCECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      },
+      "note": "Differs from the manufacturer: Xmax 4.5 against 4."
+    }
+  ],
+  "rejected": [],
+  "note": "The manufacturer states Xmax 4.0 mm."
+}

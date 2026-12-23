@@ -1,0 +1,141 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "B&C Speakers",
+  "model": "18RBX100",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://bcspeakers.com/en/products/lf-driver/archive/18/8/18RBX100",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qms": {
+          "value": "7.3"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "220",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1225",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10",
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "B&C Speakers",
+          "model": "18RBX100"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.3"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "220",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "25.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "199",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.105",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.93",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1225",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "18",
+        "USPL [dB]": "98.1",
+        "BL²/Re": "123.53",
+        "Updated": "2016-03-01/Datasheet Import"
+      },
+      "note": "Differs from the manufacturer: Fs 35 against 40."
+    }
+  ],
+  "rejected": [],
+  "note": "The manufacturer's page says Fs 40 Hz, but its own Qes, Bl and Mms fit 35 Hz."
+}

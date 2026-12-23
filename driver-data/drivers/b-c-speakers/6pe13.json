@@ -1,0 +1,113 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "B&C Speakers",
+  "model": "6PE13",
+  "aliases": [
+    "6 PE 13"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/B&C  6 PE 13.wdr",
+        "duplicates": [
+          "sources/matt/B&C  6PE13.wdr"
+        ]
+      },
+      "parameters": {
+        "fs": {
+          "value": "117",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.414"
+        },
+        "vas": {
+          "value": "0.0048138593843357",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0006",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "8.69846",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0095",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001948",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.3281",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0132",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0006",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "120",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "B&C Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "MID-600Hz-5Khz",
+        "DateAdded": "20040406",
+        "DateModified": "20040406",
+        "Znom": "8",
+        "SPL": "94.09",
+        "Vd": "1E-5",
+        "no": "0.015621",
+        "Dd": "0.129540259080518",
+        "EBP": "243.75",
+        "numVC": "1",
+        "SPLmax": "111.88",
+        "SPLmaxLF": "58.54",
+        "USPL": "95.97",
+        "gamma": "915.55765",
+        "Rme": "14.5506",
+        "Mpow": "3.81453",
+        "Gloss": "0.030244",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.187"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Not yet compared with the manufacturer."
+}

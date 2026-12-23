@@ -1,0 +1,230 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "B&C Speakers",
+  "model": "12HPL76",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://old.bcspeakers.com/en/products/lf-driver/archive/12hpl76.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "49",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.0",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qms": {
+          "value": "2.5"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "91.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "522.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "43.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.3",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
+        },
+        "pe": {
+          "value": "350",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "B&C Speakers",
+          "model": "12HPL76"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "49",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.5"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "91",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "17.28",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "44.2",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.238",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.448",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "522",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "700",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8",
+        "Z10k [ohm]": "8",
+        "USPL [dB]": "99.6",
+        "BL²/Re": "52.39",
+        "Updated": "2017-07-01/Data import"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/B&C 12HPL76.wdr",
+        "sidecar": "sources/matt/B&C 12HPL76_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "49",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.5"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0015",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "17.3",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.043",
+          "unit": "kg"
+        },
+        "sd": {
+          "value": "0.0522",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.004",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "350",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qes",
+        "qts",
+        "vas",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20121028",
+        "DateModified": "20121028",
+        "Znom": "8",
+        "SPL": "98.4926004300665",
+        "Vd": "0.0002088",
+        "no": "0.0430341270045929",
+        "Dd": "0.257804391419494",
+        "EBP": "194.343055560887",
+        "numVC": "1",
+        "SPLmax": "120.933280873569",
+        "SPLmaxLF": "86.9590904666105",
+        "USPL": "99.9695805838274",
+        "gamma": "402.325581395349",
+        "Rme": "52.5070175438597",
+        "Mpow": "7.24617261344633",
+        "Gloss": "0.0258647799241496",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECEENNEENCECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

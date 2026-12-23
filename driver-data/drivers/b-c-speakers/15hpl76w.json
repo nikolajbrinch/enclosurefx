@@ -1,0 +1,98 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "B&C Speakers",
+  "model": "15HPL76W",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "matt",
+  "datasets": [
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/B&C 15HPL76W.wdr",
+        "sidecar": "sources/matt/B&C 15HPL76W_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.5"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.002",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "19.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.114",
+          "unit": "kg"
+        },
+        "sd": {
+          "value": "0.0855",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.006",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "350",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qes",
+        "qts",
+        "vas",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20121029",
+        "DateModified": "20121029",
+        "Znom": "10",
+        "SPL": "95.0103474920928",
+        "Vd": "0.000513",
+        "no": "0.0193013507727515",
+        "Dd": "0.329942390539404",
+        "EBP": "86.1368340265541",
+        "numVC": "1",
+        "SPLmax": "117.451027935596",
+        "SPLmaxLF": "94.7668278822424",
+        "USPL": "96.192777852471",
+        "gamma": "170.175438596491",
+        "Rme": "61.6983606557377",
+        "Mpow": "7.85483040273548",
+        "Gloss": "0.0286709771920052",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEECEENNEENCECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Not yet compared with the manufacturer."
+}
