@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "BMS",
+  "model": "15N840-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pa/bms_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.82"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "133.05",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "203",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.2",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

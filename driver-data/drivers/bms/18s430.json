@@ -4,11 +4,66 @@
   "manufacturer": "BMS",
   "model": "18S430",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pa/bms_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.8"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "288",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1212",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "279",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "24.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -83,8 +138,10 @@
         "Size [in]": "18",
         "USPL [dB]": "98.2",
         "BL²/Re": "117.71"
-      }
+      },
+      "note": "Differs from the published values: Fs 32.9 against 25.5, Re 5 against 5.5, Qes 0.34 against 0.41, Qms 6.8 against 5.8, Vas 247 against 288, Xmax 7.5 against 8, Mms 195 against 279."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The dealer data belong to another version of this model."
 }

@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "BMS",
+  "model": "15N830",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pa/bms_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.67"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "152",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "880",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "129",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "26.05",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
