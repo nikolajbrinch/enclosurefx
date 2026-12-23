@@ -2,13 +2,15 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Soundstream",
-  "model": "USA10",
-  "aliases": [],
+  "model": "USA-10",
+  "aliases": [
+    "USA10"
+  ],
   "nominalImpedance": {
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "winisd",
   "datasets": [
@@ -108,5 +110,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found. An owner's manual exists, but its values could not be read."
 }
