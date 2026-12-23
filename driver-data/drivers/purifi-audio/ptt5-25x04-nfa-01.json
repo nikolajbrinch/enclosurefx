@@ -4,11 +4,59 @@
   "manufacturer": "Purifi Audio",
   "model": "PTT5.25X04-NFA-01",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://purifi-audio.com/shop/ptt5-25x04-nfa-01-ptt5-25x04-nfa-01-299",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.39",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.5"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "13.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "84.9",
+          "unit": "cm2"
+        }
+      },
+      "note": "Xmax is what Purifi calls linear excursion (Xlin). The mechanical limit is higher. Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

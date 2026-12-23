@@ -1,0 +1,54 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Purifi Audio",
+  "model": "PTT5.25PR-NA2-01",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://purifi-audio.com/shop/ptt5-25pr-na2-01-ptt5-25pr-na2-01-3021",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.3"
+        },
+        "vas": {
+          "value": "11.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "84.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "52",
+          "unit": "g"
+        }
+      },
+      "note": "Xmax is the maximum mechanical excursion, one way."
+    }
+  ],
+  "rejected": [],
+  "note": "Passive radiator."
+}

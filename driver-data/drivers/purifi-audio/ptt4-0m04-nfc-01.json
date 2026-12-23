@@ -4,11 +4,63 @@
   "manufacturer": "Purifi Audio",
   "model": "PTT4.0M04-NFC-01",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://purifi-audio.com/shop/ptt4-0m04-nfc-01-ptt4-0m04-nfc-01-1857",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "le": {
+          "value": "0.26",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.6"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "5.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "56.7",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "9.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax is what Purifi calls linear excursion (Xlin). The mechanical limit is higher. Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

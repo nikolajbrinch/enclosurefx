@@ -4,11 +4,57 @@
   "manufacturer": "Purifi Audio",
   "model": "PTT8.0X04-NAB-02",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://purifi-audio.com/web/content/10874?unique=261a4032712cdafd3595dd50207820028119156b&download=true",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.18",
+          "unit": "mH"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "70",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "235",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.3",
+          "unit": "mm"
+        }
+      },
+      "note": "Xmax is what Purifi calls linear excursion (Xlin). The mechanical limit is higher. Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

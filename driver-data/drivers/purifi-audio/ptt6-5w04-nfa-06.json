@@ -1,0 +1,66 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Purifi Audio",
+  "model": "PTT6.5W04-NFA-06",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://ptt.purifi-audio.com/shop/ptt6-5w04-nfa-06-ptt6-5w04-nfa-06-1914/document/1088",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.33",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.9"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "28",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.9",
+          "unit": "mm"
+        }
+      },
+      "note": "Xmax is what Purifi calls linear excursion (Xlin). The mechanical limit is higher."
+    }
+  ],
+  "rejected": []
+}

@@ -4,11 +4,54 @@
   "manufacturer": "Purifi Audio",
   "model": "PTT4.0X04-NFC-01",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://purifi-audio.com/shop/ptt4-0x04-nfc-01-ptt4-0x04-nfc-01-265",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.38",
+          "unit": "mH"
+        },
+        "vas": {
+          "value": "6.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "56.7",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "12.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax is what Purifi calls linear excursion (Xlin). The mechanical limit is higher. Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -4,11 +4,53 @@
   "manufacturer": "Purifi Audio",
   "model": "PTT4.0PR-NA2-02",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": null,
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://ptt.purifi-audio.com/shop/ptt4-0pr-na2-02-ptt4-0pr-na2-02-1837",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.9"
+        },
+        "vas": {
+          "value": "5.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "56.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "30",
+          "unit": "g"
+        }
+      },
+      "note": "Xmax is the maximum mechanical excursion, one way."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -65,5 +107,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Passive radiator."
 }

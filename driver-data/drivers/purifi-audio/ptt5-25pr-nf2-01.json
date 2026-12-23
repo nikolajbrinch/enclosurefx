@@ -4,11 +4,53 @@
   "manufacturer": "Purifi Audio",
   "model": "PTT5.25PR-NF2-01",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": null,
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://ptt.purifi-audio.com/shop/ptt5-25pr-nf2-01-ptt5-25pr-nf2-01-1751",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "9.92"
+        },
+        "vas": {
+          "value": "13.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "84.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "50",
+          "unit": "g"
+        }
+      },
+      "note": "Xmax is the maximum mechanical excursion, one way."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -65,5 +107,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Passive radiator."
 }
