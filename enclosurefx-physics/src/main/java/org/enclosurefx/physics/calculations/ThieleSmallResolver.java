@@ -40,8 +40,13 @@ public final class ThieleSmallResolver implements Function<ThieleSmallParameters
      * qts + qes -> qms
      */
     var qts = resolveQts(source.qts(), source.qes(), source.qms());
-    var qes = resolveQes(source.qes(), qts, source.qms());
-    var qms = resolveQms(source.qms(), qts, qes);
+    // Do not create an undefined or nonphysical electrical Q from inconsistent data.
+    var qes = ThieleSmallQValidation.cannotDeriveQes(source)
+        ? source.qes()
+        : resolveQes(source.qes(), qts, source.qms());
+    var qms = ThieleSmallQValidation.cannotDeriveQms(source)
+        ? source.qms()
+        : resolveQms(source.qms(), qts, qes);
 
     /*
      * Cms and Mms can resolve each other

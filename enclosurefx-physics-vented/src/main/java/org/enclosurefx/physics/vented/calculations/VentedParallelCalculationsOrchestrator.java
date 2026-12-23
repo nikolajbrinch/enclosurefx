@@ -4,9 +4,13 @@ import org.enclosurefx.domain.enclosure.VentedEnclosure;
 import org.enclosurefx.domain.filter.FilterEntry;
 import org.enclosurefx.domain.loudspeaker.LoudspeakerDesign;
 import org.enclosurefx.domain.port.PortGeometryAreaCalculator;
+import org.enclosurefx.domain.port.CircularPortGeometry;
+import org.enclosurefx.domain.port.RectangularPortGeometry;
+import org.enclosurefx.physics.formulas.AcousticConstants;
 import org.enclosurefx.kernel.Kernel;
 import org.enclosurefx.physics.EffectiveDriver;
 import org.enclosurefx.physics.FrequencySweeps;
+import org.enclosurefx.physics.calculations.CalculationInputs;
 import org.enclosurefx.physics.calculations.CalculationsOrchestrator;
 import org.enclosurefx.physics.calculations.DesignCalculation;
 import org.enclosurefx.physics.calculations.EffectiveDriverResolver;
@@ -81,6 +85,35 @@ public final class VentedParallelCalculationsOrchestrator<T> implements Calculat
     if (volume.isEmpty() || tuning.isEmpty() || portArea.isEmpty()) {
       return DesignCalculation.empty();
     }
+    if (!CalculationInputs.positive(volume.orElseThrow().cubicMetres())
+        || !CalculationInputs.positive(tuning.orElseThrow().hertz())
+        || !CalculationInputs.positive(portArea.orElseThrow().squareMetres())) {
+      return DesignCalculation.empty();
+    }
+    var geometry = enclosure.port().geometry();
+    if (geometry instanceof CircularPortGeometry circular
+        && (circular.diameter().optional().isEmpty()
+            || !CalculationInputs.positive(circular.diameter().value().metres()))) {
+      return DesignCalculation.empty();
+    }
+    if (geometry instanceof RectangularPortGeometry rectangular
+        && (rectangular.width().optional().isEmpty() || rectangular.height().optional().isEmpty()
+            || !CalculationInputs.positive(rectangular.width().value().metres())
+            || !CalculationInputs.positive(rectangular.height().value().metres()))) {
+      return DesignCalculation.empty();
+    }
+    if (enclosure.port().length().optional().isPresent()
+        && !CalculationInputs.positive(enclosure.port().length().value().metres())) {
+      return DesignCalculation.empty();
+    }
+    if (enclosure.tuning() instanceof org.enclosurefx.domain.parameter.SuppliedValue<?>) {
+      var physicalLength = new PortCalculator().requiredPhysicalLength(
+          enclosure.port(), volume.orElseThrow(), tuning.orElseThrow(), AcousticConstants.SPEED_OF_SOUND);
+      if (physicalLength.isEmpty()
+          || !CalculationInputs.positive(physicalLength.orElseThrow().metres())) {
+        return DesignCalculation.empty();
+      }
+    }
 
     var values = ventedValuesResolver.resolve(driver, volume.orElseThrow(), tuning.orElseThrow(), portArea.orElseThrow(),
         enclosure.losses().effectiveQa(), enclosure.losses().effectiveQl(), enclosure.effectiveQp());
@@ -92,15 +125,26 @@ public final class VentedParallelCalculationsOrchestrator<T> implements Calculat
     var filters = design.filters().stream().filter(FilterEntry::enabled).map(FilterEntry::filter).toList();
 
     var effective = values.orElseThrow();
-    var voltage = design.signal().value().voltage().value();
+    var voltage = CalculationInputs.voltage(design);
     var response = kernel.submit(context -> ventedFrequencyResponseCalculator.calculate(effective, filters, FrequencySweeps.AUDIO));
     var groupDelay = kernel.submit(context -> ventedGroupDelayCalculator.calculate(effective, filters, FrequencySweeps.AUDIO));
-    var impedance = kernel.submit(context -> ventedImpedanceCalculator.calculate(effective, voltage, FrequencySweeps.AUDIO));
-    var current = kernel.submit(context -> ventedCurrentCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
-    var power = kernel.submit(context -> ventedPowerCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
-    var excursion = kernel.submit(context -> ventedExcursionCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
-    var spl = kernel.submit(context -> ventedSplCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
-    var portVelocity = kernel.submit(context -> ventedPortVelocityCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
+    var impedance = kernel.submit(context -> ventedImpedanceCalculator.calculate(effective, FrequencySweeps.AUDIO));
+    var current = voltage.map(
+        supplied -> kernel.submit(context -> ventedCurrentCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
+        .orElse(null);
+    var power = voltage.map(
+        supplied -> kernel.submit(context -> ventedPowerCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
+        .orElse(null);
+    var excursion = voltage.map(
+        supplied -> kernel.submit(context -> ventedExcursionCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
+        .orElse(null);
+    var spl = voltage.filter(supplied -> !CalculationInputs.isZero(supplied))
+        .map(
+            supplied -> kernel.submit(context -> ventedSplCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
+        .orElse(null);
+    var portVelocity = voltage.map(
+        supplied -> kernel.submit(context -> ventedPortVelocityCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
+        .orElse(null);
 
     return new DesignCalculation(response, impedance, current, power, excursion, spl, groupDelay, portVelocity,
         driver.limits().xmax().value(), driver.limits().aesPower().value(), driver.limits().programPower().value());

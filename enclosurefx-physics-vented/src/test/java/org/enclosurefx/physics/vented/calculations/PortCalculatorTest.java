@@ -23,6 +23,25 @@ class PortCalculatorTest {
       new PortCalculator();
 
   @Test
+  void negativeRequiredLengthIsPreservedForDiagnosticsAndCanBecomePositive() {
+    var port = new Port(
+        new CircularPortGeometry(supplied(Length.millimetres("100"))),
+        supplied(Length.millimetres("150")),
+        new FreeTermination(), new FlushTermination());
+    var volume = Volume.litres("60");
+    var speed = Velocity.metresPerSecond("343");
+
+    var impossible = calculator.requiredPhysicalLength(
+        port, volume, Frequency.hertz("180"), speed).orElseThrow();
+    assertTrue(EVALUATOR.apply(impossible.metres()).signum() < 0,
+        "An impossible port is a negative calculated length, not a missing value");
+
+    var possible = calculator.requiredPhysicalLength(
+        port, volume, Frequency.hertz("35"), speed).orElseThrow();
+    assertTrue(EVALUATOR.apply(possible.metres()).signum() > 0);
+  }
+
+  @Test
   void userDefinedTotalCoefficientGivesSameLengthRegardlessOfDistribution() {
     var diameter = new CircularPortGeometry(supplied(Length.millimetres("93.73021315815206")));
     var left = new Port(diameter, supplied(Length.millimetres("148")),
