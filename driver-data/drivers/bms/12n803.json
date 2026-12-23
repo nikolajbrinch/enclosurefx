@@ -4,11 +4,70 @@
   "manufacturer": "BMS",
   "model": "12N803",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://bmsspeakers.com/wp-content/uploads/2022/01/bms_12n803_t_data_2011-10.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.70",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.61",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.2"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "77",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "531",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "78",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.35",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

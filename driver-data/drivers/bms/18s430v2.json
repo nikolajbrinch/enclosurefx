@@ -3,8 +3,13 @@
   "version": 1,
   "manufacturer": "BMS",
   "model": "18S430V2",
-  "aliases": [],
-  "nominalImpedance": null,
+  "aliases": [
+    "18S430V"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
   "productCodes": [
     {
       "type": "mpn",
@@ -13,10 +18,66 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://bmsspeakers.com/wp-content/uploads/2022/01/bms_18s430v2_2011-04_woofer.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.82",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "262",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1213",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "210",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -96,6 +157,86 @@
         "BL²/Re": "115.05",
         "Revision": "2011-04",
         "Updated": "2016-03-02/Datasheet Import"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/BMS 18S430V.wdr",
+        "sidecar": "sources/matt/BMS 18S430V_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "6"
+        },
+        "re": {
+          "value": "4.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00082",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "23.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.21",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000125",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.1213",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.008",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1200",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130131",
+        "DateModified": "20130131",
+        "Znom": "8",
+        "SPL": "95.4481609700939",
+        "Vd": "0.0009704",
+        "no": "0.0213485828512929",
+        "Dd": "0.392993583632577",
+        "EBP": "87.1957513120032",
+        "numVC": "1",
+        "SPLmax": "123.23997343057",
+        "SPLmaxLF": "100.303496337176",
+        "USPL": "97.6714773068238",
+        "gamma": "111.904761904762",
+        "Rme": "115.052083333333",
+        "Mpow": "10.7262334178095",
+        "Gloss": "0.0321780703125",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
       }
     }
   ],
