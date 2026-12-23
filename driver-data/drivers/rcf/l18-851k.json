@@ -4,11 +4,67 @@
   "manufacturer": "RCF",
   "model": "L18/851K",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/listen/rcf_alt.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "200",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1041",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "128",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "The table lists the driver as L18/851KN."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

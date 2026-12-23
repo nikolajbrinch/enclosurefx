@@ -4,11 +4,74 @@
   "manufacturer": "RCF",
   "model": "L15P801",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "11160017",
+      "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/rcf/RCFOldWoofers.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/listen/rcf_alt.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.5"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "163",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "850",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "76",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -79,7 +142,8 @@
         "Size [in]": "15",
         "USPL [dB]": "102.1",
         "BL²/Re": "74.5"
-      }
+      },
+      "note": "Differs from the published values: Fs 42 against 45, Qes 0.23 against 0.25, Qms 5.2 against 4.5, Vas 200 against 163, Sd 804 against 850, Mms 65 against 76, Bl 19.3 against 21."
     }
   ],
   "rejected": []
