@@ -4,8 +4,11 @@
   "manufacturer": "Purifi Audio",
   "model": "PTT6.5M08-NAA-07",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -90,5 +93,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found. The values are the same as for the later PTT6.5M08-NAA-08."
 }

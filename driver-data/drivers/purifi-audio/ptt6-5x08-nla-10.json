@@ -4,11 +4,71 @@
   "manufacturer": "Purifi Audio",
   "model": "PTT6.5X08-NLA-10",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://purifi-audio.com/web/content/10872?unique=23d3eda1306be9c2c511a47a6e5594f9776929f7&download=true",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.56",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.3"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "vas": {
+          "value": "30.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "25.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.3",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax is what Purifi calls linear excursion (Xlin). The mechanical limit is higher."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
