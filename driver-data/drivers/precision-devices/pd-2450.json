@@ -8,10 +8,62 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://www.einklang-audio.com/treiber/precisiondevices/pd2450.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.477",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.58",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.917",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.890"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "565.373",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "2248.01",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "342.347",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "32.357",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

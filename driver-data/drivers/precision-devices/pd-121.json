@@ -8,10 +8,44 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.precision-devices.com/products/archived-products/pd-121/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "53.27",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "14.66"
+        },
+        "qes": {
+          "value": "0.23"
+        },
+        "xmax": {
+          "value": "2.7",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "21.46",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -95,8 +129,10 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.304800609601219"
-      }
+      },
+      "note": "Differs from the published values: Fs 59 against 53.27, Qes 0.209 against 0.23, Qms 4.96 against 14.66, Xmax 2 against 2.7, Bl 23.2994 against 21.46."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Precision Devices now publishes other values for this model than the older ones in the WinISD set. The older set is default because it is complete."
 }

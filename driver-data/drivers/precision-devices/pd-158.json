@@ -8,10 +8,55 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.precision-devices.com/products/archived-products/pd-158/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "54.61",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.77",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.76",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "14.91"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "64.84",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -88,8 +133,10 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.381000762001524"
-      }
+      },
+      "note": "Differs from the published values: Fs 39.85 against 54.61, Qes 0.215 against 0.25, Qms 6.935 against 14.91, Vas 161.94 against 64.84."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Precision Devices now publishes other values for this model than the older ones in the WinISD set. The older set is default because it is complete."
 }

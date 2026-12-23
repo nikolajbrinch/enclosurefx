@@ -2,16 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Precision Devices",
-  "model": "PD.123.ER",
-  "aliases": [],
+  "model": "PD.123ER",
+  "aliases": [
+    "PD.123.ER"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.bluearan.co.uk/index.php?product=Precision_Devices_PD_123ER_-_12_inch_400W_8_Ohm&id=PDIPD123ER8",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55.87",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.74",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.25",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "13.03"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "54.54",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530.93",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "58.92",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.73",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -90,7 +148,8 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.304800609601219"
-      }
+      },
+      "note": "Differs from the published values: Fs 60.5 against 55.87, Re 5.6 against 6.74, Qes 0.257 against 0.3, Qms 6.62 against 13.03, Vas 51 against 54.54, Mms 54.1 against 58.92."
     }
   ],
   "rejected": []

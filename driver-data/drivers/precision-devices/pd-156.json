@@ -8,10 +8,52 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.precision-devices.com/products/archived-products/pd-156/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50.25",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.69",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.45"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "93.4",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "8.1",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -88,8 +130,10 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.381000762001524"
-      }
+      },
+      "note": "Differs from the published values: Qms 6.94 against 7.45, Vas 120.17 against 93.4."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Precision Devices now publishes other values for this model than the older ones in the WinISD set. The older set is default because it is complete."
 }
