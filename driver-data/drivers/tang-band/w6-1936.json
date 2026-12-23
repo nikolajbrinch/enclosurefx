@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W6-1936",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/tangband_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.548",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.09"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "4.66",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "140",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "141.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.56",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

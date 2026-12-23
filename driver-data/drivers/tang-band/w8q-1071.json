@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W8Q-1071",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/tangband_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.177",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.01"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "41.19",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "333",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "101.39",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.07",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

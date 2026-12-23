@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W5-1685",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/tangband_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.042",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.33"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "12.76",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "94",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "10.98",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.72",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

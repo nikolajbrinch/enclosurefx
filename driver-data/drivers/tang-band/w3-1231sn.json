@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W3-1231SN",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/tangband_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "110",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.009",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.94"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "1.23",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "32",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.18",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
