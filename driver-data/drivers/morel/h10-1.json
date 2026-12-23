@@ -2,16 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Morel",
-  "model": "10.1",
-  "aliases": [],
+  "model": "H10.1",
+  "aliases": [
+    "10.1"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/pdf/MOREL%20woofer%20specs%202004.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.60",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.79",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.71"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "191.00",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "324",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "30.30",
+          "unit": "g"
+        }
+      },
+      "note": "Bl is left out. The sheet gives the same figure as for H8.1 (9.43), which does not fit the other values here."
+    },
     {
       "id": "winisd",
       "kind": "database",
