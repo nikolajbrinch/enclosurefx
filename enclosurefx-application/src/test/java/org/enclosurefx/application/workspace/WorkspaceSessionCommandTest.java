@@ -88,6 +88,46 @@ class WorkspaceSessionCommandTest {
   }
 
   @Test
+  void undoAndRedoRestoreCalculatedImpossiblePortLengthAndValidLength() {
+    var workspace = Workspace.create("Tuning history");
+    var original = LoudspeakerDesignFactory.create("Speaker");
+    var sealed = (SealedEnclosure) original.loudspeaker().enclosure();
+    var vented = new VentedEnclosure(
+        supplied(org.enclosurefx.domain.quantity.Volume.litres("60")),
+        sealed.losses(),
+        org.enclosurefx.domain.parameter.Parameters.missing(),
+        Port.emptyCircular().withGeometry(
+            new org.enclosurefx.domain.port.CircularPortGeometry(
+                supplied(org.enclosurefx.domain.quantity.Length.millimetres("100")))),
+        DesignDefaults.qp());
+    var design = original.withLoudspeaker(
+        original.loudspeaker().withEnclosure(vented));
+    workspace.addDesign(design);
+    var session = WorkspaceSession.create(workspace);
+
+    assertTrue(session.execute(new org.enclosurefx.application.command.UpdateTuningCommand(
+        design.id(), supplied(Frequency.hertz("35")))));
+    var valid = ((VentedEnclosure) session.workspace().designs().getFirst()
+        .loudspeaker().enclosure()).port().length();
+    assertTrue(org.enclosurefx.test.math.TestMath.EVALUATOR.apply(
+        valid.value().metres()).signum() > 0);
+
+    assertTrue(session.execute(new org.enclosurefx.application.command.UpdateTuningCommand(
+        design.id(), supplied(Frequency.hertz("180")))));
+    var invalid = ((VentedEnclosure) session.workspace().designs().getFirst()
+        .loudspeaker().enclosure()).port().length();
+    assertTrue(org.enclosurefx.test.math.TestMath.EVALUATOR.apply(
+        invalid.value().metres()).signum() < 0);
+
+    assertTrue(session.undo());
+    assertEquals(valid, ((VentedEnclosure) session.workspace().designs().getFirst()
+        .loudspeaker().enclosure()).port().length());
+    assertTrue(session.redo());
+    assertEquals(invalid, ((VentedEnclosure) session.workspace().designs().getFirst()
+        .loudspeaker().enclosure()).port().length());
+  }
+
+  @Test
   void firstCombinedModeSwitchSeedsEquivalentQbAsCalculatedAndIsOneUndoStep() {
     var workspace = Workspace.create("Test");
     var design = LoudspeakerDesignFactory.create("Speaker");

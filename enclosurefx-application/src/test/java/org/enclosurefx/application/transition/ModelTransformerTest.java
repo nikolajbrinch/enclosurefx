@@ -44,6 +44,27 @@ class ModelTransformerTest {
   }
 
   @Test
+  void impossibleTargetKeepsCalculatedNegativeLengthUntilRetuned() {
+    var d = design();
+    d = transformer.transform(new UpdateEnclosureVolumeCommand(
+        d.id(), supplied(Volume.litres("60"))), d);
+    d = transformer.transform(new UpdatePortDiameterCommand(
+        d.id(), supplied(Length.millimetres("100"))), d);
+
+    d = transformer.transform(new UpdateTuningCommand(
+        d.id(), supplied(Frequency.hertz("180"))), d);
+    assertInstanceOf(CalculatedValue.class, vented(d).port().length());
+    assertTrue(org.enclosurefx.test.math.TestMath.EVALUATOR.apply(
+        vented(d).port().length().value().metres()).signum() < 0);
+
+    d = transformer.transform(new UpdateTuningCommand(
+        d.id(), supplied(Frequency.hertz("35"))), d);
+    assertInstanceOf(CalculatedValue.class, vented(d).port().length());
+    assertTrue(org.enclosurefx.test.math.TestMath.EVALUATOR.apply(
+        vented(d).port().length().value().metres()).signum() > 0);
+  }
+
+  @Test
   void explicitPortLengthReplacesPreviouslySuppliedTuning() {
     var d = design();
     d = transformer.transform(new UpdateTuningCommand(d.id(), supplied(Frequency.hertz("60"))), d);
