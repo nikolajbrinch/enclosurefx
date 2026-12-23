@@ -2,16 +2,72 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "SEAS",
-  "model": "21 F-WBX",
-  "aliases": [],
+  "model": "21F-WBX",
+  "aliases": [
+    "21 F-WBX",
+    "21F-WBX/DD"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h183_h182_21f-wbx_and_dd.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.2"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "90",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "230",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "The datasheet states no Xmax. Xmax here is (winding height 12 mm - air gap 6 mm) / 2."
+    },
     {
       "id": "winisd",
       "kind": "database",

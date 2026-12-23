@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "10F-M",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h084_10f-m.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "180",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.9"
+        },
+        "qes": {
+          "value": "0.85"
+        },
+        "qts": {
+          "value": "0.58"
+        },
+        "vas": {
+          "value": "1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "40",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.65",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "3.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "The datasheet states no Xmax. Xmax here is (winding height 5.3 mm - air gap 4 mm) / 2."
+    }
+  ],
+  "rejected": []
+}

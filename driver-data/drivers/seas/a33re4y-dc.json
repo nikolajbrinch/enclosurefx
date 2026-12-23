@@ -2,16 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "SEAS",
-  "model": "A 33 RE4Y-DC",
-  "aliases": [],
+  "model": "A33RE4Y/DC",
+  "aliases": [
+    "A 33 RE4Y-DC"
+  ],
   "nominalImpedance": {
-    "value": "8",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h339_a33re4ydc.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.0",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.0"
+        },
+        "qes": {
+          "value": "0.30"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "302",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "550",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "9.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "The datasheet states no Xmax. Xmax here is (winding height 20 mm - air gap 10 mm) / 2. It gives the nominal impedance as 8/8 ohm, one value per coil."
+    },
     {
       "id": "winisd",
       "kind": "database",

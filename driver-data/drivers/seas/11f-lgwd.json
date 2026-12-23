@@ -2,16 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "SEAS",
-  "model": "11 F-LGWD",
-  "aliases": [],
+  "model": "11F-LGWD",
+  "aliases": [
+    "11 F-LGWD"
+  ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h185_11f-lgwd.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "110",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.1"
+        },
+        "qes": {
+          "value": "0.77"
+        },
+        "qts": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "55",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.65",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "3.2",
+          "unit": "Tm"
+        }
+      },
+      "note": "The datasheet states no Xmax. Xmax here is (winding height 5.3 mm - air gap 4 mm) / 2."
+    },
     {
       "id": "winisd",
       "kind": "database",

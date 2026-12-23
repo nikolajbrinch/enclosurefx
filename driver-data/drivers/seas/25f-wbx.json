@@ -2,16 +2,55 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "SEAS",
-  "model": "25 F-WBX",
-  "aliases": [],
+  "model": "25F-WBX",
+  "aliases": [
+    "25 F-WBX",
+    "25F-WBX/DD"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h157_and_h166_25f-wbx_and_dd_.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "sd": {
+          "value": "350",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "9.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "The datasheet states no Xmax. Xmax here is (winding height 14 mm - air gap 6 mm) / 2."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -96,5 +135,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "SEAS gives the winding height (14 mm) and air gap (6 mm), so Xmax is 4 mm. The WinISD values have no Xmax."
 }

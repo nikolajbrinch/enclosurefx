@@ -2,16 +2,50 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "SEAS",
-  "model": "25 F-WB",
-  "aliases": [],
+  "model": "25F-WB",
+  "aliases": [
+    "25 F-WB"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/from_the_70s_2.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "sd": {
+          "value": "350",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "7.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "The datasheet states no Xmax. Xmax here is (winding height 14 mm - air gap 6 mm) / 2. SEAS overview table, October 1977. It gives no Re, Q values or Vas."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -96,5 +130,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "SEAS gives the winding height (14 mm) and air gap (6 mm), so Xmax is 4 mm. The WinISD values have no Xmax."
 }

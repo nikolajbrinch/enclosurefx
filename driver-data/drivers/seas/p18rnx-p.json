@@ -8,10 +8,57 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.maronieaudio.com/item/spdrv/seasprst.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.18",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.52"
+        },
+        "vas": {
+          "value": "21",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "126",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "13.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
