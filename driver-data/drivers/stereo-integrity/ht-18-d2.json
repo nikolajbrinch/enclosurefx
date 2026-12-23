@@ -2,18 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Stereo Integrity",
-  "model": "HT 18 D2",
+  "model": "HT-18 D2",
   "aliases": [
-    "HT-18 D2"
+    "HT 18 D2"
   ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt-measurement",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.avsforum.com/threads/stereo-integritys-new-ht-subwoofer.1430438/",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "17",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.8"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "411.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1178.41",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "416",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "matt-measurement",
       "kind": "measurement",

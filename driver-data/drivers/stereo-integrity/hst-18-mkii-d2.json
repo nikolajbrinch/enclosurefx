@@ -5,13 +5,73 @@
   "model": "HST-18 mkII D2",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://gear.discogs.com/gear/55808-stereo-integrity-hst-18-mkii",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "15.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.0"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "307",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1178.39",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "38",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "712",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "27.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",

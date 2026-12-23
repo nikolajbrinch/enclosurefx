@@ -2,16 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Stereo Integrity",
-  "model": "HST18 D1",
-  "aliases": [],
+  "model": "HST-18 D1",
+  "aliases": [
+    "HST18 D1"
+  ],
   "nominalImpedance": {
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.avsforum.com/threads/please-welcome-back-the-stereo-integrity-hst-18.1657465/",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "17",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.78",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.9",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.66"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "283.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1140.09",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "522.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.22",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -23,6 +82,10 @@
         "file": "sources/matt/Stereo Integrity HST18 D1.wdr",
         "sidecar": "sources/matt/Stereo Integrity HST18 D1_meta.yml",
         "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
       },
       "parameters": {
         "qms": {
@@ -90,8 +153,10 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Mms 695 against 522.6."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Re, Le, Qms and Bl agree. The thread states a lower Mms (522.6 g against 695 g)."
 }

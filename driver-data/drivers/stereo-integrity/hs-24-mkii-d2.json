@@ -2,16 +2,78 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Stereo Integrity",
-  "model": "HS24 MKII D2",
-  "aliases": [],
+  "model": "HS-24 mkII D2",
+  "aliases": [
+    "HS24 MKII D2"
+  ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://gear.discogs.com/gear/55801-stereo-integrity-hs-24-mkii",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.0",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.6"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "488",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "2129.44",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "38",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "897",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "31.25",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",

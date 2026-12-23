@@ -2,16 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Stereo Integrity",
-  "model": "HST-11 MKII",
-  "aliases": [],
+  "model": "HST-11 mkII",
+  "aliases": [
+    "HST-11 MKII"
+  ],
   "nominalImpedance": {
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hometheatershack.com/threads/stereo-integrity-hst-11-12-15-and-18.90769/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "17.7",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.17"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "25.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "366.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "38",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "626",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.2",
+          "unit": "Tm"
+        }
+      },
+      "note": "The thread calls the driver HST-11."
+    },
     {
       "id": "matt",
       "kind": "database",

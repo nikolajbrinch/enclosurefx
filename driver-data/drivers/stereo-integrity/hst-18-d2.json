@@ -2,13 +2,15 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Stereo Integrity",
-  "model": "HT15 D2",
-  "aliases": [],
+  "model": "HST-18 D2",
+  "aliases": [
+    "HST18 D2"
+  ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "matt",
   "datasets": [
@@ -20,44 +22,44 @@
         "variant": "parstate",
         "version": null,
         "encoding": "ascii",
-        "file": "sources/matt/Stereo Integrity HT15 D2.wdr",
-        "sidecar": "sources/matt/Stereo Integrity HT15 D2_meta.yml",
+        "file": "sources/matt/Stereo Integrity HST18 D2.wdr",
+        "sidecar": "sources/matt/Stereo Integrity HST18 D2_meta.yml",
         "url": "https://www.avsforum.com/posts/55004700/"
       },
       "parameters": {
         "qms": {
-          "value": "6.3"
+          "value": "7.1"
         },
         "re": {
-          "value": "3.7",
+          "value": "3.9",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.0035",
+          "value": "0.004",
           "unit": "H"
         },
         "bl": {
-          "value": "18.9",
+          "value": "25.9",
           "unit": "Tm"
         },
         "mms": {
-          "value": "0.309",
+          "value": "0.693",
           "unit": "kg"
         },
         "cms": {
-          "value": "0.000239",
+          "value": "0.000135",
           "unit": "m/N"
         },
         "sd": {
-          "value": "0.0804",
+          "value": "0.117839",
           "unit": "m2"
         },
         "xmax": {
-          "value": "0.0225",
+          "value": "0.035",
           "unit": "m"
         },
         "pe": {
-          "value": "1000",
+          "value": "1500",
           "unit": "W"
         }
       },
@@ -70,22 +72,22 @@
       ],
       "extra": {
         "ProvidedBy": "Matt",
-        "DateAdded": "20140429",
-        "DateModified": "20140429",
+        "DateAdded": "20150917",
+        "DateModified": "20150917",
         "Znom": "6",
-        "SPL": "87.7595562050292",
-        "Vd": "0.001809",
-        "no": "0.00363503481511128",
-        "Dd": "0.319950714011873",
-        "EBP": "49.726001243642",
+        "SPL": "86.5728514620858",
+        "Vd": "0.004124365",
+        "no": "0.00276591035637628",
+        "Dd": "0.387346453077922",
+        "EBP": "39.5022486311741",
         "numVC": "1",
-        "SPLmax": "114.759556205029",
-        "SPLmaxLF": "105.713251917202",
-        "USPL": "91.1132676748451",
-        "gamma": "61.1650485436893",
-        "Rme": "96.5432432432432",
-        "Mpow": "9.82564212879969",
-        "Gloss": "0.0321880404066667",
+        "SPLmax": "115.333764052643",
+        "SPLmaxLF": "112.871622434211",
+        "USPL": "89.6979341023066",
+        "gamma": "37.3737373737374",
+        "Rme": "172.002564102564",
+        "Mpow": "13.1149748037335",
+        "Gloss": "0.02621317545",
         "VCCon": "1",
         "c": "343.68275625794",
         "roo": "1.20096171470853",
@@ -93,5 +95,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found. An independent measurement of the first version (data-bass.com) gives Fs 20.1 Hz, Mms 449.9 g and Bl 23.19 Tm."
 }

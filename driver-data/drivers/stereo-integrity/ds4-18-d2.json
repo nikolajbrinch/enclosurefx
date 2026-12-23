@@ -2,16 +2,78 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Stereo Integrity",
-  "model": "DS4-d2",
-  "aliases": [],
+  "model": "DS4-18 D2",
+  "aliases": [
+    "DS4-d2"
+  ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.avsforum.com/threads/stereo-integrity-ds4-18.2206417/",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18.7",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.52",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.19"
+        },
+        "qes": {
+          "value": "0.65"
+        },
+        "qts": {
+          "value": "0.50"
+        },
+        "vas": {
+          "value": "270",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1217.36",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "27",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "561.42",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.9",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
