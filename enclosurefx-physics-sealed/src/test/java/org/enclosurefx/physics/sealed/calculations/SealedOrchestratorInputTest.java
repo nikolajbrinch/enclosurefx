@@ -2,7 +2,11 @@ package org.enclosurefx.physics.sealed.calculations;
 
 import static org.enclosurefx.domain.parameter.Parameters.missing;
 import static org.enclosurefx.domain.parameter.Parameters.supplied;
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.math.MathContext;
 import java.util.List;
@@ -61,7 +65,6 @@ final class SealedOrchestratorInputTest {
         assertNull(result.power());
         assertNull(result.excursion());
         assertNull(result.spl());
-        
       }
     }
   }
