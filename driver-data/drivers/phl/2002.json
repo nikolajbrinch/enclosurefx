@@ -2,15 +2,72 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "PHL",
-  "model": "B20-2002",
+  "model": "2002",
   "aliases": [
-    "B20-2002 KT 30l"
+    "B20-2002 KT 30l",
+    "B20-2002"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/speakers/speaker-phl-audio-2002-8-ohm-8-inch.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "77",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.516",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.07"
+        },
+        "qes": {
+          "value": "0.61"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "sd": {
+          "value": "219",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "21",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "The dealer prints Vas 136 l, which does not fit its own Fs, Mms and Sd (about 14 l). Left out."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -82,7 +139,8 @@
         "USPL [dB]": "95",
         "BL²/Re": "16.61",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Fs 65 against 77, Qes 0.45 against 0.61, Qms 5 against 4.07, Xmax 5 against 5.5, Mms 18.3 against 21."
     },
     {
       "id": "klang-ton",
