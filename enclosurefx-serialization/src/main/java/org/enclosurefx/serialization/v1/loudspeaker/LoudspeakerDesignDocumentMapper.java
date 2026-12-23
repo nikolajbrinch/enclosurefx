@@ -4,9 +4,9 @@ import org.enclosurefx.domain.loudspeaker.LoudspeakerDesign;
 import org.enclosurefx.domain.loudspeaker.LoudspeakerDesignId;
 import org.enclosurefx.domain.signal.Signal;
 import org.enclosurefx.serialization.v1.filter.FilterEntryDocumentMapper;
-import org.enclosurefx.serialization.v1.math.ValueDocumentMapper;
-import org.enclosurefx.serialization.v1.parameters.ParameterValueDocumentMapper;
-import org.enclosurefx.serialization.v1.quantity.VoltageMapper;
+import org.enclosurefx.model.codec.v1.math.ValueDocumentMapper;
+import org.enclosurefx.model.codec.v1.parameters.ParameterValueDocumentMapper;
+import org.enclosurefx.model.codec.v1.quantity.VoltageMapper;
 
 public final class LoudspeakerDesignDocumentMapper {
 

@@ -3,9 +3,9 @@ package org.enclosurefx.serialization.v1.enclosure;
 import org.enclosurefx.domain.enclosure.EnclosureLosses;
 import org.enclosurefx.domain.enclosure.EnclosureLossMode;
 import org.enclosurefx.domain.parameter.Parameters;
-import org.enclosurefx.serialization.v1.math.ValueDocumentMapper;
-import org.enclosurefx.serialization.v1.parameters.ParameterValueDocumentMapper;
-import org.enclosurefx.serialization.v1.quantity.QFactorMapper;
+import org.enclosurefx.model.codec.v1.math.ValueDocumentMapper;
+import org.enclosurefx.model.codec.v1.parameters.ParameterValueDocumentMapper;
+import org.enclosurefx.model.codec.v1.quantity.QFactorMapper;
 
 public class EnclosureLossesDocumentMapper {
 

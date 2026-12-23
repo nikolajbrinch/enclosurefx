@@ -2,6 +2,7 @@ package org.enclosurefx.serialization.v1.driver;
 
 import org.enclosurefx.domain.loudspeaker.DriverId;
 import org.enclosurefx.domain.loudspeaker.DriverSelection;
+import org.enclosurefx.model.codec.v1.driver.DriverDocumentMapper;
 
 public final class DriverSelectionDocumentMapper {
 

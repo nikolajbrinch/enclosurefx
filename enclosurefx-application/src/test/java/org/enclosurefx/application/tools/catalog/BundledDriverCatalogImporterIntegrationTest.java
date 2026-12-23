@@ -16,9 +16,7 @@ import org.enclosurefx.domain.loudspeaker.DriverId;
 import org.enclosurefx.application.services.DriverService;
 import org.enclosurefx.persistence.v1.V1DatabaseInitializer;
 import org.enclosurefx.persistence.v1.repositories.V1RepositoryFactory;
-import org.enclosurefx.serialization.v1.catalog.BundledDriverCatalogDocument;
-import org.enclosurefx.serialization.v1.catalog.DriverCatalogEntryMapperFactory;
-import org.enclosurefx.serialization.v1.serialization.ObjectMapperFactory;
+import org.enclosurefx.catalog.v1.DriverCatalogCodec;
 import org.enclosurefx.test.domain.TestDrivers;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -54,11 +52,8 @@ class BundledDriverCatalogImporterIntegrationTest {
   }
 
   private void importCatalog(List<DriverCatalogEntry> entries) throws Exception {
-    var mapper = DriverCatalogEntryMapperFactory.create();
-    var document = new BundledDriverCatalogDocument("enclosurefx-driver-catalog", 1,
-        entries.stream().map(mapper::toDocument).toList());
     var output = new ByteArrayOutputStream();
-    ObjectMapperFactory.create().writeValue(output, document);
+    new DriverCatalogCodec().write(output, entries);
     var importer = new BundledDriverCatalogImporter(repository);
     importer.importFrom(new ByteArrayInputStream(output.toByteArray()));
   }

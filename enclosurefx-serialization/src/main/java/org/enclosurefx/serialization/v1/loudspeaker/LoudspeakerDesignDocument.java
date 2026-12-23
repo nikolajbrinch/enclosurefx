@@ -3,7 +3,7 @@ package org.enclosurefx.serialization.v1.loudspeaker;
 import java.util.List;
 import java.util.UUID;
 import org.enclosurefx.serialization.v1.filter.FilterEntryDocument;
-import org.enclosurefx.serialization.v1.parameters.ParameterValueDocument;
+import org.enclosurefx.model.codec.v1.parameters.ParameterValueDocument;
 
 public record LoudspeakerDesignDocument(
     UUID id,

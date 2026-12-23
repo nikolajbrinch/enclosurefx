@@ -7,7 +7,6 @@ module org.enclosurefx.catalog.generator {
   requires org.enclosurefx.math;
   requires org.enclosurefx.persistence;
   requires org.enclosurefx.persistence.v1;
-  requires org.enclosurefx.serialization;
-  requires tools.jackson.databind;
+  requires org.enclosurefx.catalog;
   exports org.enclosurefx.catalog.generator;
 }

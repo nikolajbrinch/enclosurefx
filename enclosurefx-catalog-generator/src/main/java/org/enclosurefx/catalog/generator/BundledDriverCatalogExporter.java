@@ -9,19 +9,13 @@ import javax.sql.DataSource;
 import java.io.OutputStream;
 import java.nio.file.Path;
 import java.util.zip.GZIPOutputStream;
+import org.enclosurefx.catalog.v1.DriverCatalogCodec;
 import org.enclosurefx.application.services.DriverService;
 import org.enclosurefx.domain.catalog.DriverSource;
 import org.enclosurefx.persistence.v1.V1DatabaseInitializer;
 import org.enclosurefx.persistence.v1.repositories.V1RepositoryFactory;
-import org.enclosurefx.serialization.v1.serialization.ObjectMapperFactory;
-import org.enclosurefx.serialization.v1.catalog.BundledDriverCatalogDocument;
-import org.enclosurefx.serialization.v1.catalog.DriverCatalogEntryMapperFactory;
-import tools.jackson.databind.ObjectMapper;
 
 public final class BundledDriverCatalogExporter {
-
-  private static final String FORMAT = "enclosurefx-driver-catalog";
-  private static final int VERSION = 1;
 
   public static void main(String[] args)
       throws Exception {
@@ -42,7 +36,6 @@ public final class BundledDriverCatalogExporter {
 
 
 
-      var entryMapper = DriverCatalogEntryMapperFactory.create();
       var repositories = new V1RepositoryFactory(dataSource);
 
       var driverService = new DriverService(
@@ -67,27 +60,13 @@ public final class BundledDriverCatalogExporter {
                         )
                     );
 
-                return entryMapper.toDocument(entry);
+                return entry;
               })
               .toList();
 
-      var catalog =
-          new BundledDriverCatalogDocument(
-              FORMAT,
-              VERSION,
-              drivers
-          );
-
-      ObjectMapper objectMapper =
-          ObjectMapperFactory.create();
-
-      try (
-          OutputStream gzipOut = new GZIPOutputStream(new FileOutputStream(
-              output.toFile()
-          ))) {
-        objectMapper
-            .writerWithDefaultPrettyPrinter()
-            .writeValue(gzipOut, catalog);
+      try (OutputStream gzipOut = new GZIPOutputStream(
+          new FileOutputStream(output.toFile()))) {
+        new DriverCatalogCodec().write(gzipOut, drivers);
       }
 
       System.out.println(
