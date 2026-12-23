@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PRV Audio",
+  "model": "15SW2000-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://prvaudio.com/products/15sw2000-4/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.94",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "17.11"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "84.43",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "935",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.50",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "167.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.19",
+          "unit": "Tm"
+        }
+      },
+      "note": "PRV calculates Xmax as (winding depth - gap depth) / 2 + gap depth / 4."
+    }
+  ],
+  "rejected": []
+}

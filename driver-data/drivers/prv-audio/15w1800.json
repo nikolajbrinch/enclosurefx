@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PRV Audio",
+  "model": "15W1800",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://prvaudio.com/products/15w1800/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.50",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "14.60"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "100.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "962",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.50",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "159.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23.16",
+          "unit": "Tm"
+        }
+      },
+      "note": "PRV calculates Xmax as (winding depth - gap depth) / 2 + gap depth / 4."
+    }
+  ],
+  "rejected": []
+}

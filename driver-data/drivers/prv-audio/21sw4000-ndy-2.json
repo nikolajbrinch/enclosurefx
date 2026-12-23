@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PRV Audio",
+  "model": "21SW4000-NDY-2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/294-2765--prv-audio-21sw4000-ndy-2-specifications.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.14",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "12.33"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "284.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1924",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "15.00",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "485.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "24.36",
+          "unit": "Tm"
+        }
+      },
+      "note": "PRV calculates Xmax as (winding depth - gap depth) / 2 + gap depth / 4."
+    }
+  ],
+  "rejected": []
+}

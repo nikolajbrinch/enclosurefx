@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PRV Audio",
+  "model": "15SW2000",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://prvaudio.com/products/15sw2000-15-inch-pro-audio-subwoofer/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52.9",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.51",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "16.54"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "qts": {
+          "value": "0.55"
+        },
+        "vas": {
+          "value": "61.53",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "908",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.50",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "169.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23.19",
+          "unit": "Tm"
+        }
+      },
+      "note": "PRV calculates Xmax as (winding depth - gap depth) / 2 + gap depth / 4."
+    }
+  ],
+  "rejected": []
+}

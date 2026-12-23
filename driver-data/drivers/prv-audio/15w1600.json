@@ -8,10 +8,67 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://prvaudio.com/products/15w1600/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "53.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.78",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "13.77"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "91.19",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "984",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "130.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "24.13",
+          "unit": "Tm"
+        }
+      },
+      "note": "PRV calculates Xmax as (winding depth - gap depth) / 2 + gap depth / 4."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -85,7 +142,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECENNNEENCEECCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Re 5.2 against 5.8, Qes 0.5353 against 0.44, Qms 9.2 against 13.77, Sd 883 against 984, Xmax 7.6 against 7, Mms 105 against 130.8, Bl 13.5 against 24.13."
     }
   ],
   "rejected": []
