@@ -4,11 +4,62 @@
   "manufacturer": "PHL",
   "model": "6031M",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.phlaudio.com/fileadmin/user_upload/phl_audio/6031M_SpecSheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.060",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.10"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "124",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "892",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.5",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -86,7 +137,8 @@
         "USPL [dB]": "98.7",
         "BL²/Re": "150.18",
         "Updated": "2024-04-20/Kimmo Saunisto"
-      }
+      },
+      "note": "Differs from the published values: Fs 41 against 39."
     }
   ],
   "rejected": []
