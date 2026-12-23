@@ -8,10 +8,40 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://audio.manualsonline.com/manuals/mfg/infinity/10_subwoofer.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.80",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "8.08"
+        },
+        "qes": {
+          "value": "0.20"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

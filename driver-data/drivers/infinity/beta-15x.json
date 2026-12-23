@@ -8,10 +8,55 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://support.infinityspeakers.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf4f857fb/pdfs/BETA%2015X%20(FIFTEEN)%5EINF%5Ees%5E%5E%5E%5E.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "re": {
+          "value": "3.21",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.08",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.82"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "287.90",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "829.00",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "16.48",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

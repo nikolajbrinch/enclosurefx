@@ -8,10 +8,51 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw49935aed/pdfs/BETA%2012%20(TWELVE)%5EINF%5Eom%5E%5E%5E%5E.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.80",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.88"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "158.00",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "10.00",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
