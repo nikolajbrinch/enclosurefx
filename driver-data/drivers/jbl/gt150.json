@@ -8,10 +8,43 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw57de35d6/pdfs/GRAND%20TOURING%20GT%20150%5EJBL%5Ees%5E%5E%5E%5E.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.36",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.35"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "mms": {
+          "value": "245.80",
+          "unit": "g"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

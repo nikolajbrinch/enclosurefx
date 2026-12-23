@@ -2,16 +2,47 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "JBL",
-  "model": "10GTI",
-  "aliases": [],
+  "model": "W10GTi",
+  "aliases": [
+    "10GTI"
+  ],
   "nominalImpedance": {
-    "value": "4",
+    "value": "3",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3db53248/pdfs/W10GTI,W10GTI%20II%5EJBL%5Ees%5Esound%20quality%5E%5E%5E.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "qms": {
+          "value": "7.67"
+        },
+        "qes": {
+          "value": "0.56"
+        },
+        "qts": {
+          "value": "0.52"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -21,6 +52,10 @@
         "version": null,
         "encoding": "ascii",
         "file": "sources/winisd/JBL 10GTI.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {
