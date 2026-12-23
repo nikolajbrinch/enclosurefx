@@ -2,13 +2,41 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Focal",
-  "model": "5N 412 DBL",
+  "model": "5 V 412 DBL",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "conflict",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": null,
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.selfmadehifi.de/tsp/para_f.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.183"
+        },
+        "vas": {
+          "value": "18.2",
+          "unit": "l"
+        }
+      },
+      "note": "The table lists only Fs, Qts and Vas."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -20,25 +48,25 @@
         "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
         "record": {
           "manufacturer": "Focal",
-          "model": "5N 412 DBL"
+          "model": "5 V 412 DBL"
         }
       },
       "parameters": {
         "fs": {
-          "value": "38.8",
+          "value": "40.3",
           "unit": "Hz"
         },
         "qms": {
-          "value": "2.61"
+          "value": "2.39"
         },
         "qes": {
-          "value": "0.22"
+          "value": "1.98"
         },
         "qts": {
-          "value": "0.21"
+          "value": "1.08"
         },
         "vas": {
-          "value": "17.18",
+          "value": "18.18",
           "unit": "l"
         },
         "re": {
@@ -50,19 +78,19 @@
           "unit": "mH"
         },
         "bl": {
-          "value": "5.82",
+          "value": "1.87",
           "unit": "Tm"
         },
         "mms": {
-          "value": "10.4",
+          "value": "9.1",
           "unit": "g"
         },
         "cms": {
-          "value": "1.6",
+          "value": "1.7",
           "unit": "mm/N"
         },
         "rms": {
-          "value": "0.97",
+          "value": "0.96",
           "unit": "kg/s"
         },
         "sd": {
@@ -80,10 +108,11 @@
       },
       "extra": {
         "Size [in]": "5",
-        "USPL [dB]": "92.9",
-        "BL²/Re": "11.29"
+        "USPL [dB]": "84",
+        "BL²/Re": "1.17"
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "VituixCAD gives Qes 1.98 and Qts 1.08. The table gives Qts 0.183, which corresponds to Qes 0.198. The decimal point in VituixCAD is probably misplaced, but no complete source confirms it."
 }

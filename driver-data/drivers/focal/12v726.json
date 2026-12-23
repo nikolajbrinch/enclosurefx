@@ -1,0 +1,120 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Focal",
+  "model": "12 V 726",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://groups.google.com/g/rec.audio.tech/c/wv7ip1KrM8I/m/MJGyppUDE-sJ",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.318"
+        },
+        "vas": {
+          "value": "330",
+          "unit": "l"
+        }
+      },
+      "note": "The list gives Vas as 11.65 cubic feet, which is 330 l. It contains Fs, Vas, Qts and Xmax."
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Focal",
+          "model": "12 V 726"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.71"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "330.48",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.24",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "12.23",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "75.22",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.9",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.33",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "511",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "91.1",
+        "BL²/Re": "24.12"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "A 1990s driver list (rec.audio.tech) gives an Xmax of 0.35 in, and its Focal values are otherwise peak to peak, which means 4.4 mm one way. The stored Xmax of 9 mm is probably the peak-to-peak value."
+}

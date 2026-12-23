@@ -2,13 +2,67 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Focal",
-  "model": "10V 516 (J)",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "model": "10 V 516 J",
+  "aliases": [
+    "10V 516 (J)"
+  ],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://techtalk.parts-express.com/forum/tech-talk-forum/38416-focal-10v516-woofer",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.714"
+        },
+        "qes": {
+          "value": "0.411"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "180",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "360",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.75",
+          "unit": "mm"
+        }
+      },
+      "note": "A forum user copied these values from an older Focal catalogue. The catalogue gives Xmax as 7.5 mm, which is peak to peak like the other Focal values of that time."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -82,8 +136,10 @@
         "Size [in]": "10",
         "USPL [dB]": "91.6",
         "BL²/Re": "21.2"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.34 against 0.411, Qms 6.38 against 7.714."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "A separate driver list (rec.audio.tech) also gives Qts 0.39, Fs 22 Hz and Vas 180 l."
 }

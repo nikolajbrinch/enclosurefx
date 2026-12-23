@@ -2,16 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Focal",
-  "model": "Audiom 11WX",
-  "aliases": [],
+  "model": "Audiom 11 WX",
+  "aliases": [
+    "Audiom 11WX"
+  ],
   "nominalImpedance": {
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://site.diy-loudspeakers.com/images/datasheets/loudspeakers/focal/recent_focal_drivers/FOCAL_WOOFER_AUDIOM_11WX.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.55",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.42",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.55"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "42.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "67.18",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.56",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

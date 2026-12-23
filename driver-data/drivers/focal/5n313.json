@@ -2,13 +2,43 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Focal",
-  "model": "6 V 415",
+  "model": "5 N 313",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.selfmadehifi.de/tsp/para_f.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "51",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.249"
+        },
+        "vas": {
+          "value": "14.4",
+          "unit": "l"
+        }
+      },
+      "note": "The table lists only Fs, Qts and Vas."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -20,69 +50,68 @@
         "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
         "record": {
           "manufacturer": "Focal",
-          "model": "6 V 415"
+          "model": "5 N 313"
         }
       },
       "parameters": {
         "fs": {
-          "value": "39.8",
+          "value": "52",
           "unit": "Hz"
         },
         "qms": {
-          "value": "2.59"
+          "value": "2.23"
         },
         "qes": {
-          "value": "0.32"
+          "value": "0.28"
         },
         "qts": {
-          "value": "0.29"
+          "value": "0.25"
         },
         "vas": {
-          "value": "25.5",
+          "value": "14.38",
           "unit": "l"
         },
         "re": {
-          "value": "7.8",
+          "value": "5.3",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.85",
+          "value": "0.45",
           "unit": "mH"
         },
         "bl": {
-          "value": "9.12",
+          "value": "6.53",
           "unit": "Tm"
         },
         "mms": {
-          "value": "13.72",
+          "value": "6.9",
           "unit": "g"
         },
         "cms": {
-          "value": "1.2",
+          "value": "1.4",
           "unit": "mm/N"
         },
         "rms": {
-          "value": "1.32",
+          "value": "1.01",
           "unit": "kg/s"
         },
         "sd": {
-          "value": "125",
+          "value": "87",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "5.3",
+          "value": "1",
           "unit": "mm"
         },
         "pe": {
-          "value": "115",
+          "value": "40",
           "unit": "W"
         }
       },
       "extra": {
-        "Type": "W",
-        "Size [in]": "6.5",
-        "USPL [dB]": "89.1",
-        "BL²/Re": "10.66"
+        "Size [in]": "5",
+        "USPL [dB]": "92.4",
+        "BL²/Re": "8.05"
       }
     }
   ],

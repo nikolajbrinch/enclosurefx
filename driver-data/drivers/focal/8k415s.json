@@ -1,0 +1,121 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Focal",
+  "model": "8 K 415 S",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.selfmadehifi.de/tsp/para_f.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.245"
+        },
+        "vas": {
+          "value": "168.7",
+          "unit": "l"
+        }
+      },
+      "note": "The table lists only Fs, Qts and Vas."
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Focal",
+          "model": "8 K 415 S"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.07"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "168.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "7.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.85",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "9.36",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "22.21",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "2.4",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.59",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "222",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "90.1",
+        "BL²/Re": "11.23"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "A 1990s driver list (rec.audio.tech) gives an Xmax of 0.21 in, and its Focal values are otherwise peak to peak, which means 2.7 mm one way. The stored Xmax of 5.3 mm is probably the peak-to-peak value."
+}
