@@ -1,8 +1,8 @@
 {
   "format": "enclosurefx-driver",
   "version": 1,
-  "manufacturer": "Vifa",
-  "model": "WR 165",
+  "manufacturer": "Peerless",
+  "model": "WR 130",
   "aliases": [],
   "nominalImpedance": {
     "value": "8",
@@ -20,56 +20,52 @@
         "variant": "plain",
         "version": null,
         "encoding": "ascii",
-        "file": "sources/winisd/Vifa WR 165.wdr"
+        "file": "sources/winisd/Vifa WR 130.wdr"
       },
       "parameters": {
         "fs": {
-          "value": "36.2",
+          "value": "54.9",
           "unit": "Hz"
         },
         "qms": {
-          "value": "1.55"
+          "value": "2.07"
         },
         "qes": {
-          "value": "0.35"
+          "value": "0.55"
         },
         "qts": {
-          "value": "0.286"
+          "value": "0.435"
         },
         "vas": {
-          "value": "0.0322",
+          "value": "0.011",
           "unit": "m3"
         },
         "re": {
-          "value": "6.3",
+          "value": "6.1",
           "unit": "ohm"
         },
-        "le": {
-          "value": "0.0012",
-          "unit": "H"
-        },
         "bl": {
-          "value": "7.67581",
+          "value": "5.47327",
           "unit": "Tm"
         },
         "mms": {
-          "value": "0.0144",
+          "value": "0.0078",
           "unit": "kg"
         },
         "cms": {
-          "value": "0.0013432",
+          "value": "0.0010733",
           "unit": "m/N"
         },
         "rms": {
-          "value": "2.11176",
+          "value": "1.30484",
           "unit": "kg/s"
         },
         "sd": {
-          "value": "0.013",
+          "value": "0.0085",
           "unit": "m2"
         },
         "pe": {
-          "value": "150",
+          "value": "100",
           "unit": "W"
         }
       },
@@ -78,20 +74,21 @@
         "DateAdded": "20040408",
         "DateModified": "20040408",
         "Znom": "8",
-        "SPL": "88.43",
-        "no": "0.004244",
-        "Dd": "0.128778257556515",
-        "EBP": "103.43",
+        "SPL": "87.23",
+        "no": "0.003218",
+        "Dd": "0.104140208280417",
+        "EBP": "99.82",
         "numVC": "1",
-        "SPLmax": "107.19",
-        "USPL": "89.47",
-        "gamma": "533.38005",
-        "Rme": "9.35207",
-        "Mpow": "3.05812",
+        "SPLmax": "104.23",
+        "USPL": "88.41",
+        "gamma": "698.99261",
+        "Rme": "4.91093",
+        "Mpow": "2.21606",
         "c": "343.68",
         "roo": "1.20095"
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "WinISD lists this driver under Vifa. The model name belongs to Peerless."
 }

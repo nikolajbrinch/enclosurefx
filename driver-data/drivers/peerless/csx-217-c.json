@@ -1,17 +1,65 @@
 {
   "format": "enclosurefx-driver",
   "version": 1,
-  "manufacturer": "Vifa",
+  "manufacturer": "Peerless",
   "model": "CSX 217 C",
   "aliases": [],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "850519",
+      "url": "https://madisound.com/pdf/peerless/850519.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/pdf/peerless/850519.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.57"
+        },
+        "qes": {
+          "value": "0.50"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "mms": {
+          "value": "31",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -90,8 +138,10 @@
         "Mpow": "3.79837",
         "c": "343.68",
         "roo": "1.20095"
-      }
+      },
+      "note": "Differs from the published values: Mms 32.6 against 31."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "WinISD lists this driver under Vifa. The data sheet shows that it is a Peerless driver."
 }

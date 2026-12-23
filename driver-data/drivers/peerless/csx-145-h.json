@@ -1,17 +1,69 @@
 {
   "format": "enclosurefx-driver",
   "version": 1,
-  "manufacturer": "Vifa",
+  "manufacturer": "Peerless",
   "model": "CSX 145 H",
   "aliases": [],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.diyparadiso.com/datasheets/speaker/peerless/csx%20145h.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48.0",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.9",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.78"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "12.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "91",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "10.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.6",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -93,5 +145,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "WinISD lists this driver under Vifa. The data sheet shows that it is a Peerless driver."
 }

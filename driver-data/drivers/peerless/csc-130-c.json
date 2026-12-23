@@ -1,8 +1,8 @@
 {
   "format": "enclosurefx-driver",
   "version": 1,
-  "manufacturer": "Vifa",
-  "model": "CSX 130 C",
+  "manufacturer": "Peerless",
+  "model": "CSC 130 C",
   "aliases": [],
   "nominalImpedance": {
     "value": "4",
@@ -20,48 +20,48 @@
         "variant": "plain",
         "version": null,
         "encoding": "ascii",
-        "file": "sources/winisd/Vifa CSX 130 C.wdr"
+        "file": "sources/winisd/Vifa CSC 130 C.wdr"
       },
       "parameters": {
         "fs": {
-          "value": "64.6",
+          "value": "92.3",
           "unit": "Hz"
         },
         "qms": {
-          "value": "2.6"
+          "value": "2.99"
         },
         "qes": {
-          "value": "0.47"
+          "value": "0.65"
         },
         "qts": {
-          "value": "0.398"
+          "value": "0.534"
         },
         "vas": {
-          "value": "0.0066",
+          "value": "0.0037",
           "unit": "m3"
         },
         "re": {
-          "value": "3.7",
+          "value": "3.3",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.0005",
+          "value": "0.0006",
           "unit": "H"
         },
         "bl": {
-          "value": "5.87532",
+          "value": "5.2719",
           "unit": "Tm"
         },
         "mms": {
-          "value": "0.0108",
+          "value": "0.0094",
           "unit": "kg"
         },
         "cms": {
-          "value": "0.0005619",
+          "value": "0.000315",
           "unit": "m/N"
         },
         "rms": {
-          "value": "1.6865",
+          "value": "1.83089",
           "unit": "kg/s"
         },
         "sd": {
@@ -78,20 +78,21 @@
         "DateAdded": "20040408",
         "DateModified": "20040408",
         "Znom": "4",
-        "SPL": "87.81",
-        "no": "0.003682",
+        "SPL": "88.54",
+        "no": "0.004353",
         "Dd": "0.107696215392431",
-        "EBP": "137.45",
+        "EBP": "142",
         "numVC": "1",
-        "SPLmax": "105.22",
-        "USPL": "91.17",
-        "gamma": "543.85655",
-        "Rme": "9.32958",
-        "Mpow": "3.05444",
+        "SPLmax": "105.95",
+        "USPL": "92.39",
+        "gamma": "558.48999",
+        "Rme": "8.42208",
+        "Mpow": "2.90208",
         "c": "343.68",
         "roo": "1.20095"
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "WinISD lists this driver under Vifa. The model name belongs to Peerless."
 }

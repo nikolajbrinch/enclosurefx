@@ -1,17 +1,77 @@
 {
   "format": "enclosurefx-driver",
   "version": 1,
-  "manufacturer": "Vifa",
+  "manufacturer": "Peerless",
   "model": "CSX 165 C",
   "aliases": [],
   "nominalImpedance": {
-    "value": "8",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "850518",
+      "url": "https://www.yumpu.com/en/document/view/47038914/peerless-data-sheet-madisound",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.yumpu.com/en/document/view/47038914/peerless-data-sheet-madisound",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.07"
+        },
+        "qes": {
+          "value": "0.54"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "14.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "143",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "17.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.2",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -89,5 +149,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "WinISD lists this driver under Vifa and as 8 ohm. The data sheet shows that it is a 4 ohm Peerless driver."
 }
