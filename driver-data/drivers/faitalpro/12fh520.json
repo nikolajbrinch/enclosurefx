@@ -8,10 +8,50 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/en/products/LF_Loudspeakers/product_details/index.php?id=151050110",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.30"
+        },
+        "qms": {
+          "value": "11.1"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "73.7",
+          "unit": "l"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -89,7 +129,8 @@
         "BL²/Re": "58.68",
         "Revision": "June 17th, 2018",
         "Updated": "2018-06-17/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Vas 64.2 against 73.7."
     },
     {
       "id": "matt",
@@ -240,5 +281,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Vas on the current page is larger than in the 2018 data, which matches the larger Sd the manufacturer now uses. The complete current set has not been read, so the 2018 data is used."
 }
