@@ -10,10 +10,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.diyparadiso.com/datasheets/speaker/beyma/15g350.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.7"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.262"
+        },
+        "vas": {
+          "value": "312.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "830",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "76",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -87,7 +143,8 @@
         "Size [in]": "15",
         "USPL [dB]": "99",
         "BL²/Re": "49.17"
-      }
+      },
+      "note": "Differs from the published values: Fs 34 against 32, Re 6.3 against 5.7, Qes 0.3 against 0.27, Qms 12.78 against 8.7, Mms 69.98 against 76."
     },
     {
       "id": "winisd",
@@ -177,7 +234,8 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.388"
-      }
+      },
+      "note": "Differs from the published values: Fs 34 against 32, Re 6.3 against 5.7, Qes 0.304 against 0.27, Qms 12.78 against 8.7, Mms 70.9 against 76."
     }
   ],
   "rejected": []
