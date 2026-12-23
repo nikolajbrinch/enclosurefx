@@ -3,7 +3,9 @@
   "version": 1,
   "manufacturer": "Fane",
   "model": "Colossus 18XB",
-  "aliases": [],
+  "aliases": [
+    "18XB"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
@@ -157,6 +159,82 @@
         "Outer": "0.485140970281941"
       },
       "note": "Close to the datasheet; probably an older edition."
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fane",
+          "model": "18XB"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.28"
+        },
+        "qes": {
+          "value": "0.15"
+        },
+        "qts": {
+          "value": "0.14"
+        },
+        "vas": {
+          "value": "226",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.25",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "41",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "190.05",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.12",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "17.23",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "1145",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "18",
+        "USPL [dB]": "100.2",
+        "BL²/Re": "258.62"
+      },
+      "note": "Listed in VituixCAD as 18XB. Fs, Re and Vas agree with the Colossus 18XB, but Qes 0.15, Qms 2.28, Bl 41 Tm and Xmax 5.6 mm do not."
     }
   ],
   "rejected": [
