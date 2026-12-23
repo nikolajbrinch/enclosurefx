@@ -10,58 +10,38 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "dealer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "database",
-      "kind": "database",
+      "id": "dealer-price-list",
+      "kind": "dealer",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "url": "http://www.geocities.ws/pd071/audax.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
         "fs": {
-          "value": "80.0",
+          "value": "80",
           "unit": "Hz"
         },
+        "qts": {
+          "value": "0.60"
+        },
         "vas": {
-          "value": "19.0",
+          "value": "1.9",
           "unit": "l"
-        },
-        "re": {
-          "value": "5.90",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "2.480"
-        },
-        "qes": {
-          "value": "0.790"
-        },
-        "sd": {
-          "value": "29.0",
-          "unit": "cm2"
-        },
-        "le": {
-          "value": "0.21",
-          "unit": "mH"
         },
         "xmax": {
           "value": "1.5",
           "unit": "mm"
         }
       },
-      "note": "Vas 19 l is a decimal-point error; Fs, Sd and the other values match 1.9 l.",
-      "calculatedInSource": [
-        "qts",
-        "mms",
-        "bl"
-      ]
+      "note": "Copy of a dealer price list for Audax. States only these values."
     },
     {
       "id": "vituixcad",

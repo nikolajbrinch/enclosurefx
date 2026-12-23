@@ -10,58 +10,63 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "dealer",
-    "database"
+    "dealer"
   ],
-  "default": "database",
+  "default": "dealer-catalogue",
   "datasets": [
     {
-      "id": "database",
-      "kind": "database",
+      "id": "dealer-catalogue",
+      "kind": "dealer",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "url": "https://madisound.com/pdf/audaxcatalog.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
         "fs": {
-          "value": "31.0",
+          "value": "31",
           "unit": "Hz"
         },
-        "vas": {
-          "value": "83.0",
-          "unit": "l"
-        },
         "re": {
-          "value": "6.50",
+          "value": "6.5",
           "unit": "ohm"
-        },
-        "qms": {
-          "value": "5.170"
-        },
-        "qes": {
-          "value": "0.420"
-        },
-        "sd": {
-          "value": "232.0",
-          "unit": "cm2"
         },
         "le": {
           "value": "0.42",
           "unit": "mH"
         },
+        "qms": {
+          "value": "5.17"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "mms": {
+          "value": "23.5",
+          "unit": "g"
+        },
+        "sd": {
+          "value": "232",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        },
+        "vas": {
+          "value": "83.1",
+          "unit": "l"
+        },
         "xmax": {
-          "value": "4.2",
+          "value": "4.15",
           "unit": "mm"
         }
-      },
-      "calculatedInSource": [
-        "qts",
-        "mms",
-        "bl"
-      ]
+      }
     },
     {
       "id": "dealer",

@@ -10,8 +10,7 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "dealer",
-    "database"
+    "dealer"
   ],
   "default": "vituixcad",
   "datasets": [
@@ -137,103 +136,6 @@
         "BL²/Re": "56.8",
         "Updated": "2017-07-01/Data import"
       }
-    },
-    {
-      "id": "database",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "26.0",
-          "unit": "Hz"
-        },
-        "vas": {
-          "value": "208.0",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.00",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "6.100"
-        },
-        "qes": {
-          "value": "0.210"
-        },
-        "sd": {
-          "value": "538.0",
-          "unit": "cm2"
-        },
-        "le": {
-          "value": "0.38",
-          "unit": "mH"
-        },
-        "xmax": {
-          "value": "4.0",
-          "unit": "mm"
-        }
-      },
-      "calculatedInSource": [
-        "qts",
-        "mms",
-        "bl"
-      ]
-    },
-    {
-      "id": "database-old",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "28.0",
-          "unit": "Hz"
-        },
-        "vas": {
-          "value": "264.0",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.80",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "6.690"
-        },
-        "qes": {
-          "value": "0.280"
-        },
-        "sd": {
-          "value": "538.0",
-          "unit": "cm2"
-        },
-        "le": {
-          "value": "0.38",
-          "unit": "mH"
-        },
-        "xmax": {
-          "value": "4.0",
-          "unit": "mm"
-        }
-      },
-      "note": "Older edition, also listed by TLHP.",
-      "calculatedInSource": [
-        "qts",
-        "mms",
-        "bl"
-      ]
     }
   ],
   "rejected": []

@@ -10,8 +10,7 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "dealer",
-    "database"
+    "dealer"
   ],
   "default": "vituixcad",
   "datasets": [
@@ -121,50 +120,6 @@
         "BL²/Re": "34.06",
         "Updated": "2017-07-01/Data import"
       }
-    },
-    {
-      "id": "database",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "25.0",
-          "unit": "Hz"
-        },
-        "vas": {
-          "value": "112.0",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.20",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "8.100"
-        },
-        "qes": {
-          "value": "0.270"
-        },
-        "sd": {
-          "value": "340.0",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5.0",
-          "unit": "mm"
-        }
-      },
-      "calculatedInSource": [
-        "qts",
-        "mms",
-        "bl"
-      ]
     }
   ],
   "rejected": []

@@ -10,57 +10,38 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "dealer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "database",
-      "kind": "database",
+      "id": "dealer-price-list",
+      "kind": "dealer",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "url": "http://www.geocities.ws/pd071/audax.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
         "fs": {
-          "value": "41.0",
+          "value": "41",
           "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.23"
         },
         "vas": {
           "value": "23.1",
           "unit": "l"
-        },
-        "re": {
-          "value": "6.20",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "3.240"
-        },
-        "qes": {
-          "value": "0.250"
-        },
-        "sd": {
-          "value": "85.2",
-          "unit": "cm2"
-        },
-        "le": {
-          "value": "0.39",
-          "unit": "mH"
         },
         "xmax": {
           "value": "2.3",
           "unit": "mm"
         }
       },
-      "calculatedInSource": [
-        "qts",
-        "mms",
-        "bl"
-      ]
+      "note": "Copy of a dealer price list for Audax. States only these values."
     },
     {
       "id": "vituixcad",

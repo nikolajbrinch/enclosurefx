@@ -10,18 +10,18 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "dealer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "database",
-      "kind": "database",
+      "id": "dealer-catalogue",
+      "kind": "dealer",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
+        "url": "https://site.diy-loudspeakers.com/images/datasheets/loudspeakers/audax/audax_woofers.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -29,38 +29,40 @@
           "value": "23.8",
           "unit": "Hz"
         },
-        "vas": {
-          "value": "376.0",
-          "unit": "l"
-        },
         "re": {
-          "value": "5.80",
+          "value": "5.8",
           "unit": "ohm"
-        },
-        "qms": {
-          "value": "1.390"
-        },
-        "qes": {
-          "value": "0.170"
-        },
-        "sd": {
-          "value": "917.8",
-          "unit": "cm2"
         },
         "le": {
           "value": "0.75",
           "unit": "mH"
         },
+        "qms": {
+          "value": "1.39"
+        },
+        "qes": {
+          "value": "0.17"
+        },
+        "qts": {
+          "value": "0.15"
+        },
+        "mms": {
+          "value": "136",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.8",
+          "unit": "Tm"
+        },
+        "vas": {
+          "value": "376",
+          "unit": "l"
+        },
         "xmax": {
           "value": "5.5",
           "unit": "mm"
         }
-      },
-      "calculatedInSource": [
-        "qts",
-        "mms",
-        "bl"
-      ]
+      }
     },
     {
       "id": "vituixcad",
@@ -138,51 +140,6 @@
         "USPL [dB]": "97.8",
         "BL²/Re": "114.77"
       }
-    },
-    {
-      "id": "database-2009",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=AUDAX",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "25.0",
-          "unit": "Hz"
-        },
-        "vas": {
-          "value": "380.0",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.80",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "12.000"
-        },
-        "qes": {
-          "value": "0.194"
-        },
-        "sd": {
-          "value": "900.0",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5.5",
-          "unit": "mm"
-        }
-      },
-      "note": "Version from 2009, with Qms 12 against 1.4.",
-      "calculatedInSource": [
-        "qts",
-        "mms",
-        "bl"
-      ]
     }
   ],
   "rejected": [],
