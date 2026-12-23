@@ -4,7 +4,8 @@
   "manufacturer": "Eminence",
   "model": "KILOMAX PRO 15A",
   "aliases": [
-    "KILOMAX_PRO_15A"
+    "KILOMAX_PRO_15A",
+    "Kilomax 15"
   ],
   "nominalImpedance": null,
   "status": "unreviewed",
@@ -87,6 +88,96 @@
         "USPL [dB]": "98.3",
         "BL²/Re": "63.04",
         "Updated": "2016-02-28/Datasheet Import"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Eminence  Kilomax 15.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.8"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.383"
+        },
+        "vas": {
+          "value": "0.1545",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "4.97",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00178",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "18.01958",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1014",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001485",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.96969",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.08563",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0079",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Eminence Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "35Hz - 1.5kHz",
+        "DateAdded": "20040406",
+        "DateModified": "20040406",
+        "Znom": "8",
+        "SPL": "96.29",
+        "Vd": "0.00068",
+        "no": "0.025889",
+        "Dd": "0.330200660401321",
+        "EBP": "102.5",
+        "numVC": "1",
+        "SPLmax": "124.26",
+        "SPLmaxLF": "97.17",
+        "USPL": "98.36",
+        "gamma": "177.62961",
+        "Rme": "65.33308",
+        "Mpow": "8.08289",
+        "Gloss": "0.018705",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.381"
       }
     }
   ],

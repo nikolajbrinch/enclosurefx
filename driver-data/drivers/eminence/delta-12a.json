@@ -4,7 +4,9 @@
   "manufacturer": "Eminence",
   "model": "Delta-12A",
   "aliases": [
-    "DELTA_12A"
+    "DELTA_12A",
+    "DELTA_12",
+    "Delta 12"
   ],
   "nominalImpedance": {
     "value": "8",
@@ -218,6 +220,162 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEEEEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "vituixcad-2",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "DELTA_12"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "58",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "87",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "12.03",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "32.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.23",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.706",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "520",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.7",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "10",
+        "Z10k [ohm]": "30",
+        "USPL [dB]": "98.2",
+        "BL²/Re": "22.97",
+        "Updated": "2017-07-01/Data import"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Eminence  Delta 12.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.27"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.423"
+        },
+        "vas": {
+          "value": "0.0813",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00074",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "13.66083",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0394",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002124",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.5856",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.05195",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Eminence Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "55Hz - 5kHz",
+        "DateAdded": "20040406",
+        "DateModified": "20040406",
+        "Znom": "8",
+        "SPL": "96.72",
+        "no": "0.028597",
+        "Dd": "0.257302514605029",
+        "EBP": "119.57",
+        "numVC": "1",
+        "SPLmax": "119.74",
+        "USPL": "97.76",
+        "gamma": "346.45609",
+        "Rme": "29.62195",
+        "Mpow": "5.4426",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.3048"
       }
     }
   ],

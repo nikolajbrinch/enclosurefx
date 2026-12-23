@@ -2,16 +2,54 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "Alpha 4",
-  "aliases": [],
+  "model": "Alpha 4-4",
+  "aliases": [
+    "Alpha 4"
+  ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eminence.com/speakers/speaker-detail/?model=Alpha_4_4",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "120",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.42",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.18",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.41"
+        },
+        "qes": {
+          "value": "0.70"
+        },
+        "qts": {
+          "value": "0.63"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",

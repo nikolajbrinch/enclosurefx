@@ -4,7 +4,8 @@
   "manufacturer": "Eminence",
   "model": "BETA 12LTA",
   "aliases": [
-    "BETA_12LTA"
+    "BETA_12LTA",
+    "Beta 12LT"
   ],
   "nominalImpedance": null,
   "status": "unreviewed",
@@ -87,6 +88,96 @@
         "USPL [dB]": "95.9",
         "BL²/Re": "18.57",
         "Updated": "2016-02-28/Datasheet Import"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Eminence  Beta 12LT.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.44"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.507"
+        },
+        "vas": {
+          "value": "0.1363",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "7.37",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00083",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "11.82396",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0369",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000339",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.62008",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.05324",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0008",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "225",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Eminence Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "45Hz-8Khz",
+        "DateAdded": "20040406",
+        "DateModified": "20040406",
+        "Znom": "12",
+        "SPL": "95.57",
+        "Vd": "4E-5",
+        "no": "0.021962",
+        "Dd": "0.260350520701041",
+        "EBP": "81.82",
+        "numVC": "1",
+        "SPLmax": "116.09",
+        "SPLmaxLF": "73.15",
+        "USPL": "95.93",
+        "gamma": "320.43071",
+        "Rme": "18.96962",
+        "Mpow": "4.35541",
+        "Gloss": "0.153337",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.3048"
       }
     }
   ],

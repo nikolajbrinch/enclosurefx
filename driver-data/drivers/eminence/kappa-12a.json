@@ -5,7 +5,8 @@
   "model": "Kappa-12A",
   "aliases": [
     "KAPPA_12A",
-    "KAPPA 12A"
+    "KAPPA 12A",
+    "Kappa 12"
   ],
   "nominalImpedance": {
     "value": "8",
@@ -143,6 +144,95 @@
         "USPL [dB]": "99.3",
         "BL²/Re": "42.71",
         "Updated": "2016-02-28/Datasheet Import"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Eminence Kappa 12.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45.38",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.76"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "0.1121",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.41",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00077",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "15.21184",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.042",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002928",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.54334",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.05195",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0032",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020406",
+        "DateModified": "20020406",
+        "Znom": "8",
+        "SPL": "97.76",
+        "Vd": "0.000166",
+        "no": "0.036394",
+        "Dd": "0.2572",
+        "EBP": "162.08",
+        "numVC": "1",
+        "Hc": "0.0031",
+        "Hg": "0.0095",
+        "SPLmax": "120.78",
+        "SPLmaxLF": "84.98",
+        "USPL": "99.47",
+        "gamma": "362.1866",
+        "Rme": "42.77264",
+        "Mpow": "6.54008",
+        "Mcost": "86.64201",
+        "c": "343.68",
+        "roo": "1.20095"
       }
     }
   ],

@@ -2,15 +2,67 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "KAPPA 15C",
+  "model": "Kappa-15C",
   "aliases": [
-    "KAPPA_15C"
+    "KAPPA_15C",
+    "KAPPA 15C"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eminence.com/speakers/speaker-detail/?model=Kappa_15c",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.68",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.88",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.14"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "329.9",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "77",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
