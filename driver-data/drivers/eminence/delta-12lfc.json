@@ -1,0 +1,320 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "Delta-12LFC",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://r2.gear4music.com/media/40/407646/download_407646.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.94",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.21"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "63.7",
+          "unit": "l"
+        },
+        "cms": {
+          "value": "0.17",
+          "unit": "mm/N"
+        },
+        "bl": {
+          "value": "10.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "53",
+          "unit": "g"
+        },
+        "xmax": {
+          "value": "4.8",
+          "unit": "mm"
+        },
+        "sd": {
+          "value": "519.5",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "DELTA_12LFC"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "52",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.21"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "63.7",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.94",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "53",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.17",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.19",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "506.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.8",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "98.8",
+        "BL²/Re": "37.13",
+        "Updated": "2016-02-28/Datasheet Import"
+      },
+      "note": "Sd 506.7 cm² differs from the datasheet's 519.5 cm²."
+    },
+    {
+      "id": "matt-2013",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Eminence Delta-12LFC.wdr",
+        "sidecar": "sources/matt/Eminence Delta-12LFC_meta.yml"
+      },
+      "parameters": {
+        "qms": {
+          "value": "8.21"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00094",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10.9",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.053",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00017",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.05195",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0048",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130117",
+        "DateModified": "20130117",
+        "Znom": "4",
+        "SPL": "95.1296097972235",
+        "Vd": "0.00024936",
+        "no": "0.0198387330664958",
+        "Dd": "0.257186302802058",
+        "EBP": "111.492917386486",
+        "numVC": "1",
+        "SPLmax": "119.119309840584",
+        "SPLmaxLF": "88.5010163653817",
+        "USPL": "99.1138387245103",
+        "gamma": "205.660377358491",
+        "Rme": "37.128125",
+        "Mpow": "6.09328523868693",
+        "Gloss": "0.0184078992708333",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEEEEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "measured-mtg90",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Eminence Delta-12LFC.wdr",
+        "sidecar": "sources/matt/WT3 Eminence Delta-12LFC_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "4.408"
+        },
+        "re": {
+          "value": "3.142",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.001452",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "11.44",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.06055",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000226",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0506",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0048",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20170118",
+        "DateModified": "20170118",
+        "Znom": "4",
+        "SPL": "94.2435720450771",
+        "Vd": "0.00024288",
+        "no": "0.0161774534467342",
+        "Dd": "0.253822617123847",
+        "EBP": "109.48430160528",
+        "numVC": "1",
+        "SPLmax": "118.233272088437",
+        "SPLmaxLF": "88.2723156643138",
+        "USPL": "98.3072389485234",
+        "gamma": "188.934764657308",
+        "Rme": "41.652959898154",
+        "Mpow": "6.45391043462443",
+        "Gloss": "0.0279577376239583",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      },
+      "note": "WT3/DATS measurement by mtg90."
+    }
+  ],
+  "rejected": []
+}

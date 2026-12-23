@@ -1,0 +1,263 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Celestion",
+  "model": "FTX0617",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/product-brochure-pdf.php?id=994",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "sd": {
+          "value": "153.94",
+          "unit": "cm2"
+        },
+        "fs": {
+          "value": "100",
+          "unit": "Hz"
+        },
+        "mms": {
+          "value": "11.58",
+          "unit": "g"
+        },
+        "qms": {
+          "value": "3.651"
+        },
+        "qes": {
+          "value": "0.925"
+        },
+        "qts": {
+          "value": "0.738"
+        },
+        "re": {
+          "value": "5.52",
+          "unit": "ohm"
+        },
+        "vas": {
+          "value": "7.37",
+          "unit": "l"
+        },
+        "bl": {
+          "value": "6.59",
+          "unit": "Tm"
+        },
+        "cms": {
+          "value": "0.22",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.99",
+          "unit": "kg/s"
+        },
+        "le": {
+          "value": "0.27",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Celestion",
+          "model": "FTX0617"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "100",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.651"
+        },
+        "qes": {
+          "value": "0.925"
+        },
+        "qts": {
+          "value": "0.738"
+        },
+        "vas": {
+          "value": "7.37",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.52",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.27",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "6.59",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "11.58",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.22",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.99",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "153.94",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "C",
+        "Status": "Active",
+        "Size [in]": "6.5",
+        "Beta": "0",
+        "USPL [dB]": "92.6",
+        "BL²/Re": "7.87",
+        "Updated": "2024-10-18/Celestion"
+      }
+    },
+    {
+      "id": "datasheet-old",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.tubeampdoctor.com/media/pdf/7a/12/6e/ftx0617.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "105.3",
+          "unit": "Hz"
+        },
+        "mms": {
+          "value": "10.94",
+          "unit": "g"
+        },
+        "qms": {
+          "value": "3.851"
+        },
+        "qes": {
+          "value": "1.021"
+        },
+        "qts": {
+          "value": "0.807"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "id": "measured-mtg90",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Celestion FTX0617.wdr",
+        "sidecar": "sources/matt/WT3 Celestion FTX0617_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "5.775"
+        },
+        "re": {
+          "value": "5.578",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.000626",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "6.333",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.009398",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000206",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.01131",
+          "unit": "m2"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20160906",
+        "DateModified": "20160906",
+        "Znom": "8",
+        "SPL": "89.7823339217785",
+        "no": "0.00579143713360491",
+        "Dd": "0.120001413537319",
+        "EBP": "121.765752521744",
+        "numVC": "1",
+        "USPL": "91.353277532964",
+        "gamma": "673.866780165993",
+        "Rme": "7.19019164575116",
+        "Mpow": "2.68145327122275",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCNCEENNENNEECCCEENCNCCENNNNCNNNCCCCNNNNNNNNNNNCC"
+      },
+      "note": "WT3/DATS measurement by mtg90. Sd was entered as 113.1 cm² against the datasheet's 153.94 cm². The derived mechanical values may depend on it, so do not select this dataset without checking."
+    }
+  ],
+  "rejected": []
+}

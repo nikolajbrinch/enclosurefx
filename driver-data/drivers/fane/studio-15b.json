@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "Studio 15B",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fane",
+          "model": "STUDIO 15B"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.5"
+        },
+        "qes": {
+          "value": "0.5"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "116",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.57",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "16.56",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "90",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.13",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "7.53",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "800",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "15",
+        "Z1k [ohm]": "9",
+        "Z10k [ohm]": "25",
+        "USPL [dB]": "97.6",
+        "BL²/Re": "52.74"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Indbyrdes konsistent, men intet datablad fundet."
+}

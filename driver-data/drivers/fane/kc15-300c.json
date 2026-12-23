@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "KC15-300C",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "conflict",
+  "verifiedBy": [],
+  "default": null,
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fane",
+          "model": "KC15-300C"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.85"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "132",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.7",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "24",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "103",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.13",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "5.87",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "861.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "15",
+        "USPL [dB]": "97",
+        "BL²/Re": "85.97"
+      },
+      "note": "Xmax 0.5 mm also looks wrong."
+    }
+  ],
+  "rejected": [],
+  "note": "Bl 24 gives Qes 0.33, but the record says 0.42. No datasheet found, so it cannot be determined which value is wrong."
+}

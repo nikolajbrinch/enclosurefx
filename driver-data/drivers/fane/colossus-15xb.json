@@ -1,0 +1,233 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "Colossus 15XB",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer",
+    "database"
+  ],
+  "default": "published",
+  "datasets": [
+    {
+      "id": "published",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://crediblesounds.com/product/fane-colossus-15xb-naked-speaker",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.48"
+        },
+        "qes": {
+          "value": "0.336"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "168",
+          "unit": "l"
+        },
+        "cms": {
+          "value": "0.162",
+          "unit": "mm/N"
+        },
+        "bl": {
+          "value": "22.08",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "108",
+          "unit": "g"
+        },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        },
+        "sd": {
+          "value": "855.3",
+          "unit": "cm2"
+        }
+      },
+      "note": "Same values as https://loudspeakerdatabase.com/FANE/COLOSSUS_15XB."
+    },
+    {
+      "id": "datasheet-thomann",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://images.static-thomann.de/pics/atg/atgdata/document/specs/366108.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.48"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "168",
+          "unit": "l"
+        },
+        "cms": {
+          "value": "0.162",
+          "unit": "mm/N"
+        },
+        "bl": {
+          "value": "23.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "108",
+          "unit": "g"
+        },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        },
+        "sd": {
+          "value": "855.3",
+          "unit": "cm2"
+        }
+      },
+      "note": "Other edition: only Bl, Qes and Qts differ. Also internally consistent."
+    },
+    {
+      "id": "winisd-2004",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Fane Colossus 15XB.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.09"
+        },
+        "qes": {
+          "value": "0.228"
+        },
+        "qts": {
+          "value": "0.218"
+        },
+        "vas": {
+          "value": "0.139",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.85",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "27.51965",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.127",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001457",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "5.79892",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.082",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0072",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "35-1Khz",
+        "DateAdded": "20040416",
+        "DateModified": "20040416",
+        "Znom": "8",
+        "SPL": "96.93",
+        "Vd": "0.00059",
+        "no": "0.030032",
+        "Dd": "0.323088646177292",
+        "EBP": "162.28",
+        "numVC": "1",
+        "SPLmax": "121.71",
+        "SPLmaxLF": "95.99",
+        "USPL": "98.29",
+        "gamma": "216.75031",
+        "Rme": "129.4583",
+        "Mpow": "11.37797",
+        "Gloss": "0.025201",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.406400812801626"
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "origin": {
+        "format": "vituixcad-drivers",
+        "version": "2025-10-31",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fane",
+          "model": "Colossus 15XB"
+        }
+      },
+      "reason": "Bl 37 gives Qes 0.15, but the record says 0.37. The other sources have Bl 22-28."
+    }
+  ],
+  "note": "It is not known which of the two editions is newer."
+}

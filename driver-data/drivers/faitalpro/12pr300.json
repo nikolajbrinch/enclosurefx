@@ -1,0 +1,310 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "FaitalPRO",
+  "model": "12PR300",
+  "aliases": [
+    "Faital Pro 12PR300"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": "2024-04-05",
+        "url": "https://powersound.com.cy/wp-content/uploads/2024/04/12PR300-Datasheet-8.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qms": {
+          "value": "9.9"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "92.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "533",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.92",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "43.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.1",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "0.42",
+          "unit": "mH"
+        },
+        "cms": {
+          "value": "0.23",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.4",
+          "unit": "kg/s"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "datasheet-2018",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "FaitalPRO",
+          "model": "12PR300"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "9.9"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "79.2",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.42",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "14.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "43.4",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.23",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.37",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "489",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.92",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "98",
+        "BL²/Re": "36.82",
+        "Revision": "June 17th, 2018",
+        "Updated": "2018-06-17/Datasheet Import"
+      },
+      "note": "Older edition: Sd 489 cm² and Vas 79.2 l. The rest is unchanged."
+    },
+    {
+      "id": "datasheet-old",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/media/catalog/product/datasheet/faital/12PR300-8.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "54",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qms": {
+          "value": "5.61"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "73.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "526",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.92",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "43.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.1",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "0.42",
+          "unit": "mH"
+        }
+      }
+    },
+    {
+      "id": "measured-mtg90",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Faital Pro 12PR300.wdr",
+        "sidecar": "sources/matt/WT3 Faital Pro 12PR300_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "5.53"
+        },
+        "re": {
+          "value": "5.38",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00107",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "14.32",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0462",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00017",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0489",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.00492",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20121008",
+        "DateModified": "20121008",
+        "Znom": "8",
+        "SPL": "95.9107612498847",
+        "Vd": "0.000240588",
+        "no": "0.0237481114947624",
+        "Dd": "0.249522371216589",
+        "EBP": "131.305197228341",
+        "numVC": "1",
+        "SPLmax": "117.681973797081",
+        "SPLmaxLF": "88.1899598178256",
+        "USPL": "97.6386672037066",
+        "gamma": "309.95670995671",
+        "Rme": "38.115687732342",
+        "Mpow": "6.17379038616813",
+        "Gloss": "0.0156547620121951",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      },
+      "note": "WT3/DATS measurement by mtg90."
+    }
+  ],
+  "rejected": [
+    {
+      "origin": {
+        "format": "wdr",
+        "file": "sources/matt/Faital Pro 12PR300.wdr"
+      },
+      "reason": "Re 6.2 Ω against 5.4 Ω in all three datasheet editions."
+    }
+  ]
+}

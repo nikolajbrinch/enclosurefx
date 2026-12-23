@@ -1,0 +1,101 @@
+# driver-data
+
+Master data for loudspeaker drivers: one JSON file per driver, with the origin of every value.
+
+This folder is not packaged with the application. The application reads the generated `bundled-drivers.json.gz`.
+The generator that builds that file from this folder does not exist yet, so nothing here affects the application today.
+
+    driver-data/
+      catalog-rules.json                      which drivers the catalogue includes
+      drivers/<manufacturer>/<model>.json     one file per driver
+      sources/                                original files, never edited (planned)
+        winisd/                               .wdr
+        matt/                                 .wdr and _meta.yml
+        vituixcad/2025-10-31/                 one folder per edition of the collected file
+
+The original files are still in `enclosurefx-application/src/main/resources/drivers`. They move to `sources/`
+together with the import code. Until then, `sources/...` paths in the JSON files refer to that folder
+(`sources/vituixcad/2025-10-31/` is `vituixcad/`).
+
+## Driver
+
+| Field | Meaning |
+|---|---|
+| `status` | Assessment of the data. It does not decide whether the driver is in the application. |
+| `verifiedBy` | What confirms the values, see below. |
+| `default` | The dataset to use. `null` when none can be chosen. |
+| `datasets` | Every known set of values, each from one source. |
+| `rejected` | Source records that are demonstrably wrong, with the reason. |
+
+`status` is one of:
+
+- `unreviewed`: not looked at yet.
+- `verified`: agrees with a published source.
+- `unverified`: reviewed, but no usable source was found.
+- `conflict`: the sources or the values contradict each other and it cannot be resolved.
+
+## Dataset
+
+- A dataset comes from one source. Values from different sources are never mixed.
+- Existing values are never corrected in place. A better source is added as a new dataset, and `default` points to it.
+- An older datasheet edition is not wrong. It is kept as its own dataset.
+- When the published source is incomplete, `default` may point to a complete dataset that agrees with it.
+- `kind`: `datasheet`, `datasheet-copy`, `measurement`, `database`, `dealer`, `transcription`.
+- Numbers are stored as text in the unit of the source. Other source fields are kept in `extra`.
+- `voiceCoils` gives the number of coils and whether Re, Le and Bl are for `series` or `parallel` connection.
+
+## Origin
+
+| Field | Meaning |
+|---|---|
+| `format` | What the file is. Determined from its content, not its extension. |
+| `variant` | How the file is structured within the format. |
+| `version` | The edition stated by the source, or its date. `null` when the source states none. |
+| `encoding` | Character encoding, for files. |
+| `file`, `record` | File in `sources/`, and the record within a collected file. |
+| `url`, `retrieved` | For data from the web. |
+
+| `format` | `variant` | Recognised by | Count |
+|---|---|---|---|
+| `wdr` | `plain` | `[Driver]` without `ParState` | 1,101 |
+| `wdr` | `parstate` | `[Driver]` with `ParState` | 442 |
+| `wdr` | `legacy-main` | `[Main]` and `[Parameters]` before `[Driver]` | 1 |
+| `vituixcad-drivers` | `columns-29` | Collected tab-separated file with 29 columns | 1,879 records |
+| `datasheet-pdf`, `web-page`, `datasheet-database` | | Read from the web | |
+
+A `.wdr` file contains no version number, so `version` is `null`. An unknown variant must stop the import with an error.
+
+### Calculated values
+
+`ParState` has one character per field: `E` entered, `C` calculated by WinISD, `N` empty.
+The positions were determined from the files (counted from 0): Fs 1, BL 8, Cms 11, Qms 12, Qes 13, Mms 16.
+Calculated values are not stored; their names are listed in `calculatedInSource`.
+
+### New edition of the VituixCAD file
+
+1. Add the file under `sources/vituixcad/<latest date in the Updated column>/`. Keep the previous edition.
+2. Compare with the previous edition by manufacturer and model: new, changed and removed records.
+3. New records become new drivers with status `unreviewed`.
+4. Changed records are proposed for review. The dataset refers to the old edition until the change is approved.
+5. Removed records change nothing; they are only noted.
+
+Current edition: latest `Updated` is 2025-10-31, sha256
+`b241a434b29dc2b742dd6d93483ac1db1afdd0b421b28be9abbdb73299c8c4de`.
+
+## Verification
+
+Sources in order of preference:
+
+1. `manufacturer`: the manufacturer's own page, datasheet or manual.
+2. `dealer-datasheet`, `archived-datasheet`: the manufacturer's document hosted by a dealer or an archive.
+3. `database`, `dealer`: values copied by, for example, loudspeakerdatabase or a dealer.
+4. `transcription`: manufacturer values quoted in an article or forum post. Used only for discontinued drivers.
+
+speakerboxlite does not count as confirmation: its old Fane values equal the VituixCAD file, including the wrong ones.
+The chosen dataset is also checked for internal consistency (Fs, Qes, Qts and Vas from the other parameters).
+
+## Catalogue rules
+
+`catalog-rules.json` lists the statuses to include and can be changed without touching the driver files.
+A driver without a `default` can never be included. The generator should report how many drivers
+were included and left out per status.

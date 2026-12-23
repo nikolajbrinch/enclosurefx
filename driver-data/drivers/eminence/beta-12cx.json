@@ -1,0 +1,518 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eminence",
+  "model": "Beta-12CX",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eminence.com/products/beta_12cx",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "47",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.42",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.64",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.64"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "120.94",
+          "unit": "l"
+        },
+        "cms": {
+          "value": "0.3",
+          "unit": "mm/N"
+        },
+        "bl": {
+          "value": "10.79",
+          "unit": "Tm"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Eminence",
+          "model": "BETA_12CX"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "47",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.64"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "120.94",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.42",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.64",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10.79",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "38",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.3",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "538.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "C",
+        "Status": "Active",
+        "Size [in]": "12",
+        "USPL [dB]": "97.5",
+        "BL²/Re": "21.48",
+        "Updated": "2016-02-28/Datasheet Import"
+      }
+    },
+    {
+      "id": "datasheet-old",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/media/catalog/product/datasheet/eminence/BETA-12CX-8.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.69"
+        },
+        "vas": {
+          "value": "161",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "sd": {
+          "value": "532.4",
+          "unit": "cm2"
+        },
+        "qes": {
+          "value": "0.51"
+        },
+        "re": {
+          "value": "5.57",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.01",
+          "unit": "mH"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "matt-2017",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Eminence Beta-12CX (2017).wdr",
+        "sidecar": "sources/matt/Eminence Beta-12CX (2017)_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "5.64"
+        },
+        "re": {
+          "value": "5.42",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00064",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10.79",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.038",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0003",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.05389",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0035",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20170508",
+        "DateModified": "20170508",
+        "Znom": "8",
+        "SPL": "95.9613137436206",
+        "Vd": "0.000188615",
+        "no": "0.0240261579921053",
+        "Dd": "0.261944419802709",
+        "EBP": "89.9663575938295",
+        "numVC": "1",
+        "SPLmax": "116.940713830341",
+        "SPLmaxLF": "86.076005138932",
+        "USPL": "97.6570495887226",
+        "gamma": "283.947368421053",
+        "Rme": "21.4804612546125",
+        "Mpow": "4.63470185174975",
+        "Gloss": "0.03194166",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEEEEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "matt-2013",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/Eminence Beta-12CX.wdr",
+        "sidecar": "sources/matt/Eminence Beta-12CX_meta.yml"
+      },
+      "parameters": {
+        "qms": {
+          "value": "6.69"
+        },
+        "re": {
+          "value": "5.57",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00101",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.034",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.05324",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0035",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130904",
+        "DateModified": "20130904",
+        "Znom": "8",
+        "SPL": "96.0430166192323",
+        "Vd": "0.00018634",
+        "no": "0.0244824353390876",
+        "Dd": "0.260359891998941",
+        "EBP": "84.0399952961745",
+        "numVC": "1",
+        "SPLmax": "117.022416705953",
+        "SPLmaxLF": "85.9706024030643",
+        "USPL": "97.6201933779809",
+        "gamma": "294.117647058824",
+        "Rme": "17.9533213644524",
+        "Mpow": "4.23713598607036",
+        "Gloss": "0.03810584",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEEEEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      },
+      "note": "Older datasheet edition; same values as the datasheet-old dataset."
+    },
+    {
+      "id": "winisd-2004",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Eminence  Beta 12CX.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.69"
+        },
+        "qes": {
+          "value": "0.51"
+        },
+        "qts": {
+          "value": "0.474"
+        },
+        "vas": {
+          "value": "0.161",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.57",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "10.04755",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0342",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004004",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.38169",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.05324",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.003",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Eminence Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "45Hz-20Khz",
+        "DateAdded": "20040406",
+        "DateModified": "20040406",
+        "Znom": "8",
+        "SPL": "96.03",
+        "Vd": "0.00016",
+        "no": "0.024409",
+        "Dd": "0.260350520701041",
+        "EBP": "84.31",
+        "numVC": "1",
+        "SPLmax": "117.01",
+        "SPLmaxLF": "84.63",
+        "USPL": "97.61",
+        "gamma": "293.67918",
+        "Rme": "18.12446",
+        "Mpow": "4.25728",
+        "Gloss": "0.044782",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.3048"
+      },
+      "note": "Older datasheet edition; same values as the datasheet-old dataset."
+    },
+    {
+      "id": "measured-mtg90",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 Eminence Beta-12CX.wdr",
+        "sidecar": "sources/matt/WT3 Eminence Beta-12CX_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "6.313"
+        },
+        "re": {
+          "value": "5.618",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0016",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10.7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.03955",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000251",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0532",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0035",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20170523",
+        "DateModified": "20170523",
+        "Znom": "8",
+        "SPL": "95.2735470700376",
+        "Vd": "0.0001862",
+        "no": "0.0205072611148206",
+        "Dd": "0.26026206750103",
+        "EBP": "82.0086125308398",
+        "numVC": "1",
+        "SPLmax": "116.252947156758",
+        "SPLmaxLF": "85.9640741129125",
+        "USPL": "96.8134584318678",
+        "gamma": "270.543615676359",
+        "Rme": "20.3791384834461",
+        "Mpow": "4.5143259168392",
+        "Gloss": "0.027814601395",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      },
+      "note": "WT3/DATS measurement by mtg90."
+    }
+  ],
+  "rejected": []
+}

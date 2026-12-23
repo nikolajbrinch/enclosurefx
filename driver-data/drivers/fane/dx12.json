@@ -1,0 +1,29 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "DX12",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "conflict",
+  "verifiedBy": [],
+  "default": null,
+  "datasets": [],
+  "rejected": [
+    {
+      "origin": {
+        "format": "vituixcad-drivers",
+        "version": "2025-10-31",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Fane",
+          "model": "DX12"
+        }
+      },
+      "reason": "Sd 175 cm² for a 12-inch driver and Fs 17.4 Hz with Cms 1.3 mm/N look like decimal-point errors. No datasheet found to check against."
+    }
+  ]
+}
