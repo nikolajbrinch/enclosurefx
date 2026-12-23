@@ -8,10 +8,47 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.beyma.fr/wp-content/uploads/2021/11/12GU-34853.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "70",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.46"
+        },
+        "qes": {
+          "value": "0.551"
+        },
+        "qts": {
+          "value": "0.475"
+        },
+        "vas": {
+          "value": "60",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

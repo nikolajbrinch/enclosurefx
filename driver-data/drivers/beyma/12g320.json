@@ -4,11 +4,63 @@
   "manufacturer": "Beyma",
   "model": "12G320",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://audioroundtable.com/forum/index.php?t=msg&th=8883",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.7",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.58"
+        },
+        "qes": {
+          "value": "0.2"
+        },
+        "qts": {
+          "value": "0.18"
+        },
+        "vas": {
+          "value": "62",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
+        }
+      },
+      "note": "Values copied by a forum user, who was not sure they are the official ones."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

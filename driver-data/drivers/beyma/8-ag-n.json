@@ -2,16 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Beyma",
-  "model": "8 AG-N",
-  "aliases": [],
+  "model": "8 AG/N",
+  "aliases": [
+    "8 AG-N"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://bluearan.co.uk/index.php?id=BMA8AGN",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "113",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.8"
+        },
+        "qes": {
+          "value": "1.89"
+        },
+        "qts": {
+          "value": "1.42"
+        },
+        "vas": {
+          "value": "9.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "14",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.22",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -100,7 +158,8 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.205"
-      }
+      },
+      "note": "Differs from the published values: Fs 80 against 113, Qes 1.25 against 1.89, Qms 3.82 against 5.8, Vas 18 against 9.6, Xmax 2 against 3.5, Mms 15.1 against 14, Bl 6.6112 against 6.22."
     }
   ],
   "rejected": []
