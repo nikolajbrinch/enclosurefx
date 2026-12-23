@@ -4,8 +4,11 @@
   "manufacturer": "Dayton Audio",
   "model": "RS225S-8",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -86,5 +89,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found."
 }

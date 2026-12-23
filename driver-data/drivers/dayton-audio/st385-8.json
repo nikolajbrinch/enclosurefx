@@ -8,10 +8,55 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.electronics-gear.net/proddetail.asp?prod=295-130",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.25",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.30"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "301",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "7.9",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Vas is stated as 10.63 cubic feet."
+    },
     {
       "id": "matt",
       "kind": "database",

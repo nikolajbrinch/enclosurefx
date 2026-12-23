@@ -5,13 +5,44 @@
   "model": "TIT400C-4",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://techtalk.parts-express.com/forum/tech-talk-forum/48143-sub-that-rivals-jl-audio-fathom-gotham-line",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "vas": {
+          "value": "155",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "20.5",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Vas is stated as 5.46 cubic feet."
+    },
     {
       "id": "matt",
       "kind": "database",

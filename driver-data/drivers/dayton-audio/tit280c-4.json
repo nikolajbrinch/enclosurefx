@@ -8,10 +8,38 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.diymobileaudio.com/threads/dayton-titanic-mkiii-review.15043/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "26.9",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "18.7",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Vas is stated as 0.95 cubic feet."
+    },
     {
       "id": "matt",
       "kind": "database",
