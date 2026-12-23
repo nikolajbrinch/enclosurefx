@@ -8,10 +8,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt-measurement",
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
+  "default": "measurement",
   "datasets": [
+    {
+      "id": "measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.data-bass.com/data?id=27&page=driver",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.23",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.04"
+        },
+        "qes": {
+          "value": "0.253"
+        },
+        "qts": {
+          "value": "0.234"
+        },
+        "vas": {
+          "value": "442",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1240",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "167.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23.95",
+          "unit": "Tm"
+        }
+      },
+      "note": "Measured by Data-Bass. The page also gives the Xmax of the manufacturer, 9 mm."
+    },
     {
       "id": "matt-measurement",
       "kind": "measurement",

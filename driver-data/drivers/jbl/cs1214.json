@@ -7,13 +7,57 @@
     "CS1214 #1"
   ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.cieri.net/Documenti/JBL/Car%20Speakers/JBL%20CS1214%20-%20Thiele-Small%20Parameters%20&%20Technical%20Specs%20(Dimensions,%20frequency%20response,%20optimal%20box%20etc.).pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.57",
+          "unit": "mH"
+        },
+        "vas": {
+          "value": "76.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "551.00",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "179.00",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.08",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "matt",
       "kind": "database",

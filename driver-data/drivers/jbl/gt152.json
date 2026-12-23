@@ -4,11 +4,59 @@
   "manufacturer": "JBL",
   "model": "GT152",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://manualzz.com/doc/24495564/suggested-enclosures-for-the-jbl-gt152-subwoofer",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.20",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.844",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.12"
+        },
+        "qes": {
+          "value": "0.413"
+        },
+        "qts": {
+          "value": "0.393"
+        },
+        "vas": {
+          "value": "319.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "856",
+          "unit": "cm2"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Vas is stated as 11.28 cubic feet."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
