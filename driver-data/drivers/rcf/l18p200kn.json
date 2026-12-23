@@ -4,11 +4,74 @@
   "manufacturer": "RCF",
   "model": "L18P200KN",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "11185012",
+      "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/rcf/RCFOldWoofers.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/rcf/RCFOldWoofers.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.15"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "363",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1100",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "155",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -79,7 +142,8 @@
         "Size [in]": "18",
         "USPL [dB]": "96.4",
         "BL²/Re": "70"
-      }
+      },
+      "note": "Differs from the published values: Fs 22.3 against 28, Qes 0.28 against 0.32, Qms 5 against 7.15, Vas 550 against 363, Sd 1041 against 1100, Xmax 9 against 8, Mms 140 against 155, Bl 21 against 23."
     }
   ],
   "rejected": []

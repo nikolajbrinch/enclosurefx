@@ -8,10 +8,72 @@
     "value": "8",
     "unit": "ohm"
   },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "11185013",
+      "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/rcf/RCFOldWoofers.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
   "status": "conflict",
   "verifiedBy": [],
   "default": null,
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/rcf/RCFOldWoofers.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.08",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.3"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "182",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1134",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "148",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "24.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -144,5 +206,5 @@
     }
   ],
   "rejected": [],
-  "note": "The dealer page repeats the values of the later L18S801. VituixCAD gives Re 6.8 ohm, Qes 0.43 and Vas 182 l. No RCF data sheet for the L18S800 was found."
+  "note": "The RCF table states Qes 0.43, but its own Fs, Mms, Re and Bl give 0.30. The dealer page gives Qes 0.29. VituixCAD fits Qes 0.43 only because it has Re 6.8 ohm. A measurement of Re would settle it."
 }

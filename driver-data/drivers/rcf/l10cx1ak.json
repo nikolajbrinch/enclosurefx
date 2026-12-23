@@ -2,10 +2,15 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "RCF",
-  "model": "L10CX1AK",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "model": "L10/CX1AK",
+  "aliases": [
+    "L10CX1AK"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -82,5 +87,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "RCF lists only the L10/CX1, with Fs 85 Hz, Qms 10 and Qes 0.65, which are different values."
 }
