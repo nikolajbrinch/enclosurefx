@@ -2,16 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "SEAS",
-  "model": "L17RE-P",
-  "aliases": [],
+  "model": "L17RE/P",
+  "aliases": [
+    "L17RE-P"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h1008_l17rep.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.9",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.04"
+        },
+        "qes": {
+          "value": "0.40"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "20.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "120",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "7.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (8 mm). Xmax here is half of that."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,7 +156,7 @@
         "roo": "1.20095",
         "Outer": "0.1704"
       },
-      "note": "Xmax is probably the peak-to-peak coil travel, as in SEAS's own datasheets. Not confirmed for this driver."
+      "note": "Differs from the published values: Xmax 8 against 4."
     }
   ],
   "rejected": []
