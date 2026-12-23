@@ -12,9 +12,7 @@ public final class ThieleSmallQValidation {
   private ThieleSmallQValidation() {
   }
 
-  /**
-   * With Qes missing, a finite positive Qes can only be derived when Qts is strictly less than Qms.
-   */
+  /** Qts must be strictly below the known Q when deriving the other finite positive Q. */
   public static boolean cannotDeriveQes(ThieleSmallParameters parameters) {
     if (parameters.qes().optional().isPresent()) {
       return false;
@@ -24,5 +22,15 @@ public final class ThieleSmallQValidation {
     return qts.isPresent() && qms.isPresent()
         && EVALUATOR.apply(qts.orElseThrow().value())
             .compareTo(EVALUATOR.apply(qms.orElseThrow().value())) >= 0;
+  }
+  public static boolean cannotDeriveQms(ThieleSmallParameters parameters) {
+    if (parameters.qms().optional().isPresent()) {
+      return false;
+    }
+    var qts = parameters.qts().optional();
+    var qes = parameters.qes().optional();
+    return qts.isPresent() && qes.isPresent()
+        && EVALUATOR.apply(qts.orElseThrow().value())
+            .compareTo(EVALUATOR.apply(qes.orElseThrow().value())) >= 0;
   }
 }

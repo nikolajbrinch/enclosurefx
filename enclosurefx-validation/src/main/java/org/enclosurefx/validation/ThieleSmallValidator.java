@@ -98,6 +98,13 @@ public final class ThieleSmallValidator
           "Qes cannot be derived: Qts must be strictly less than Qms"
       ));
     }
+    if (ThieleSmallQValidation.cannotDeriveQms(parameters)) {
+      issues.add(new ValidationIssue(
+          ValidationSeverity.ERROR,
+          "Qms",
+          "Qms cannot be derived: Qts must be strictly less than Qes"
+      ));
+    }
 
     validateQtsConsistency(
         issues,

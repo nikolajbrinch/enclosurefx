@@ -44,7 +44,9 @@ public final class ThieleSmallResolver implements Function<ThieleSmallParameters
     var qes = ThieleSmallQValidation.cannotDeriveQes(source)
         ? source.qes()
         : resolveQes(source.qes(), qts, source.qms());
-    var qms = resolveQms(source.qms(), qts, qes);
+    var qms = ThieleSmallQValidation.cannotDeriveQms(source)
+        ? source.qms()
+        : resolveQms(source.qms(), qts, qes);
 
     /*
      * Cms and Mms can resolve each other

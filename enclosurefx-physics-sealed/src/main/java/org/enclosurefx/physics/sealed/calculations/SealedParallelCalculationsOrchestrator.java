@@ -7,7 +7,6 @@ import org.enclosurefx.kernel.Kernel;
 import org.enclosurefx.physics.EffectiveDriver;
 import org.enclosurefx.physics.FrequencySweeps;
 import org.enclosurefx.physics.calculations.CalculationInputs;
-import org.enclosurefx.physics.calculations.ThieleSmallQValidation;
 import org.enclosurefx.physics.calculations.CalculationsOrchestrator;
 import org.enclosurefx.physics.calculations.DesignCalculation;
 import org.enclosurefx.physics.calculations.EffectiveDriverResolver;
@@ -51,11 +50,6 @@ public final class SealedParallelCalculationsOrchestrator<T> implements Calculat
     var loudspeaker = design.loudspeaker();
 
     if (loudspeaker == null || loudspeaker.driver() == null) {
-      return DesignCalculation.empty();
-    }
-
-    // Reject physically inconsistent Q inputs before either numerical backend evaluates them.
-    if (ThieleSmallQValidation.cannotDeriveQes(loudspeaker.driver().driver().parameters())) {
       return DesignCalculation.empty();
     }
 
