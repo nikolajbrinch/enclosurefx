@@ -4,11 +4,58 @@
   "manufacturer": "Celestion",
   "model": "AF3010",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/product/af3010-2/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "128.9",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "10.48",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.096"
+        },
+        "qes": {
+          "value": "0.843"
+        },
+        "qts": {
+          "value": "0.740"
+        },
+        "vas": {
+          "value": "0.67",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "33.18",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "3.55",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

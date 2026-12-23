@@ -4,11 +4,47 @@
   "manufacturer": "Celestion",
   "model": "TSQ1845",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/productpdf.php?id=8994",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "qms": {
+          "value": "8.712"
+        },
+        "qes": {
+          "value": "0.300"
+        },
+        "qts": {
+          "value": "0.290"
+        },
+        "sd": {
+          "value": "1134",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "316",
+          "unit": "g"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

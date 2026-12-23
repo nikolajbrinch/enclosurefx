@@ -4,11 +4,54 @@
   "manufacturer": "Celestion",
   "model": "TFX0615",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/product/tfx0615/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "96.80",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.038"
+        },
+        "qes": {
+          "value": "0.429"
+        },
+        "qts": {
+          "value": "0.376"
+        },
+        "vas": {
+          "value": "7.18",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "153.94",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "12.62",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

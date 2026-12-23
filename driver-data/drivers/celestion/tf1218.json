@@ -8,10 +8,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/product/tf1218/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "59.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.93",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.62",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.344"
+        },
+        "qes": {
+          "value": "0.609"
+        },
+        "qts": {
+          "value": "0.516"
+        },
+        "vas": {
+          "value": "83.04",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530.98",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "35.00",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.23",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -90,7 +146,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Re 5.55 against 5.93, Qms 4.9 against 3.344, Mms 39.41 against 35."
     }
   ],
   "rejected": []

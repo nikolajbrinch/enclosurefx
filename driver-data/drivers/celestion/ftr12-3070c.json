@@ -4,11 +4,38 @@
   "manufacturer": "Celestion",
   "model": "FTR12-3070C",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/product/ftr12-3070c/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "vas": {
+          "value": "43.70",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

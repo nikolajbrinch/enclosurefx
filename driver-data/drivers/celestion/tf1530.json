@@ -4,11 +4,59 @@
   "manufacturer": "Celestion",
   "model": "TF1530",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/productpdf.php?id=952",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.82",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.728"
+        },
+        "qes": {
+          "value": "0.313"
+        },
+        "vas": {
+          "value": "162.20",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855.30",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "91.65",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

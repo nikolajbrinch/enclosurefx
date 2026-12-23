@@ -4,11 +4,50 @@
   "manufacturer": "Celestion",
   "model": "CN0515M",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/product/cn0515m/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "189.2",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "0.68",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "78.54",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "9.11",
+          "unit": "g"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
