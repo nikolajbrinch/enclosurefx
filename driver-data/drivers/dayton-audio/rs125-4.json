@@ -8,10 +8,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-370-dayton-audio-rs125-4-spec-sheet-revised.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "57.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.28",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.04"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "5.29",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "52.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "5.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.63",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",

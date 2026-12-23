@@ -5,13 +5,73 @@
   "model": "LS12-44",
   "aliases": [],
   "nominalImpedance": {
-    "value": "12",
+    "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/295-253--dayton-audio-ls12-44-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33.7",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "5.34",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.95"
+        },
+        "qes": {
+          "value": "0.56"
+        },
+        "qts": {
+          "value": "0.51"
+        },
+        "vas": {
+          "value": "56.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "547.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "166",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",

@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "UMII8-22",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-708--dayton-audio-UMII8-22-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.75",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.10"
+        },
+        "qes": {
+          "value": "0.99"
+        },
+        "qts": {
+          "value": "0.75"
+        },
+        "vas": {
+          "value": "8.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "200",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "18",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "82",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.7",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

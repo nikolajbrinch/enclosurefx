@@ -2,13 +2,78 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Dayton Audio",
-  "model": "Ultimax UM8-22 DVC",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "UM8-22",
+  "aliases": [
+    "Ultimax UM8-22 DVC"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-508--dayton-audio-UM8-22-specifications.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.14",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.51"
+        },
+        "qes": {
+          "value": "0.75"
+        },
+        "qts": {
+          "value": "0.58"
+        },
+        "vas": {
+          "value": "21.30",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "211.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "16.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "74.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.1",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -22,6 +87,10 @@
           "manufacturer": "Dayton Audio",
           "model": "Ultimax UM8-22 DVC"
         }
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
       },
       "parameters": {
         "fs": {

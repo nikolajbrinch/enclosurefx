@@ -4,11 +4,45 @@
   "manufacturer": "Dayton Audio",
   "model": "RSS315-PR",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": null,
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848791002724",
+      "url": "https://www.daytonaudio.com/product/1426/rss315-pr-12-aluminum-cone-passive-radiator",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/product/1426/rss315-pr-12-aluminum-cone-passive-radiator",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "vas": {
+          "value": "78.9",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "26",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -64,5 +98,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Passive radiator."
 }
