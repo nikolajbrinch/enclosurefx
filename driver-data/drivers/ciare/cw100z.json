@@ -2,16 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "CW100 Z",
-  "aliases": [],
+  "model": "CW100Z",
+  "aliases": [
+    "CW100 Z"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.ciare.com/it/products/lf-driver/4/4/CW100Z",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "107",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.63"
+        },
+        "qes": {
+          "value": "1.1"
+        },
+        "qts": {
+          "value": "0.78"
+        },
+        "vas": {
+          "value": "1.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "50",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "4.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.99",
+          "unit": "Tm"
+        }
+      },
+      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part."
+    },
     {
       "id": "winisd",
       "kind": "database",

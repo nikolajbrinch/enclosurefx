@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ciare",
+  "model": "PM200N",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.ciare.com/it/products/lf-driver/8/8/PM200N",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "99",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.01",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.42",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.43"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.5"
+        },
+        "vas": {
+          "value": "7.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "216",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "19.77",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.17",
+          "unit": "Tm"
+        }
+      },
+      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part."
+    }
+  ],
+  "rejected": []
+}

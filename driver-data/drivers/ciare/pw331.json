@@ -4,11 +4,70 @@
   "manufacturer": "Ciare",
   "model": "PW331",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://oem.ciare.com/en/297/360/prodotti.php",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43.61",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.73",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.35",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.99"
+        },
+        "qes": {
+          "value": "0.40"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "32",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "490",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "137.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.28",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -100,5 +159,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The Ciare page is for the 12.00 SW. Its values match, so it appears to be the same driver."
 }

@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ciare",
+  "model": "HM100",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://ciare.com/en/products/lf-driver/4/8/HM100",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "160",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.42"
+        },
+        "qes": {
+          "value": "0.98"
+        },
+        "qts": {
+          "value": "0.7"
+        },
+        "vas": {
+          "value": "1.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "52",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "4.45",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.09",
+          "unit": "Tm"
+        }
+      },
+      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part. The published values do not fit together exactly: Fs, Mms, Sd and Vas contradict each other by about 23 %."
+    }
+  ],
+  "rejected": []
+}

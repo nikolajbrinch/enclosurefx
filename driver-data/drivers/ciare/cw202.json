@@ -8,10 +8,63 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.ciare.com/en/products/lf-driver/8/4/CW202",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.9",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.96"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "48",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "222",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "23",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.53",
+          "unit": "Tm"
+        }
+      },
+      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,7 +154,8 @@
         "Depth": "0.094",
         "Magnet": "0.12",
         "Outer": "0.2095"
-      }
+      },
+      "note": "Differs from the published values: Xmax 4.3 against 6.5."
     }
   ],
   "rejected": []

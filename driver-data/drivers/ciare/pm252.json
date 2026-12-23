@@ -2,16 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "PM 252",
-  "aliases": [],
+  "model": "PM252",
+  "aliases": [
+    "PM 252"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.ciare.com/en/products/lf-driver/10/8/PW252",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.93",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.17"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "43.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "33",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.23",
+          "unit": "Tm"
+        }
+      },
+      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,8 +160,10 @@
         "Depth": "0.0995",
         "Magnet": "0.155",
         "Outer": "6.75641351282703"
-      }
+      },
+      "note": "Differs from the published values: Xmax 4.5 against 7."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The Ciare page is for the PW252. Its values match, so it appears to be the same driver under a newer name."
 }

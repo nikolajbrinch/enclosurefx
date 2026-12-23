@@ -8,10 +8,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://oem.ciare.com/en/440/350/prodotti.php",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "106.33",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.81",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.55",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.67"
+        },
+        "qes": {
+          "value": "0.64"
+        },
+        "qts": {
+          "value": "0.52"
+        },
+        "vas": {
+          "value": "4.45",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "134.78",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "12.83",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.80",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

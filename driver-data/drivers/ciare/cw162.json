@@ -8,10 +8,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.ciare.com/en/products/lf-driver/6.5/4/CW162",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.57",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.22"
+        },
+        "qes": {
+          "value": "0.23"
+        },
+        "qts": {
+          "value": "0.21"
+        },
+        "vas": {
+          "value": "26",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "133",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "18",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.37",
+          "unit": "Tm"
+        }
+      },
+      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part. The published values do not fit together exactly: Fs, Mms, Sd and Vas contradict each other by about 15 %."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,7 +158,8 @@
         "Depth": "0.073",
         "Basket": "0.12",
         "Outer": "0.1655"
-      }
+      },
+      "note": "Differs from the published values: Xmax 4.5 against 7, Mms 15.2 against 18."
     }
   ],
   "rejected": []

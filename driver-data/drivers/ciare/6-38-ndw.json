@@ -2,16 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "6.38NdW",
-  "aliases": [],
+  "model": "6.38 NdW",
+  "aliases": [
+    "6.38NdW"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://oem.ciare.com/en/440/302/prodotti.php",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "59.40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.70",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.08",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.17"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "vas": {
+          "value": "10.48",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "134.78",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "17.45",
+          "unit": "g"
+        }
+      },
+      "note": "The page states Bl 1100 Tm, which must be a unit error. Bl is left out."
+    },
     {
       "id": "matt",
       "kind": "database",

@@ -2,16 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Ciare",
-  "model": "CW170 Z",
-  "aliases": [],
+  "model": "CW170Z",
+  "aliases": [
+    "CW170 Z"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.ciare.com/en/products/lf-driver/6.5/4/CW170Z",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "74",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.39"
+        },
+        "qes": {
+          "value": "1.93"
+        },
+        "qts": {
+          "value": "1.23"
+        },
+        "vas": {
+          "value": "13.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "133",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "8.64",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.71",
+          "unit": "Tm"
+        }
+      },
+      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -92,7 +147,8 @@
         "Depth": "0.059",
         "Magnet": "0.08",
         "Outer": "0.165"
-      }
+      },
+      "note": "Differs from the published values: Xmax 1.8 against 2.8."
     }
   ],
   "rejected": []

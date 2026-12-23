@@ -8,10 +8,62 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.ciare.com/Prodotti/catid/8735/eid/8480/cw455",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.16",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.03",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "19.88"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "236",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "163.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
