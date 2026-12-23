@@ -2,16 +2,19 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "PHL",
-  "model": "B17-1220 KT",
-  "aliases": [],
+  "model": "E25-3020",
+  "aliases": [
+    "E25-3020 KT",
+    "E25-3020 KT 40l"
+  ],
   "nominalImpedance": null,
   "status": "unreviewed",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": "klang-ton",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "klang-ton",
+      "kind": "measurement",
       "origin": {
         "format": "vituixcad-drivers",
         "variant": "columns-29",
@@ -20,67 +23,72 @@
         "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
         "record": {
           "manufacturer": "PHL",
-          "model": "B17-1220 KT"
-        }
+          "model": "E25-3020 KT"
+        },
+        "duplicates": [
+          "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt#PHL/E25-3020 KT 40l"
+        ]
       },
       "parameters": {
         "fs": {
-          "value": "69",
+          "value": "62",
           "unit": "Hz"
         },
         "qms": {
-          "value": "5.26"
+          "value": "4.58"
         },
         "qes": {
-          "value": "0.48"
+          "value": "0.47"
         },
         "qts": {
-          "value": "0.44"
+          "value": "0.43"
         },
         "vas": {
-          "value": "12.76",
+          "value": "33",
           "unit": "l"
         },
         "re": {
-          "value": "6.1",
+          "value": "5.08",
           "unit": "ohm"
         },
         "bl": {
-          "value": "8.51",
+          "value": "12.35",
           "unit": "Tm"
         },
         "mms": {
-          "value": "13.1",
+          "value": "36.2",
           "unit": "g"
         },
         "cms": {
-          "value": "0.405",
+          "value": "0.182",
           "unit": "mm/N"
         },
         "rms": {
-          "value": "1.083",
+          "value": "3.083",
           "unit": "kg/s"
         },
         "sd": {
-          "value": "150",
+          "value": "360",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "3.5",
+          "value": "4",
           "unit": "mm"
         },
         "pe": {
-          "value": "100",
+          "value": "200",
           "unit": "W"
         }
       },
       "extra": {
+        "Status": "Discontinued",
         "Z1k [ohm]": "7.8",
-        "Z10k [ohm]": "16",
-        "USPL [dB]": "92.6",
-        "BL²/Re": "11.87",
+        "Z10k [ohm]": "62",
+        "USPL [dB]": "96.2",
+        "BL²/Re": "30.02",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "The name in the source marks this as \"KT\", most likely a measurement from the magazine Klang & Ton, not a separate model."
     }
   ],
   "rejected": []

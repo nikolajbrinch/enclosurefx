@@ -2,16 +2,18 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "PHL",
-  "model": "E25-3020 KT 40l",
-  "aliases": [],
+  "model": "B30-4021",
+  "aliases": [
+    "B30-4021 KT 50l"
+  ],
   "nominalImpedance": null,
   "status": "unreviewed",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": "klang-ton",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "klang-ton",
+      "kind": "measurement",
       "origin": {
         "format": "vituixcad-drivers",
         "variant": "columns-29",
@@ -20,67 +22,68 @@
         "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
         "record": {
           "manufacturer": "PHL",
-          "model": "E25-3020 KT 40l"
+          "model": "B30-4021 KT 50l"
         }
       },
       "parameters": {
         "fs": {
-          "value": "62",
+          "value": "35",
           "unit": "Hz"
         },
         "qms": {
-          "value": "4.58"
+          "value": "6.3"
         },
         "qes": {
-          "value": "0.47"
+          "value": "0.37"
         },
         "qts": {
-          "value": "0.43"
+          "value": "0.35"
         },
         "vas": {
-          "value": "33",
+          "value": "55.2",
           "unit": "l"
         },
         "re": {
-          "value": "5.08",
+          "value": "5.5",
           "unit": "ohm"
         },
         "bl": {
-          "value": "12.35",
+          "value": "22.32",
           "unit": "Tm"
         },
         "mms": {
-          "value": "36.2",
+          "value": "152.4",
           "unit": "g"
         },
         "cms": {
-          "value": "0.182",
+          "value": "0.136",
           "unit": "mm/N"
         },
         "rms": {
-          "value": "3.083",
+          "value": "5.32",
           "unit": "kg/s"
         },
         "sd": {
-          "value": "360",
+          "value": "539",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "4",
+          "value": "7",
           "unit": "mm"
         },
         "pe": {
-          "value": "200",
+          "value": "450",
           "unit": "W"
         }
       },
       "extra": {
-        "Z1k [ohm]": "7.8",
-        "Z10k [ohm]": "62",
-        "USPL [dB]": "96.2",
-        "BL²/Re": "30.02",
+        "Z1k [ohm]": "8",
+        "Z10k [ohm]": "33",
+        "USPL [dB]": "91.7",
+        "BL²/Re": "90.58",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "The name in the source marks this as \"KT 50l\", most likely a measurement from the magazine Klang & Ton, not a separate model."
     }
   ],
   "rejected": []

@@ -2,16 +2,19 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "PHL",
-  "model": "X17-1430 HH",
-  "aliases": [],
+  "model": "X17-1240TWX",
+  "aliases": [
+    "X17-1240TWX KT 16l",
+    "X17-1240TWX KT 17l"
+  ],
   "nominalImpedance": null,
   "status": "unreviewed",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": "klang-ton",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "klang-ton",
+      "kind": "measurement",
       "origin": {
         "format": "vituixcad-drivers",
         "variant": "columns-29",
@@ -20,53 +23,56 @@
         "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
         "record": {
           "manufacturer": "PHL",
-          "model": "X17-1430 HH"
-        }
+          "model": "X17-1240TWX KT 16l"
+        },
+        "duplicates": [
+          "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt#PHL/X17-1240TWX KT 17l"
+        ]
       },
       "parameters": {
         "fs": {
-          "value": "160",
+          "value": "54",
           "unit": "Hz"
         },
         "qms": {
-          "value": "3.3"
+          "value": "6.32"
         },
         "qes": {
-          "value": "0.65"
+          "value": "0.34"
         },
         "qts": {
-          "value": "0.54"
+          "value": "0.32"
         },
         "vas": {
-          "value": "2.5",
+          "value": "23",
           "unit": "l"
         },
         "re": {
-          "value": "5.6",
+          "value": "11",
           "unit": "ohm"
         },
         "bl": {
-          "value": "8.94",
+          "value": "11.43",
           "unit": "Tm"
         },
         "mms": {
-          "value": "9.2",
+          "value": "11.9",
           "unit": "g"
         },
         "cms": {
-          "value": "0.107",
+          "value": "0.73",
           "unit": "mm/N"
         },
         "rms": {
-          "value": "2.81",
+          "value": "0.639",
           "unit": "kg/s"
         },
         "sd": {
-          "value": "129",
+          "value": "150",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "2.5",
+          "value": "3.5",
           "unit": "mm"
         },
         "pe": {
@@ -75,12 +81,13 @@
         }
       },
       "extra": {
-        "Z1k [ohm]": "7",
-        "Z10k [ohm]": "19.4",
-        "USPL [dB]": "95.5",
-        "BL²/Re": "14.27",
+        "Z1k [ohm]": "14",
+        "Z10k [ohm]": "25",
+        "USPL [dB]": "90.9",
+        "BL²/Re": "11.88",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "The name in the source marks this as \"KT 16l\", most likely a measurement from the magazine Klang & Ton, not a separate model."
     }
   ],
   "rejected": []

@@ -2,8 +2,10 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "PHL",
-  "model": "B30-4530 KT 80l",
-  "aliases": [],
+  "model": "M20-2530",
+  "aliases": [
+    "M20-2530 6l"
+  ],
   "nominalImpedance": null,
   "status": "unreviewed",
   "verifiedBy": [],
@@ -20,65 +22,66 @@
         "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
         "record": {
           "manufacturer": "PHL",
-          "model": "B30-4530 KT 80l"
+          "model": "M20-2530 6l"
         }
       },
       "parameters": {
         "fs": {
-          "value": "44.4",
+          "value": "110",
           "unit": "Hz"
         },
         "qms": {
-          "value": "6.45"
+          "value": "2.5"
         },
         "qes": {
-          "value": "0.37"
+          "value": "0.34"
         },
         "qts": {
-          "value": "0.35"
+          "value": "0.3"
         },
         "vas": {
-          "value": "86",
+          "value": "9.3",
           "unit": "l"
         },
         "re": {
-          "value": "5.31",
+          "value": "11.6",
           "unit": "ohm"
         },
         "bl": {
-          "value": "15.63",
+          "value": "20.78",
           "unit": "Tm"
         },
         "mms": {
-          "value": "61",
+          "value": "18.3",
           "unit": "g"
         },
         "cms": {
-          "value": "0.211",
+          "value": "0.114",
           "unit": "mm/N"
         },
         "rms": {
-          "value": "2.639",
+          "value": "5.062",
           "unit": "kg/s"
         },
         "sd": {
-          "value": "540",
+          "value": "241",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "6",
+          "value": "2",
           "unit": "mm"
         },
         "pe": {
-          "value": "300",
+          "value": "200",
           "unit": "W"
         }
       },
       "extra": {
-        "Z1k [ohm]": "8.2",
-        "Z10k [ohm]": "27",
-        "USPL [dB]": "96.9",
-        "BL²/Re": "46.01",
+        "Status": "Discontinued",
+        "Z1k [ohm]": "15",
+        "Z10k [ohm]": "129",
+        "USPL [dB]": "96",
+        "BL²/Re": "37.22",
         "Updated": "2017-07-01/Data import"
       }
     }

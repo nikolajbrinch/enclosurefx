@@ -2,16 +2,18 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "PHL",
-  "model": "E25-3020 KT",
-  "aliases": [],
+  "model": "X17-1430",
+  "aliases": [
+    "X17-1430 HH"
+  ],
   "nominalImpedance": null,
   "status": "unreviewed",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": "hobby-hifi",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "hobby-hifi",
+      "kind": "measurement",
       "origin": {
         "format": "vituixcad-drivers",
         "variant": "columns-29",
@@ -20,68 +22,68 @@
         "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
         "record": {
           "manufacturer": "PHL",
-          "model": "E25-3020 KT"
+          "model": "X17-1430 HH"
         }
       },
       "parameters": {
         "fs": {
-          "value": "62",
+          "value": "160",
           "unit": "Hz"
         },
         "qms": {
-          "value": "4.58"
+          "value": "3.3"
         },
         "qes": {
-          "value": "0.47"
+          "value": "0.65"
         },
         "qts": {
-          "value": "0.43"
+          "value": "0.54"
         },
         "vas": {
-          "value": "33",
+          "value": "2.5",
           "unit": "l"
         },
         "re": {
-          "value": "5.08",
+          "value": "5.6",
           "unit": "ohm"
         },
         "bl": {
-          "value": "12.35",
+          "value": "8.94",
           "unit": "Tm"
         },
         "mms": {
-          "value": "36.2",
+          "value": "9.2",
           "unit": "g"
         },
         "cms": {
-          "value": "0.182",
+          "value": "0.107",
           "unit": "mm/N"
         },
         "rms": {
-          "value": "3.083",
+          "value": "2.81",
           "unit": "kg/s"
         },
         "sd": {
-          "value": "360",
+          "value": "129",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "4",
+          "value": "2.5",
           "unit": "mm"
         },
         "pe": {
-          "value": "200",
+          "value": "100",
           "unit": "W"
         }
       },
       "extra": {
-        "Status": "Discontinued",
-        "Z1k [ohm]": "7.8",
-        "Z10k [ohm]": "62",
-        "USPL [dB]": "96.2",
-        "BL²/Re": "30.02",
+        "Z1k [ohm]": "7",
+        "Z10k [ohm]": "19.4",
+        "USPL [dB]": "95.5",
+        "BL²/Re": "14.27",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "The name in the source marks this as \"HH\", most likely a measurement from the magazine Hobby HiFi, not a separate model."
     }
   ],
   "rejected": []

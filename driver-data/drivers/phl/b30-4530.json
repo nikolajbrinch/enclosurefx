@@ -3,7 +3,9 @@
   "version": 1,
   "manufacturer": "PHL",
   "model": "B30-4530",
-  "aliases": [],
+  "aliases": [
+    "B30-4530 KT 80l"
+  ],
   "nominalImpedance": null,
   "status": "unreviewed",
   "verifiedBy": [],
@@ -81,6 +83,80 @@
         "BL²/Re": "41.68",
         "Updated": "2017-07-01/Data import"
       }
+    },
+    {
+      "id": "klang-ton",
+      "kind": "measurement",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHL",
+          "model": "B30-4530 KT 80l"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "44.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.45"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "86",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.31",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "15.63",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "61",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.211",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.639",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "540",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "8.2",
+        "Z10k [ohm]": "27",
+        "USPL [dB]": "96.9",
+        "BL²/Re": "46.01",
+        "Updated": "2017-07-01/Data import"
+      },
+      "note": "The name in the source marks this as \"KT 80l\", most likely a measurement from the magazine Klang & Ton, not a separate model."
     }
   ],
   "rejected": []
