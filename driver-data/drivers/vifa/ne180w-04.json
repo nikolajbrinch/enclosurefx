@@ -4,11 +4,49 @@
   "manufacturer": "Vifa",
   "model": "NE180W-04",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/264-1096--tymphany-ne180w-04-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.7",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.27",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.08",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "19.2",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

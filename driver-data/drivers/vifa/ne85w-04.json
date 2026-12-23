@@ -4,11 +4,59 @@
   "manufacturer": "Vifa",
   "model": "NE85W-04",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://www.baysidenet.tv/catalog/pdf/Tymphany/NE85W-04.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "104.94",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.65",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.06",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.45"
+        },
+        "qes": {
+          "value": "0.69"
+        },
+        "sd": {
+          "value": "22.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.2",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,7 +128,8 @@
         "USPL [dB]": "86",
         "BL²/Re": "2",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Fs 99 against 104.94, Qms 9.1 against 8.45."
     }
   ],
   "rejected": []

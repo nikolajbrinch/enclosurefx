@@ -4,11 +4,44 @@
   "manufacturer": "Vifa",
   "model": "M26WR-19-04",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://www.geocities.ws/pd071/vifa.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.69"
+        },
+        "vas": {
+          "value": "53",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

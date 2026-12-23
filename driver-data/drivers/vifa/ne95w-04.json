@@ -4,11 +4,66 @@
   "manufacturer": "Vifa",
   "model": "NE95W-04",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://audio-hi.fi/download/pdf/Peerless_Vifa_NE95W-04.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "102.81",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.67",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.06",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.88"
+        },
+        "qes": {
+          "value": "0.78"
+        },
+        "qts": {
+          "value": "0.72"
+        },
+        "vas": {
+          "value": "1.11",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "28.6",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "2.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.76",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,7 +135,8 @@
         "USPL [dB]": "86.9",
         "BL²/Re": "2.05",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Fs 97 against 102.81, Qms 10.7 against 9.88, Vas 1.22 against 1.11."
     }
   ],
   "rejected": []

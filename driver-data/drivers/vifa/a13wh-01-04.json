@@ -4,11 +4,44 @@
   "manufacturer": "Vifa",
   "model": "A13WH-01-04",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://www.geocities.ws/pd071/vifa.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "110",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.50"
+        },
+        "vas": {
+          "value": "3.5",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -4,11 +4,63 @@
   "manufacturer": "Vifa",
   "model": "NE65W-04",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.speakerland.nl/files/ne65w-04.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "166.01",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.66",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.04",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.01"
+        },
+        "qes": {
+          "value": "0.74"
+        },
+        "vas": {
+          "value": "0.18",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "14.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "1.6",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,7 +132,8 @@
         "USPL [dB]": "85.7",
         "BL²/Re": "2.32",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Qms 5.3 against 5.01, Vas 0.17 against 0.18, Mms 1.7 against 1.6."
     }
   ],
   "rejected": []

@@ -69,6 +69,48 @@
       }
     },
     {
+      "id": "datasheet-2",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www2.audiokit.it/ITAENG/Altoparlanti/VIFA/PL11WG09-08.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "69",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.2"
+        },
+        "qes": {
+          "value": "0.6"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "4.25",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "5.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.9",
+          "unit": "Tm"
+        }
+      }
+    },
+    {
       "id": "vituixcad",
       "kind": "database",
       "origin": {
@@ -147,5 +189,5 @@
     }
   ],
   "rejected": [],
-  "note": "The catalogue states Fs 52 Hz, but its own Vas, Sd, Mms and Qes give 69 Hz, so it must be a misprint."
+  "note": "The catalogue states Fs 52 Hz, which is a misprint. The data sheet states 69 Hz, and that fits the other values."
 }

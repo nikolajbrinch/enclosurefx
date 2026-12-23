@@ -4,11 +4,44 @@
   "manufacturer": "Vifa",
   "model": "C13WG-19-08",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://www.geocities.ws/pd071/vifa.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "12",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -83,7 +116,8 @@
         "Size [in]": "5.25",
         "USPL [dB]": "88.7",
         "BL²/Re": "4.37"
-      }
+      },
+      "note": "Differs from the published values: Fs 52 against 55."
     }
   ],
   "rejected": []
