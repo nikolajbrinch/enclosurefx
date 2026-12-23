@@ -4,11 +4,54 @@
   "manufacturer": "SB Acoustics",
   "model": "SB15MFC30-4",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/product/5in-sb15mfc30-4/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.26"
+        },
+        "qes": {
+          "value": "0.30"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "19.4",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "9.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

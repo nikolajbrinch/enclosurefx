@@ -4,11 +4,71 @@
   "manufacturer": "SB Acoustics",
   "model": "SB15NAC30-8",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/product/5in-sb15nac30-8/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.14",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.0"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "17.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "82",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "10.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.9",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page states the linear coil travel peak to peak (10 mm). Xmax here is half of that."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

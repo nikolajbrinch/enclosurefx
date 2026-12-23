@@ -4,11 +4,71 @@
   "manufacturer": "SB Acoustics",
   "model": "SB16PFC25-4",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/product/6in-sb16pfc25-4-paper/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.56",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.76"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "32.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "124",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "13.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page states the linear coil travel peak to peak (9 mm). Xmax here is half of that."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

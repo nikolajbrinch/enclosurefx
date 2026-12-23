@@ -4,11 +4,71 @@
   "manufacturer": "SB Acoustics",
   "model": "SB42FHCL75-6",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/wp-content/uploads/2020/03/15in-SB42FHCL75-6.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.4"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "462",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "850",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "166",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page states the linear coil travel peak to peak (23 mm). Xmax here is half of that."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

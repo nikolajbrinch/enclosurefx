@@ -4,11 +4,67 @@
   "manufacturer": "SB Acoustics",
   "model": "SW26DBAC76-4",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/products/sw26dbac76-4",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.5"
+        },
+        "qes": {
+          "value": "0.51"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "54",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "312",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "134",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page states the linear coil travel peak to peak (24 mm). Xmax here is half of that."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

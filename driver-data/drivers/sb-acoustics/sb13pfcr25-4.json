@@ -4,11 +4,71 @@
   "manufacturer": "SB Acoustics",
   "model": "SB13PFCR25-4",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/products/sb13pfcr25-4",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.56",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.6"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "13.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "87",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "10.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.3",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page states the linear coil travel peak to peak (9 mm). Xmax here is half of that."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

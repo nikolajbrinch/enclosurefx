@@ -4,11 +4,71 @@
   "manufacturer": "SB Acoustics",
   "model": "SATORI MW19P-4",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/wp-content/uploads/2021/02/7.5in-SATORI-MW19P-4-1.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.14",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.53"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "61",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "158",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "17.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page states the linear coil travel peak to peak (13.6 mm). Xmax here is half of that."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -86,8 +146,10 @@
         "USPL [dB]": "92.9",
         "BL²/Re": "12.43",
         "Updated": "2017-06-09/Damian Demendecki"
-      }
+      },
+      "note": "Differs from the published values: Fs 32 against 29, Qes 0.3 against 0.26, Qms 4.11 against 4.53, Vas 48 against 61."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The manufacturer has published new values. VituixCAD holds the earlier ones."
 }

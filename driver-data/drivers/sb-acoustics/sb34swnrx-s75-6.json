@@ -4,11 +4,54 @@
   "manufacturer": "SB Acoustics",
   "model": "SB34SWNRX-S75-6",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/product/12in-sb34swnrx-s75-6-norex/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "re": {
+          "value": "4.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.0",
+          "unit": "mH"
+        },
+        "vas": {
+          "value": "164",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "508",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "15.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page states the linear coil travel peak to peak (22 mm). Xmax here is half of that."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

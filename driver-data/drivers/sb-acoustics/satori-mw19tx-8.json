@@ -4,11 +4,71 @@
   "manufacturer": "SB Acoustics",
   "model": "SATORI MW19TX-8",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/product/7%C2%BD-satori-mw19tx-8-textreme/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.20",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.47"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "53.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "158",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "15.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page states the linear coil travel peak to peak (13.4 mm). Xmax here is half of that."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
