@@ -2,13 +2,193 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "GF250",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "model": "GF 250",
+  "aliases": [
+    "GF250"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/archive/gf-250-2-x-4-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.54",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.35"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "134",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "54",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 20 mm - pole plate 8 mm) / 2."
+    },
+    {
+      "id": "manufacturer-parallel",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/archive/gf-250-2-x-4-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.77",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.23"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "110",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "54",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 20 mm - pole plate 8 mm) / 2."
+    },
+    {
+      "id": "manufacturer-one-coil",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/archive/gf-250-2-x-4-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.77",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.61"
+        },
+        "qes": {
+          "value": "0.63"
+        },
+        "qts": {
+          "value": "0.55"
+        },
+        "vas": {
+          "value": "110",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "54",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "One of the two 4 ohm voice coils in use and the other open. Visaton states no Xmax. Xmax here is (winding height 20 mm - pole plate 8 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,7 +260,8 @@
         "USPL [dB]": "91.5",
         "BL²/Re": "28.25",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Fs 29 against 24, Re 5.8 against 6.2, Qes 0.35 against 0.29, Qms 3.62 against 4.35, Vas 93 against 134."
     }
   ],
   "rejected": []

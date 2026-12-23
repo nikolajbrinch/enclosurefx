@@ -2,13 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "KT100V",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "model": "KT 100 V",
+  "aliases": [
+    "KT100V"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/woofers/kt-100-v-4-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.94"
+        },
+        "qes": {
+          "value": "0.69"
+        },
+        "qts": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "7.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "52.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "7.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.3",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 7 mm - pole plate 3 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -82,7 +140,8 @@
         "BL²/Re": "3.27",
         "Revision": "09.11.2015",
         "Updated": "2016-03-04/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Fs 37 against 42, Qes 0.54 against 0.69, Qms 2.22 against 2.94, Vas 9.8 against 7.5."
     }
   ],
   "rejected": []

@@ -2,13 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "W200-4",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "model": "W 200",
+  "aliases": [
+    "W200-4"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/woofers/w-200-4-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.46"
+        },
+        "qes": {
+          "value": "0.77"
+        },
+        "qts": {
+          "value": "0.63"
+        },
+        "vas": {
+          "value": "54",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "207",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "14",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.2",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 9 mm - pole plate 5 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,7 +142,8 @@
         "USPL [dB]": "95.3",
         "BL²/Re": "6.99",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Fs 49 against 45, Qes 0.62 against 0.77, Qms 2.81 against 3.46, Vas 45 against 54, Bl 4.73 against 4.2."
     }
   ],
   "rejected": []

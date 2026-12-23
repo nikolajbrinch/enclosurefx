@@ -2,13 +2,70 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "WS33NG",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "WS 33 NG",
+  "aliases": [
+    "WS33NG"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/bilder/forum/tsp-daten-alt.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.63"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "190",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "450",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "45",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,7 +137,8 @@
         "USPL [dB]": "94.6",
         "BL²/Re": "20.79",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Mms 41.9 against 45, Bl 11.17 against 12.5."
     }
   ],
   "rejected": []

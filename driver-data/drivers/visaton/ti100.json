@@ -2,13 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "TI100",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "model": "TI 100",
+  "aliases": [
+    "TI100"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/bass-midranges/ti-100-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "62",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.7",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.95"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "5.68",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "54.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "4.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.98",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 8.5 mm - pole plate 4 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -88,7 +150,8 @@
         "BL²/Re": "3.84",
         "Revision": "01.10.2015",
         "Updated": "2016-03-04/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Re 6 against 6.4, Qes 0.4 against 0.44, Qms 7.05 against 5.95, Vas 6.9 against 5.68, Xmax 4 against 2.25."
     }
   ],
   "rejected": []
