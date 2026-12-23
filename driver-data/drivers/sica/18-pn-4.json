@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Sica",
+  "model": "18 PN 4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "Z008396",
+      "url": "https://sica.it/wp-content/uploads/2023/05/Catalogo_Sica_2023_compressed.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://sica.it/wp-content/uploads/2023/05/Catalogo_Sica_2023_compressed.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.0",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.55",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.14"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "180.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1164.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "220.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23.13",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

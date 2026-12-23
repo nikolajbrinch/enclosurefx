@@ -8,10 +8,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.spectrumaudio.de/breit/sica/sicaLP208.38.426T.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "64",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.00",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.24",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.84"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.55"
+        },
+        "vas": {
+          "value": "27.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "214",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "14.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.47",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

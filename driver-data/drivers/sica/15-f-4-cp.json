@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Sica",
+  "model": "15 F 4 CP",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "Z008321",
+      "url": "https://sica.it/wp-content/uploads/2023/05/Catalogo_Sica_2023_compressed.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://sica.it/wp-content/uploads/2023/05/Catalogo_Sica_2023_compressed.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41.0",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.48",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.42"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "120.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "130.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.9",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

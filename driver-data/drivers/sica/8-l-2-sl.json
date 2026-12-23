@@ -1,0 +1,78 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Sica",
+  "model": "8 L 2 SL",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "Z005055",
+      "url": "https://sica.it/wp-content/uploads/2023/05/Catalogo_Sica_2023_compressed.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://sica.it/wp-content/uploads/2023/05/Catalogo_Sica_2023_compressed.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "64.0",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.85",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.69"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "18.2",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "22.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.30",
+          "unit": "Tm"
+        }
+      },
+      "note": "The stated Sd of 231.8 cm² does not fit the other values and is left out."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Sica",
+  "model": "12 PFS 3",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "Z007847",
+      "url": "https://sica.it/wp-content/uploads/2023/05/Catalogo_Sica_2023_compressed.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://sica.it/wp-content/uploads/2023/05/Catalogo_Sica_2023_compressed.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43.0",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.07",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.35"
+        },
+        "qes": {
+          "value": "0.51"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "58.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "93.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.89",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
