@@ -2,16 +2,55 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Infinity",
-  "model": "1260w",
-  "aliases": [],
+  "model": "Reference 1260w",
+  "aliases": [
+    "1260w"
+  ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://s3.amazonaws.com/szmanuals/663ab8fc44823217fd87abef74b72ce5",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23.50",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.59",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.89",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.99"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.39"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "matt",
       "kind": "database",

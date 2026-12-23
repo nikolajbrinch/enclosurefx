@@ -2,16 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Infinity",
-  "model": "1060w",
-  "aliases": [],
+  "model": "Reference 1060w",
+  "aliases": [
+    "1060w"
+  ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/664922/Infinity-Reference-1060w.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.59",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.83",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.59"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "32.90",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "363",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.00",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "173",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.02",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
