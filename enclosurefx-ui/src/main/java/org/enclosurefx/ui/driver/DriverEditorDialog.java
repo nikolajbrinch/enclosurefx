@@ -3,7 +3,7 @@ package org.enclosurefx.ui.driver;
 import java.io.IOException;
 import java.util.List;
 import java.util.Optional;
-import org.enclosurefx.ui.fxml.FxmlViews;
+import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.stage.Window;
 import org.enclosurefx.domain.catalog.DriverCatalogEntry;
@@ -18,10 +18,11 @@ public final class DriverEditorDialog {
   private static Optional<DriverCatalogEntry> show(DialogWindowManager dialogWindowManager, Window owner, List<String> manufacturers,
       DriverCatalogEntry template, String title, boolean editing) {
     try {
-      var view = FxmlViews.load(DriverEditorDialog.class, "DriverEditorDialog.fxml",
-          DriverEditorDialogController.class);
-      Parent root = view.root();
-      var controller = view.controller();
+      var loader = new FXMLLoader(DriverEditorDialog.class.getResource("/org/enclosurefx/ui/driver/DriverEditorDialog.fxml"), Messages.bundle());
+
+      Parent root = loader.load();
+
+      var controller = loader.<DriverEditorDialogController>getController();
 
       controller.setManufacturers(manufacturers);
       controller.setTemplate(template);

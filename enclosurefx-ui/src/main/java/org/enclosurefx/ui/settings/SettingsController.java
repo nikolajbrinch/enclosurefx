@@ -1,11 +1,10 @@
 package org.enclosurefx.ui.settings;
 
 import org.enclosurefx.ui.i18n.Messages;
-import org.enclosurefx.platform.Exceptions;
 
 import java.io.IOException;
 import javafx.fxml.FXML;
-import org.enclosurefx.ui.fxml.FxmlViews;
+import javafx.fxml.FXMLLoader;
 import javafx.scene.control.Alert;
 import javafx.scene.Parent;
 import javafx.scene.control.TreeItem;
@@ -83,25 +82,25 @@ public final class SettingsController extends AbstractPreferencesDialog {
 
   private void loadPages() {
     try {
-      var general = FxmlViews.load(getClass(), "GeneralPane.fxml",
-          GeneralPaneController.class);
-      generalPane = general.root();
-      generalController = general.controller();
+      var generalLoader = new FXMLLoader(getClass().getResource(
+          "/org/enclosurefx/ui/settings/GeneralPane.fxml"), Messages.bundle());
+      generalPane = generalLoader.load();
+      generalController = generalLoader.getController();
 
-      var appearance = FxmlViews.load(getClass(), "AppearancePane.fxml",
-          AppearancePaneController.class);
-      appearancePane = appearance.root();
-      appearanceController = appearance.controller();
+      var appearanceLoader = new FXMLLoader(getClass().getResource(
+          "/org/enclosurefx/ui/settings/AppearancePane.fxml"), Messages.bundle());
+      appearancePane = appearanceLoader.load();
+      appearanceController = appearanceLoader.getController();
 
-      var graph = FxmlViews.load(getClass(), "GraphPalettePane.fxml",
-          GraphPalettePaneController.class);
-      graphPalettePane = graph.root();
-      graphPaletteController = graph.controller();
+      var graphLoader = new FXMLLoader(getClass().getResource(
+          "/org/enclosurefx/ui/settings/GraphPalettePane.fxml"), Messages.bundle());
+      graphPalettePane = graphLoader.load();
+      graphPaletteController = graphLoader.getController();
 
-      var units = FxmlViews.load(getClass(), "UnitsPane.fxml",
-          UnitsPaneController.class);
-      unitsPane = units.root();
-      unitsController = units.controller();
+      var unitsLoader = new FXMLLoader(getClass().getResource(
+          "/org/enclosurefx/ui/settings/UnitsPane.fxml"), Messages.bundle());
+      unitsPane = unitsLoader.load();
+      unitsController = unitsLoader.getController();
 
     } catch (IOException e) {
       throw new IllegalStateException("Could not load application settings pages", e);
@@ -135,8 +134,13 @@ public final class SettingsController extends AbstractPreferencesDialog {
         alert.initOwner(stage);
         alert.setTitle(Messages.get("settings_save_error_title"));
         alert.setHeaderText(Messages.get("settings_save_error_header"));
+        var detail = failure;
+        while (detail.getCause() != null && detail.getCause() != detail) {
+          detail = detail.getCause();
+        }
+        var reason = detail.getMessage();
         alert.setContentText(Messages.get("settings_save_error_content",
-            Exceptions.reason(failure)));
+            reason == null || reason.isBlank() ? detail.getClass().getSimpleName() : reason));
         alert.showAndWait();
         return false;
       }

@@ -1,7 +1,6 @@
 package org.enclosurefx.physics.vented.calculations;
 
 import java.util.Optional;
-import org.enclosurefx.physics.calculations.CalculationInputs;
 import org.enclosurefx.domain.port.EndCorrectionCoefficient;
 import org.enclosurefx.domain.port.Port;
 import org.enclosurefx.domain.port.PortGeometryAreaCalculator;
@@ -24,10 +23,7 @@ public final class PortCalculator {
 
     var length = port.length().optional();
 
-    if (area.isEmpty() || length.isEmpty()
-        || !CalculationInputs.positive(enclosureVolume.cubicMetres())
-        || !CalculationInputs.positive(area.orElseThrow().squareMetres())
-        || !CalculationInputs.positive(length.orElseThrow().metres())) {
+    if (area.isEmpty() || length.isEmpty()) {
       return Optional.empty();
     }
 
@@ -54,20 +50,18 @@ public final class PortCalculator {
   ) {
     var area = portGeometryAreaCalculator.calculate(port.geometry());
 
-    if (area.isEmpty()
-        || !CalculationInputs.positive(enclosureVolume.cubicMetres())
-        || !CalculationInputs.positive(targetTuning.hertz())
-        || !CalculationInputs.positive(area.orElseThrow().squareMetres())) {
+    if (area.isEmpty()) {
       return Optional.empty();
     }
 
     var coefficient = combinedEndCorrectionCoefficient(port);
 
-    // A non-positive result is a valid calculation of an impossible geometry.
-    // Preserve it for diagnostics; the model validation decides if it can be used.
-    var physicalLength = PortFormulas.requiredPhysicalLength(
-        enclosureVolume, area.orElseThrow(), targetTuning, speedOfSound, coefficient);
-    return Optional.of(physicalLength);
+    return Optional.of(PortFormulas.requiredPhysicalLength(
+        enclosureVolume,
+        area.orElseThrow(),
+        targetTuning,
+        speedOfSound,
+        coefficient));
   }
 
   private EndCorrectionCoefficient combinedEndCorrectionCoefficient(

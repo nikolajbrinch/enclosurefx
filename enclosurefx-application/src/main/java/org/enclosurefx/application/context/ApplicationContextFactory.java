@@ -4,12 +4,13 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.sql.DriverManager;
+import java.util.zip.GZIPInputStream;
 import org.enclosurefx.application.services.DriverService;
 import org.enclosurefx.kernel.Kernel;
 import org.enclosurefx.application.platform.ApplicationPaths;
 import org.enclosurefx.application.settings.DefaultApplicationSettingsService;
 import org.enclosurefx.application.settings.FileApplicationSettingsStore;
-import org.enclosurefx.application.services.DriverBundleService;
+import org.enclosurefx.application.tools.catalog.BundledDriverCatalogImporter;
 import org.enclosurefx.persistence.v1.V1DatabaseInitializer;
 import org.enclosurefx.persistence.v1.repositories.V1RepositoryFactory;
 import org.enclosurefx.serialization.v1.serialization.WorkspaceSerializerFactory;
@@ -56,7 +57,9 @@ public final class ApplicationContextFactory {
   private static void importBundledDriverCatalog(DriverService drivers) throws IOException {
     try (var resource = ApplicationContextFactory.class.getResourceAsStream("/drivers/bundled-drivers.json.gz")) {
       if (resource == null) throw new IllegalStateException("Bundled driver catalog not found");
-      new DriverBundleService(drivers).importSystemCompressed(resource);
+      try (var input = new GZIPInputStream(resource)) {
+        new BundledDriverCatalogImporter(drivers).importFrom(input);
+      }
     }
   }
 }
