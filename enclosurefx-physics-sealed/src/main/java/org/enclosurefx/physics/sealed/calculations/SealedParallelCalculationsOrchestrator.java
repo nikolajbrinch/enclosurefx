@@ -96,17 +96,17 @@ public final class SealedParallelCalculationsOrchestrator<T> implements Calculat
     var response = kernel.submit(context -> sealedFrequencyResponseCalculator.calculate(effective, filters, FrequencySweeps.AUDIO));
     var groupDelay = kernel.submit(context -> sealedGroupDelayCalculator.calculate(effective, filters, FrequencySweeps.AUDIO));
     var impedance = kernel.submit(context -> sealedImpedanceCalculator.calculate(effective, FrequencySweeps.AUDIO));
-    var current = voltage.<org.enclosurefx.kernel.Execution<org.enclosurefx.physics.CurrentResult>>map(
+    var current = voltage.map(
         supplied -> kernel.submit(context -> sealedCurrentCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
         .orElse(null);
-    var power = voltage.<org.enclosurefx.kernel.Execution<org.enclosurefx.physics.PowerResult>>map(
+    var power = voltage.map(
         supplied -> kernel.submit(context -> sealedPowerCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
         .orElse(null);
-    var excursion = voltage.<org.enclosurefx.kernel.Execution<org.enclosurefx.physics.ExcursionResult>>map(
+    var excursion = voltage.map(
         supplied -> kernel.submit(context -> sealedExcursionCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
         .orElse(null);
     var spl = voltage.filter(supplied -> !CalculationInputs.isZero(supplied))
-        .<org.enclosurefx.kernel.Execution<org.enclosurefx.physics.SplResult>>map(
+        .map(
             supplied -> kernel.submit(context -> sealedSplCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
         .orElse(null);
     return new DesignCalculation(
