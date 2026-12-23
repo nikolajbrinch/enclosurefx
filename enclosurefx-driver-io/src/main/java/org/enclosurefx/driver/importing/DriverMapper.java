@@ -5,6 +5,7 @@ import static org.enclosurefx.domain.parameter.Parameters.missing;
 import static org.enclosurefx.domain.parameter.Parameters.supplied;
 
 import java.util.Objects;
+import java.math.BigDecimal;
 import java.util.function.Function;
 import org.enclosurefx.domain.driver.Driver;
 import org.enclosurefx.domain.driver.DriverCharacteristics;
@@ -69,13 +70,13 @@ public final class DriverMapper {
         parameter(row.qms(), QFactor::of),
         parameter(row.qts(), QFactor::of),
         parameter(row.vasCubicMetres(), Volume::cubicMetres),
-        parameter(row.reOhms(), Resistance::ohms),
-        parameter(row.leHenries(), Inductance::henries),
-        parameter(row.sdSquareMetres(), Area::squareMetres),
-        parameter(row.mmsKilograms(), Mass::kilograms),
-        parameter(row.cmsMetresPerNewton(), Compliance::metresPerNewton),
-        parameter(row.blTeslaMetres(), ForceFactor::teslaMetres),
-        parameter(row.rmsNewtonSecondsPerMetre(), MechanicalResistance::newtonSecondsPerMetre)
+        positiveParameter(row.reOhms(), Resistance::ohms),
+        positiveParameter(row.leHenries(), Inductance::henries),
+        positiveParameter(row.sdSquareMetres(), Area::squareMetres),
+        positiveParameter(row.mmsKilograms(), Mass::kilograms),
+        positiveParameter(row.cmsMetresPerNewton(), Compliance::metresPerNewton),
+        positiveParameter(row.blTeslaMetres(), ForceFactor::teslaMetres),
+        positiveParameter(row.rmsNewtonSecondsPerMetre(), MechanicalResistance::newtonSecondsPerMetre)
     );
   }
 
@@ -84,6 +85,18 @@ public final class DriverMapper {
       return missing();
     }
 
+    return supplied(factory.apply(value));
+  }
+
+  /**
+   * Source data occasionally encodes absent measurements as numeric zero.
+   * For these strictly positive physical quantities only, zero is not a measurement.
+   * Negative values deliberately remain supplied so validation can report bad data.
+   */
+  private <T> ParameterValue<T> positiveParameter(String value, Function<String, T> factory) {
+    if (value == null || value.isBlank() || new BigDecimal(value.trim()).signum() == 0) {
+      return missing();
+    }
     return supplied(factory.apply(value));
   }
 
