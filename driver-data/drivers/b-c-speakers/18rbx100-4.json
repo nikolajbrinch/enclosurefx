@@ -8,10 +8,50 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "database",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://loudspeakerdatabase.com/BC/18RBX100_4%CE%A9",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qms": {
+          "value": "8.00"
+        },
+        "qts": {
+          "value": "0.40"
+        },
+        "vas": {
+          "value": "136",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "10",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "22",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -93,6 +133,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "Not yet compared with the manufacturer."
+  "rejected": []
 }

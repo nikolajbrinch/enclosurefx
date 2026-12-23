@@ -8,10 +8,42 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "database",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://loudspeakerdatabase.com/BC/21SW150",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qms": {
+          "value": "8.10"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "xmax": {
+          "value": "15",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -89,6 +121,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "Not yet compared with the manufacturer."
+  "rejected": []
 }

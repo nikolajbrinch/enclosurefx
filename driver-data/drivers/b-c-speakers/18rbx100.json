@@ -134,8 +134,62 @@
         "Updated": "2016-03-01/Datasheet Import"
       },
       "note": "Differs from the published values: Fs 35 against 40."
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.bluearan.co.uk/index.php?id=BAC18RBX100",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qms": {
+          "value": "7.3"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "220.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1225.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "199",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.1",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      }
     }
   ],
   "rejected": [],
-  "note": "The manufacturer's page says Fs 40 Hz, but its own Qes, Bl and Mms fit 35 Hz."
+  "note": "The manufacturer's page says Fs 40 Hz, but its own Qes, Bl and Mms fit 35 Hz, which the dealer Blue Aran also states."
 }

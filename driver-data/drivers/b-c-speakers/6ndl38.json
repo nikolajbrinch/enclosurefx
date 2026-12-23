@@ -8,10 +8,70 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "datasheet-copy",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://all-guidesbox.com/manual/54130/b-c-speakers-6ndl38-specification-1.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "72",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qms": {
+          "value": "11.5"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "17",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.5",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -89,6 +149,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "Not yet compared with the manufacturer."
+  "rejected": []
 }

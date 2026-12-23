@@ -8,10 +8,70 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "datasheet-copy",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://manualmachine.com/bcspeakers/10plb76/1002023-user-manual/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.8",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.20"
+        },
+        "qms": {
+          "value": "3.4"
+        },
+        "qts": {
+          "value": "0.19"
+        },
+        "vas": {
+          "value": "31",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "320",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "43",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.4",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "0.32",
+          "unit": "mH"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -93,6 +153,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "Not yet compared with the manufacturer."
+  "rejected": []
 }
