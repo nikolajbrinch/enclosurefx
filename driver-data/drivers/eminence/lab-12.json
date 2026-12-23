@@ -11,10 +11,54 @@
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eminence.com/products/lab_12",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.29",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.48",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "13.32"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "125.2",
+          "unit": "l"
+        },
+        "bl": {
+          "value": "15",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

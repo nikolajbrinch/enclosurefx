@@ -2,15 +2,64 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "KAPPA PRO 15A",
+  "model": "Kappa Pro-15A",
   "aliases": [
-    "KAPPA_PRO_15A"
+    "KAPPA_PRO_15A",
+    "Kappa PRO 15",
+    "KAPPA PRO 15A"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eminence.com/products/kappa_pro_15a",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "47",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.23",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.01",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.01"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "sd": {
+          "value": "856.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.2",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -87,6 +136,96 @@
         "USPL [dB]": "100.2",
         "BL²/Re": "52.69",
         "Updated": "2016-02-28/Datasheet Import"
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Eminence  Kappa PRO 15.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "47",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.01"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.381"
+        },
+        "vas": {
+          "value": "0.1677",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.23",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00101",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "16.57136",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0711",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001612",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.62206",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.08563",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0032",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Eminence Speakers",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "40Hz - 4kHz",
+        "DateAdded": "20040406",
+        "DateModified": "20040406",
+        "Znom": "8",
+        "SPL": "98.42",
+        "Vd": "0.00027",
+        "no": "0.042331",
+        "Dd": "0.330200660401321",
+        "EBP": "117.5",
+        "numVC": "1",
+        "SPLmax": "122.41",
+        "SPLmaxLF": "89.32",
+        "USPL": "100.27",
+        "gamma": "233.00289",
+        "Rme": "52.50668",
+        "Mpow": "7.24615",
+        "Gloss": "0.035141",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.381"
       }
     }
   ],

@@ -2,19 +2,76 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "Kappa PRO 15LF-2",
+  "model": "Kappa Pro-15LF-2",
   "aliases": [
     "KAPPA_PRO_15LF2",
-    "Kappa-Pro-15LF-2"
+    "Kappa-Pro-15LF-2",
+    "Kappa PRO 15LF-2"
   ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eminence.com/products/kappa_pro_15lf2",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.3"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "198.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "856.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "102",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.6",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -181,7 +238,8 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.381"
-      }
+      },
+      "note": "Differs from the published values: Re 6.12 against 6.5, Qms 9.57 against 7.3, Vas 172.5 against 198.8, Sd 760.4 against 856.3, Xmax 6 against 6.7, Bl 20.3348 against 21.6."
     },
     {
       "id": "matt",
@@ -256,7 +314,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCNCEENNEENEECCCEECCNCCENNNCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Qms 9.57 against 7.3, Sd 760 against 856.3, Bl 20.4 against 21.6."
     }
   ],
   "rejected": []
