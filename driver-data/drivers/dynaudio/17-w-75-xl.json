@@ -2,13 +2,67 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Dynaudio",
-  "model": "17 W-75XL",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "17 W-75 XL",
+  "aliases": [
+    "17 W-75XL"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "hifi-wiki",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://hifi-wiki.com/index.php/Dynaudio_17_W-75_XL",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.230",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.00"
+        },
+        "qes": {
+          "value": "0.60"
+        },
+        "qts": {
+          "value": "0.500"
+        },
+        "vas": {
+          "value": "20.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "120",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "5.70",
+          "unit": "Tm"
+        }
+      },
+      "note": "Reference wiki that names no source. Its values are rounded differently from VituixCAD."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -2,13 +2,56 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Dynaudio",
-  "model": "15 W-75 4 ohm",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "15 W-75",
+  "aliases": [
+    "15 W-75 4 ohm"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "hifi-wiki",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://hifi-wiki.com/index.php/Dynaudio_15_W-75",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.150",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.70"
+        },
+        "qes": {
+          "value": "0.60"
+        },
+        "sd": {
+          "value": "87",
+          "unit": "cm2"
+        }
+      },
+      "note": "Reference wiki that names no source. Its values are rounded differently from VituixCAD."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

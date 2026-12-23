@@ -4,11 +4,45 @@
   "manufacturer": "Dynaudio",
   "model": "24 W-75",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "hifi-wiki",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://hifi-wiki.com/index.php/Dynaudio_24_W-75",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "qts": {
+          "value": "0.800"
+        },
+        "vas": {
+          "value": "88.2",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "2.75",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "4.30",
+          "unit": "Tm"
+        }
+      },
+      "note": "Reference wiki that names no source. Its values are rounded differently from VituixCAD. Xmax here is half of the stated diaphragm stroke of 5.5 mm."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
