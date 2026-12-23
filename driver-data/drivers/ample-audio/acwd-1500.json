@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ample Audio",
+  "model": "ACWD 1500",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/971860/Ample-Audio-Acwd-1000.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.07"
+        }
+      },
+      "note": "Owner's manual. Only Fs and Qms could be read; the values were assigned to models by their order."
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Ample  Audio ACWD 1500.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.07"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.343"
+        },
+        "vas": {
+          "value": "0.304",
+          "unit": "m3"
+        },
+        "xmax": {
+          "value": "0.0057",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040413",
+        "DateModified": "20040413",
+        "Znom": "4",
+        "SPL": "90.84",
+        "Vd": "0.0212376149308928",
+        "no": "0.00739",
+        "EBP": "57.78",
+        "numVC": "1",
+        "SPLmax": "112.61",
+        "SPLmaxLF": "127.11",
+        "Gloss": "0.10073",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Re, Sd and Bl are missing, so only the box response can be calculated."
+}

@@ -1,0 +1,101 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "ARC Audio",
+  "model": "KAR10",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/ARC Audio KAR10.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.74"
+        },
+        "qes": {
+          "value": "0.355"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "0.04517",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "15.26219",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1296",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002457",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.84597",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.036",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.013",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040416",
+        "DateModified": "20040416",
+        "Znom": "4",
+        "SPL": "86.59",
+        "Vd": "0.00048138593843357",
+        "no": "0.002775",
+        "Dd": "0.214122428244857",
+        "EBP": "79.44",
+        "numVC": "1",
+        "SPLmax": "106.6",
+        "SPLmaxLF": "93.97",
+        "USPL": "90.06",
+        "gamma": "117.72979",
+        "Rme": "64.70398",
+        "Mpow": "8.04388",
+        "Gloss": "0.024028",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found."
+}

@@ -1,0 +1,144 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ascendant Audio",
+  "model": "Atlas 15 (low Qts)",
+  "aliases": [
+    "Atlas 15 low Qts"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "published",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hometheatershack.com/threads/2-15-ascendant-audio-atlas.30175/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.8",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.56"
+        },
+        "qes": {
+          "value": ".392"
+        },
+        "qts": {
+          "value": ".37"
+        },
+        "vas": {
+          "value": "364",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "18",
+          "unit": "mm"
+        },
+        "sd": {
+          "value": "810",
+          "unit": "cm2"
+        }
+      },
+      "note": "Manufacturer table quoted in a forum post."
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Ascendant Audio Atlas 15 low Qts.wdr"
+      },
+      "parameters": {
+        "qms": {
+          "value": "6.56"
+        },
+        "qes": {
+          "value": "0.392"
+        },
+        "re": {
+          "value": "2.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00086",
+          "unit": "H"
+        },
+        "mms": {
+          "value": "0.139",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000388",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.081",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.018",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qts",
+        "vas",
+        "bl",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "jahonen",
+        "DateAdded": "20050821",
+        "DateModified": "20050821",
+        "Znom": "4",
+        "SPL": "91.7537760711828",
+        "Vd": "0.001458",
+        "no": "0.00911868651922217",
+        "Dd": "0.321142340907499",
+        "EBP": "55.2854439892151",
+        "numVC": "1",
+        "SPLmax": "113.524988618379",
+        "SPLmaxLF": "103.83956207948",
+        "USPL": "96.3179244682464",
+        "gamma": "83.6501936271726",
+        "Rme": "48.2842478229771",
+        "Mpow": "6.9486867696693",
+        "Gloss": "0.0293829026555556",
+        "VCCon": "1",
+        "c": "343.684120962152",
+        "roo": "1.20095217714682",
+        "Depth": "0.18415",
+        "Basket": "0.358775",
+        "ParState": "CCECEENNCENEEECCEECCNCCENNCCCNNNCCCCNCNENNENNNNCC"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "The motor is adjustable to low, mid (Qts 0.45) and high (Qts 0.57) settings. This is the low setting."
+}

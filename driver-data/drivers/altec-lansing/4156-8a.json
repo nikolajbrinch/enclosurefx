@@ -1,0 +1,172 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Altec Lansing",
+  "model": "4156-8A",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/365639/Altec-Lansing-4156-8a-Lf-Speaker.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.0",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.05",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.91"
+        },
+        "qes": {
+          "value": "0.310"
+        },
+        "qts": {
+          "value": "0.280"
+        },
+        "vas": {
+          "value": "353.7",
+          "unit": "l"
+        },
+        "cms": {
+          "value": "0.35",
+          "unit": "mm/N"
+        },
+        "bl": {
+          "value": "17.1",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "87.3",
+          "unit": "g"
+        },
+        "sd": {
+          "value": "850",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Altec Lansing 4156-8A.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.78"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.279"
+        },
+        "vas": {
+          "value": "0.445",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00094",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "15.67094",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0863",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004342",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "5.07123",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.085",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0043",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "27-3.4Khz",
+        "DateAdded": "20040421",
+        "DateModified": "20040421",
+        "Znom": "8",
+        "SPL": "96.05",
+        "Vd": "0.00037",
+        "no": "0.024537",
+        "Dd": "0.328930657861316",
+        "EBP": "83.87",
+        "numVC": "1",
+        "SPLmax": "117.82",
+        "SPLmaxLF": "91.82",
+        "USPL": "97.76",
+        "gamma": "181.58928",
+        "Rme": "45.47748",
+        "Mpow": "6.7437",
+        "Gloss": "0.085457",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Depth": "0.168",
+        "Outer": "0.403"
+      },
+      "note": "Fs 26 Hz and Vas 445 l differ from the datasheet. Probably another edition."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ample Audio",
+  "model": "Exonic 1500",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/971860/Ample-Audio-Acwd-1000.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.95"
+        }
+      },
+      "note": "Owner's manual. Only Fs and Qms could be read; the values were assigned to models by their order."
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Ample  Audio Exonic 1500.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.95"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.354"
+        },
+        "vas": {
+          "value": "0.294",
+          "unit": "m3"
+        },
+        "xmax": {
+          "value": "0.0057",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "400",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040413",
+        "DateModified": "20040413",
+        "Znom": "4",
+        "SPL": "90.89",
+        "no": "0.007468",
+        "EBP": "57.57",
+        "numVC": "1",
+        "SPLmax": "113.91",
+        "Gloss": "0.096057",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Re, Sd and Bl are missing, so only the box response can be calculated."
+}

@@ -1,0 +1,98 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "ARC Audio",
+  "model": "12-2 Ohm",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/ARC Audio 12-2 Ohm.wdr",
+        "duplicates": [
+          "sources/winisd/ARC 12-2 ohm.wdr"
+        ]
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.028"
+        },
+        "qes": {
+          "value": "0.206"
+        },
+        "qts": {
+          "value": "0.187"
+        },
+        "vas": {
+          "value": "0.07756",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00192",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "15.26035",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1539",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002675",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "11.82764",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0452064516129032",
+          "unit": "m2"
+        }
+      },
+      "extra": {
+        "Manufacturer": "ARC Audio",
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040217",
+        "DateModified": "20040217",
+        "Znom": "2",
+        "SPL": "89.62",
+        "no": "0.005585",
+        "Dd": "0.24003048006096",
+        "EBP": "120.39",
+        "numVC": "1",
+        "USPL": "95.65",
+        "gamma": "99.13564",
+        "Rme": "116.43914",
+        "Mpow": "10.7907",
+        "c": "343.68",
+        "roo": "1.20095"
+      },
+      "note": "Re equals the nominal impedance exactly, so it is probably not a measured DC resistance."
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found."
+}

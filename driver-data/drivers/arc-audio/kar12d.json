@@ -1,0 +1,105 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "ARC Audio",
+  "model": "KAR12D",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/ARC Audio KAR12D.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.99"
+        },
+        "qes": {
+          "value": "0.565"
+        },
+        "qts": {
+          "value": "0.508"
+        },
+        "vas": {
+          "value": "0.08653",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "1.8",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "8.9791",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1428",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000223",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "5.07155",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0523",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.013",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040416",
+        "DateModified": "20040416",
+        "Znom": "4",
+        "SPL": "87.39",
+        "Vd": "0.00067960367778857",
+        "no": "0.00334",
+        "Dd": "0.258064516129032",
+        "EBP": "49.91",
+        "numVC": "2",
+        "SPLmax": "108.37",
+        "SPLmaxLF": "97.21",
+        "USPL": "93.88",
+        "gamma": "62.86667",
+        "Rme": "44.7912",
+        "Mpow": "6.69262",
+        "Gloss": "0.024028",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Fs, Sd, Xmax and power equal those of the KS 12D4 in the KAR Series manual (manualslib.com/manual/921547), but its Q values and Vas could not be assigned with certainty."
+}

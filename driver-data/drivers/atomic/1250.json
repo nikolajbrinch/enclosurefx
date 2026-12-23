@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Atomic",
+  "model": "1250",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Atomic",
+          "model": "1250"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "27.1",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.63"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "215",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.9",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "9.13",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "62.6",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.55",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "4.05",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "528",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "12",
+        "USPL [dB]": "94.9",
+        "BL²/Re": "22.53"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found. Nominal impedance assumed from Re."
+}

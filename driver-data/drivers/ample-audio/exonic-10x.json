@@ -1,0 +1,92 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ample Audio",
+  "model": "Exonic 10X",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/971860/Ample-Audio-Acwd-1000.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "12.8"
+        }
+      },
+      "note": "Owner's manual. Only Fs and Qms could be read; the values were assigned to models by their order."
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Ample  Audio Exonic 10X.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "12.8"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.331"
+        },
+        "vas": {
+          "value": "0.0178",
+          "unit": "m3"
+        },
+        "xmax": {
+          "value": "0.0132",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "800",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040413",
+        "DateModified": "20040413",
+        "SPL": "84.17",
+        "no": "0.001591",
+        "EBP": "92.65",
+        "numVC": "1",
+        "SPLmax": "110.2",
+        "Gloss": "0.018966",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Re, Sd and Bl are missing, so only the box response can be calculated."
+}

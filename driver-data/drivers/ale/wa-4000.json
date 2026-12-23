@@ -1,0 +1,98 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "ALE",
+  "model": "WA-4000",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "conflict",
+  "verifiedBy": [],
+  "default": null,
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/ALE WA-4000.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.15"
+        },
+        "qes": {
+          "value": "0.23"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "0.03366",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.11",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "17.7284",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0653",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0003261",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "2.74687",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.02697",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Tachyon Limited",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "26-1Khz",
+        "DateAdded": "20040410",
+        "DateModified": "20040410",
+        "Znom": "8",
+        "SPL": "89.82",
+        "no": "0.005844",
+        "Dd": "0.185420370840742",
+        "EBP": "150",
+        "numVC": "1",
+        "SPLmax": "106.82",
+        "USPL": "91.77",
+        "gamma": "271.65799",
+        "Rme": "61.5061",
+        "Mpow": "7.84258",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.4"
+      },
+      "note": "Sd 270 cm² follows from Vas and Cms."
+    }
+  ],
+  "rejected": [],
+  "note": "Vas 33.66 l gives an effective area of 270 cm². The value was questioned at diyaudio.com (thread 194672), where 336.6 l was suggested. That would give about 850 cm², a normal 15-inch area. No datasheet found to settle it."
+}
