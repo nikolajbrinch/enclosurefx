@@ -26,6 +26,68 @@ import org.junit.jupiter.api.Test;
 class WorkspaceSessionCommandTest {
 
   @Test
+  void switchingBackToCombinedRefreshesCalculatedQbAndUndoRestoresThePreviousValue() {
+    var workspace = Workspace.create("Qb refresh");
+    var design = LoudspeakerDesignFactory.create("Speaker");
+    workspace.addDesign(design);
+    var session = WorkspaceSession.create(workspace);
+    var id = design.id();
+
+    assertTrue(session.execute(new org.enclosurefx.application.command.UpdateEnclosureLossModeCommand(
+        id, org.enclosurefx.domain.enclosure.EnclosureLossMode.COMBINED)));
+    var first = session.workspace().designs().getFirst().loudspeaker().enclosure().losses();
+    assertTrue(first.qb() instanceof org.enclosurefx.domain.parameter.CalculatedValue<?>);
+
+    assertTrue(session.execute(new org.enclosurefx.application.command.UpdateEnclosureLossModeCommand(
+        id, org.enclosurefx.domain.enclosure.EnclosureLossMode.DETAILED)));
+    assertTrue(session.execute(new org.enclosurefx.application.command.UpdateQlCommand(
+        id, supplied(org.enclosurefx.domain.quantity.QFactor.of("20")))));
+    var beforeSecondSwitch = session.workspace().designs().getFirst().loudspeaker().enclosure().losses();
+    var expected = beforeSecondSwitch.detailedEquivalentQb(
+        org.enclosurefx.domain.parameter.Parameters.missing()).orElseThrow();
+
+    assertTrue(session.execute(new org.enclosurefx.application.command.UpdateEnclosureLossModeCommand(
+        id, org.enclosurefx.domain.enclosure.EnclosureLossMode.COMBINED)));
+    var refreshed = session.workspace().designs().getFirst().loudspeaker().enclosure().losses();
+    assertTrue(refreshed.qb() instanceof org.enclosurefx.domain.parameter.CalculatedValue<?>);
+    assertEquals(expected, refreshed.qb().value());
+    assertFalse(refreshed.qb().equals(first.qb()));
+
+    assertTrue(session.undo());
+    assertEquals(beforeSecondSwitch,
+        session.workspace().designs().getFirst().loudspeaker().enclosure().losses());
+    assertTrue(session.redo());
+    assertEquals(refreshed,
+        session.workspace().designs().getFirst().loudspeaker().enclosure().losses());
+  }
+
+  @Test
+  void explicitlySuppliedQbSurvivesModeSwitchAndDetailedQChanges() {
+    var workspace = Workspace.create("Supplied Qb");
+    var design = LoudspeakerDesignFactory.create("Speaker");
+    workspace.addDesign(design);
+    var session = WorkspaceSession.create(workspace);
+    var id = design.id();
+    var suppliedQb = supplied(org.enclosurefx.domain.quantity.QFactor.of("9"));
+
+    assertTrue(session.execute(new org.enclosurefx.application.command.UpdateQbCommand(id, suppliedQb)));
+    assertTrue(session.execute(new org.enclosurefx.application.command.UpdateEnclosureLossModeCommand(
+        id, org.enclosurefx.domain.enclosure.EnclosureLossMode.COMBINED)));
+    assertTrue(session.execute(new org.enclosurefx.application.command.UpdateEnclosureLossModeCommand(
+        id, org.enclosurefx.domain.enclosure.EnclosureLossMode.DETAILED)));
+    assertTrue(session.execute(new org.enclosurefx.application.command.UpdateQlCommand(
+        id, supplied(org.enclosurefx.domain.quantity.QFactor.of("20")))));
+    assertTrue(session.execute(new org.enclosurefx.application.command.UpdateEnclosureLossModeCommand(
+        id, org.enclosurefx.domain.enclosure.EnclosureLossMode.COMBINED)));
+
+    var losses = session.workspace().designs().getFirst().loudspeaker().enclosure().losses();
+    assertEquals(suppliedQb, losses.qb());
+    assertTrue(session.undo());
+    assertEquals(suppliedQb,
+        session.workspace().designs().getFirst().loudspeaker().enclosure().losses().qb());
+  }
+
+  @Test
   void firstCombinedModeSwitchSeedsEquivalentQbAsCalculatedAndIsOneUndoStep() {
     var workspace = Workspace.create("Test");
     var design = LoudspeakerDesignFactory.create("Speaker");
