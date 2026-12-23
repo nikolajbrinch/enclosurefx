@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Vifa",
+  "model": "P17WG-00-06",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://site.diy-loudspeakers.com/images/datasheets/loudspeakers/vifa/vifacatalog_s.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.34"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "qts": {
+          "value": "0.40"
+        },
+        "vas": {
+          "value": "49.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "136.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.1",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

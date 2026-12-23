@@ -4,11 +4,70 @@
   "manufacturer": "Vifa",
   "model": "PL14WJ-09-08",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://site.diy-loudspeakers.com/images/datasheets/loudspeakers/vifa/vifacatalog_s.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "47",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.49",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.20"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "13",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "80",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "8.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -83,7 +142,8 @@
         "Size [in]": "5.25",
         "USPL [dB]": "87.7",
         "BL²/Re": "5.22"
-      }
+      },
+      "note": "Differs from the published values: Fs 43.9 against 47, Qms 1.79 against 2.2, Vas 14 against 13."
     }
   ],
   "rejected": []

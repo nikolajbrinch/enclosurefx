@@ -4,11 +4,66 @@
   "manufacturer": "Vifa",
   "model": "BC18WG59-04",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pdf/peerless/peerless_bc18wg59_04.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "56.12",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.02",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.16",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.04"
+        },
+        "qes": {
+          "value": "0.74"
+        },
+        "qts": {
+          "value": "0.6"
+        },
+        "vas": {
+          "value": "17.53",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "138.9",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "12.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.23",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

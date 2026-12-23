@@ -4,11 +4,59 @@
   "manufacturer": "Vifa",
   "model": "BC11WG59-04",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.infinite-electronic.jp/datasheet/8f-BC11WG59-04.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "64.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.18",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.17",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.92"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "4.99",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "59.5",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "6",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -4,11 +4,52 @@
   "manufacturer": "Vifa",
   "model": "TG9FD10-04",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/264-1064--tymphany-tg9fd10-04-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "113.42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.25",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.07",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.04"
+        },
+        "sd": {
+          "value": "36.3",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "2.8",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

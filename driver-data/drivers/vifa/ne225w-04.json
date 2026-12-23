@@ -4,11 +4,63 @@
   "manufacturer": "Vifa",
   "model": "NE225W-04",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/264-1138--tymphany-ne225w-08-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33.15",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.12",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "9.8"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "44.82",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "227",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "37.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.36",
+          "unit": "Tm"
+        }
+      },
+      "note": "The file name says NE225W-08, but the sheet is for the NE225W-04."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
