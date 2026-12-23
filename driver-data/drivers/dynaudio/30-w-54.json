@@ -4,11 +4,63 @@
   "manufacturer": "Dynaudio",
   "model": "30 W-54",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "hifi-wiki",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://hifi-wiki.com/index.php/Dynaudio_30_W-54",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.250",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.39"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.357"
+        },
+        "vas": {
+          "value": "257.0",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "9.44",
+          "unit": "Tm"
+        }
+      },
+      "note": "Reference wiki that names no source. Xmax here is half of the stated diaphragm stroke of 7.0 mm. It states Sd 220 cm2, the value of the 21 W-54. Left out."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

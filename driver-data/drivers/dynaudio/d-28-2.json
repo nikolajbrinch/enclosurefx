@@ -4,8 +4,11 @@
   "manufacturer": "Dynaudio",
   "model": "D-28/2",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -86,5 +89,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "A reference wiki states other values (Fs 880 Hz, Qms 0.71, Qes 0.97), and no data sheet was found."
 }

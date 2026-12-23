@@ -4,8 +4,11 @@
   "manufacturer": "Dynaudio",
   "model": "20 W-75",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -86,5 +89,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The reference wiki only lists the 4 ohm version. Its Fs, Vas, Sd and moving mass agree with these values, but Re, Qms, Qes and Bl of the 8 ohm version could not be confirmed."
 }
