@@ -5,13 +5,69 @@
   "model": "W5-1138SM",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/264-831--tang-band-w5-1138sm-specifications.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.171",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.59"
+        },
+        "qes": {
+          "value": "0.62"
+        },
+        "qts": {
+          "value": "0.50"
+        },
+        "vas": {
+          "value": "4.89",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "94",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "24.95",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.64",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -90,7 +146,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Qms 2.83 against 2.59."
     }
   ],
   "rejected": []

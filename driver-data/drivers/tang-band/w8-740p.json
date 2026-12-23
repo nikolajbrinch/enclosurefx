@@ -4,11 +4,78 @@
   "manufacturer": "Tang Band",
   "model": "W8-740P",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0844632009822",
+      "url": "https://www.soundimports.eu/en/w8-740p.html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.tb-speaker.com/products/w8-740p",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.837",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.69"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "20.03",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "94.26",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.66",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -86,8 +153,10 @@
         "BL²/Re": "21.15",
         "Revision": "Measured",
         "Updated": "2017-06-09/Damian Demendecki"
-      }
+      },
+      "note": "Differs from the published values: Fs 31.9 against 30, Re 3.4 against 3.2, Qes 0.42 against 0.31, Vas 32.6 against 20.03, Mms 43.5 against 94.26, Bl 8.48 against 13.66."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The VituixCAD set belongs to an older version with other values. Tang Band's current values are the default."
 }
