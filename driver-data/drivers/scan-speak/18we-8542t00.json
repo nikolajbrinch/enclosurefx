@@ -4,11 +4,53 @@
   "manufacturer": "Scan-Speak",
   "model": "18WE/8542T00",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.scan-speak.dk/product/18we-8542t00/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "16",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "133",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "9.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "The product page does not state Qms, Qes or Xmax."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

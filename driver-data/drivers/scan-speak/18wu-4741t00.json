@@ -4,11 +4,45 @@
   "manufacturer": "Scan-Speak",
   "model": "18WU/4741T00",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.scan-speak.dk/product-families/illuminator/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "38.4",
+          "unit": "l"
+        }
+      },
+      "note": "The product page does not state Qms, Qes or Xmax."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

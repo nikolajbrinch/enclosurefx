@@ -4,11 +4,53 @@
   "manufacturer": "Scan-Speak",
   "model": "15M/4531K00",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.scan-speak.dk/product-families/revelator/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "16",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "95",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "6",
+          "unit": "Tm"
+        }
+      },
+      "note": "The product page does not state Qms, Qes or Xmax."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
