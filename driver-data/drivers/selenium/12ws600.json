@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Selenium",
+  "model": "12WS600",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/selenium_alt_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.071",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.98"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "60",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "77.23",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.3",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives the excursion partly as damage limit, partly as linear excursion, so Xmax is left out."
+    }
+  ],
+  "rejected": []
+}

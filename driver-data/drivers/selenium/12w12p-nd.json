@@ -1,0 +1,72 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Selenium",
+  "model": "12W12P-Nd",
+  "aliases": [
+    "12W12P-Nd-SLF"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/selenium_alt_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.53",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.3"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "vas": {
+          "value": "85.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "510",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "46.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives the excursion partly as damage limit, partly as linear excursion, so Xmax is left out."
+    }
+  ],
+  "rejected": []
+}

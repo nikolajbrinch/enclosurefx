@@ -8,10 +8,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/selenium_alt_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "9.19",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "28.13"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "265",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1194",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "157.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives the excursion partly as damage limit, partly as linear excursion, so Xmax is left out."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -92,8 +145,10 @@
         "Magnet": "0.32",
         "Basket": "0.422",
         "Outer": "0.455"
-      }
+      },
+      "note": "Differs from the published values: Fs 31 against 35, Qes 0.49 against 0.43, Qms 15.33 against 28.13, Vas 318 against 265, Mms 167.6 against 157.2, Bl 21.1289 against 22.5."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The dealer set is default. A dealer copy of the Selenium data sheet also states 35 Hz, 265 l and Qts 0.43."
 }

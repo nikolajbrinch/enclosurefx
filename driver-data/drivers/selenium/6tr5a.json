@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Selenium",
+  "model": "6TR5A",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/selenium_alt_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "84",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.72",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.51",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.71"
+        },
+        "qes": {
+          "value": "2.58"
+        },
+        "qts": {
+          "value": "1.9"
+        },
+        "vas": {
+          "value": "5.79",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "137",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "13.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives the excursion partly as damage limit, partly as linear excursion, so Xmax is left out."
+    }
+  ],
+  "rejected": []
+}

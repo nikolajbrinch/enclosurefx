@@ -3,15 +3,70 @@
   "version": 1,
   "manufacturer": "Selenium",
   "model": "8PW3",
-  "aliases": [],
+  "aliases": [
+    "8PW3-SLF"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/selenium_alt_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "69",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.54",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.68"
+        },
+        "qes": {
+          "value": "0.71"
+        },
+        "qts": {
+          "value": "0.66"
+        },
+        "vas": {
+          "value": "32",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "250",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "14.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.3",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives the excursion partly as damage limit, partly as linear excursion, so Xmax is left out."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -103,8 +158,10 @@
         "Magnet": "0.114",
         "Basket": "0.183",
         "Outer": "5.18161036322073"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.88 against 0.71, Qms 9.64 against 10.68, Vas 29 against 32."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The dealer states a lower Fs and Qes. The WinISD set is kept as default because it also has Xmax."
 }
