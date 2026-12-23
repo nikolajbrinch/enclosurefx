@@ -4,11 +4,70 @@
   "manufacturer": "Peerless",
   "model": "XXLS-P835037",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://products.peerless-audio.com/transducer/491",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.507",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.94"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "15",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "95.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.1",
+          "unit": "Tm"
+        },
+        "cms": {
+          "value": "300",
+          "unit": "um/N"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -86,7 +145,8 @@
         "BL²/Re": "37.42",
         "Revision": "1.0",
         "Updated": "2016-03-03/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Fs 28.27 against 30, Qms 9.83 against 8.94, Xmax 12.3 against 15."
     }
   ],
   "rejected": []
