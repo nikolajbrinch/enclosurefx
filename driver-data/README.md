@@ -32,8 +32,12 @@ together with the import code. Until then, `sources/...` paths in the JSON files
 
 - `unreviewed`: not started. The file only holds the values of the original records, and the driver still has to be checked.
 - `verified`: agrees with a published source.
-- `unverified`: reviewed, but no usable source was found.
+- `unverified`: reviewed, but the values could not be confirmed, because no usable source was found.
 - `conflict`: the sources or the values contradict each other and it cannot be resolved.
+
+`unreviewed` and `unverified` are not the same. An `unreviewed` driver may still be confirmed, nobody has looked yet.
+An `unverified` driver has been looked up without result. Both are in the catalogue, and the application must show
+them as two different states, so that neither is mistaken for a `verified` driver.
 
 ### Names
 
