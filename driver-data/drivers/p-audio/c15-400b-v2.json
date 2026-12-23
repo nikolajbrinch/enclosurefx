@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "P. Audio",
+  "model": "C15-400B v2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://paudiothailand.com/product/c15-400b-v2/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.35",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.09"
+        },
+        "qes": {
+          "value": "0.61"
+        },
+        "qts": {
+          "value": "0.55"
+        },
+        "vas": {
+          "value": "141.96",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "102.98",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.55",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

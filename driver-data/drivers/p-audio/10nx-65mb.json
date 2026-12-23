@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "P. Audio",
+  "model": "10NX-65MB",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://paudiothailand.com/products/lf-driver/neodymium-lf-driver/10nx-65mb/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "70",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.23",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.90"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "21.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "352.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "39.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.06",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "P. Audio",
+  "model": "SD18-1700EL",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://paudiothailand.com/product/sd18-1700el/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.02",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.1"
+        },
+        "qes": {
+          "value": "0.63"
+        },
+        "qts": {
+          "value": "0.59"
+        },
+        "vas": {
+          "value": "99.72",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1225",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "307.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.91",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax was not read."
+    }
+  ],
+  "rejected": []
+}

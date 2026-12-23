@@ -1,0 +1,72 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "P. Audio",
+  "model": "C18-650EL v4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "conflict",
+  "verifiedBy": [],
+  "default": null,
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://paudiothailand.com/product/c18-650el-v4/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.96",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "15.784"
+        },
+        "qes": {
+          "value": "0.706"
+        },
+        "qts": {
+          "value": "0.676"
+        },
+        "vas": {
+          "value": "127.044",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1195",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "201.172",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.122",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "The manufacturer's own values contradict each other. Fs is stated as 35 Hz, but Mms 201 g and Cms 62.65 um/N give 44.8 Hz, and both Qes and Vas only fit 44.8 Hz. No other source is known."
+}
