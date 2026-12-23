@@ -8,10 +8,59 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "conflict",
-  "verifiedBy": [],
-  "default": null,
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://nedlab.com/wp/?page_id=38",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "15",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.43",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.39"
+        },
+        "qes": {
+          "value": "0.13"
+        },
+        "qts": {
+          "value": "0.12"
+        },
+        "sd": {
+          "value": "880",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "116",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "26.04",
+          "unit": "Tm"
+        }
+      },
+      "note": "File HD-38-S-100.pdf. Fs is stated as 15 Hz with a tolerance of 3 Hz. The moving mass is labelled Mmd. The stated Bl does not follow from Qes, Mms and Re, which give about 21.5 Tm."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -53,7 +102,7 @@
           "unit": "Tm"
         }
       },
-      "note": "Only the values listed here were read from the page."
+      "note": "Differs from the published values: Fs 26.5 against 15, Qes 0.25 against 0.13, Qms 6.97 against 4.39, Bl 21.4 against 26.04."
     },
     {
       "id": "vituixcad",
@@ -130,9 +179,9 @@
         "BL²/Re": "84.28",
         "Updated": "2017-07-01/Data import"
       },
-      "note": "Differs from the published values: Fs 15 against 26.5, Qes 0.13 against 0.25, Qms 4.39 against 6.97, Vas 980 against 348."
+      "note": "Differs from the published values: Bl 21.53 against 26.04."
     }
   ],
   "rejected": [],
-  "note": "Fs 15 Hz and Vas 980 l against 26.5 Hz and 348 l, with the same motor and moving mass. No readable datasheet found to decide."
+  "note": "The Audax sheet confirms the VituixCAD values. The dealer values (Fs 26.5 Hz, Vas 348 l) differ from the sheet and are not used."
 }
