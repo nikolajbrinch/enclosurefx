@@ -2,13 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Scan-Speak",
-  "model": "18W-8545-00",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "18W/8545-00",
+  "aliases": [
+    "18W-8545-00"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/scanspeak_alt.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.3"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "48",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "145",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "20",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8",
+          "unit": "Tm"
+        }
+      },
+      "note": "The dealer states another linear excursion, partly peak to peak, so Xmax is left out."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

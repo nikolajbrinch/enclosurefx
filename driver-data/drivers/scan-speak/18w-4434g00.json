@@ -4,11 +4,70 @@
   "manufacturer": "Scan-Speak",
   "model": "18W/4434G00",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/scanspeak_woofer_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "47",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.39",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.81"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "20.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "137",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "14.41",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

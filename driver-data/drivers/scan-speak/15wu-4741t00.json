@@ -4,11 +4,67 @@
   "manufacturer": "Scan-Speak",
   "model": "15WU/4741T00",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/scanspeak_woofer_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.47"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "20.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "92",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "13",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6",
+          "unit": "Tm"
+        }
+      },
+      "note": "The dealer states a linear excursion of 6 mm where VituixCAD has 9 mm. Not settled, so Xmax is left out here."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

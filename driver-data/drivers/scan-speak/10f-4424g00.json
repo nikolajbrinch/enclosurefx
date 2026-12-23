@@ -4,11 +4,70 @@
   "manufacturer": "Scan-Speak",
   "model": "10F/4424G00",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/scanspeak_bb.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "90",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.2"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "36",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.9",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

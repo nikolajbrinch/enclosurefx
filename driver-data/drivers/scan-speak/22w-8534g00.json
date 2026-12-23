@@ -4,11 +4,70 @@
   "manufacturer": "Scan-Speak",
   "model": "22W/8534G00",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/scanspeak_woofer_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.56",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.14"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "94.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "235",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "23.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -4,11 +4,70 @@
   "manufacturer": "Scan-Speak",
   "model": "10F/8414G10",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/scanspeak_bb.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "100",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.11",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.44"
+        },
+        "qes": {
+          "value": "0.65"
+        },
+        "qts": {
+          "value": "0.51"
+        },
+        "vas": {
+          "value": "1.57",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "36.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.93",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.27",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

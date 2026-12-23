@@ -4,11 +4,70 @@
   "manufacturer": "Scan-Speak",
   "model": "23W/4557T02",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://lautsprechershop.de/hifi/scanspeak_subwoofer.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.45",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.45",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.8"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "45",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "232",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "101",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

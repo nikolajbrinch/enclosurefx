@@ -4,11 +4,70 @@
   "manufacturer": "Scan-Speak",
   "model": "12W/8524G00",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/scanspeak_woofer_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.42"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "8.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "59",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "5.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -90,8 +149,10 @@
         "BL²/Re": "5.12",
         "Revision": "May 18, 2020",
         "Updated": "2020-11-09/Kimmo Saunisto"
-      }
+      },
+      "note": "Differs from the published values: Re 5.7 against 6.6."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Re 5.7 ohm fits Bl, Qes and the moving mass, the 6.6 ohm in the dealer data does not."
 }

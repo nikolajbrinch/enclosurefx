@@ -4,11 +4,63 @@
   "manufacturer": "Scan-Speak",
   "model": "25W/8567-SE",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/scanspeak_alt.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.5"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "159",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "330",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "51",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.2",
+          "unit": "Tm"
+        }
+      },
+      "note": "The dealer states another linear excursion, partly peak to peak, so Xmax is left out."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

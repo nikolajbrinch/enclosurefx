@@ -4,11 +4,63 @@
   "manufacturer": "Scan-Speak",
   "model": "18W/16531G1",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/scanspeak_alt.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "12.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.7"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "61.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "150",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "18",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "The dealer states another linear excursion, partly peak to peak, so Xmax is left out."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

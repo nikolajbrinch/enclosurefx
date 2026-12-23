@@ -3,7 +3,9 @@
   "version": 1,
   "manufacturer": "Scan-Speak",
   "model": "15W/8530K00",
-  "aliases": [],
+  "aliases": [
+    "15W-8530K00 110mm magnet"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
@@ -132,6 +134,83 @@
         "BL²/Re": "7.45",
         "Revision": "May 18, 2020",
         "Updated": "2020-11-09/Kimmo Saunisto"
+      }
+    },
+    {
+      "id": "vituixcad-2",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Scan-Speak",
+          "model": "15W-8530K00 110mm magnet"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.9"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "28",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.35",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "13",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "2.2",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.49",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "95",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "60",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Vintage",
+        "Size [in]": "5.25",
+        "USPL [dB]": "87.6",
+        "BL²/Re": "8.45"
       }
     }
   ],
