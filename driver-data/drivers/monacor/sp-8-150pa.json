@@ -2,13 +2,70 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Monacor",
-  "model": "SP-8-150PA",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "SP-8/150PA",
+  "aliases": [
+    "SP-8-150PA"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.monacor.com/products/components/speaker-technology/pa-midrange-speakers-/sp-8-150pa/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "88",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.12"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "12",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "219",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "20",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.60",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,7 +137,8 @@
         "USPL [dB]": "95",
         "BL²/Re": "21.08",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Mms 18.3 against 20."
     }
   ],
   "rejected": []
