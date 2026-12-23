@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audes",
+  "model": "70W81-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audes",
+          "model": "70W81-8"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.7"
+        },
+        "qes": {
+          "value": "0.49"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "56",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "8.2",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "34.15",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.72",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.54",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "235",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "8",
+        "USPL [dB]": "88.8",
+        "BL²/Re": "10.85"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "No published source found. No longer listed by the manufacturer."
+}

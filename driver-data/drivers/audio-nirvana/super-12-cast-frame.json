@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audio Nirvana",
+  "model": "Super 12 Cast Frame",
+  "aliases": [
+    "Super 12 Ferrite",
+    "Super 12"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.spectrumaudio.de/breit/audionirvana/audionirvanasuper12CF.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.9"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "vas": {
+          "value": "251.9",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "28",
+          "unit": "g"
+        },
+        "sd": {
+          "value": "490",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "9",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "1.0",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "30",
+          "unit": "W"
+        }
+      },
+      "note": "Manufacturer figures given by the dealer."
+    }
+  ],
+  "rejected": [
+    {
+      "origin": {
+        "format": "vituixcad-drivers",
+        "version": "2025-10-31",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audio Nirvana",
+          "model": "Super 12"
+        }
+      },
+      "reason": "Qms 28.57 equals the Mms value and does not fit Qts 0.56 and Qes 0.61, so it is a copying error. Fs 37.4 Hz and Vas 230.5 l suggest the record describes the Alnico version."
+    }
+  ]
+}

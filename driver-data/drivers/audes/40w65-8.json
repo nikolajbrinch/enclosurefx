@@ -1,0 +1,237 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audes",
+  "model": "40W65-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://audes.ee/products/speaker-drivers/40w65-8/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.84"
+        },
+        "qes": {
+          "value": "0.61"
+        },
+        "qts": {
+          "value": "0.50"
+        },
+        "vas": {
+          "value": "16.7",
+          "unit": "l"
+        },
+        "cms": {
+          "value": "0.67",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.95",
+          "unit": "kg/s"
+        },
+        "mms": {
+          "value": "20.4",
+          "unit": "g"
+        },
+        "sd": {
+          "value": "133",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "8",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "75",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audes",
+          "model": "40W65-8"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.7"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "24",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "25.05",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.87",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.98",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "140",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "75",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Size [in]": "6.5",
+        "USPL [dB]": "85.9",
+        "BL²/Re": "9.02"
+      },
+      "note": "Differs from the current manufacturer page (Fs 34 against 43 Hz). Probably an earlier version."
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Audes 40W65-8.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.7"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.408"
+        },
+        "vas": {
+          "value": "0.024",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.6",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0203",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0010807",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.60429",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0125",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "75",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "30-4Khz",
+        "DateAdded": "20040415",
+        "DateModified": "20040415",
+        "Znom": "8",
+        "SPL": "84.97",
+        "no": "0.001911",
+        "Dd": "0.126238252476505",
+        "EBP": "70.83",
+        "numVC": "1",
+        "SPLmax": "100.72",
+        "USPL": "85.94",
+        "gamma": "374.78649",
+        "Rme": "9.025",
+        "Mpow": "3.00416",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.16510033020066"
+      },
+      "note": "Differs from the current manufacturer page (Fs 34 against 43 Hz). Probably an earlier version."
+    }
+  ],
+  "rejected": []
+}

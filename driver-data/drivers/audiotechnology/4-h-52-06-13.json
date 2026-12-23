@@ -1,0 +1,161 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "AudioTechnology",
+  "model": "4 H 52 06 13",
+  "aliases": [
+    "Flexunits 4 H 52 06 13"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://audio-hi.fi/download/pdf/AudioTechnology_Flexunits_4H52-13-06-SD.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.36",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.45"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "23",
+          "unit": "l"
+        },
+        "cms": {
+          "value": "1.7826",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.502",
+          "unit": "kg/s"
+        },
+        "mms": {
+          "value": "8.45",
+          "unit": "g"
+        },
+        "sd": {
+          "value": "96",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "5.66",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "120",
+          "unit": "W"
+        }
+      },
+      "note": "The page states linear excursion 4 mm without saying whether it is peak or peak-to-peak; VituixCAD has ±2 mm. Not stored here."
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Audio Technology",
+          "model": "Flexunits 4 H 52 06 13"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "41",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.45"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "23",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.36",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.66",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "8.45",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.8",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.5",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "96",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "120",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "M",
+        "Size [in]": "4",
+        "USPL [dB]": "90.2",
+        "BL²/Re": "6.04"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "The later SD version of this driver has other parameters (Fs 48 Hz, Vas 16 l)."
+}
