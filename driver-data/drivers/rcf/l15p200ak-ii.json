@@ -2,13 +2,82 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "RCF",
-  "model": "L15P200AK",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "L15P200AK II",
+  "aliases": [
+    "L15P200AK"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "11100082",
+      "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/rcf/catalog_rcf_precision_transducers.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/rcf/catalog_rcf_precision_transducers.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.1"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "139",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "830",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "134",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -88,5 +157,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "VituixCAD lists these values under the name of the older L15P200AK, which has Re 5.9 ohm and Bl 21.2 Tm."
 }

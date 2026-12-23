@@ -4,11 +4,78 @@
   "manufacturer": "RCF",
   "model": "MB15N351",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "11100025",
+      "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/rcf/catalog_rcf_precision_transducers.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/rcf/catalog_rcf_precision_transducers.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.65",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.0"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "191",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "80",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -85,7 +152,8 @@
         "USPL [dB]": "98.7",
         "BL²/Re": "93.75",
         "Updated": "2016-03-05/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Fs 55 against 42, Qms 5.9 against 4, Vas 46 against 191, Sd 530 against 855, Xmax 5.8 against 5.5, Mms 72 against 80."
     }
   ],
   "rejected": []
