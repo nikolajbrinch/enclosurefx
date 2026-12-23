@@ -1,0 +1,175 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "AE Speakers",
+  "model": "Dipole15-D8",
+  "aliases": [
+    "Dipole15"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://aespeakers.com/shop/dipole/dipole15/",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "15.2"
+        },
+        "qes": {
+          "value": "1.00"
+        },
+        "qts": {
+          "value": "0.94"
+        },
+        "vas": {
+          "value": "623",
+          "unit": "l"
+        },
+        "cms": {
+          "value": "0.6",
+          "unit": "mm/N"
+        },
+        "mms": {
+          "value": "90",
+          "unit": "g"
+        },
+        "rms": {
+          "value": "0.81",
+          "unit": "kg/s"
+        },
+        "xmax": {
+          "value": "15",
+          "unit": "mm"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "re": {
+          "value": "3.08",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.04",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "6.1",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "note": "Coils in parallel."
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "AE Speakers",
+          "model": "Dipole15"
+        }
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "15.2"
+        },
+        "qes": {
+          "value": "1"
+        },
+        "qts": {
+          "value": "0.94"
+        },
+        "vas": {
+          "value": "623",
+          "unit": "l"
+        },
+        "re": {
+          "value": "12.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.15",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "12.2",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "90",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.7",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.81",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "S",
+        "Size [in]": "15",
+        "Beta": "0",
+        "USPL [dB]": "88.2",
+        "BL²/Re": "12.1"
+      },
+      "note": "Same driver with the coils in series (Re and Bl). Xmax 12 mm is an older figure or a different definition."
+    }
+  ],
+  "rejected": [],
+  "note": "Two 8 Ω coils."
+}

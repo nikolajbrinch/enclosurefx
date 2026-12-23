@@ -1,0 +1,142 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "ACI",
+  "model": "SV10",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "published",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.diysubwoofers.org/projects/home/retrofit/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.72",
+          "unit": "ohm"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "84",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "16",
+          "unit": "mm"
+        },
+        "sd": {
+          "value": "314",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "note": "Published parameters quoted in an article. Vas is 84 l here and 89.5 l in WinISD; the rest agrees."
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/ACI SV10.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18.62",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.205"
+        },
+        "qes": {
+          "value": "0.394"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "0.08946",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "2.72",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "9.4801",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1113",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0006561",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.09816",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.031",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.016",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020224",
+        "DateModified": "20020224",
+        "Znom": "4",
+        "SPL": "83.69",
+        "Vd": "0.000496",
+        "no": "0.001426",
+        "Dd": "0.1987",
+        "EBP": "47.25",
+        "numVC": "1",
+        "SPLmax": "104.67",
+        "SPLmaxLF": "94.47",
+        "USPL": "88.38",
+        "gamma": "85.1761",
+        "Rme": "33.04129",
+        "Mpow": "5.74815",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Adire Audio",
+  "model": "Tempest 15D4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Adire Audio Tempest 15D4.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "15.2"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "re": {
+          "value": "1.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "9.55",
+          "unit": "Tm"
+        },
+        "sd": {
+          "value": "0.076",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0185",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "600",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "vas",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "jahonen",
+        "DateAdded": "20050821",
+        "DateModified": "20050821",
+        "Znom": "2",
+        "SPL": "89.0267992202028",
+        "Vd": "0.001406",
+        "no": "0.00486670028110317",
+        "Dd": "0.31107266900175",
+        "EBP": "50",
+        "numVC": "2",
+        "SPLmax": "113.808311724039",
+        "SPLmaxLF": "103.524118013517",
+        "USPL": "96.6012475739062",
+        "gamma": "46.0547614138818",
+        "Rme": "65.1446428571429",
+        "Mpow": "8.07122313265733",
+        "Gloss": "0.0304474286194194",
+        "VCCon": "1",
+        "c": "343.684120962152",
+        "roo": "1.20095217714682",
+        "ParState": "CEECENNNEENCEECCCECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

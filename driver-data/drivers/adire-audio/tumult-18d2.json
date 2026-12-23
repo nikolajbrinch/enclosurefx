@@ -1,0 +1,95 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Adire Audio",
+  "model": "Tumult 18D2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "1",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Adire Audio Tumult 18D2.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "15",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "15.1"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "0.566",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "0.7",
+          "unit": "ohm"
+        },
+        "sd": {
+          "value": "0.108",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.033",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "bl",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "jahonen",
+        "DateAdded": "20050530",
+        "DateModified": "20050530",
+        "Znom": "2",
+        "SPL": "89.0463326828057",
+        "Vd": "0.003564",
+        "no": "0.00488863876260466",
+        "Dd": "0.370823233942262",
+        "EBP": "39.4736842105263",
+        "numVC": "2",
+        "SPLmax": "116.046332682806",
+        "SPLmaxLF": "111.603165507138",
+        "USPL": "99.6310809931489",
+        "gamma": "22.9681517505283",
+        "Rme": "81.6245883118333",
+        "Mpow": "9.03463271593446",
+        "Gloss": "0.0334552655072772",
+        "VCCon": "1",
+        "c": "343.684120962152",
+        "roo": "1.20095217714682",
+        "ParState": "CEECENNNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Znom is 2 in the .wdr file; two 2 Ω coils in parallel (Re 0.7 Ω) are nominally 1 Ω."
+}

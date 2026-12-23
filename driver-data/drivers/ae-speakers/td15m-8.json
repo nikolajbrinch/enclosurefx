@@ -1,0 +1,243 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "AE Speakers",
+  "model": "TD15M-8",
+  "aliases": [
+    "Acoustic Elegance TD15M-8",
+    "TD15M"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://aespeakers.com/shop/td/td15m/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.09"
+        },
+        "qes": {
+          "value": ".35"
+        },
+        "qts": {
+          "value": ".33"
+        },
+        "vas": {
+          "value": "312",
+          "unit": "l"
+        },
+        "cms": {
+          "value": ".3",
+          "unit": "mm/N"
+        },
+        "mms": {
+          "value": "70",
+          "unit": "g"
+        },
+        "rms": {
+          "value": "3",
+          "unit": "kg/s"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": ".2",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "17",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "AE Speakers",
+          "model": "TD15M"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.09"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "312",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.2",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "17",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "70",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.3",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Size [in]": "15",
+        "USPL [dB]": "98.5",
+        "BL²/Re": "43.79"
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/AE TD15M.wdr",
+        "sidecar": "sources/matt/AE TD15M_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "5.09"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0002",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "17",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.07",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0003",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.0855",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.006",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130207",
+        "DateModified": "20130207",
+        "Znom": "10",
+        "SPL": "97.7572865421871",
+        "Vd": "0.000513",
+        "no": "0.036331356088522",
+        "Dd": "0.329942390539404",
+        "EBP": "99.557962237138",
+        "numVC": "1",
+        "SPLmax": "121.746986585547",
+        "SPLmaxLF": "94.7668278822424",
+        "USPL": "98.5975758972542",
+        "gamma": "242.857142857143",
+        "Rme": "43.7878787878788",
+        "Mpow": "6.61724102537295",
+        "Gloss": "0.034323275",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

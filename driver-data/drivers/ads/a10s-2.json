@@ -1,0 +1,165 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "ADS",
+  "model": "A10s.2",
+  "aliases": [
+    "a/d/s/ A10s.2"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.directeddealers.com/manuals/og/ads-mobile/G29010-15-20-25.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "sd": {
+          "value": "326.85",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "11.22",
+          "unit": "Tm"
+        },
+        "vas": {
+          "value": "25.88",
+          "unit": "l"
+        },
+        "fs": {
+          "value": "34.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.99"
+        },
+        "qes": {
+          "value": "0.74"
+        },
+        "qts": {
+          "value": "0.64"
+        },
+        "xmax": {
+          "value": "12.3",
+          "unit": "mm"
+        },
+        "le": {
+          "value": "2.5",
+          "unit": "mH"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "note": "Owner's manual."
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/ADS A10s.2.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.34",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.76"
+        },
+        "qes": {
+          "value": "0.64"
+        },
+        "qts": {
+          "value": "0.576"
+        },
+        "vas": {
+          "value": "0.02644",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.65",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00178",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "12.30795",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.1231",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001745",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "4.61144",
+          "unit": "kg/s"
+        },
+        "xmax": {
+          "value": "0.0102",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "sd"
+      ],
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "40-2.5Khz",
+        "DateAdded": "20040410",
+        "DateModified": "20040410",
+        "Znom": "4",
+        "SPL": "84.27",
+        "Vd": "0.00033",
+        "no": "0.001627",
+        "Dd": "0.203962407924816",
+        "EBP": "53.66",
+        "numVC": "1",
+        "SPLmax": "105.25",
+        "SPLmaxLF": "91",
+        "USPL": "87.68",
+        "gamma": "99.97863",
+        "Rme": "41.50294",
+        "Mpow": "6.44228",
+        "Gloss": "0.020713",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.273050546101092"
+      },
+      "note": "Differs from the manual in several values. Probably another edition."
+    }
+  ],
+  "rejected": []
+}

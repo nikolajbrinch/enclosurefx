@@ -1,0 +1,165 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "AE Speakers",
+  "model": "SBP12-4",
+  "aliases": [
+    "Acoustic Elegance SBP12-4",
+    "SB12-4ohm"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://aespeakers.com/shop/sbp/sbp12/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.22"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "160",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.3",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10.5",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        },
+        "cms": {
+          "value": "0.4",
+          "unit": "mm/N"
+        },
+        "mms": {
+          "value": "114",
+          "unit": "g"
+        },
+        "rms": {
+          "value": "4",
+          "unit": "kg/s"
+        },
+        "xmax": {
+          "value": "14",
+          "unit": "mm"
+        },
+        "sd": {
+          "value": "530",
+          "unit": "cm2"
+        }
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/AE SB12-4ohm.wdr",
+        "sidecar": "sources/matt/AE SB12-4ohm_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "4.22"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0003",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10.5",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.114",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0004",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.053",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.014",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130918",
+        "DateModified": "20130918",
+        "Znom": "6",
+        "SPL": "87.9369118789443",
+        "Vd": "0.000742",
+        "no": "0.00378655389063381",
+        "Dd": "0.259772392434153",
+        "EBP": "43.9770237490763",
+        "numVC": "1",
+        "SPLmax": "111.926611922305",
+        "SPLmaxLF": "97.9725586855866",
+        "USPL": "91.5319601459274",
+        "gamma": "92.1052631578947",
+        "Rme": "31.5",
+        "Mpow": "5.61248608016091",
+        "Gloss": "0.03194166",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEEEEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,155 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Adire Audio",
+  "model": "AV8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.aranmaracoustics.com.au/av8.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.48",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.15",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.19"
+        },
+        "qes": {
+          "value": ".43"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "51.8",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "28.5",
+          "unit": "g"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        }
+      },
+      "note": "No Sd or Bl."
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Adire Audio AV8.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.19"
+        },
+        "qes": {
+          "value": "0.428"
+        },
+        "qts": {
+          "value": "0.388"
+        },
+        "vas": {
+          "value": "0.05249",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "5.48",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00115",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "9.06",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0285",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0006934",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.53017",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0231",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0056",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020124",
+        "DateModified": "20020124",
+        "Znom": "8",
+        "SPL": "89.54",
+        "Vd": "0.000129",
+        "no": "0.005473",
+        "Dd": "0.1715",
+        "EBP": "83.65",
+        "numVC": "1",
+        "Hc": "0.019",
+        "Hg": "0.0078",
+        "SPLmax": "106.54",
+        "SPLmaxLF": "82.8",
+        "USPL": "91.18",
+        "gamma": "317.89474",
+        "Rme": "14.97876",
+        "Mpow": "3.87024",
+        "Mcost": "25.73274",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

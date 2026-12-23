@@ -1,0 +1,162 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "AE Speakers",
+  "model": "TD12X-8",
+  "aliases": [
+    "Acoustic Elegance TD12X-8",
+    "TD12X"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://aespeakers.com/shop/td/td12x/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.93"
+        },
+        "qes": {
+          "value": ".31"
+        },
+        "qts": {
+          "value": ".28"
+        },
+        "vas": {
+          "value": "160",
+          "unit": "l"
+        },
+        "cms": {
+          "value": ".4",
+          "unit": "mm/N"
+        },
+        "mms": {
+          "value": "55",
+          "unit": "g"
+        },
+        "rms": {
+          "value": "4",
+          "unit": "kg/s"
+        },
+        "xmax": {
+          "value": "14",
+          "unit": "mm"
+        },
+        "sd": {
+          "value": "530",
+          "unit": "cm2"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": ".3",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "16.4",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/AE TD12X.wdr",
+        "sidecar": "sources/matt/AE TD12X_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.5",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "0.171",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "sd": {
+          "value": "0.0531",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.014",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "qms",
+        "qes",
+        "bl",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20121229",
+        "DateModified": "20121229",
+        "Znom": "8",
+        "SPL": "93.6",
+        "Vd": "0.0007434",
+        "no": "0.0139493173357393",
+        "Dd": "0.260017345239577",
+        "EBP": "90.1717828194514",
+        "numVC": "1",
+        "SPLmax": "117.58970004336",
+        "SPLmaxLF": "97.9889317152001",
+        "USPL": "94.8542162066494",
+        "gamma": "231.026503524906",
+        "Rme": "36.0851644773604",
+        "Mpow": "6.00709284740634",
+        "Gloss": "0.019073624324608",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CEEEENNNCENCCCECCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      },
+      "note": "The file says Model=TD12M; the sidecar corrects it to TD12X. Differs from the current page; probably an earlier version."
+    }
+  ],
+  "rejected": []
+}

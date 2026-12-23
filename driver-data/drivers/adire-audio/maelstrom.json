@@ -1,0 +1,181 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Adire Audio",
+  "model": "Maelstrom",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "published",
+  "datasets": [
+    {
+      "id": "published",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.htguide.com/forum/forum/mission-possible-diy/3277-comparing-the-new-18-drivers-the-adire-maelstrom-and-the-blueprint-1803",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "19.11"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "460",
+          "unit": "l"
+        },
+        "cms": {
+          "value": "0.24",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.76",
+          "unit": "kg/s"
+        },
+        "mms": {
+          "value": "245",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.8",
+          "unit": "Tm"
+        },
+        "sd": {
+          "value": "1180",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.0",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "note": "Manufacturer parameters quoted in a forum post."
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Adire Audio Maelstrom.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20.76",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "19.11"
+        },
+        "qes": {
+          "value": "0.277"
+        },
+        "qts": {
+          "value": "0.273"
+        },
+        "vas": {
+          "value": "0.47403",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0035",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "19.8",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.245",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00024",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.67156",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.118",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.013",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020124",
+        "DateModified": "20020124",
+        "Znom": "6",
+        "SPL": "93.88",
+        "Vd": "0.001534",
+        "no": "0.014882",
+        "Dd": "0.3876",
+        "EBP": "74.9",
+        "numVC": "2",
+        "SPLmax": "120.88",
+        "SPLmaxLF": "104.28",
+        "USPL": "97.6",
+        "gamma": "80.81633",
+        "Rme": "115.30588",
+        "Mpow": "10.73806",
+        "c": "343.68",
+        "roo": "1.20095"
+      },
+      "note": "Fs, Qes and Vas appear to be recalculated from the rounded Mms and Cms."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,102 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Adire Audio",
+  "model": "AV3",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Adire Audio AV3.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "113.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.19"
+        },
+        "qes": {
+          "value": "0.798"
+        },
+        "qts": {
+          "value": "0.638"
+        },
+        "vas": {
+          "value": "0.00134",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "2.64",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0023",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0008594",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "0.51285",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.00331",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.002",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "15",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020224",
+        "DateModified": "20020224",
+        "Znom": "6",
+        "SPL": "85.89",
+        "Vd": "7E-6",
+        "no": "0.002361",
+        "Dd": "0.0649",
+        "EBP": "141.85",
+        "numVC": "1",
+        "Hc": "0.007",
+        "Hg": "0.003",
+        "SPLmax": "94.65",
+        "SPLmaxLF": "56.98",
+        "USPL": "89.61",
+        "gamma": "1147.82609",
+        "Rme": "2.04988",
+        "Mpow": "1.43174",
+        "Mcost": "3.41647",
+        "c": "343.68",
+        "roo": "1.20095"
+      }
+    }
+  ],
+  "rejected": []
+}

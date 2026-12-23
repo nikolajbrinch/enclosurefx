@@ -1,0 +1,166 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Adire Audio",
+  "model": "Brahma 12",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": "2002",
+        "url": "https://manualmachine.com/adireaudio/brahma/2318484-owners-manual/",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.05"
+        },
+        "qes": {
+          "value": "0.5"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "37.2",
+          "unit": "l"
+        },
+        "bl": {
+          "value": "14.38",
+          "unit": "Tm"
+        },
+        "sd": {
+          "value": "436",
+          "unit": "cm2"
+        },
+        "re": {
+          "value": "2.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "8.8",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "27.32",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "1600",
+          "unit": "W"
+        }
+      },
+      "note": "Owner's manual, 2002. The manual prints Re and Le for parallel coils next to Bl for series coils. This dataset uses the series figures throughout; Re and Le for series are given in its footnotes."
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Adire Audio Brahma 12.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.05"
+        },
+        "qes": {
+          "value": "0.5"
+        },
+        "qts": {
+          "value": "0.455"
+        },
+        "vas": {
+          "value": "0.0372",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "0.65",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.31871",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2342",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000138",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "8.15895",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0436",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0273",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1600",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Janne Ahonen",
+        "DateAdded": "20020329",
+        "DateModified": "20020329",
+        "Znom": "1",
+        "SPL": "84.16",
+        "Vd": "0.001191",
+        "no": "0.001588",
+        "Dd": "0.2356",
+        "EBP": "56",
+        "numVC": "2",
+        "SPLmax": "113.2",
+        "SPLmaxLF": "102.08",
+        "USPL": "95.07",
+        "gamma": "31.24977",
+        "Rme": "82.40538",
+        "Mpow": "9.07774",
+        "c": "343.68",
+        "roo": "1.20095"
+      },
+      "note": "Same values, with Bl calculated for parallel coils."
+    }
+  ],
+  "rejected": [],
+  "note": "First edition (2002). Later Brahma versions have different parameters."
+}

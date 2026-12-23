@@ -1,0 +1,168 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "AE Speakers",
+  "model": "TD6M-8",
+  "aliases": [
+    "Acoustic Elegance TD6M-8"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://aespeakers.com/shop/td/td6m/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "75.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.97"
+        },
+        "qes": {
+          "value": ".29"
+        },
+        "qts": {
+          "value": ".27"
+        },
+        "vas": {
+          "value": "9.2",
+          "unit": "l"
+        },
+        "cms": {
+          "value": ".4",
+          "unit": "mm/N"
+        },
+        "mms": {
+          "value": "11",
+          "unit": "g"
+        },
+        "rms": {
+          "value": "1.3",
+          "unit": "kg/s"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "sd": {
+          "value": "127",
+          "unit": "cm2"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": ".15",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10.6",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "measured-mtg90-1",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/WT3 AE TD6M-8 #1.wdr",
+        "sidecar": "sources/matt/WT3 AE TD6M-8 #1_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "2.92"
+        },
+        "re": {
+          "value": "6.38",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00113",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "11.93",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.01211",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.00035",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.01226",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0033",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130418",
+        "DateModified": "20130418",
+        "Znom": "10",
+        "SPL": "93.1979146027441",
+        "Vd": "4.0458E-5",
+        "no": "0.0127158212566664",
+        "Dd": "0.124939652706629",
+        "EBP": "293.181253349776",
+        "numVC": "1",
+        "SPLmax": "110.197914602744",
+        "SPLmaxLF": "72.7045687812117",
+        "USPL": "94.1854365260183",
+        "gamma": "985.136251032205",
+        "Rme": "22.3079780564263",
+        "Mpow": "4.7231322294031",
+        "Gloss": "0.0125956018257576",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      },
+      "note": "WT3/DATS measurement by mtg90, specimen 1."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,168 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "AE Speakers",
+  "model": "TD18H+-8",
+  "aliases": [
+    "Acoustic Elegance TD18H+-8",
+    "TD18H+"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://aespeakers.com/shop/td/td18h/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.9"
+        },
+        "qes": {
+          "value": ".23"
+        },
+        "qts": {
+          "value": ".22"
+        },
+        "vas": {
+          "value": "390",
+          "unit": "l"
+        },
+        "cms": {
+          "value": ".19",
+          "unit": "mm/N"
+        },
+        "mms": {
+          "value": "165",
+          "unit": "g"
+        },
+        "rms": {
+          "value": "5.03",
+          "unit": "kg/s"
+        },
+        "xmax": {
+          "value": "14",
+          "unit": "mm"
+        },
+        "sd": {
+          "value": "1218",
+          "unit": "cm2"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": ".41",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "27.06",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "matt",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/matt/AE TD18H+.wdr",
+        "sidecar": "sources/matt/AE TD18H+_meta.yml",
+        "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "parameters": {
+        "qms": {
+          "value": "5.9"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00041",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "27",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.165",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.000185",
+          "unit": "m/N"
+        },
+        "sd": {
+          "value": "0.122",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.014",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "1000",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qes",
+        "qts",
+        "vas",
+        "rms"
+      ],
+      "extra": {
+        "ProvidedBy": "Matt",
+        "DateAdded": "20130210",
+        "DateModified": "20130210",
+        "Znom": "8",
+        "SPL": "98.1292987180966",
+        "Vd": "0.001708",
+        "no": "0.0395806412562106",
+        "Dd": "0.39412589924755",
+        "EBP": "125.567049257567",
+        "numVC": "1",
+        "SPLmax": "125.129298718097",
+        "SPLmaxLF": "105.214237907066",
+        "USPL": "99.6831471585204",
+        "gamma": "163.636363636364",
+        "Rme": "130.178571428571",
+        "Mpow": "11.409582438835",
+        "Gloss": "0.021381999375",
+        "VCCon": "1",
+        "c": "343.68275625794",
+        "roo": "1.20096171470853",
+        "ParState": "CCECEENNEEEEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

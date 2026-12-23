@@ -1,0 +1,165 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "ADS",
+  "model": "R12s",
+  "aliases": [
+    "a/d/s/ R12s"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.directeddealers.com/manuals/og/ads-mobile/G29010-15-20-25.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "sd": {
+          "value": "456.17",
+          "unit": "cm2"
+        },
+        "vas": {
+          "value": "38.297",
+          "unit": "l"
+        },
+        "fs": {
+          "value": "30.97",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.158"
+        },
+        "qes": {
+          "value": "0.614"
+        },
+        "qts": {
+          "value": "0.535"
+        },
+        "xmax": {
+          "value": "15.76",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "20.93",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "4.9",
+          "unit": "mH"
+        }
+      },
+      "note": "Owner's manual, series connection."
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/ADS R12s.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.16",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.43"
+        },
+        "qes": {
+          "value": "0.65"
+        },
+        "qts": {
+          "value": "0.581"
+        },
+        "vas": {
+          "value": "0.04038",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00364",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "20.88947",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.2169",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0001284",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "7.57041",
+          "unit": "kg/s"
+        },
+        "pe": {
+          "value": "500",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "sd"
+      ],
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040410",
+        "DateModified": "20040410",
+        "Znom": "4",
+        "SPL": "84.35",
+        "no": "0.001657",
+        "Dd": "0.244856489712979",
+        "EBP": "46.4",
+        "numVC": "1",
+        "SPLmax": "108.34",
+        "USPL": "85",
+        "gamma": "96.29848",
+        "Rme": "63.24204",
+        "Mpow": "7.95249",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.31750063500127"
+      },
+      "note": "Differs from the manual in several values. Probably another edition. Znom is 4 in the file; Re 6.9 Ω means series connection, 8 Ω."
+    }
+  ],
+  "rejected": []
+}
