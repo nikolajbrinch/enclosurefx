@@ -8,10 +8,51 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hometheatershack.com/threads/image-dynamics-idq15-d4-v2-build.26597/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.1"
+        },
+        "qes": {
+          "value": "0.309"
+        },
+        "qts": {
+          "value": "0.280"
+        },
+        "vas": {
+          "value": "258",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "840",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.5",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
