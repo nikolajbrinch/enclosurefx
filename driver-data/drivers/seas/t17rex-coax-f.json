@@ -2,13 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "SEAS",
-  "model": "T17REX-COAX F",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "model": "T17REX COAX/F",
+  "aliases": [
+    "T17REX-COAX F"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h0723_t17rex_coaxf.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.35"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "20.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "120",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "8.2",
+          "unit": "Tm"
+        }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,7 +159,7 @@
         "Basket": "0.1453",
         "Outer": "0.1704"
       },
-      "note": "Xmax is probably the peak-to-peak coil travel, as in SEAS's own datasheets. Not confirmed for this driver."
+      "note": "Differs from the published values: Xmax 6 against 3."
     }
   ],
   "rejected": []

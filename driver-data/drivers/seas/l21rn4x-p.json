@@ -2,18 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "SEAS",
-  "model": "L21RN4X-P",
+  "model": "L21RN4X/P",
   "aliases": [
-    "L21RN4X/P"
+    "L21RN4X-P"
   ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h0956_l21rn4xp.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.7",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.61"
+        },
+        "qes": {
+          "value": "0.30"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "77",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "11.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (14 mm). Xmax here is half of that."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -106,7 +159,7 @@
         "Basket": "0.1888",
         "Outer": "0.2154"
       },
-      "note": "Xmax is probably the peak-to-peak coil travel, as in SEAS's own datasheets. Not confirmed for this driver."
+      "note": "Differs from the published values: Xmax 14 against 7."
     },
     {
       "id": "winisd-2",
@@ -195,7 +248,8 @@
         "Mcost": "43.69444",
         "c": "343.68",
         "roo": "1.20095"
-      }
+      },
+      "note": "Differs from the published values: Qms 3.98 against 3.61, Vas 82.39 against 77."
     }
   ],
   "rejected": []

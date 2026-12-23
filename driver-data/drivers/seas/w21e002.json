@@ -4,11 +4,67 @@
   "manufacturer": "SEAS",
   "model": "W21E002",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/e0012_w21e002.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.1"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "75",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "7.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (8 mm). Xmax here is half of that."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,7 +157,7 @@
         "Basket": "0.1868",
         "Outer": "0.2154"
       },
-      "note": "Xmax is probably the peak-to-peak coil travel, as in SEAS's own datasheets. Not confirmed for this driver."
+      "note": "Differs from the published values: Fs 29 against 27, Re 6.4 against 6, Vas 69 against 75, Xmax 8 against 4, Bl 7.9714 against 7.5."
     }
   ],
   "rejected": []

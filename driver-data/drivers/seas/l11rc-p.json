@@ -2,16 +2,72 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "SEAS",
-  "model": "L11RC-P",
-  "aliases": [],
+  "model": "L11RC/P",
+  "aliases": [
+    "L11RC-P",
+    "W11AL(H759)"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h0759_l11rcp.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "53",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.65",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.1"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "vas": {
+          "value": "4.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "50",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "6.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -100,7 +156,80 @@
         "Basket": "0.095",
         "Outer": "0.1094"
       },
-      "note": "Xmax is probably the peak-to-peak coil travel, as in SEAS's own datasheets. Not confirmed for this driver."
+      "note": "Differs from the published values: Xmax 6 against 3."
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "W11AL(H759)"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "53",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.1"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "4.6",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "5.99",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "6.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.314",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.088",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "50",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "70",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "9",
+        "Z10k [ohm]": "15",
+        "USPL [dB]": "86.5",
+        "BL²/Re": "6.52",
+        "Updated": "2017-07-01/Data import"
+      }
     }
   ],
   "rejected": []

@@ -4,11 +4,50 @@
   "manufacturer": "SEAS",
   "model": "SL26R",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": null,
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/seas_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "16",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "93",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "363",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "28",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "260",
+          "unit": "g"
+        }
+      },
+      "note": "The dealer lists this as version D1003. A later version, XM003, has other values."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -62,8 +101,10 @@
         "Size [in]": "10",
         "Revision": "Apr 2010-1",
         "Updated": "2016-02-27/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Vas 70.6 against 93."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Passive radiator. The dealer states Vas 93 l, which does not fit Fs, Sd and the moving mass. The VituixCAD value (70.6 l) does."
 }
