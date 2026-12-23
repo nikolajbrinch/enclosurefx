@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Acoustique Services",
+  "model": "13 LB 25 AL",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://nedlab.com/wp/?page_id=38",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "78",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.55",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.365",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.67"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "11.34",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "87",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "3.90",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.51",
+          "unit": "Tm"
+        }
+      },
+      "note": "File 13LB25AL.pdf. The moving mass is labelled Mmd, but it follows from Fs and Cms and therefore includes the air load."
+    }
+  ],
+  "rejected": []
+}
