@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Stereo Integrity",
+  "model": "HT-18",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://stereointegrity.com/product/ht-18/",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.7",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.11"
+        },
+        "qes": {
+          "value": "0.69"
+        },
+        "qts": {
+          "value": "0.59"
+        },
+        "vas": {
+          "value": "220",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1190",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "434",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.5",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

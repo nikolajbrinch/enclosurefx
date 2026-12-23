@@ -5,13 +5,62 @@
   "model": "BM mkV D2",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.diymobileaudio.com/threads/bm-mkv.362354/",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.7"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.51"
+        },
+        "sd": {
+          "value": "558.64",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -23,6 +72,10 @@
         "file": "sources/matt/Stereo Integrity BM mkV D2.wdr",
         "sidecar": "sources/matt/Stereo Integrity BM mkV D2_meta.yml",
         "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
       },
       "parameters": {
         "qms": {

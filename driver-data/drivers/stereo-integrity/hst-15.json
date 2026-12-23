@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Stereo Integrity",
+  "model": "HST-15",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://stereointegrity.com/product/hst-15/",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20.9",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.42"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "73.42",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "728.1",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "593.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "28.65",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}

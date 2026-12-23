@@ -5,13 +5,55 @@
   "model": "HS24-D2",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audioheritage.org/vbulletin/printthread.php?t=35892&pp=15&page=1",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "12.2"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "sd": {
+          "value": "2129.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "36",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -23,6 +65,10 @@
         "file": "sources/matt/Stereo Integrity HS24-D2.wdr",
         "sidecar": "sources/matt/Stereo Integrity HS24-D2_meta.yml",
         "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
       },
       "parameters": {
         "qms": {
