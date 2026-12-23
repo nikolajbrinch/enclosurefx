@@ -2,13 +2,83 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Sica",
-  "model": "6.5 C 1.5 CP",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "model": "6,5 C 1,5 CP",
+  "aliases": [
+    "6.5 C 1.5 CP"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "Z004102C",
+      "url": "https://en.toutlehautparleur.com/coaxial-speaker-sica-6-5c1-5cp-8-8-ohm-6-5-inch.html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/coaxial-speaker-sica-6-5c1-5cp-8-8-ohm-6-5-inch.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.44",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.09"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "15.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "122.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "13.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.21",
+          "unit": "Tm"
+        }
+      },
+      "note": "Coaxial driver. The values are those of the woofer."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -86,7 +156,8 @@
         "USPL [dB]": "91.3",
         "BL²/Re": "10.82",
         "Updated": "2022-11-08/Janne Panu"
-      }
+      },
+      "note": "Differs from the published values: Fs 56.8 against 50.8, Qms 4.05 against 6.09, Vas 12.8 against 15.9."
     }
   ],
   "rejected": []

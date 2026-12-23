@@ -2,13 +2,61 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Sica",
-  "model": "12S2,5CS",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "12 S 2,5 CS",
+  "aliases": [
+    "12S2,5CS"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "Z007931",
+      "url": "https://www.samodelka.ru/pictures/data/sica_12s2-5cs_8_ohm.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.samodelka.ru/pictures/data/sica_12s2-5cs_8_ohm.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33.0",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.20",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "13.80"
+        },
+        "vas": {
+          "value": "93.7",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "7.0",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
