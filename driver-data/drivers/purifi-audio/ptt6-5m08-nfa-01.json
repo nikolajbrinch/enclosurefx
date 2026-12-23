@@ -4,11 +4,55 @@
   "manufacturer": "Purifi Audio",
   "model": "PTT6.5M08-NFA-01",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://purifi-audio.com/shop/ptt6-5m08-nfa-01-ptt6-5m08-nfa-01-271",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.0"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "13.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.9",
+          "unit": "mm"
+        }
+      },
+      "note": "Xmax is what Purifi calls linear excursion (Xlin). The mechanical limit is higher. Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -87,8 +131,10 @@
         "BL²/Re": "14.48",
         "Revision": "(1.02) December 2021",
         "Updated": "2023-05-06/Kimmo Saunisto"
-      }
+      },
+      "note": "Differs from the published values: Fs 57 against 52, Qes 0.42 against 0.37, Qms 4.2 against 4, Vas 11.5 against 13.2."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Purifi now states a lower resonance (52 Hz) and a higher Vas (13.2 l). Re was not read from the page, so the VituixCAD values are kept as default."
 }
