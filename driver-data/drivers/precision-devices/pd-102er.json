@@ -2,13 +2,15 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Precision Devices",
-  "model": "PD.102.ER",
-  "aliases": [],
+  "model": "PD.102ER",
+  "aliases": [
+    "PD.102.ER"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "winisd",
   "datasets": [
@@ -97,5 +99,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found."
 }
