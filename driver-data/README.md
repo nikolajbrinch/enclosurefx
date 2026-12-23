@@ -71,6 +71,7 @@ A `.wdr` file contains no version number, so `version` is `null`. An unknown var
 `ParState` has one character per field: `E` entered, `C` calculated by WinISD, `N` empty.
 The positions were determined from the files (counted from 0): Fs 1, BL 8, Cms 11, Qms 12, Qes 13, Mms 16.
 Calculated values are not stored; their names are listed in `calculatedInSource`.
+Only `ParState` decides this, never the number of digits: a Vas entered in cubic feet is saved in m³ with many decimals.
 Files without `ParState` do not say which values were calculated, so all their values are stored.
 
 ### New edition of the VituixCAD file

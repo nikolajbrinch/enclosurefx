@@ -8,10 +8,70 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/speaker-b-c-speakers-15ps100-8-ohm-15-inch.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qms": {
+          "value": "6"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "103",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "160",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.2",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "2",
+          "unit": "mH"
+        },
+        "pe": {
+          "value": "700",
+          "unit": "W"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -88,7 +148,8 @@
         "USPL [dB]": "96",
         "BL²/Re": "95.52",
         "Updated": "2016-03-01/Datasheet Import"
-      }
+      },
+      "note": "Differs from the manufacturer's current page. Probably an earlier version of the driver."
     },
     {
       "id": "matt",
@@ -168,9 +229,9 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENCECCCEECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the manufacturer's current page. Probably an earlier version of the driver."
     }
   ],
-  "rejected": [],
-  "note": "Not yet compared with the manufacturer. The two copies agree."
+  "rejected": []
 }

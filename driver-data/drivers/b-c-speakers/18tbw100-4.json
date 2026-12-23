@@ -8,10 +8,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://old.bcspeakers.com/en/products/lf-driver/18-0/4/18tbw100-4",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qms": {
+          "value": "6.23"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "181.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1210.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "268.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.8",
+          "unit": "Tm"
+        },
+        "pe": {
+          "value": "1500",
+          "unit": "W"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -93,6 +149,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "Not yet compared with the manufacturer."
+  "rejected": []
 }

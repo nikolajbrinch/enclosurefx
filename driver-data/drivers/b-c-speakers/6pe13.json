@@ -10,10 +10,70 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/speaker-b-c-speakers-6pe13-8-ohm-6-5-inch.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "117",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qms": {
+          "value": "3"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "pe": {
+          "value": "120",
+          "unit": "W"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -108,6 +168,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "Not yet compared with the manufacturer."
+  "rejected": []
 }

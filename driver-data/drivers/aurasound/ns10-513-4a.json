@@ -8,10 +8,71 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://madisound.com/pdf/aurasound/NS10-513-4A.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.04",
+          "unit": "ohm"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "qms": {
+          "value": "9.4"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "53.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "12.2",
+          "unit": "Tm"
+        },
+        "cms": {
+          "value": "0.318",
+          "unit": "mm/N"
+        },
+        "mms": {
+          "value": "95.5",
+          "unit": "g"
+        },
+        "xmax": {
+          "value": "10",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "note": "Xmax is stated as 20 mm peak to peak."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -83,9 +144,9 @@
         "USPL [dB]": "92",
         "BL²/Re": "53.89",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values. Probably a measurement."
     }
   ],
-  "rejected": [],
-  "note": "The datasheet is at http://madisound.com/pdf/aurasound/NS10-513-4A.pdf, but its parameters have not been compared yet."
+  "rejected": []
 }

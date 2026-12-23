@@ -8,10 +8,70 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/speaker-b-c-speakers-15ps76-8-ohm-15-inch.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "qms": {
+          "value": "5.2"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "164",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "106",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.1",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "1.3",
+          "unit": "mH"
+        },
+        "pe": {
+          "value": "550",
+          "unit": "W"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -172,6 +232,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "Not yet compared with the manufacturer."
+  "rejected": []
 }
