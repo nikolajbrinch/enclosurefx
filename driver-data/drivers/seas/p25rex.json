@@ -3,15 +3,70 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "P25REX",
-  "aliases": [],
+  "aliases": [
+    "H283"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h0283_p25rex.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        },
+        "qms": {
+          "value": "2.30"
+        },
+        "qes": {
+          "value": "0.54"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "156.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "350",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -174,7 +229,7 @@
         "roo": "1.20095",
         "Outer": "0.2612"
       },
-      "note": "Xmax is probably the peak-to-peak coil travel, as in SEAS's own datasheets. Not confirmed for this driver."
+      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half."
     }
   ],
   "rejected": []

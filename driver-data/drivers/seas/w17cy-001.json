@@ -3,15 +3,70 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "W17CY-001",
-  "aliases": [],
+  "aliases": [
+    "E0002"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/e002.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.32",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.6",
+          "unit": "Tm"
+        },
+        "qms": {
+          "value": "2.75"
+        },
+        "qes": {
+          "value": "0.50"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "39.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "130",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -87,7 +142,8 @@
         "Size [in]": "6.5",
         "USPL [dB]": "90",
         "BL²/Re": "7.41"
-      }
+      },
+      "note": "Differs from the published values: Fs 37 against 35, Qes 0.41 against 0.5, Vas 36.3 against 39.1, Bl 6.5 against 5.6."
     },
     {
       "id": "winisd",
@@ -181,7 +237,7 @@
         "Magnet": "0.093",
         "Outer": "0.1704"
       },
-      "note": "Xmax is probably the peak-to-peak coil travel, as in SEAS's own datasheets. Not confirmed for this driver."
+      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half."
     }
   ],
   "rejected": []
