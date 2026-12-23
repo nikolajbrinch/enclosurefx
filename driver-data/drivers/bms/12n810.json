@@ -4,11 +4,70 @@
   "manufacturer": "BMS",
   "model": "12N810",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://bmsspeakers.com/wp-content/uploads/2021/12/bms_12n810_t_data.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.60",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.30",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.40"
+        },
+        "qes": {
+          "value": "0.18"
+        },
+        "qts": {
+          "value": "0.17"
+        },
+        "vas": {
+          "value": "84.90",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "531",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "77",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "24.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -86,7 +145,8 @@
         "BL²/Re": "103.49",
         "Revision": "2011-04",
         "Updated": "2016-03-02/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Qms 5.1 against 6.4, Vas 89.6 against 84.9, Mms 68 against 77."
     }
   ],
   "rejected": []
