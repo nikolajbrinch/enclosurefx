@@ -1,0 +1,149 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PHL",
+  "model": "1460TWX",
+  "aliases": [
+    "X17-1460TWX"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/media/catalog/product/datasheet/phl/PHL-Audio_1430-1440-1240TWX-1460TWX-1190TWX-1220TWX.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.64",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.2"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "29",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "133",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet lists the six low-frequency units by column without repeating the model name. The column was matched by the order in the title and the impedance."
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHL",
+          "model": "X17-1460TWX"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.2"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "29",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "8.86",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "11.2",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.171",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.966",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "133",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "7",
+        "Z10k [ohm]": "59",
+        "USPL [dB]": "93.3",
+        "BL²/Re": "12.87",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}

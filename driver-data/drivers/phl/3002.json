@@ -1,0 +1,224 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PHL",
+  "model": "3002",
+  "aliases": [
+    "B25-3002 KT",
+    "B25-3002"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/phl/3002-8.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "47",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.961",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.42"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "31.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "356",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "65.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.9",
+          "unit": "Tm"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHL",
+          "model": "B25-3002"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.9"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "35",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "16.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "63.4",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.197",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.04",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "356",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "7",
+        "Z10k [ohm]": "59",
+        "USPL [dB]": "93.2",
+        "BL²/Re": "49.81",
+        "Updated": "2017-07-01/Data import"
+      },
+      "note": "Differs from the published values: Qes 0.36 against 0.41, Qms 5.9 against 6.42, Vas 35 against 31.1, Xmax 4 against 4.5."
+    },
+    {
+      "id": "klang-ton",
+      "kind": "measurement",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHL",
+          "model": "B25-3002 KT"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "48.6",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.32"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "29",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.43",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "15.55",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "67.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.16",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.463",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "360",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "10",
+        "Z10k [ohm]": "31",
+        "USPL [dB]": "92.3",
+        "BL²/Re": "44.53",
+        "Updated": "2017-07-01/Data import"
+      },
+      "note": "The name in the source marks this as \"KT\", most likely a measurement from the magazine Klang & Ton, not a separate model."
+    }
+  ],
+  "rejected": []
+}

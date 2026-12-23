@@ -1,0 +1,212 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PHL",
+  "model": "1280",
+  "aliases": [
+    "B17-1280 KT",
+    "B17-1280"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/phl/1280-8.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "47",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.35",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.0"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "mms": {
+          "value": "11",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.8",
+          "unit": "Tm"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHL",
+          "model": "B17-1280"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "47",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "36",
+          "unit": "l"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "7.63",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "7.9",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.453",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "0.777",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "133",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "7",
+        "Z10k [ohm]": "35",
+        "USPL [dB]": "95.2",
+        "BL²/Re": "9.7",
+        "Updated": "2017-07-01/Data import"
+      },
+      "note": "Differs from the published values: Mms 7.9 against 11, Bl 7.63 against 8.8."
+    },
+    {
+      "id": "klang-ton",
+      "kind": "measurement",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHL",
+          "model": "B17-1280 KT"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "51",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.21"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "18.85",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "9.79",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "15.2",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.64",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.158",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "145",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "100",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "7.2",
+        "Z10k [ohm]": "14.5",
+        "USPL [dB]": "92.5",
+        "BL²/Re": "16.24",
+        "Updated": "2017-07-01/Data import"
+      },
+      "note": "The name in the source marks this as \"KT\", most likely a measurement from the magazine Klang & Ton, not a separate model."
+    }
+  ],
+  "rejected": []
+}

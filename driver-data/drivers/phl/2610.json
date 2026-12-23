@@ -1,0 +1,149 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PHL",
+  "model": "2610",
+  "aliases": [
+    "X20-2610"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/phl/PHL-Audio_2560_2570_2610_2620.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "74",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.85",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.5"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "11",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "198",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "25",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.90",
+          "unit": "Tm"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHL",
+          "model": "X20-2610"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "74",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.5"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "11",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "12.52",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "23.1",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.2",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.385",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "198",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "7",
+        "Z10k [ohm]": "30",
+        "USPL [dB]": "94.5",
+        "BL²/Re": "29.03",
+        "Updated": "2017-07-01/Data import"
+      },
+      "note": "Differs from the published values: Mms 23.1 against 25."
+    }
+  ],
+  "rejected": []
+}

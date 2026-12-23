@@ -1,0 +1,145 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PHL",
+  "model": "2490",
+  "aliases": [
+    "X20-2490"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/haut-parleur-coaxial-phl-audio-2490-avec-tweeter-a-dome-8-6-ohm-8-pouce.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "72",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.77"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "10.86",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "198",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "25",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.9",
+          "unit": "Tm"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHL",
+          "model": "X20-2490"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "72",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.5"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "10",
+          "unit": "l"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "13.31",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "26.8",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.182",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.697",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "198",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "160",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Z1k [ohm]": "10",
+        "Z10k [ohm]": "25",
+        "USPL [dB]": "93.7",
+        "BL²/Re": "32.81",
+        "Updated": "2017-07-01/Data import"
+      },
+      "note": "Differs from the published values: Qms 4.5 against 3.77, Vas 10 against 10.86, Xmax 5 against 4.5, Mms 26.8 against 25."
+    }
+  ],
+  "rejected": []
+}
