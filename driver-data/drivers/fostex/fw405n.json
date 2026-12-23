@@ -4,11 +4,70 @@
   "manufacturer": "Fostex",
   "model": "FW405N",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.fostex.jp/wp/wp-content/uploads/2014/08/fw405n.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.89",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.64",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.76"
+        },
+        "qes": {
+          "value": "0.478"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "392.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "890",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "100.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -8,10 +8,62 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/pdf/fostexdrivers/fostexcatalog.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "14.94"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "312.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "892",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "134.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.19",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -95,8 +147,10 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.395"
-      }
+      },
+      "note": "Differs from the published values: Mms 146.5 against 134.5."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The published moving mass does not fit the published Fs and Vas, so the older set, which agrees on the other values and is consistent, is the default."
 }

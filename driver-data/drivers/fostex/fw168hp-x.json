@@ -8,10 +8,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/pdf/fostexdrivers/fostexcatalog.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "70",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.05",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.09"
+        },
+        "qes": {
+          "value": "0.65"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "vas": {
+          "value": "5.84",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "110",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "15.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.54",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

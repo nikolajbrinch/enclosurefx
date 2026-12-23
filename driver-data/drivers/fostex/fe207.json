@@ -8,10 +8,54 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.diyparadiso.com/datasheets/speaker/fostex/fe207e.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.64"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "59.55",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "13.9",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -98,5 +142,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The sheet is stored under the name FE207E, but its values are those of the older FE207."
 }

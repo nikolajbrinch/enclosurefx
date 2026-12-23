@@ -4,11 +4,66 @@
   "manufacturer": "Fostex",
   "model": "FF85WK",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/fostex_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "115",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.3"
+        },
+        "qes": {
+          "value": "0.68"
+        },
+        "qts": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "1.03",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "28",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.35",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.93",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

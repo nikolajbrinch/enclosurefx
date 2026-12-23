@@ -8,10 +8,54 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/53279/Fostex-Fe-204.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.81",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.84"
+        },
+        "qes": {
+          "value": "0.21"
+        },
+        "qts": {
+          "value": "0.2"
+        },
+        "vas": {
+          "value": "51.4",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "14.6",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

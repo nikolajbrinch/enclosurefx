@@ -8,10 +8,62 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/fostex_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.73",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.86"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "56.25",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "206.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "15.02",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.41",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -88,8 +140,10 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.208"
-      }
+      },
+      "note": "Differs from the published values: Mms 17.8 against 15.02, Bl 10.2454 against 9.41."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The published moving mass does not fit the published Fs and Vas, so the older set, which agrees on the other values and is consistent, is the default."
 }

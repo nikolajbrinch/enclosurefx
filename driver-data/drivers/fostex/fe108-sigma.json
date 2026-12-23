@@ -2,16 +2,62 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Fostex",
-  "model": "FE108",
-  "aliases": [],
+  "model": "FE108Σ",
+  "aliases": [
+    "FE108"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://manualmachine.com/fostex/fe108/9643161-data-sheet/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "80",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.21"
+        },
+        "qes": {
+          "value": "0.22"
+        },
+        "qts": {
+          "value": "0.2"
+        },
+        "vas": {
+          "value": "7.07",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "0.35",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.7",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -94,7 +140,8 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.128"
-      }
+      },
+      "note": "Differs from the published values: Xmax 0.4 against 0.35, Mms 2.1 against 2.7."
     }
   ],
   "rejected": []

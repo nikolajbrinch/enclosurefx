@@ -8,10 +8,58 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/fostex_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.73"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "254",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530.829",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "55",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -83,7 +131,8 @@
         "USPL [dB]": "94.4",
         "BL²/Re": "35.19",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Mms 62.8 against 55."
     },
     {
       "id": "winisd",
@@ -168,7 +217,8 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.312"
-      }
+      },
+      "note": "Differs from the published values: Mms 62.8 against 55."
     }
   ],
   "rejected": []

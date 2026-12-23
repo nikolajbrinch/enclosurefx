@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fostex",
+  "model": "FW168HR",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/fostex_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.1",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.25"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "15.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "110",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.65",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "15.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.98",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
