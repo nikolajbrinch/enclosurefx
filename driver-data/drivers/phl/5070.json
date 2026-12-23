@@ -2,10 +2,15 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "PHL",
-  "model": "B46-7080",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "model": "5070",
+  "aliases": [
+    "B38-5070"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -20,68 +25,69 @@
         "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
         "record": {
           "manufacturer": "PHL",
-          "model": "B46-7080"
+          "model": "B38-5070"
         }
       },
       "parameters": {
         "fs": {
-          "value": "33",
+          "value": "45",
           "unit": "Hz"
         },
         "qms": {
-          "value": "4"
+          "value": "9.2"
         },
         "qes": {
-          "value": "0.38"
+          "value": "0.31"
         },
         "qts": {
-          "value": "0.35"
+          "value": "0.3"
         },
         "vas": {
-          "value": "315",
+          "value": "133",
           "unit": "l"
         },
         "re": {
-          "value": "5.6",
+          "value": "5.5",
           "unit": "ohm"
         },
         "bl": {
-          "value": "22.75",
+          "value": "22.88",
           "unit": "Tm"
         },
         "mms": {
-          "value": "169.4",
+          "value": "104.3",
           "unit": "g"
         },
         "cms": {
-          "value": "0.137",
+          "value": "0.12",
           "unit": "mm/N"
         },
         "rms": {
-          "value": "8.782",
+          "value": "3.206",
           "unit": "kg/s"
         },
         "sd": {
-          "value": "1280",
+          "value": "890",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "8",
+          "value": "7.5",
           "unit": "mm"
         },
         "pe": {
-          "value": "750",
+          "value": "500",
           "unit": "W"
         }
       },
       "extra": {
-        "Z1k [ohm]": "11.6",
-        "Z10k [ohm]": "80",
-        "USPL [dB]": "98.3",
-        "BL²/Re": "92.42",
+        "Z1k [ohm]": "13.5",
+        "Z10k [ohm]": "132",
+        "USPL [dB]": "99.5",
+        "BL²/Re": "95.18",
         "Updated": "2017-07-01/Data import"
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found."
 }

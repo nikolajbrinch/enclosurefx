@@ -2,15 +2,38 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "PHL",
-  "model": "X20-2600",
+  "model": "2600",
   "aliases": [
-    "X20-2600 HH"
+    "X20-2600 HH",
+    "X20-2600"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/shop/pdf_datasheet.php?products_id=4735",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -159,5 +182,6 @@
       "note": "The name in the source marks this as \"HH\", most likely a measurement from the magazine Hobby HiFi, not a separate model."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The dealer states that the bass unit is the same as the 2560, and the values match the verified 2560."
 }

@@ -2,16 +2,22 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "PHL",
-  "model": "E38-5380",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "model": "5021",
+  "aliases": [
+    "B38-5021 KT 130l",
+    "B38-5021"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": "klang-ton",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "klang-ton",
+      "kind": "measurement",
       "origin": {
         "format": "vituixcad-drivers",
         "variant": "columns-29",
@@ -20,45 +26,45 @@
         "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
         "record": {
           "manufacturer": "PHL",
-          "model": "E38-5380"
+          "model": "B38-5021 KT 130l"
         }
       },
       "parameters": {
         "fs": {
-          "value": "44",
+          "value": "33.74",
           "unit": "Hz"
         },
         "qms": {
-          "value": "3.7"
+          "value": "5.13"
         },
         "qes": {
-          "value": "0.3"
+          "value": "0.37"
         },
         "qts": {
-          "value": "0.28"
+          "value": "0.35"
         },
         "vas": {
-          "value": "180",
+          "value": "147",
           "unit": "l"
         },
         "re": {
-          "value": "5.8",
+          "value": "5.68",
           "unit": "ohm"
         },
         "bl": {
-          "value": "20.81",
+          "value": "23.43",
           "unit": "Tm"
         },
         "mms": {
-          "value": "81",
+          "value": "168.7",
           "unit": "g"
         },
         "cms": {
-          "value": "0.162",
+          "value": "0.132",
           "unit": "mm/N"
         },
         "rms": {
-          "value": "6.052",
+          "value": "6.97",
           "unit": "kg/s"
         },
         "sd": {
@@ -66,22 +72,24 @@
           "unit": "cm2"
         },
         "xmax": {
-          "value": "4.5",
+          "value": "8",
           "unit": "mm"
         },
         "pe": {
-          "value": "300",
+          "value": "500",
           "unit": "W"
         }
       },
       "extra": {
-        "Z1k [ohm]": "9.9",
-        "Z10k [ohm]": "90",
-        "USPL [dB]": "100.5",
-        "BL²/Re": "74.66",
+        "Z1k [ohm]": "11",
+        "Z10k [ohm]": "41.6",
+        "USPL [dB]": "95.3",
+        "BL²/Re": "96.65",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "The name in the source marks this as \"KT 130l\", most likely a measurement from the magazine Klang & Ton, not a separate model."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Only a magazine measurement was found. PHL Audio publishes the 5021M, a version with a magnesium basket and other values."
 }

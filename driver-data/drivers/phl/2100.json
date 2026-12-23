@@ -2,10 +2,15 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "PHL",
-  "model": "M17-1510",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "model": "2100",
+  "aliases": [
+    "B20-2100"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -20,69 +25,69 @@
         "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
         "record": {
           "manufacturer": "PHL",
-          "model": "M17-1510"
+          "model": "B20-2100"
         }
       },
       "parameters": {
         "fs": {
-          "value": "130",
+          "value": "65",
           "unit": "Hz"
         },
         "qms": {
-          "value": "4.1"
+          "value": "5"
         },
         "qes": {
-          "value": "0.37"
+          "value": "0.39"
         },
         "qts": {
-          "value": "0.34"
+          "value": "0.36"
         },
         "vas": {
-          "value": "4.5",
+          "value": "22",
           "unit": "l"
         },
         "re": {
-          "value": "10.6",
+          "value": "3.3",
           "unit": "ohm"
         },
         "bl": {
-          "value": "15.67",
+          "value": "7.95",
           "unit": "Tm"
         },
         "mms": {
-          "value": "10.5",
+          "value": "18.3",
           "unit": "g"
         },
         "cms": {
-          "value": "0.143",
+          "value": "0.328",
           "unit": "mm/N"
         },
         "rms": {
-          "value": "2.091",
+          "value": "1.495",
           "unit": "kg/s"
         },
         "sd": {
-          "value": "150",
+          "value": "219",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "1",
+          "value": "4",
           "unit": "mm"
         },
         "pe": {
-          "value": "250",
+          "value": "120",
           "unit": "W"
         }
       },
       "extra": {
-        "Status": "Discontinued",
-        "Z1k [ohm]": "16",
-        "Z10k [ohm]": "60",
-        "USPL [dB]": "95",
-        "BL²/Re": "23.16",
+        "Z1k [ohm]": "4",
+        "Z10k [ohm]": "25",
+        "USPL [dB]": "97.7",
+        "BL²/Re": "19.15",
         "Updated": "2017-07-01/Data import"
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found."
 }

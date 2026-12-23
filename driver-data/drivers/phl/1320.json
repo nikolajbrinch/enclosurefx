@@ -2,15 +2,77 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "PHL",
-  "model": "B17-1360",
+  "model": "1320",
   "aliases": [
-    "B17-1360 KT"
+    "B17-1320 4l",
+    "B17-1320 KT",
+    "B17-1320 KT BR4l",
+    "B17-1320"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/shop/product_info.php?products_id=4632",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.33",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.2"
+        },
+        "qes": {
+          "value": "0.15"
+        },
+        "qts": {
+          "value": "0.14"
+        },
+        "vas": {
+          "value": "38",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "143",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "12",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.1",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -22,8 +84,11 @@
         "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
         "record": {
           "manufacturer": "PHL",
-          "model": "B17-1360"
-        }
+          "model": "B17-1320"
+        },
+        "duplicates": [
+          "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt#PHL/B17-1320 4l"
+        ]
       },
       "parameters": {
         "fs": {
@@ -34,21 +99,21 @@
           "value": "3.2"
         },
         "qes": {
-          "value": "0.24"
+          "value": "0.15"
         },
         "qts": {
-          "value": "0.22"
+          "value": "0.14"
         },
         "vas": {
           "value": "38",
           "unit": "l"
         },
         "re": {
-          "value": "6.1",
+          "value": "3.3",
           "unit": "ohm"
         },
         "bl": {
-          "value": "8.73",
+          "value": "8.12",
           "unit": "Tm"
         },
         "mms": {
@@ -77,10 +142,11 @@
         }
       },
       "extra": {
-        "Z1k [ohm]": "7",
-        "Z10k [ohm]": "15.4",
-        "USPL [dB]": "93.2",
-        "BL²/Re": "12.49",
+        "Status": "Discontinued",
+        "Z1k [ohm]": "3.5",
+        "Z10k [ohm]": "30",
+        "USPL [dB]": "97.9",
+        "BL²/Re": "19.98",
         "Updated": "2017-07-01/Data import"
       }
     },
@@ -95,45 +161,48 @@
         "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
         "record": {
           "manufacturer": "PHL",
-          "model": "B17-1360 KT"
-        }
+          "model": "B17-1320 KT"
+        },
+        "duplicates": [
+          "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt#PHL/B17-1320 KT BR4l"
+        ]
       },
       "parameters": {
         "fs": {
-          "value": "41.3",
+          "value": "39.1",
           "unit": "Hz"
         },
         "qms": {
-          "value": "6.19"
+          "value": "5.28"
         },
         "qes": {
-          "value": "0.25"
+          "value": "0.16"
         },
         "qts": {
-          "value": "0.24"
+          "value": "0.16"
         },
         "vas": {
-          "value": "30.8",
+          "value": "35.55",
           "unit": "l"
         },
         "re": {
-          "value": "5.8",
+          "value": "3.2",
           "unit": "ohm"
         },
         "bl": {
-          "value": "9.12",
+          "value": "8.1",
           "unit": "Tm"
         },
         "mms": {
-          "value": "13.8",
+          "value": "13.3",
           "unit": "g"
         },
         "cms": {
-          "value": "1.076",
+          "value": "1.241",
           "unit": "mm/N"
         },
         "rms": {
-          "value": "0.579",
+          "value": "0.621",
           "unit": "kg/s"
         },
         "sd": {
@@ -150,10 +219,11 @@
         }
       },
       "extra": {
-        "Z1k [ohm]": "7",
-        "Z10k [ohm]": "15.4",
-        "USPL [dB]": "92.8",
-        "BL²/Re": "14.34",
+        "Status": "Discontinued",
+        "Z1k [ohm]": "4.4",
+        "Z10k [ohm]": "11.7",
+        "USPL [dB]": "97.2",
+        "BL²/Re": "20.5",
         "Updated": "2017-07-01/Data import"
       },
       "note": "The name in the source marks this as \"KT\", most likely a measurement from the magazine Klang & Ton, not a separate model."

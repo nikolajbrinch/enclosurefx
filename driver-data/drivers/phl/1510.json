@@ -1,0 +1,149 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PHL",
+  "model": "1510",
+  "aliases": [
+    "M17-1510"
+  ],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/listen/phl.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "130",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "10.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.14",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.1"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "4.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "143",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "10.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.8",
+          "unit": "Tm"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "PHL",
+          "model": "M17-1510"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "130",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.1"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "4.5",
+          "unit": "l"
+        },
+        "re": {
+          "value": "10.6",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "15.67",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "10.5",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.143",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "2.091",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "150",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Status": "Discontinued",
+        "Z1k [ohm]": "16",
+        "Z10k [ohm]": "60",
+        "USPL [dB]": "95",
+        "BL²/Re": "23.16",
+        "Updated": "2017-07-01/Data import"
+      }
+    }
+  ],
+  "rejected": []
+}
