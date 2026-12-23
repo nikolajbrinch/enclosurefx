@@ -4,11 +4,67 @@
   "manufacturer": "Purifi Audio",
   "model": "PTT4.0M04-NAC-03",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://purifi-audio.com/shop/ptt4-0m04-nac-03-ptt4-0m04-nac-03-1730",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.26",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.2"
+        },
+        "qes": {
+          "value": "0.30"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "5.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "56.7",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "10.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.9",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
