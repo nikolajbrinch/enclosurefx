@@ -2,13 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Monacor",
-  "model": "Raptor-12",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "RAPTOR-12",
+  "aliases": [
+    "Raptor-12"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/monacor_car_alt_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.04"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "vas": {
+          "value": "22.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "470",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "180",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -2,13 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Monacor",
-  "model": "Raptor-15MK2",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "RAPTOR-15MK2",
+  "aliases": [
+    "Raptor-15MK2"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/monacor_car_alt_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.5"
+        },
+        "qes": {
+          "value": "0.75"
+        },
+        "vas": {
+          "value": "87",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "810",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "260",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.53",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,7 +138,8 @@
         "USPL [dB]": "91.1",
         "BL²/Re": "72.31",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Mms 278.4 against 260."
     }
   ],
   "rejected": []
