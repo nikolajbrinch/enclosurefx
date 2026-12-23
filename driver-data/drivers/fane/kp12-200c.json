@@ -4,11 +4,41 @@
   "manufacturer": "Fane",
   "model": "KP12-200C",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "selfmadehifi",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.selfmadehifi.de/tsp/para_f.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "85",
+          "unit": "l"
+        }
+      },
+      "note": "Hobby table from about 2002 that names no source. It gives only Fs, Qts and Vas, and its Fs values are rounded."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
