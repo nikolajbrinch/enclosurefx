@@ -2,16 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Focal",
-  "model": "13W8711",
-  "aliases": [],
+  "model": "13 W 8711",
+  "aliases": [
+    "13W8711"
+  ],
   "nominalImpedance": {
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://site.diy-loudspeakers.com/images/datasheets/loudspeakers/focal/recent_focal_drivers/FOCAL_WOOFER_13W8711.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.37",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.13"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "87.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "551.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "150.19",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.71",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

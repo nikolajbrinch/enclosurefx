@@ -2,13 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Focal",
-  "model": "Audiom 15WX",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "model": "Audiom 15 WX",
+  "aliases": [
+    "Audiom 15WX"
+  ],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://nedlab.com/wp/wp-content/uploads/2014/06/Focal-Audiom-15WX-woofer.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.35",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.15",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.54"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "318.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "137.54",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.06",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
