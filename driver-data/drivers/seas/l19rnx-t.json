@@ -11,12 +11,9 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "verified",
-  "verifiedBy": [
-    "manufacturer",
-    "database"
-  ],
-  "default": "dome-acoustique",
+  "status": "conflict",
+  "verifiedBy": [],
+  "default": null,
   "datasets": [
     {
       "id": "manufacturer",
@@ -42,53 +39,6 @@
         }
       },
       "note": "Product overview; states only these values."
-    },
-    {
-      "id": "dome-acoustique",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "32",
-          "unit": "Hz"
-        },
-        "re": {
-          "value": "6.20",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "5.500"
-        },
-        "qes": {
-          "value": "0.410"
-        },
-        "vas": {
-          "value": "29.0",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "146",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "7.0",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "25.5",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "8.8",
-          "unit": "Tm"
-        }
-      }
     },
     {
       "id": "vituixcad",
@@ -173,5 +123,6 @@
       "note": "Differs from the published values: Fs 38.9412 against 32, Qes 0.515 against 0.41, Qms 9.1624 against 5.5, Vas 19.4466 against 29."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "SEAS states Fs 32 Hz, Vas 29 l and Qts 0.38. The VituixCAD record says 38.9 Hz, 19.4 l and 0.49 and looks like a measurement of one sample. The full datasheet has not been read."
 }

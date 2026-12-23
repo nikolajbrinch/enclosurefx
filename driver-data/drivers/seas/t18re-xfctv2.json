@@ -3,25 +3,27 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "T18RE/XFCTV2",
-  "aliases": [],
+  "aliases": [
+    "H1333-08/06"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://www.seas.no/images/stories/prestige/pdfdatasheet/H1333_T18RE_XFCTV2_Datasheet.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -30,17 +32,28 @@
           "unit": "Hz"
         },
         "re": {
-          "value": "6.10",
+          "value": "6.1",
           "unit": "ohm"
         },
+        "le": {
+          "value": "0.79",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "6.8",
+          "unit": "Tm"
+        },
         "qms": {
-          "value": "1.630"
+          "value": "1.63"
         },
         "qes": {
-          "value": "0.310"
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.26"
         },
         "vas": {
-          "value": "52.0",
+          "value": "52",
           "unit": "l"
         },
         "sd": {
@@ -48,18 +61,11 @@
           "unit": "cm2"
         },
         "xmax": {
-          "value": "3.0",
+          "value": "3",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "14.5",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "6.8",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
     },
     {
       "id": "vituixcad",

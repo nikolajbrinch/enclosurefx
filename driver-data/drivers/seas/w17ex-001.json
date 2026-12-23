@@ -3,25 +3,27 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "W17EX-001",
-  "aliases": [],
+  "aliases": [
+    "E0003"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
-  "default": "dome-acoustique",
+  "default": "manufacturer",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/e0003_w17ex001.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -30,14 +32,25 @@
           "unit": "Hz"
         },
         "re": {
-          "value": "6.10",
+          "value": "6.1",
           "unit": "ohm"
         },
+        "le": {
+          "value": "0.32",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        },
         "qms": {
-          "value": "3.380"
+          "value": "3.38"
         },
         "qes": {
-          "value": "0.350"
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.32"
         },
         "vas": {
           "value": "27.4",
@@ -48,18 +61,11 @@
           "unit": "cm2"
         },
         "xmax": {
-          "value": "3.0",
+          "value": "3",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "15.0",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "7.8",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
     },
     {
       "id": "vituixcad",
@@ -137,7 +143,7 @@
         "USPL [dB]": "89.7",
         "BL²/Re": "11.84"
       },
-      "note": "Differs from the published values: Qes 0.31 against 0.35, Mms 15.98 against 15, Bl 8.5 against 7.8."
+      "note": "Differs from the published values: Qes 0.31 against 0.35."
     },
     {
       "id": "winisd",
@@ -218,7 +224,8 @@
         "Depth": "0.0677",
         "Basket": "0.1453",
         "Outer": "0.1704"
-      }
+      },
+      "note": "Differs from the published values: Bl 7.8497 against 8.5."
     },
     {
       "id": "winisd-2",
@@ -308,8 +315,9 @@
         "c": "343.68",
         "roo": "1.20095"
       },
-      "note": "Differs from the published values: Vas 24.8 against 27.4, Mms 16.8 against 15, Bl 8.2504 against 7.8."
+      "note": "Differs from the published values: Vas 24.8 against 27.4."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "SEAS's own Qes and Bl do not fit together: with its Re and mass, a Bl of 8.5 gives Qes 0.31, and Qes 0.35 needs a Bl of about 8. Values are kept as printed."
 }

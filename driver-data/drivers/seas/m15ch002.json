@@ -12,10 +12,9 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer",
-    "database"
+    "manufacturer"
   ],
-  "default": "dome-acoustique",
+  "default": "vituixcad",
   "datasets": [
     {
       "id": "manufacturer",
@@ -41,53 +40,6 @@
         }
       },
       "note": "Product overview; states only these values."
-    },
-    {
-      "id": "dome-acoustique",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "67",
-          "unit": "Hz"
-        },
-        "re": {
-          "value": "4.60",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "1.700"
-        },
-        "qes": {
-          "value": "0.520"
-        },
-        "vas": {
-          "value": "6.0",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "75",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3.0",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "7.4",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "5.3",
-          "unit": "Tm"
-        }
-      }
     },
     {
       "id": "vituixcad",
@@ -169,7 +121,7 @@
         "Revision": "Jul 2007-1",
         "Updated": "2016-02-27/Datasheet Import"
       },
-      "note": "Differs from the published values: Re 4.9 against 4.6, Mms 6.75 against 7.4."
+      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher."
     }
   ],
   "rejected": []

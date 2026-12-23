@@ -3,25 +3,27 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "Exotic W8",
-  "aliases": [],
+  "aliases": [
+    "X2-08"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://www.seas.no/images/stories/exotic/pdf_datasheet/x2-08_exotic-w8.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -30,17 +32,28 @@
           "unit": "Hz"
         },
         "re": {
-          "value": "6.00",
+          "value": "6.0",
           "unit": "ohm"
         },
+        "le": {
+          "value": "0.43",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "9.2",
+          "unit": "Tm"
+        },
         "qms": {
-          "value": "5.100"
+          "value": "5.1"
         },
         "qes": {
-          "value": "0.250"
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.24"
         },
         "vas": {
-          "value": "78.0",
+          "value": "78",
           "unit": "l"
         },
         "sd": {
@@ -48,18 +61,11 @@
           "unit": "cm2"
         },
         "xmax": {
-          "value": "3.0",
+          "value": "3",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "15.8",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "9.3",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
     },
     {
       "id": "vituixcad",

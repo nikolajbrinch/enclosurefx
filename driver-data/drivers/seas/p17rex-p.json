@@ -4,7 +4,8 @@
   "manufacturer": "SEAS",
   "model": "P17REX/P",
   "aliases": [
-    "P17REX-P"
+    "P17REX-P",
+    "H602"
   ],
   "nominalImpedance": {
     "value": "8",
@@ -12,18 +13,18 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
-  "default": "dome-acoustique",
+  "default": "manufacturer",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h0602_p17rexp.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -32,14 +33,25 @@
           "unit": "Hz"
         },
         "re": {
-          "value": "6.10",
+          "value": "6.1",
           "unit": "ohm"
         },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        },
         "qms": {
-          "value": "1.700"
+          "value": "1.70"
         },
         "qes": {
-          "value": "0.290"
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.25"
         },
         "vas": {
           "value": "26.9",
@@ -50,18 +62,11 @@
           "unit": "cm2"
         },
         "xmax": {
-          "value": "3.0",
+          "value": "3",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "15.5",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "8.5",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
     },
     {
       "id": "winisd",

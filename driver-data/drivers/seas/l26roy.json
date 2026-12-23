@@ -3,25 +3,27 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "L26ROY",
-  "aliases": [],
+  "aliases": [
+    "D1001-04"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://www.seas.no/images/stories/design/pdf_datasheet/l26roy-d0001_.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -30,17 +32,28 @@
           "unit": "Hz"
         },
         "re": {
-          "value": "3.10",
+          "value": "3.1",
           "unit": "ohm"
         },
+        "le": {
+          "value": "0.53",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "12",
+          "unit": "Tm"
+        },
         "qms": {
-          "value": "4.140"
+          "value": "4.14"
         },
         "qes": {
-          "value": "0.330"
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
         },
         "vas": {
-          "value": "87.0",
+          "value": "87",
           "unit": "l"
         },
         "sd": {
@@ -48,18 +61,11 @@
           "unit": "cm2"
         },
         "xmax": {
-          "value": "7.0",
+          "value": "14",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "111.1",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "12.0",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (28 mm). Xmax here is half of that."
     },
     {
       "id": "vituixcad",
@@ -141,9 +147,8 @@
         "Revision": "Sept 2008-1",
         "Updated": "2016-02-27/Datasheet Import"
       },
-      "note": "Differs from the published values: Xmax 14 against 7."
+      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher."
     }
   ],
-  "rejected": [],
-  "note": "Xmax is not confirmed: 14 mm in VituixCAD, 7 mm in the database."
+  "rejected": []
 }

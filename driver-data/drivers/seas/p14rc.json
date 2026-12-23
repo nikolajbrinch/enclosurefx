@@ -12,10 +12,9 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer",
-    "database"
+    "manufacturer"
   ],
-  "default": "dome-acoustique",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -36,6 +35,10 @@
           "value": "5.7",
           "unit": "ohm"
         },
+        "le": {
+          "value": "0.65",
+          "unit": "mH"
+        },
         "bl": {
           "value": "5.5",
           "unit": "Tm"
@@ -52,55 +55,17 @@
         "vas": {
           "value": "18.9",
           "unit": "l"
-        }
-      }
-    },
-    {
-      "id": "dome-acoustique",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "40",
-          "unit": "Hz"
-        },
-        "re": {
-          "value": "5.70",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "1.350"
-        },
-        "qes": {
-          "value": "0.360"
-        },
-        "vas": {
-          "value": "18.9",
-          "unit": "l"
         },
         "sd": {
           "value": "80",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "3.0",
+          "value": "3",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "7.5",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "5.5",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
     },
     {
       "id": "winisd",

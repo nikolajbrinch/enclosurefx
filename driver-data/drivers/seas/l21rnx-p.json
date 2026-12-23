@@ -10,59 +10,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "verified",
-  "verifiedBy": [
-    "database"
-  ],
-  "default": "dome-acoustique",
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd",
   "datasets": [
-    {
-      "id": "dome-acoustique",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "28",
-          "unit": "Hz"
-        },
-        "re": {
-          "value": "6.00",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "2.650"
-        },
-        "qes": {
-          "value": "0.420"
-        },
-        "vas": {
-          "value": "73.0",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "220",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5.8",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "30.0",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "8.7",
-          "unit": "Tm"
-        }
-      }
-    },
     {
       "id": "winisd",
       "kind": "database",
@@ -147,7 +98,7 @@
         "roo": "1.20095",
         "Outer": "0.216"
       },
-      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half."
+      "note": "Xmax is probably the peak-to-peak coil travel, as in SEAS's own datasheets. Not confirmed for this driver."
     }
   ],
   "rejected": []

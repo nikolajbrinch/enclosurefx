@@ -3,25 +3,27 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "L26RO4Y",
-  "aliases": [],
+  "aliases": [
+    "D1004-04"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://www.seas.no/images/stories/design/pdf_datasheet/L26RO4Y-D0004.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -30,17 +32,28 @@
           "unit": "Hz"
         },
         "re": {
-          "value": "3.30",
+          "value": "3.3",
           "unit": "ohm"
         },
+        "le": {
+          "value": "3.85",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "18",
+          "unit": "Tm"
+        },
         "qms": {
-          "value": "4.900"
+          "value": "4.90"
         },
         "qes": {
-          "value": "0.280"
+          "value": "0.28"
+        },
+        "qts": {
+          "value": "0.27"
         },
         "vas": {
-          "value": "46.0",
+          "value": "46",
           "unit": "l"
         },
         "sd": {
@@ -48,18 +61,11 @@
           "unit": "cm2"
         },
         "xmax": {
-          "value": "6.6",
+          "value": "14",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "176.6",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "17.7",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (28 mm). Xmax here is half of that."
     },
     {
       "id": "vituixcad",
@@ -140,10 +146,8 @@
         "BL²/Re": "98.18",
         "Revision": "Jun 2011-1",
         "Updated": "2016-02-27/Datasheet Import"
-      },
-      "note": "Differs from the published values: Xmax 14 against 6.6."
+      }
     }
   ],
-  "rejected": [],
-  "note": "Xmax is not confirmed: 14 mm in VituixCAD, 6.6 mm in the database."
+  "rejected": []
 }
