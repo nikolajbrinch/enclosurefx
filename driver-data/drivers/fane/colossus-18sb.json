@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "Colossus 18SB",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://bluearan.co.uk/index.php?browsemode=manufacturer&id=FANCOL18SB",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.583"
+        },
+        "qes": {
+          "value": "0.366"
+        },
+        "qts": {
+          "value": "0.346"
+        },
+        "vas": {
+          "value": "199",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1134",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "177.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "24",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

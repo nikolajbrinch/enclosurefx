@@ -1,0 +1,67 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Fane",
+  "model": "Classic 8-75",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.eprodance.cz/user/documents/related_files/CLASSIC.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "92",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.00",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.45"
+        },
+        "qes": {
+          "value": "0.413"
+        },
+        "qts": {
+          "value": "0.378"
+        },
+        "vas": {
+          "value": "11.18",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "200",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "15.40",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.81",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet offers 4, 8 and 16 ohm versions without saying which one the values belong to. Re fits 8 ohm."
+    }
+  ],
+  "rejected": []
+}

@@ -4,11 +4,66 @@
   "manufacturer": "Fane",
   "model": "Crescendo 18B",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://lautsprechershop.de/pdf/fane/cres18b.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.34"
+        },
+        "qes": {
+          "value": "0.285"
+        },
+        "qts": {
+          "value": "0.254"
+        },
+        "vas": {
+          "value": "363",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1120",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "135",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
