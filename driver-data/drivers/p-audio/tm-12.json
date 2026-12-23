@@ -8,10 +8,40 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://speakersandamps.com/products/p-audio-tm-12-12-woofer-new-perfect-dual-gap-subwoofer-free-shipping",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "49.0",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.52"
+        },
+        "vas": {
+          "value": "17.51",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "10.0",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
