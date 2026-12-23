@@ -9,6 +9,7 @@ import org.enclosurefx.physics.FrequencySweeps;
 import org.enclosurefx.physics.calculations.CalculationInputs;
 import org.enclosurefx.physics.calculations.CalculationsOrchestrator;
 import org.enclosurefx.physics.calculations.DesignCalculation;
+import org.enclosurefx.physics.calculations.PhysicalInputValidation;
 import org.enclosurefx.physics.calculations.EffectiveDriverResolver;
 
 public final class SealedParallelCalculationsOrchestrator<T> implements CalculationsOrchestrator<T> {
@@ -50,6 +51,11 @@ public final class SealedParallelCalculationsOrchestrator<T> implements Calculat
     var loudspeaker = design.loudspeaker();
 
     if (loudspeaker == null || loudspeaker.driver() == null) {
+      return DesignCalculation.empty();
+    }
+
+    if (PhysicalInputValidation.invalidDriver(loudspeaker.driver().driver().parameters())
+        || PhysicalInputValidation.invalidLosses(loudspeaker.enclosure())) {
       return DesignCalculation.empty();
     }
 
