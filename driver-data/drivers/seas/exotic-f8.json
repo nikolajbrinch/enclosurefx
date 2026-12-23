@@ -4,7 +4,8 @@
   "manufacturer": "SEAS",
   "model": "Exotic F8",
   "aliases": [
-    "Exotic F8, 8 ohm"
+    "Exotic F8, 8 ohm",
+    "X1-08"
   ],
   "nominalImpedance": {
     "value": "8",
@@ -12,18 +13,18 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
         "format": "web-page",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://seas.no/index.php?option=com_content&view=category&id=93&Itemid=499",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -31,37 +32,15 @@
           "value": "32",
           "unit": "Hz"
         },
-        "re": {
-          "value": "5.70",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "4.200"
-        },
-        "qes": {
-          "value": "0.500"
-        },
         "vas": {
-          "value": "143.0",
+          "value": "143",
           "unit": "l"
         },
-        "sd": {
-          "value": "222",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3.5",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "12.0",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "5.2",
-          "unit": "Tm"
+        "qts": {
+          "value": "0.44"
         }
-      }
+      },
+      "note": "Product overview; states only these values."
     },
     {
       "id": "vituixcad",
@@ -143,9 +122,8 @@
         "Revision": "Dec 2007-1",
         "Updated": "2016-02-27/Datasheet Import"
       },
-      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher. Differs from the published values: Xmax 2.1 against 3.5."
+      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher."
     }
   ],
-  "rejected": [],
-  "note": "Xmax is not confirmed: 2.1 mm in VituixCAD, 3.5 mm in the database."
+  "rejected": []
 }

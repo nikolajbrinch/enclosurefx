@@ -12,8 +12,7 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer",
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
@@ -41,53 +40,6 @@
         }
       },
       "note": "Product overview; states only these values."
-    },
-    {
-      "id": "dome-acoustique",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "33",
-          "unit": "Hz"
-        },
-        "re": {
-          "value": "6.10",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "1.730"
-        },
-        "qes": {
-          "value": "0.360"
-        },
-        "vas": {
-          "value": "72.0",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "220",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3.5",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "21.9",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "8.8",
-          "unit": "Tm"
-        }
-      }
     },
     {
       "id": "vituixcad",
@@ -169,9 +121,8 @@
         "Revision": "Jul 2007-1",
         "Updated": "2016-02-27/Datasheet Import"
       },
-      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher. Differs from the published values: Xmax 7 against 3.5."
+      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher."
     }
   ],
-  "rejected": [],
-  "note": "Xmax is not confirmed: 7 mm in VituixCAD, 3.5 mm in the database."
+  "rejected": []
 }

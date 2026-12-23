@@ -3,25 +3,27 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "MCA12RC",
-  "aliases": [],
+  "aliases": [
+    "H1304-08"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
         "format": "web-page",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://www.seas.no/index.php?option=com_content&view=category&id=43&Itemid=163",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -29,37 +31,15 @@
           "value": "68",
           "unit": "Hz"
         },
-        "re": {
-          "value": "6.30",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "2.420"
-        },
-        "qes": {
-          "value": "0.740"
-        },
         "vas": {
-          "value": "5.0",
+          "value": "5",
           "unit": "l"
         },
-        "sd": {
-          "value": "55",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "0.9",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "4.6",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "4.1",
-          "unit": "Tm"
+        "qts": {
+          "value": "0.56"
         }
-      }
+      },
+      "note": "Product overview; states only these values."
     },
     {
       "id": "vituixcad",

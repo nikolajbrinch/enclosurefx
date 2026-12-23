@@ -12,8 +12,7 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer",
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
@@ -41,53 +40,6 @@
         }
       },
       "note": "Product overview; states only these values."
-    },
-    {
-      "id": "dome-acoustique",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "29",
-          "unit": "Hz"
-        },
-        "re": {
-          "value": "6.10",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "2.040"
-        },
-        "qes": {
-          "value": "0.520"
-        },
-        "vas": {
-          "value": "97.0",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "230",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "6.0",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "23.0",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "7.0",
-          "unit": "Tm"
-        }
-      }
     },
     {
       "id": "vituixcad",

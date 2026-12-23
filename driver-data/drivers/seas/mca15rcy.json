@@ -12,8 +12,7 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer",
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
@@ -38,53 +37,6 @@
         },
         "bl": {
           "value": "6.8",
-          "unit": "Tm"
-        }
-      }
-    },
-    {
-      "id": "dome-acoustique",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "51",
-          "unit": "Hz"
-        },
-        "re": {
-          "value": "5.80",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "1.570"
-        },
-        "qes": {
-          "value": "0.300"
-        },
-        "vas": {
-          "value": "12.0",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "80",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "6.0",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "7.3",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "6.7",
           "unit": "Tm"
         }
       }
@@ -168,8 +120,7 @@
         "BL²/Re": "7.97",
         "Revision": "Jul 2007-1",
         "Updated": "2016-02-27/Datasheet Import"
-      },
-      "note": "Differs from the published values: Xmax 1.7 against 6."
+      }
     }
   ],
   "rejected": []

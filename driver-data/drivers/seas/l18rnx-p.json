@@ -13,8 +13,7 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer",
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
@@ -68,53 +67,6 @@
         }
       },
       "note": "The datasheet states the linear coil travel peak to peak (12 mm). Xmax here is half of that."
-    },
-    {
-      "id": "dome-acoustique",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "36",
-          "unit": "Hz"
-        },
-        "re": {
-          "value": "5.80",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "2.090"
-        },
-        "qes": {
-          "value": "0.360"
-        },
-        "vas": {
-          "value": "30.0",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "126",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "6.0",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "14.5",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "7.3",
-          "unit": "Tm"
-        }
-      }
     },
     {
       "id": "vituixcad",
@@ -287,7 +239,7 @@
         "roo": "1.20095",
         "Outer": "0.176"
       },
-      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half. Differs from the published values: Fs 33 against 36, Re 6.1 against 5.8, Qes 0.42 against 0.36, Qms 1.89 against 2.09, Vas 35 against 30, Bl 6.7135 against 7.2."
+      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half. Differs from the published values: Fs 33 against 36, Re 6.1 against 5.8, Qes 0.42 against 0.36, Qms 1.89 against 2.09, Vas 35 against 30, Mms 15 against 13.6, Bl 6.7135 against 7.2."
     }
   ],
   "rejected": []

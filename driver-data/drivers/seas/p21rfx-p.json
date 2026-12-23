@@ -4,7 +4,8 @@
   "manufacturer": "SEAS",
   "model": "P21RFX/P",
   "aliases": [
-    "P21RFX-P"
+    "P21RFX-P",
+    "H512"
   ],
   "nominalImpedance": {
     "value": "8",
@@ -12,34 +13,37 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h0512_p21rfxp.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
-        "fs": {
-          "value": "34",
-          "unit": "Hz"
-        },
         "re": {
-          "value": "6.40",
+          "value": "6.4",
           "unit": "ohm"
         },
+        "bl": {
+          "value": "11",
+          "unit": "Tm"
+        },
         "qms": {
-          "value": "1.700"
+          "value": "1.70"
         },
         "qes": {
-          "value": "0.270"
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.23"
         },
         "vas": {
           "value": "48.3",
@@ -50,18 +54,11 @@
           "unit": "cm2"
         },
         "xmax": {
-          "value": "4.0",
+          "value": "4",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "23.9",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "11.0",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (8 mm). Xmax here is half of that."
     },
     {
       "id": "vituixcad",

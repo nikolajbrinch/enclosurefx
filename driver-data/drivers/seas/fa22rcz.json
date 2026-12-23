@@ -3,25 +3,27 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "FA22RCZ",
-  "aliases": [],
+  "aliases": [
+    "H1597-08"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
         "format": "web-page",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://www.seas.no/index.php?option=com_content&view=category&id=43&Itemid=163",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -29,37 +31,15 @@
           "value": "30",
           "unit": "Hz"
         },
-        "re": {
-          "value": "5.70",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "4.360"
-        },
-        "qes": {
-          "value": "0.380"
-        },
         "vas": {
-          "value": "134.0",
+          "value": "134",
           "unit": "l"
         },
-        "sd": {
-          "value": "222",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3.0",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "14.5",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "6.4",
-          "unit": "Tm"
+        "qts": {
+          "value": "0.35"
         }
-      }
+      },
+      "note": "Product overview; states only these values."
     },
     {
       "id": "vituixcad",

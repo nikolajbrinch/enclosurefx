@@ -12,8 +12,7 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer",
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
@@ -67,53 +66,6 @@
         }
       },
       "note": "The datasheet states the linear coil travel peak to peak (8 mm). Xmax here is half of that."
-    },
-    {
-      "id": "dome-acoustique",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "36",
-          "unit": "Hz"
-        },
-        "re": {
-          "value": "6.20",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "2.190"
-        },
-        "qes": {
-          "value": "0.380"
-        },
-        "vas": {
-          "value": "25.0",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "99",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4.0",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "10.7",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "6.3",
-          "unit": "Tm"
-        }
-      }
     },
     {
       "id": "vituixcad",
@@ -194,7 +146,8 @@
         "BL²/Re": "6.4",
         "Revision": "Apr 2008-1",
         "Updated": "2016-02-27/Datasheet Import"
-      }
+      },
+      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher."
     }
   ],
   "rejected": []

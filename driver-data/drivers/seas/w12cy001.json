@@ -12,8 +12,7 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer",
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
@@ -41,53 +40,6 @@
         }
       },
       "note": "Product overview; states only these values."
-    },
-    {
-      "id": "dome-acoustique",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "45",
-          "unit": "Hz"
-        },
-        "re": {
-          "value": "5.60",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "2.500"
-        },
-        "qes": {
-          "value": "0.420"
-        },
-        "vas": {
-          "value": "6.0",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "50",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3.0",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "7.3",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "5.2",
-          "unit": "Tm"
-        }
-      }
     },
     {
       "id": "vituixcad",
@@ -263,7 +215,7 @@
         "Basket": "0.0958",
         "Outer": "0.1204"
       },
-      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half. Differs from the published values: Qes 0.37 against 0.42, Qms 2.2 against 2.5, Bl 5.6584 against 5.2."
+      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half. Differs from the published values: Qes 0.37 against 0.42, Qms 2.2 against 2.5."
     }
   ],
   "rejected": []

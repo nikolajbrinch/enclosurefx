@@ -4,7 +4,8 @@
   "manufacturer": "SEAS",
   "model": "P17RE/TV",
   "aliases": [
-    "P17RE-TV"
+    "P17RE-TV",
+    "H690"
   ],
   "nominalImpedance": {
     "value": "8",
@@ -12,18 +13,18 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h0690_p17retv.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -32,36 +33,33 @@
           "unit": "Hz"
         },
         "re": {
-          "value": "6.10",
+          "value": "6.1",
           "unit": "ohm"
         },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "7.9",
+          "unit": "Tm"
+        },
         "qms": {
-          "value": "1.210"
+          "value": "1.21"
         },
         "qes": {
-          "value": "0.350"
+          "value": "0.35"
         },
         "vas": {
           "value": "30.5",
           "unit": "l"
         },
-        "sd": {
-          "value": "130",
-          "unit": "cm2"
-        },
         "xmax": {
-          "value": "3.0",
+          "value": "3",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "17.0",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "8.0",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
     },
     {
       "id": "vituixcad",

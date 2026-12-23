@@ -12,8 +12,7 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer",
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
@@ -41,53 +40,6 @@
         }
       },
       "note": "Product overview; states only these values."
-    },
-    {
-      "id": "dome-acoustique",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "38",
-          "unit": "Hz"
-        },
-        "re": {
-          "value": "5.50",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "2.580"
-        },
-        "qes": {
-          "value": "0.500"
-        },
-        "vas": {
-          "value": "14.0",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "75",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4.0",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "9.9",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "5.1",
-          "unit": "Tm"
-        }
-      }
     },
     {
       "id": "vituixcad",
@@ -168,7 +120,8 @@
         "BL²/Re": "4.73",
         "Revision": "Jul 2007-1",
         "Updated": "2016-02-27/Datasheet Import"
-      }
+      },
+      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher."
     },
     {
       "id": "winisd",
@@ -263,7 +216,7 @@
         "Basket": "0.146",
         "Outer": "0.146"
       },
-      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half. Differs from the published values: Fs 41 against 38, Qms 3 against 2.58, Vas 12 against 14."
+      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half. Differs from the published values: Fs 41 against 38, Qms 3 against 2.58, Vas 12 against 14, Mms 10 against 9.5."
     }
   ],
   "rejected": []

@@ -4,7 +4,8 @@
   "manufacturer": "SEAS",
   "model": "CA25FEY",
   "aliases": [
-    "CA35FEY"
+    "CA35FEY",
+    "H368"
   ],
   "nominalImpedance": {
     "value": "8",
@@ -12,18 +13,18 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h0368_ca25fey.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -32,14 +33,22 @@
           "unit": "Hz"
         },
         "re": {
-          "value": "6.00",
+          "value": "6.0",
           "unit": "ohm"
         },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "10.3",
+          "unit": "Tm"
+        },
         "qms": {
-          "value": "1.830"
+          "value": "1.83"
         },
         "qes": {
-          "value": "0.330"
+          "value": "0.33"
         },
         "vas": {
           "value": "150.7",
@@ -48,18 +57,6 @@
         "sd": {
           "value": "350",
           "unit": "cm2"
-        },
-        "xmax": {
-          "value": "6.0",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "30.0",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "10.3",
-          "unit": "Tm"
         }
       }
     },
@@ -138,8 +135,7 @@
         "Size [in]": "10",
         "USPL [dB]": "94.7",
         "BL²/Re": "17.68"
-      },
-      "note": "Differs from the published values: Xmax 4 against 6."
+      }
     },
     {
       "id": "winisd",

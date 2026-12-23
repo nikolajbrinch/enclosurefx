@@ -13,8 +13,7 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer",
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
@@ -45,53 +44,6 @@
         }
       },
       "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
-    },
-    {
-      "id": "dome-acoustique",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "50",
-          "unit": "Hz"
-        },
-        "re": {
-          "value": "5.50",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "2.340"
-        },
-        "qes": {
-          "value": "0.330"
-        },
-        "vas": {
-          "value": "5.0",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "50",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4.5",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "7.1",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "6.1",
-          "unit": "Tm"
-        }
-      }
     },
     {
       "id": "vituixcad",
@@ -172,7 +124,8 @@
         "BL²/Re": "6.77",
         "Revision": "Jul 2007-1",
         "Updated": "2016-02-27/Datasheet Import"
-      }
+      },
+      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher."
     },
     {
       "id": "winisd",
@@ -259,7 +212,7 @@
         "roo": "1.20095",
         "Outer": "0.121"
       },
-      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half. Differs from the published values: Qes 0.31 against 0.33, Qms 2.69 against 2.34, Vas 6 against 5, Mms 6.5 against 7.1."
+      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half. Differs from the published values: Qes 0.31 against 0.33, Qms 2.69 against 2.34, Vas 6 against 5."
     }
   ],
   "rejected": []

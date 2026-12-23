@@ -3,44 +3,46 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "L12RE/XFC",
-  "aliases": [],
+  "aliases": [
+    "H1602-04/06"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://www.seas.no/images/stories/prestige/pdfdatasheet/H1602_L12RE_XFC_Datasheet--2.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
-        "fs": {
-          "value": "55",
-          "unit": "Hz"
-        },
         "re": {
-          "value": "3.10",
+          "value": "3.1",
           "unit": "ohm"
         },
+        "le": {
+          "value": "0.48",
+          "unit": "mH"
+        },
         "qms": {
-          "value": "2.990"
+          "value": "2.99"
         },
         "qes": {
-          "value": "0.330"
+          "value": "0.33"
         },
         "vas": {
-          "value": "3.0",
+          "value": "3",
           "unit": "l"
         },
         "sd": {
@@ -48,18 +50,11 @@
           "unit": "cm2"
         },
         "xmax": {
-          "value": "3.0",
+          "value": "3",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "8.6",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "5.3",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
     },
     {
       "id": "vituixcad",
@@ -140,8 +135,7 @@
         "BL²/Re": "9.76",
         "Revision": "Feb 2011-1",
         "Updated": "2016-02-27/Datasheet Import"
-      },
-      "note": "Differs from the published values: Mms 9.2 against 8.6."
+      }
     }
   ],
   "rejected": []

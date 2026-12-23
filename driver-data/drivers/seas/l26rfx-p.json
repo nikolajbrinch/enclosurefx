@@ -13,8 +13,7 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer",
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
@@ -43,53 +42,6 @@
         }
       },
       "note": "The datasheet states the linear coil travel peak to peak (14 mm). Xmax here is half of that."
-    },
-    {
-      "id": "dome-acoustique",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "20",
-          "unit": "Hz"
-        },
-        "re": {
-          "value": "6.30",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "2.150"
-        },
-        "qes": {
-          "value": "0.390"
-        },
-        "vas": {
-          "value": "171.0",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "330",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "7.0",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "56.5",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "10.7",
-          "unit": "Tm"
-        }
-      }
     },
     {
       "id": "vituixcad",
@@ -262,7 +214,7 @@
         "roo": "1.20095",
         "Outer": "0.2694"
       },
-      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half. Differs from the published values: Qms 2.3 against 2.15."
+      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half. Differs from the published values: Qms 2.3 against 2.15, Mms 58.9 against 53."
     }
   ],
   "rejected": []

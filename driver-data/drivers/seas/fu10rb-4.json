@@ -4,7 +4,8 @@
   "manufacturer": "SEAS",
   "model": "FU10RB",
   "aliases": [
-    "FU10RB, 4 ohm"
+    "FU10RB, 4 ohm",
+    "H1600-04"
   ],
   "nominalImpedance": {
     "value": "4",
@@ -12,18 +13,18 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
         "format": "web-page",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://www.seas.no/index.php?option=com_content&view=category&id=43&Itemid=163",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -31,37 +32,15 @@
           "value": "102",
           "unit": "Hz"
         },
-        "re": {
-          "value": "3.30",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "3.150"
-        },
-        "qes": {
-          "value": "1.280"
-        },
         "vas": {
-          "value": "1.0",
+          "value": "1",
           "unit": "l"
         },
-        "sd": {
-          "value": "38.5",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "2.0",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "5.1",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "2.9",
-          "unit": "Tm"
+        "qts": {
+          "value": "0.91"
         }
-      }
+      },
+      "note": "Product overview; states only these values."
     },
     {
       "id": "vituixcad",
@@ -143,7 +122,7 @@
         "Revision": "Jun 2011-1",
         "Updated": "2016-02-27/Datasheet Import"
       },
-      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher. Differs from the published values: Bl 2.72 against 2.9."
+      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher."
     }
   ],
   "rejected": []

@@ -5,7 +5,8 @@
   "model": "CB17RCY/P",
   "aliases": [
     "CB17RCY-P",
-    "CB17RCYP"
+    "CB17RCYP",
+    "H571"
   ],
   "nominalImpedance": {
     "value": "8",
@@ -13,18 +14,18 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "database"
+    "manufacturer"
   ],
   "default": "vituixcad",
   "datasets": [
     {
-      "id": "dome-acoustique",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h0571_cb17rcyp.pdf",
         "retrieved": "2026-12-23"
       },
       "parameters": {
@@ -33,14 +34,18 @@
           "unit": "Hz"
         },
         "re": {
-          "value": "5.70",
+          "value": "5.7",
           "unit": "ohm"
         },
+        "bl": {
+          "value": "6.6",
+          "unit": "Tm"
+        },
         "qms": {
-          "value": "1.310"
+          "value": "1.31"
         },
         "qes": {
-          "value": "0.340"
+          "value": "0.34"
         },
         "vas": {
           "value": "34.9",
@@ -51,18 +56,11 @@
           "unit": "cm2"
         },
         "xmax": {
-          "value": "3.0",
+          "value": "3",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "11.0",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "6.6",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
     },
     {
       "id": "vituixcad",
@@ -231,7 +229,7 @@
         "roo": "1.20095",
         "Outer": "0.1704"
       },
-      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half."
+      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half. Differs from the published values: Mms 11.1 against 10."
     }
   ],
   "rejected": []
