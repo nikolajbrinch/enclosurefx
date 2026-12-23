@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Morel",
+  "model": "CAW 634",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprecher-shop.de/chassis/morel_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.46",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.1"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "13.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "119",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "17",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.6",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

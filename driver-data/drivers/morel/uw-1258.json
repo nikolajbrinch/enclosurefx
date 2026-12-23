@@ -4,11 +4,70 @@
   "manufacturer": "Morel",
   "model": "UW 1258",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprecher-shop.de/chassis/morel_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.33",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.88"
+        },
+        "qes": {
+          "value": "0.56"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "138.38",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "437",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "105.49",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.67",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",

@@ -8,10 +8,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprecher-shop.de/chassis/morel_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.43",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.43"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "15.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "90",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "8.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.93",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -99,7 +155,8 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.144780289560579"
-      }
+      },
+      "note": "Differs from the published values: Fs 43 against 46, Qes 0.46 against 0.41, Qms 2.26 against 2.43, Vas 22 against 15.2, Mms 7.2 against 8.6, Bl 4.8511 against 5.93."
     }
   ],
   "rejected": []

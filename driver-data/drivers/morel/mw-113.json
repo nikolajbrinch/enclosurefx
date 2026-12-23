@@ -4,11 +4,70 @@
   "manufacturer": "Morel",
   "model": "MW 113",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprecher-shop.de/chassis/morel_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "72",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.25",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.13"
+        },
+        "qes": {
+          "value": "1.03"
+        },
+        "qts": {
+          "value": "0.77"
+        },
+        "vas": {
+          "value": "4.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "53",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "5.54",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.98",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -84,7 +143,8 @@
         "Z10k [ohm]": "20",
         "USPL [dB]": "85.5",
         "BL²/Re": "2.55"
-      }
+      },
+      "note": "Differs from the published values: Sd 61 against 53."
     }
   ],
   "rejected": []

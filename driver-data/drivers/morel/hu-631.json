@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Morel",
+  "model": "HU 631",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprecher-shop.de/chassis/morel_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.63",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.81"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "19.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "119",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "13.87",
+          "unit": "g"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Morel",
+  "model": "ECW 536",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprecher-shop.de/chassis/morel_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.28",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.55"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "11",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "88",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "14.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.83",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
