@@ -1,0 +1,66 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Image Dynamics",
+  "model": "ID10D4 V4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://imagedynamicsusa.net/media/uploads_file/2024/07/01/a6682f031ee3094.89910253.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.592"
+        },
+        "qes": {
+          "value": "0.841"
+        },
+        "qts": {
+          "value": "0.731"
+        },
+        "vas": {
+          "value": "37.31",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "363",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.95",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "128.20",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.79",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Image Dynamics",
+  "model": "IDQ10D2 V4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "1",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://imagedynamicsusa.net/us/en/products/subwoofers/IDQ10D2-V4/",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "0.94",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.179"
+        },
+        "qes": {
+          "value": "0.992"
+        },
+        "qts": {
+          "value": "0.797"
+        },
+        "vas": {
+          "value": "24.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "380.13",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "120.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.316",
+          "unit": "Tm"
+        }
+      },
+      "note": "Re is what the manufacturer calls test impedance, with the coils in parallel."
+    }
+  ],
+  "rejected": []
+}

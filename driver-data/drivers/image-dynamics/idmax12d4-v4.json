@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Image Dynamics",
+  "model": "IDMAX12D4 V4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://imagedynamicsusa.net/us/en/products/all/IDMAX12D4-V4/",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.418"
+        },
+        "qes": {
+          "value": "0.89"
+        },
+        "qts": {
+          "value": "0.758"
+        },
+        "vas": {
+          "value": "62.44",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "547.39",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "19",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "210.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.415",
+          "unit": "Tm"
+        }
+      },
+      "note": "Re is what the manufacturer calls test impedance, with the coils in parallel."
+    }
+  ],
+  "rejected": []
+}
