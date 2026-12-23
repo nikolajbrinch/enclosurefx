@@ -6,8 +6,10 @@ import org.enclosurefx.domain.loudspeaker.LoudspeakerDesign;
 import org.enclosurefx.kernel.Kernel;
 import org.enclosurefx.physics.EffectiveDriver;
 import org.enclosurefx.physics.FrequencySweeps;
+import org.enclosurefx.physics.calculations.CalculationInputs;
 import org.enclosurefx.physics.calculations.CalculationsOrchestrator;
 import org.enclosurefx.physics.calculations.DesignCalculation;
+import org.enclosurefx.physics.calculations.PhysicalInputValidation;
 import org.enclosurefx.physics.calculations.EffectiveDriverResolver;
 
 public final class SealedParallelCalculationsOrchestrator<T> implements CalculationsOrchestrator<T> {
@@ -52,6 +54,11 @@ public final class SealedParallelCalculationsOrchestrator<T> implements Calculat
       return DesignCalculation.empty();
     }
 
+    if (PhysicalInputValidation.invalidDriver(loudspeaker.driver().driver().parameters())
+        || PhysicalInputValidation.invalidLosses(loudspeaker.enclosure())) {
+      return DesignCalculation.empty();
+    }
+
     var driver = configuredDriverResolver.resolve(loudspeaker.driver(), loudspeaker.driverConfiguration());
 
     if (loudspeaker.enclosure() instanceof SealedEnclosure sealed) {
@@ -70,7 +77,7 @@ public final class SealedParallelCalculationsOrchestrator<T> implements Calculat
 
     var volume = enclosure.netVolume().optional();
 
-    if (volume.isEmpty()) {
+    if (volume.isEmpty() || !CalculationInputs.positive(volume.orElseThrow().cubicMetres())) {
       return DesignCalculation.empty();
     }
 
@@ -85,14 +92,23 @@ public final class SealedParallelCalculationsOrchestrator<T> implements Calculat
     var filters = design.filters().stream().filter(FilterEntry::enabled).map(FilterEntry::filter).toList();
 
     var effective = values.orElseThrow();
-    var voltage = design.signal().value().voltage().value();
+    var voltage = CalculationInputs.voltage(design);
     var response = kernel.submit(context -> sealedFrequencyResponseCalculator.calculate(effective, filters, FrequencySweeps.AUDIO));
     var groupDelay = kernel.submit(context -> sealedGroupDelayCalculator.calculate(effective, filters, FrequencySweeps.AUDIO));
-    var impedance = kernel.submit(context -> sealedImpedanceCalculator.calculate(effective, voltage, FrequencySweeps.AUDIO));
-    var current = kernel.submit(context -> sealedCurrentCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
-    var power = kernel.submit(context -> sealedPowerCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
-    var excursion = kernel.submit(context -> sealedExcursionCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
-    var spl = kernel.submit(context -> sealedSplCalculator.calculate(effective, voltage, filters, FrequencySweeps.AUDIO));
+    var impedance = kernel.submit(context -> sealedImpedanceCalculator.calculate(effective, FrequencySweeps.AUDIO));
+    var current = voltage.map(
+        supplied -> kernel.submit(context -> sealedCurrentCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
+        .orElse(null);
+    var power = voltage.map(
+        supplied -> kernel.submit(context -> sealedPowerCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
+        .orElse(null);
+    var excursion = voltage.map(
+        supplied -> kernel.submit(context -> sealedExcursionCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
+        .orElse(null);
+    var spl = voltage.filter(supplied -> !CalculationInputs.isZero(supplied))
+        .map(
+            supplied -> kernel.submit(context -> sealedSplCalculator.calculate(effective, supplied, filters, FrequencySweeps.AUDIO)))
+        .orElse(null);
     return new DesignCalculation(
         response,
         impedance,

@@ -1,6 +1,5 @@
 package org.enclosurefx.kernel;
 
-import java.util.concurrent.ArrayBlockingQueue;
 import java.util.concurrent.CancellationException;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.CompletionException;
@@ -19,14 +18,25 @@ public final class DefaultKernel implements Kernel {
   }
 
   public static DefaultKernel create() {
-    var processors = Runtime.getRuntime().availableProcessors();
+    return create(Runtime.getRuntime().availableProcessors());
+  }
+
+  /**
+   * Limit concurrently running calculations without imposing an arbitrary
+   * upper bound on the number of requested designs. Superseded queued tasks
+   * are still evicted by cancellation.
+   */
+  public static DefaultKernel create(int workers) {
+    if (workers < 1) {
+      throw new IllegalArgumentException("workers must be positive");
+    }
 
     var executor = new ThreadPoolExecutor(
-        processors,
-        processors,
+        workers,
+        workers,
         0L,
         TimeUnit.MILLISECONDS,
-        new ArrayBlockingQueue<>(32),
+        new java.util.concurrent.LinkedBlockingQueue<>(),
         new ThreadPoolExecutor.AbortPolicy()
     );
 
