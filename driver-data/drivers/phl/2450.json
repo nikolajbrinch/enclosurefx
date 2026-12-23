@@ -2,13 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "PHL",
-  "model": "E20-2450",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "2450",
+  "aliases": [
+    "E20-2450"
+  ],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/listen/phl.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "81",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "9.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.65",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.1"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "13",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "219",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "20",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

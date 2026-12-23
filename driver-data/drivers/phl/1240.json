@@ -2,13 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "PHL",
-  "model": "B17-1240",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "1240",
+  "aliases": [
+    "B17-1240"
+  ],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/shop/product_info.php?cPath=196_221&products_id=339",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "12.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.33",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.6"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "32",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "145",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.9",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,8 +141,10 @@
         "USPL [dB]": "90",
         "BL²/Re": "11.74",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Sd 133 against 145."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The dealer states Sd 145 cm2, which does not fit its own Vas, Fs and Mms. VituixCAD's 133 cm2 does, so that dataset is the default."
 }

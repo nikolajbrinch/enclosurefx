@@ -2,16 +2,73 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "PHL",
-  "model": "E25-3020",
+  "model": "3020",
   "aliases": [
     "E25-3020 KT",
-    "E25-3020 KT 40l"
+    "E25-3020 KT 40l",
+    "E25-3020"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "klang-ton",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/speaker-phl-audio-3020-8-ohm-10-inch.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "60",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.27"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "37.22",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "356",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "34",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "The dealer states Le at 10 kHz, so it is left out."
+    },
     {
       "id": "klang-ton",
       "kind": "measurement",

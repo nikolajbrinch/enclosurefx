@@ -13,10 +13,65 @@
   },
   "status": "verified",
   "verifiedBy": [
+    "manufacturer",
     "dealer"
   ],
-  "default": "dealer",
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.phlaudio.com/fileadmin/user_upload/phl_audio/1120_SpecSheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "135",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.516",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.25"
+        },
+        "qes": {
+          "value": "0.63"
+        },
+        "qts": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "4.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "150",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "9.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -35,10 +90,6 @@
         "re": {
           "value": "5.4",
           "unit": "ohm"
-        },
-        "le": {
-          "value": "0.21",
-          "unit": "mH"
         },
         "qms": {
           "value": "5.25"
@@ -69,7 +120,8 @@
           "value": "8.5",
           "unit": "Tm"
         }
-      }
+      },
+      "note": "The dealer states Le at 10 kHz, so it is left out."
     },
     {
       "id": "vituixcad",
