@@ -4,6 +4,7 @@ import org.enclosurefx.persistence.identity.ManufacturerNormalizer;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertInstanceOf;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.enclosurefx.domain.driver.Driver;
 import org.enclosurefx.domain.driver.LoudspeakerDriver;
@@ -19,6 +20,44 @@ class DriverMapperTest {
           new NominalImpedanceResolver(),
           new DriverLimitsResolver()
       );
+
+  @Test
+  void zeroSourceMeasurementsBecomeMissingButNegativeValuesRemainForValidation() {
+    var row = new DriverRow(
+        "Altec Lansing", null, "Zero-filled", "W", "Active",
+        null, "0.254", null, null, null,
+        "0", "51", "8", "0.29", "0.28", "0.000",
+        "0E-3", "0", "0.048", "0.0", "0",
+        "300", "0.007", "0");
+
+    var p = mapper.toDomain(row).parameters();
+    assertTrue(p.re().optional().isEmpty());
+    assertTrue(p.le().optional().isEmpty());
+    assertTrue(p.sd().optional().isEmpty());
+    assertTrue(p.mms().optional().isEmpty());
+    assertTrue(p.cms().optional().isEmpty());
+    assertTrue(p.bl().optional().isEmpty());
+    assertTrue(p.rms().optional().isEmpty());
+
+    assertTrue(p.fs().optional().isPresent());
+    assertTrue(p.qes().optional().isPresent());
+    assertTrue(p.vas().optional().isPresent());
+
+    var negative = new DriverRow(
+        "Altec Lansing", null, "Bad source", "W", "Active",
+        null, "0.254", null, null, null,
+        "-5", "51", "8", "0.29", "0.28", "-2",
+        "-0.03", "-0.001", "0.048", "-0.0346", "-13",
+        "300", "0.007", "-0.0007");
+    var invalid = mapper.toDomain(negative).parameters();
+    assertTrue(invalid.re().optional().isPresent());
+    assertTrue(invalid.le().optional().isPresent());
+    assertTrue(invalid.sd().optional().isPresent());
+    assertTrue(invalid.mms().optional().isPresent());
+    assertTrue(invalid.cms().optional().isPresent());
+    assertTrue(invalid.bl().optional().isPresent());
+    assertTrue(invalid.rms().optional().isPresent());
+  }
 
   @Test
   void maps10NW650ToLoudspeakerDriver() {
