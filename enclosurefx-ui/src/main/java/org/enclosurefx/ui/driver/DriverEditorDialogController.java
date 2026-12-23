@@ -19,7 +19,9 @@ import javafx.scene.control.ComboBox;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
 import javafx.scene.control.Tooltip;
+import org.enclosurefx.physics.calculations.PhysicalInputValidation;
 import org.enclosurefx.physics.calculations.ThieleSmallQValidation;
+import org.enclosurefx.ui.i18n.Messages;
 import org.enclosurefx.domain.catalog.DriverCatalogEntry;
 import org.enclosurefx.domain.catalog.DriverSource;
 import org.enclosurefx.domain.driver.DriverCharacteristics;
@@ -527,7 +529,33 @@ public final class DriverEditorDialogController {
           MechanicalResistance::newtonSecondsPerMetre
       );
 
-      showQDerivationErrors(parameters);
+      showDriverValidation(fsField, fsOriginLabel,
+          PhysicalInputValidation.nonPositive(parameters.fs(), Frequency::hertz), null);
+      showDriverValidation(qesField, qesOriginLabel,
+          PhysicalInputValidation.nonPositive(parameters.qes(), QFactor::value),
+          ThieleSmallQValidation.cannotDeriveQes(parameters)
+              ? "validation_qes_not_derivable" : null);
+      showDriverValidation(qmsField, qmsOriginLabel,
+          PhysicalInputValidation.nonPositive(parameters.qms(), QFactor::value),
+          ThieleSmallQValidation.cannotDeriveQms(parameters)
+              ? "validation_qms_not_derivable" : null);
+      showDriverValidation(qtsField, qtsOriginLabel,
+          PhysicalInputValidation.nonPositive(parameters.qts(), QFactor::value), null);
+      showDriverValidation(vasField, vasOriginLabel,
+          PhysicalInputValidation.nonPositive(parameters.vas(), Volume::cubicMetres), null);
+      showDriverValidation(reField, reOriginLabel,
+          PhysicalInputValidation.nonPositive(parameters.re(), Resistance::ohms), null);
+      showDriverValidation(sdField, sdOriginLabel,
+          PhysicalInputValidation.nonPositive(parameters.sd(), Area::squareMetres), null);
+      showDriverValidation(mmsField, mmsOriginLabel,
+          PhysicalInputValidation.nonPositive(parameters.mms(), Mass::kilograms), null);
+      showDriverValidation(cmsField, cmsOriginLabel,
+          PhysicalInputValidation.nonPositive(parameters.cms(), Compliance::metresPerNewton), null);
+      showDriverValidation(blField, blOriginLabel,
+          PhysicalInputValidation.nonPositive(parameters.bl(), ForceFactor::teslaMetres), null);
+      showDriverValidation(rmsField, rmsOriginLabel,
+          PhysicalInputValidation.nonPositive(parameters.rms(),
+              MechanicalResistance::newtonSecondsPerMetre), null);
 
     } finally {
       refreshing = wasRefreshing;
@@ -535,29 +563,22 @@ public final class DriverEditorDialogController {
   }
 
   /**
-   * Keep the error next to the affected derived Q parameter. A missing Q
-   * stays editable; it must not appear as a silently valid calculated value.
+   * Exactly one diagnosis per field. Nonphysical values take precedence
+   * over an error deriving a missing Q parameter.
    */
-  private void showQDerivationErrors(ThieleSmallParameters parameters) {
-    showQDerivationError(qesField, qesOriginLabel,
-        ThieleSmallQValidation.cannotDeriveQes(parameters),
-        org.enclosurefx.ui.i18n.Messages.get("validation_qes_not_derivable"));
-    showQDerivationError(qmsField, qmsOriginLabel,
-        ThieleSmallQValidation.cannotDeriveQms(parameters),
-        org.enclosurefx.ui.i18n.Messages.get("validation_qms_not_derivable"));
-  }
+  private static void showDriverValidation(TextField field, Label originLabel,
+      boolean invalidValue, String derivationMessageKey) {
+    var messageKey = DriverFieldValidation.messageKey(invalidValue, derivationMessageKey);
+    var message = messageKey == null ? null : Messages.get(messageKey);
 
-  private void showQDerivationError(TextField field, Label originLabel,
-      boolean invalid, String explanation) {
-    field.setTooltip(invalid ? new Tooltip(explanation) : null);
-    originLabel.setTooltip(invalid ? new Tooltip(explanation) : null);
-    if (invalid) {
+    field.setTooltip(message == null ? null : new Tooltip(message));
+    originLabel.setTooltip(message == null ? null : new Tooltip(message));
+    field.getStyleClass().remove("validation-error");
+    originLabel.getStyleClass().remove("validation-error");
+    if (message != null) {
+      field.getStyleClass().add("validation-error");
+      originLabel.getStyleClass().add("validation-error");
       originLabel.setText("!");
-      if (!originLabel.getStyleClass().contains("validation-error")) {
-        originLabel.getStyleClass().add("validation-error");
-      }
-    } else {
-      originLabel.getStyleClass().remove("validation-error");
     }
   }
 
