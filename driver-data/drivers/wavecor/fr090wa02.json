@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Wavecor",
+  "model": "FR090WA02",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.loudspeakerindustrysourcebook.com/uploads/curriculum-vitae/wavecor,-ltd-11235.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "114",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.9"
+        },
+        "qes": {
+          "value": "1.27"
+        },
+        "qts": {
+          "value": "1.04"
+        },
+        "vas": {
+          "value": "1.07",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "36",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "3.35",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.4",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -2,13 +2,70 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Wavecor",
-  "model": "FR090WA01 HH124",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "model": "FR090WA01",
+  "aliases": [
+    "FR090WA01 HH124"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.loudspeakerindustrysourcebook.com/uploads/curriculum-vitae/wavecor,-ltd-11235.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "113",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.0"
+        },
+        "qes": {
+          "value": "1.03"
+        },
+        "qts": {
+          "value": "0.88"
+        },
+        "vas": {
+          "value": "1.07",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "36",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "3.45",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.75",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,8 +137,10 @@
         "USPL [dB]": "88.1",
         "BL²/Re": "1.95",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Fs 100 against 113, Qes 0.93 against 1.03, Qms 3.3 against 6, Vas 1.5 against 1.07, Mms 2.9 against 3.45, Bl 2.5 against 2.75."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The VituixCAD set is labelled HH124 and differs from what Wavecor publishes."
 }
