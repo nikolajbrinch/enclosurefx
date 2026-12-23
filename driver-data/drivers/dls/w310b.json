@@ -8,10 +8,42 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/534128/Dls-Classic-W308b.html?page=2",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "11.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,8 +133,10 @@
         "Mcost": "84.8353",
         "c": "343.68",
         "roo": "1.20095"
-      }
+      },
+      "note": "Differs from the published values: Bl 12.58 against 11.5."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The later manual lists a lower Bl (11.5 Tm) and Le (1.1 mH). The complete WinISD set is kept as default."
 }

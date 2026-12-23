@@ -8,10 +8,51 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.dlsaudio.com.au/wp-content/uploads/2013/09/Manual-for-Performance-subwoofers.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.19"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "25.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "314.6",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "11.96",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page. The manual names the model OA10D."
+    },
     {
       "id": "winisd",
       "kind": "database",
