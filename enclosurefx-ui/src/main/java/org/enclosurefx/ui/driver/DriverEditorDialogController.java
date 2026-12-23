@@ -553,9 +553,11 @@ public final class DriverEditorDialogController {
     originLabel.setTooltip(invalid ? new Tooltip(explanation) : null);
     if (invalid) {
       originLabel.setText("!");
-      originLabel.setStyle("-fx-text-fill: firebrick; -fx-font-weight: bold;");
+      if (!originLabel.getStyleClass().contains("validation-error")) {
+        originLabel.getStyleClass().add("validation-error");
+      }
     } else {
-      originLabel.setStyle("");
+      originLabel.getStyleClass().remove("validation-error");
     }
   }
 

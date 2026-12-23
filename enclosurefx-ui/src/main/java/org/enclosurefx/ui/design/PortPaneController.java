@@ -333,7 +333,7 @@ public final class PortPaneController {
     portDiameter.setQuantity(null);
     portLength.setQuantity(null);
     portLength.setTooltip(null);
-    portLength.setStyle("");
+    portLength.getStyleClass().remove("validation-error");
 
     portArea.setQuantity(null);
     portVolume.setQuantity(null);
@@ -445,10 +445,12 @@ public final class PortPaneController {
           ? Messages.get("validation_unrealizable_port")
           : Messages.get("validation_port_length_positive");
       portLength.setTooltip(new Tooltip(message));
-      portLength.setStyle("-fx-border-color: firebrick; -fx-border-width: 1.5;");
+      if (!portLength.getStyleClass().contains("validation-error")) {
+        portLength.getStyleClass().add("validation-error");
+      }
     } else {
       portLength.setTooltip(null);
-      portLength.setStyle("");
+      portLength.getStyleClass().remove("validation-error");
     }
     portArea.setQuantity(calculatePortArea(port).orElse(null));
     portVolume.setQuantity(calculatePortVolume(port).orElse(null));
