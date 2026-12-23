@@ -15,6 +15,7 @@ module org.enclosurefx.application {
   requires org.hsqldb;
   requires org.enclosurefx.serialization;
   requires org.enclosurefx.driver.io;
+  requires tools.jackson.dataformat.yaml;
   requires tools.jackson.databind;
   exports org.enclosurefx.application.calculation;
   exports org.enclosurefx.application.services;
