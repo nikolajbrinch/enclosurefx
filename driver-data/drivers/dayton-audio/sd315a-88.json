@@ -8,10 +8,70 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-488-dayton-audio-sd315a-88-specifications-47086.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.10",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.50",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.54"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "151.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "522.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "109.20",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.86",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",

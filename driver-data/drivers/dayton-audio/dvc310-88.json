@@ -8,10 +8,70 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.daytonaudio.com/specs/specsheet.php?prod=295-185",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.37",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.95"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "105",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "502.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "15.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "228",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -90,8 +150,10 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Re 2.8 against 2.5, Qms 8.69 against 7.95, Mms 259.3 against 228, Bl 15.85 against 13."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The sheet says 8 ohm, which is the impedance of each coil. Re 2.5 ohm belongs to the coils in parallel, 4 ohm nominal."
 }

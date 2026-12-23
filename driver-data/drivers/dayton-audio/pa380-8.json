@@ -8,10 +8,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-034-dayton-audio-pa380-8-specifications-46884.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.12",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "12.20"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "175",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "845.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "147",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -90,7 +146,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Re 5.8 against 6.3, Qms 9.99 against 12.2, Mms 127 against 147, Bl 23.44 against 25.8."
     }
   ],
   "rejected": []

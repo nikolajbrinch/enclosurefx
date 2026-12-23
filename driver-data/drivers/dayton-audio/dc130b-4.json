@@ -8,10 +8,47 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/product/1085/dc130b-4-5-1-4-classic-woofer-speaker-4-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "51.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.52"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",

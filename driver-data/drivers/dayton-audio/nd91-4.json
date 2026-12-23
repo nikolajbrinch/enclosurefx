@@ -5,13 +5,69 @@
   "model": "ND91-4",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/290-224--dayton-audio-nd91-4-specification-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "74",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.83",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.24"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "1.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "30.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "4.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.59",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",

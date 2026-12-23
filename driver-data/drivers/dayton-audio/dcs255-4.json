@@ -8,10 +8,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-202-dayton-audio-dcs255-4-specifications-46583.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37.7",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.45",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.42"
+        },
+        "qes": {
+          "value": "0.50"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "32.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "95.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.6",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -90,7 +146,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENCECCCEECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Re 3 against 3.45, Qms 4.89 against 7.42, Vas 47.9 against 32.1."
     }
   ],
   "rejected": []

@@ -8,10 +8,70 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.daytonaudio.com/specs/specsheet.php?prod=295-486",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.16",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.12",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.23"
+        },
+        "qes": {
+          "value": "0.50"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "107.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "57.70",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.80",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",

@@ -4,11 +4,71 @@
   "manufacturer": "Dayton Audio",
   "model": "RS100-8",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/product/90/rs100-8-4-reference-full-range-driver-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "92.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.37"
+        },
+        "qes": {
+          "value": "0.76"
+        },
+        "qts": {
+          "value": "0.58"
+        },
+        "vas": {
+          "value": "1.43",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "35.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "3.63",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.2",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax was not read directly. It is the stated Vd 12.4 cm3 divided by the stated Sd 35.3 cm2."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -87,7 +147,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Re 6.05 against 6.4, Qms 2.52 against 2.37, Sd 37.4 against 35.3, Mms 2.6 against 3.63, Bl 3.5 against 4.2."
     }
   ],
   "rejected": []

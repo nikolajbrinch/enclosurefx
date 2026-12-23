@@ -8,10 +8,70 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-463-dayton-audio-rss265-ho-44-specifications.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.77",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.42"
+        },
+        "qes": {
+          "value": "0.50"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "34.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "352.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "161",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.39",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -25,6 +85,10 @@
           "manufacturer": "Dayton Audio",
           "model": "RSS265HO-44"
         }
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {
@@ -168,7 +232,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Re 1.7 against 1.6, Qms 4.71 against 4.42, Mms 204.7 against 161, Bl 10.8 against 9.39."
     }
   ],
   "rejected": []

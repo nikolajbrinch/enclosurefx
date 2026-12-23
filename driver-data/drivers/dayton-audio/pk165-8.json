@@ -7,11 +7,70 @@
     "PK165-8 #1",
     "PK165-8 #2"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-020-dayton-audio-pk165-8-specifications-46133.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "91.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.81",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.93"
+        },
+        "qes": {
+          "value": "0.77"
+        },
+        "qts": {
+          "value": "0.70"
+        },
+        "vas": {
+          "value": "7.69",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "113.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "10",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.18",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -90,7 +149,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Qms 8.82 against 7.93, Mms 8.1 against 10."
     },
     {
       "id": "matt-measurement",
@@ -251,5 +311,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The manufacturer's own values do not fit together: Sd 113.1 cm2 and Cms 0.3 mm/N give Vas 5.4 l, not 7.69 l."
 }
