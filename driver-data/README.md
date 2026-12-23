@@ -35,6 +35,13 @@ together with the import code. Until then, `sources/...` paths in the JSON files
 - `unverified`: reviewed, but no usable source was found.
 - `conflict`: the sources or the values contradict each other and it cannot be resolved.
 
+### Names
+
+- `manufacturer` and `model` are written as the manufacturer writes them. This is checked when a driver is reviewed.
+- Other spellings from the source records are kept in `aliases`.
+- The impedance is not part of `model` unless the manufacturer makes it so. Versions of the same model with different
+  impedance are separate drivers with the same `model`, told apart by `nominalImpedance`. Their file names end with the impedance.
+
 ## Dataset
 
 - A dataset comes from one source. Values from different sources are never mixed.
