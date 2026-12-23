@@ -4,11 +4,74 @@
   "manufacturer": "FaitalPRO",
   "model": "12PR320",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/en/products/LF_Loudspeakers/product_details/datasheet.php?id=101050135",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qms": {
+          "value": "7.8"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "113.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "539",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.37",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "300",
+          "unit": "W"
+        },
+        "mms": {
+          "value": "51.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.5",
+          "unit": "Tm"
+        },
+        "le": {
+          "value": "0.67",
+          "unit": "mH"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -86,8 +149,10 @@
         "BL²/Re": "34.39",
         "Revision": "June 17th, 2018",
         "Updated": "2018-06-17/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Vas 94.8 against 113.3, Sd 489 against 539."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The manufacturer now states a larger Sd and a correspondingly larger Vas than in the 2018 data."
 }

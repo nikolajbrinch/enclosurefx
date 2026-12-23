@@ -4,11 +4,62 @@
   "manufacturer": "FaitalPRO",
   "model": "18XL2000",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/en/products/LF_Loudspeakers/product_details/datasheet.php?id=201070155",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "qms": {
+          "value": "10.1"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "232.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1213",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "16.32",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "2000",
+          "unit": "W"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -86,8 +137,10 @@
         "BL²/Re": "178.99",
         "Revision": "June 17th, 2018",
         "Updated": "2018-06-17/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Vas 202.4 against 232.1, Sd 1124 against 1213."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The manufacturer now states a larger Sd and a correspondingly larger Vas than in the 2018 data."
 }

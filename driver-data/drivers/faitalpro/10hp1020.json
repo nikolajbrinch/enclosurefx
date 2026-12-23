@@ -4,11 +4,62 @@
   "manufacturer": "FaitalPRO",
   "model": "10HP1020",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/10HP1020/8/10HP1020_datasheet_8.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "60",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qms": {
+          "value": "6.5"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "16.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "345",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.00",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "700",
+          "unit": "W"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -86,8 +137,10 @@
         "BL²/Re": "109.14",
         "Revision": "June 17th, 2018",
         "Updated": "2018-06-17/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Vas 13.7 against 16.1, Sd 315 against 345."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The manufacturer now states a larger Sd and a correspondingly larger Vas than in the 2018 data."
 }

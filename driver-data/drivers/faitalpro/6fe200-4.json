@@ -10,10 +10,54 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/en/products/LF_Loudspeakers/product_details/index.php?id=401020111",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "120",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qms": {
+          "value": "6.2"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "4.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "131",
+          "unit": "cm2"
+        },
+        "pe": {
+          "value": "130",
+          "unit": "W"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -91,8 +135,10 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CEECEENNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.8 against 0.45, Vas 3.6812 against 4.3, Sd 118 against 131."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The original record has the wrong Qes: its own Re and the 8 ohm version's data do not allow 0.8. Xmax has not been read on the manufacturer's page, but the coil and gap heights there (11.9 and 8 mm) give 4.62 mm with the manufacturer's formula, as in the original record."
 }
