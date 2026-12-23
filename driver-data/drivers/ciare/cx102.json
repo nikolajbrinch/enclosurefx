@@ -8,10 +8,51 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.ciare.com/en/products/coaxial/4/4/CX102",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "125",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.02"
+        },
+        "qes": {
+          "value": "0.51"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "sd": {
+          "value": "50",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.9",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "4.29",
+          "unit": "Tm"
+        }
+      },
+      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -96,7 +137,8 @@
         "Depth": "0.049",
         "Magnet": "0.072",
         "Outer": "0.1005"
-      }
+      },
+      "note": "Differs from the published values: Xmax 0.6 against 1.9."
     }
   ],
   "rejected": []

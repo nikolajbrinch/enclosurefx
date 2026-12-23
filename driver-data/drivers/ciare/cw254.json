@@ -8,10 +8,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprecher-shop.de/auto/ciare_a_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.77",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.78"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "46",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "368.186",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.35",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "32",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.54",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,7 +157,8 @@
         "Depth": "0.0985",
         "Magnet": "0.134",
         "Outer": "0.265"
-      }
+      },
+      "note": "Differs from the published values: Mms 34 against 32."
     }
   ],
   "rejected": []

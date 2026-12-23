@@ -1,0 +1,163 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ciare",
+  "model": "PM251",
+  "aliases": [
+    "PM 251"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "winisd",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.impiantotv.it/prodotto/woofer-400-watt-8-ohm-10-ciare-pw252/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "56",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.14"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "46.7",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "1.35",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "31.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.52",
+          "unit": "Tm"
+        }
+      }
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Ciare PM 251.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "56",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.14"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.323"
+        },
+        "vas": {
+          "value": "0.0467",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0006",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "13.62459",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0323",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0002498",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "5.31649",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0363032258064516",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0014",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "150",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "8",
+        "SPL": "95.37",
+        "Vd": "5E-5",
+        "no": "0.020989",
+        "Dd": "0.21488442976886",
+        "EBP": "147.37",
+        "numVC": "1",
+        "SPLmax": "114.13",
+        "SPLmaxLF": "74.37",
+        "USPL": "96.49",
+        "gamma": "421.35911",
+        "Rme": "29.94026",
+        "Mpow": "5.47177",
+        "Gloss": "0.058675",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.0065",
+        "Depth": "0.0985",
+        "Magnet": "0.134",
+        "Outer": "6.73101346202692"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "The dealer page is for the PW251. Its values match, so it appears to be the same driver under a newer name."
+}

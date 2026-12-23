@@ -10,9 +10,10 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer"
+    "manufacturer",
+    "dealer"
   ],
-  "default": "manufacturer",
+  "default": "dealer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -67,7 +68,61 @@
           "unit": "Tm"
         }
       },
-      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part. The published values do not fit together exactly: Fs, Mms, Sd and Vas contradict each other by about 23 %."
+      "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part. The stated Fs 160 Hz contradicts the stated Mms and Cms, which give 138 Hz."
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprecher-shop.de/hifi/ciare_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "138",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.42"
+        },
+        "qes": {
+          "value": "0.98"
+        },
+        "qts": {
+          "value": "0.7"
+        },
+        "vas": {
+          "value": "1.11",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "53.8265",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "4.45",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.09",
+          "unit": "Tm"
+        }
+      }
     }
   ],
   "rejected": []

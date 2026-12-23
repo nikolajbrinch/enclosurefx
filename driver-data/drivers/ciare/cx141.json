@@ -8,10 +8,59 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprecher-shop.de/auto/ciare_a_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "105",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.96"
+        },
+        "qes": {
+          "value": "0.62"
+        },
+        "qts": {
+          "value": "0.51"
+        },
+        "vas": {
+          "value": "4.2",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "0.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "4.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.95",
+          "unit": "Tm"
+        }
+      },
+      "note": "The dealer states Sd 49.2 cm2, which does not fit the size of the driver, so it is left out."
+    },
     {
       "id": "winisd",
       "kind": "database",

@@ -1,0 +1,173 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ciare",
+  "model": "HS250",
+  "aliases": [
+    "HS 250"
+  ],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprecher-shop.de/hifi/ciare_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "12",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.57"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "194",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "358.9625",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "56",
+          "unit": "g"
+        }
+      },
+      "note": "Both 8 ohm voice coils in series. The dealer states Bl 8.74 Tm, which is the value of one coil, so it is left out."
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Ciare HS 250.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": null
+      },
+      "parameters": {
+        "fs": {
+          "value": "19",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.57"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.242"
+        },
+        "vas": {
+          "value": "0.194",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0004",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "12.77283",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0592",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0011849",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "1.98029",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0339741935483871",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.008",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "80",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "DVC",
+        "DateAdded": "20040419",
+        "DateModified": "20040419",
+        "Znom": "8",
+        "SPL": "89.12",
+        "Vd": "0.00027",
+        "no": "0.004977",
+        "Dd": "0.208026416052832",
+        "EBP": "73.08",
+        "numVC": "2",
+        "SPLmax": "105.15",
+        "SPLmaxLF": "89.25",
+        "USPL": "90.38",
+        "gamma": "215.68708",
+        "Rme": "27.19088",
+        "Mpow": "5.21449",
+        "Gloss": "0.086013",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Thick": "0.014",
+        "Depth": "0.106",
+        "Magnet": "0.12",
+        "Outer": "0.266"
+      },
+      "note": "Re is the value of one voice coil, while Qes belongs to both coils together. Differs from the published values: Re 6 against 12, Sd 339.742 against 358.962, Mms 59.2 against 56."
+    }
+  ],
+  "rejected": []
+}
