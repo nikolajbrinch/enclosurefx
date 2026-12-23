@@ -8,10 +8,48 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://jblpro.com/en-US/site_elements/2206h-j-data-sheet",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "62",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "550",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

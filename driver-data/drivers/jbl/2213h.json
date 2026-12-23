@@ -4,11 +4,70 @@
   "manufacturer": "JBL",
   "model": "2213H",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.solaris.no/electronics/speaker/jbl/thiele.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.5"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "vas": {
+          "value": "235.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "490",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.87",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "85",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.9",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -82,8 +141,10 @@
         "Size [in]": "12",
         "USPL [dB]": "93.1",
         "BL²/Re": "17.28"
-      }
+      },
+      "note": "Differs from the published values: Mms 57.26 against 85."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "JBL lists a moving mass of 85 g, but Fs, Vas and Sd give about 59 g, which also fits Bl and Qes. The VituixCAD set is kept as default."
 }

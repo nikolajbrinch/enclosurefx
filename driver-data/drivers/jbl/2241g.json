@@ -4,11 +4,52 @@
   "manufacturer": "JBL",
   "model": "2241G",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://jblpro.com/en-US/site_elements/2241h-data-sheet",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "re": {
+          "value": "2.5",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.40"
+        },
+        "vas": {
+          "value": "310",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1240",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.6",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
