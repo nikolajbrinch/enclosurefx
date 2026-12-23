@@ -4,11 +4,70 @@
   "manufacturer": "Celestion",
   "model": "TF1230S",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/product/tf1230s/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "60.30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.98",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.98",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.28"
+        },
+        "qes": {
+          "value": "0.422"
+        },
+        "qts": {
+          "value": "0.374"
+        },
+        "vas": {
+          "value": "54.41",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530.93",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "51.08",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.56",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

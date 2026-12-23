@@ -4,11 +4,70 @@
   "manufacturer": "Celestion",
   "model": "TSQ2145",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/productpdf.php?id=8993",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.91",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.393"
+        },
+        "qes": {
+          "value": "0.359"
+        },
+        "qts": {
+          "value": "0.344"
+        },
+        "vas": {
+          "value": "253.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1661.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "15",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "435.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "33.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -4,11 +4,70 @@
   "manufacturer": "Celestion",
   "model": "FTR18-4080HDX",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/product-brochure-pdf.php?id=942",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39.20",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.00",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.79",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.387"
+        },
+        "qes": {
+          "value": "0.466"
+        },
+        "qts": {
+          "value": "0.429"
+        },
+        "vas": {
+          "value": "174.88",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1134.12",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "171.75",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.29",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

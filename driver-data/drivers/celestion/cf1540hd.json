@@ -4,11 +4,70 @@
   "manufacturer": "Celestion",
   "model": "CF1540HD",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/product/cf1540hd/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40.80",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.15",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.22",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.591"
+        },
+        "qes": {
+          "value": "0.323"
+        },
+        "qts": {
+          "value": "0.305"
+        },
+        "vas": {
+          "value": "108.30",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855.30",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "145.53",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "24.40",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -4,11 +4,70 @@
   "manufacturer": "Celestion",
   "model": "FTX1530",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/product-brochure-pdf.php?id=1020",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42.50",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.36",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.82",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.809"
+        },
+        "qes": {
+          "value": "0.297"
+        },
+        "qts": {
+          "value": "0.276"
+        },
+        "vas": {
+          "value": "172.07",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855.30",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "84.29",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.16",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

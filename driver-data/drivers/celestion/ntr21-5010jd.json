@@ -8,10 +8,58 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "T5763",
+      "url": "https://en.toutlehautparleur.com/speaker-celestion-ntr21-5010jd-8-ohm-21-inch.html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://leanaudio.co.uk/product/celestion-ntr21-5010jd-8-ohm-21-1600w-loudspeaker/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.36",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.231"
+        },
+        "qes": {
+          "value": "0.309"
+        },
+        "qts": {
+          "value": "0.291"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "318.85",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
