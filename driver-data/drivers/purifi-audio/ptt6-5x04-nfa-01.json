@@ -4,11 +4,70 @@
   "manufacturer": "Purifi Audio",
   "model": "PTT6.5X04-NFA-01",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/purify_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.38",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.8"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "25.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "26.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.1",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

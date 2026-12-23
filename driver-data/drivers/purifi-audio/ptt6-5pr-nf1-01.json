@@ -5,10 +5,56 @@
   "model": "PTT6.5PR-NF1-01",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0691046950055",
+      "url": "https://www.soundimports.eu/en/purifi-ptt65pr-nf1-01.html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.madisoundspeakerstore.com/pdf/PTT6.5PR-NF1-01-Data-Sheet-2.00.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "17",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.9"
+        },
+        "vas": {
+          "value": "26.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "133",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "15",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "80",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -65,5 +111,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Passive radiator."
 }

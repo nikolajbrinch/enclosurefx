@@ -4,11 +4,70 @@
   "manufacturer": "Purifi Audio",
   "model": "PTT10.0X04-NAB-02",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/purify_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.62",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.5"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "82",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "360",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "98",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -87,7 +146,8 @@
         "BL²/Re": "40.71",
         "Revision": "(0.90) May 2023",
         "Updated": "2023-05-18/Kimmo Saunisto"
-      }
+      },
+      "note": "Differs from the published values: Fs 20 against 24, Qes 0.31 against 0.35, Qms 5.1 against 5.5, Vas 113 against 82."
     }
   ],
   "rejected": []
