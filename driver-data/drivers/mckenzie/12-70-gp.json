@@ -1,0 +1,58 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "McKenzie",
+  "model": "12-70 GP",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://drive.google.com/file/d/1RocDwAdikc6fXVqy_Os1x2ww6vj9-EeC/view",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "77",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.60",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.67"
+        },
+        "qes": {
+          "value": "1.12"
+        },
+        "qts": {
+          "value": "0.97"
+        },
+        "vas": {
+          "value": "45.00",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "510",
+          "unit": "cm2"
+        }
+      },
+      "note": "File mckenzie-professional-series-10-12-inch-models.pdf. The sheet states Mms only to the nearest 10 g, so it is left out. The stated Bl of 8.60 Tm does not follow from Fs, Vas, Sd, Re and Qes, so it is left out too."
+    }
+  ],
+  "rejected": []
+}
