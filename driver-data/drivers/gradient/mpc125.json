@@ -2,10 +2,15 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Gradient",
-  "model": "mpc125",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "model": "MPC125",
+  "aliases": [
+    "mpc125"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -83,5 +88,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found."
 }

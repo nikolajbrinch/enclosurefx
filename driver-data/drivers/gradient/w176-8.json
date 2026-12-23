@@ -4,11 +4,51 @@
   "manufacturer": "Gradient",
   "model": "W176-8",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hifisound.de/en/Do-it-yourself-Products/Speaker-Drivers/Gradient-Select-W176-Mid-Subwoofer-8-OHM.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.77"
+        },
+        "qes": {
+          "value": "0.68"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "24.80",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page. The stated Qts does not follow from Qms and Qes."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

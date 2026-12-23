@@ -4,11 +4,51 @@
   "manufacturer": "Gradient",
   "model": "W218-4",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hifisound.de/Do-it-yourself-Products/Speaker-Drivers/Gradient-Select-W218-Mid-Subwoofer-4-OHM.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.60",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.98"
+        },
+        "qes": {
+          "value": "0.78"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "vas": {
+          "value": "48.50",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page. The stated Qts does not follow from Qms and Qes."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
