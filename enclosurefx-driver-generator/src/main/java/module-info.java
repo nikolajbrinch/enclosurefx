@@ -1,8 +1,0 @@
-module org.enclosurefx.driver.generator {
-  requires org.enclosurefx.driver.io;
-  requires org.enclosurefx.domain;
-  requires org.enclosurefx.math;
-  requires org.enclosurefx.persistence;
-
-  exports org.enclosurefx.driver.generator;
-}

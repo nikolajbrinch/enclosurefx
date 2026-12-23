@@ -3,7 +3,7 @@ package org.enclosurefx.ui.design;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.util.function.BiConsumer;
-import org.enclosurefx.ui.fxml.FxmlViews;
+import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.control.ListCell;
 import org.enclosurefx.domain.filter.Filter;
@@ -16,14 +16,15 @@ final class FilterListCell extends ListCell<FilterEntry> {
 
   FilterListCell(BiConsumer<FilterEntry, Boolean> enabledChanged, BiConsumer<FilterEntry, Filter> filterChanged) {
 
+    var loader = new FXMLLoader(FilterListCell.class.getResource("FilterListCell.fxml"));
+
     try {
-      var view = FxmlViews.load(FilterListCell.class, "FilterListCell.fxml",
-          FilterListCellController.class, null);
-      content = view.root();
-      controller = view.controller();
+      content = loader.load();
     } catch (IOException exception) {
       throw new UncheckedIOException(exception);
     }
+
+    controller = loader.getController();
     controller.setEnabledChanged(enabledChanged);
     controller.setFilterChanged(filterChanged);
   }

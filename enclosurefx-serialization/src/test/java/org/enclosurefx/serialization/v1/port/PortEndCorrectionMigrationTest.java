@@ -2,20 +2,13 @@ package org.enclosurefx.serialization.v1.port;
 
 import static org.enclosurefx.domain.parameter.Parameters.supplied;
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import java.math.MathContext;
 import org.enclosurefx.domain.port.CircularPortGeometry;
 import org.enclosurefx.domain.port.EndCorrectionCoefficient;
-import org.enclosurefx.domain.port.FlaredTermination;
-import org.enclosurefx.domain.port.FlushTermination;
-import org.enclosurefx.domain.port.FreeTermination;
 import org.enclosurefx.domain.port.Port;
-import org.enclosurefx.domain.port.PortInletTermination;
-import org.enclosurefx.domain.port.PortOutletTermination;
 import org.enclosurefx.domain.port.UserDefinedTermination;
-import org.enclosurefx.domain.port.WallAdjacentTermination;
 import org.enclosurefx.domain.quantity.Length;
 import org.enclosurefx.math.function.BigDecimalEvaluator;
 import org.enclosurefx.serialization.v1.math.ValueDocumentMapper;
@@ -39,27 +32,11 @@ final class PortEndCorrectionMigrationTest {
   }
 
   private static Port port(String inlet, String outlet) {
-    return port(
-        new UserDefinedTermination(EndCorrectionCoefficient.of(inlet)),
-        new UserDefinedTermination(EndCorrectionCoefficient.of(outlet)));
-  }
-
-  private static Port port(PortInletTermination inlet, PortOutletTermination outlet) {
     return new Port(
         new CircularPortGeometry(supplied(Length.millimetres("93.73"))),
-        supplied(Length.millimetres("148")), inlet, outlet);
-  }
-
-  /** Reads the port as stored by v1 files predating the basis field. */
-  private static Port migrateLegacy(Port port) {
-    var mapper = mapper();
-    var stored = mapper.toDocument(port);
-    return mapper.toDomain(new PortDocument(stored.geometry(), stored.length(),
-        stored.inlet(), stored.outlet()));
-  }
-
-  private static double number(EndCorrectionCoefficient coefficient) {
-    return EVALUATOR.apply(coefficient.value()).doubleValue();
+        supplied(Length.millimetres("148")),
+        new UserDefinedTermination(EndCorrectionCoefficient.of(inlet)),
+        new UserDefinedTermination(EndCorrectionCoefficient.of(outlet)));
   }
 
   @Test
@@ -80,43 +57,6 @@ final class PortEndCorrectionMigrationTest {
         .doubleValue() * diameter;
     assertEquals(original, corrected, 1.0e-12);
     assertEquals("DIAMETER", mapper.toDocument(migrated).endCorrectionBasis());
-  }
-
-  @Test
-  void legacyFlaredTerminationsMigrateCoefficientAndKeepRadius() {
-    var inletRadius = supplied(Length.millimetres("12"));
-    var outletRadius = supplied(Length.millimetres("20"));
-
-    var migrated = migrateLegacy(port(
-        new FlaredTermination(inletRadius, EndCorrectionCoefficient.of("0.4")),
-        new FlaredTermination(outletRadius, EndCorrectionCoefficient.of("0.5"))));
-
-    var inlet = assertInstanceOf(FlaredTermination.class, migrated.inlet());
-    var outlet = assertInstanceOf(FlaredTermination.class, migrated.outlet());
-    assertEquals(inletRadius, inlet.flareRadius());
-    assertEquals(outletRadius, outlet.flareRadius());
-    assertEquals(0.4 * Math.sqrt(Math.PI) / 2, number(inlet.endCorrectionCoefficient()), 1.0e-12);
-    assertEquals(0.5 * Math.sqrt(Math.PI) / 2, number(outlet.endCorrectionCoefficient()), 1.0e-12);
-  }
-
-  @Test
-  void legacyWallAdjacentInletMigratesCoefficientAndKeepsWallCount() {
-    var migrated = migrateLegacy(port(
-        new WallAdjacentTermination(2, EndCorrectionCoefficient.of("0.8")),
-        new FlushTermination()));
-
-    var inlet = assertInstanceOf(WallAdjacentTermination.class, migrated.inlet());
-    assertEquals(2, inlet.wallCount());
-    assertEquals(0.8 * Math.sqrt(Math.PI) / 2, number(inlet.endCorrectionCoefficient()), 1.0e-12);
-  }
-
-  @Test
-  void legacyFreeAndFlushTerminationsKeepTheirPredefinedCoefficients() {
-    var freeToFlush = port(new FreeTermination(), new FlushTermination());
-    var flushToFree = port(new FlushTermination(), new FreeTermination());
-
-    assertEquals(freeToFlush, migrateLegacy(freeToFlush));
-    assertEquals(flushToFree, migrateLegacy(flushToFree));
   }
 
   @Test

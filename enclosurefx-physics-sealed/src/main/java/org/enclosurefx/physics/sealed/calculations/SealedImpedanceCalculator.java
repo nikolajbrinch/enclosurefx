@@ -25,15 +25,6 @@ public final class SealedImpedanceCalculator<T> {
     this.evaluator = evaluator;
   }
 
-  /**
-   * Electrical impedance is a passive property, independent of drive voltage.
-   * Keep the voltage overload for existing callers while using a zero-excitation
-   * small-signal state to evaluate the passive network.
-   */
-  public ImpedanceResult calculate(EffectiveSealedEnclosureValues<T> values, FrequencySweep sweep) {
-    return calculate(values, Voltage.volts("0"), sweep);
-  }
-
   public ImpedanceResult calculate(EffectiveSealedEnclosureValues<T> values, Voltage voltage, FrequencySweep sweep) {
     var frequencies = sweepCalculator.calculate(sweep);
 

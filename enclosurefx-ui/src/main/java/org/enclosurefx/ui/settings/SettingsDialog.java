@@ -1,7 +1,7 @@
 package org.enclosurefx.ui.settings;
 
 import java.io.IOException;
-import org.enclosurefx.ui.fxml.FxmlViews;
+import javafx.fxml.FXMLLoader;
 import javafx.stage.Window;
 import org.enclosurefx.application.settings.ApplicationSettingsService;
 import org.enclosurefx.ui.window.DialogWindowManager;
@@ -19,10 +19,11 @@ public final class SettingsDialog {
 
   public void show() {
     try {
-      var view = FxmlViews.loadWithController(getClass(), "Settings.fxml",
-          new SettingsController());
-      var root = view.root();
-      var controller = view.controller();
+      var loader = new FXMLLoader(getClass().getResource(
+          "/org/enclosurefx/ui/settings/Settings.fxml"), Messages.bundle());
+      var controller = new SettingsController();
+      loader.setController(controller);
+      var root = (javafx.scene.Parent) loader.load();
       Window owner = Window.getWindows().stream()
           .filter(window -> window.isShowing() && window.isFocused())
           .findFirst()

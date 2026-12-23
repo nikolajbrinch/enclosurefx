@@ -12,8 +12,6 @@ import javafx.scene.Node;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
-import javafx.scene.control.Tooltip;
-import org.enclosurefx.physics.vented.calculations.PortTuningValidation;
 import javafx.util.StringConverter;
 import org.enclosurefx.ui.i18n.Messages;
 
@@ -155,7 +153,6 @@ public final class EnclosurePaneController {
           enclosureType.setValue(ChangeEnclosureTypeCommand.Type.SEALED);
 
           showTuning(false);
-          markTuningError(null);
 
           setVolume(
               sealed.netVolume()
@@ -177,7 +174,6 @@ public final class EnclosurePaneController {
               Frequency::hertz,
               1
           );
-          updateTuningValidation(vented);
         }
       }
 
@@ -202,28 +198,11 @@ public final class EnclosurePaneController {
     }
   }
 
-  /** Incomplete port geometry is not the same as an unrealizable port. */
-  private void updateTuningValidation(VentedEnclosure enclosure) {
-    var message = switch (PortTuningValidation.assess(enclosure)) {
-      case VALID, INCOMPLETE -> null;
-      case INVALID_DIMENSIONS -> Messages.get("validation_positive_enclosure_dimensions");
-      case UNREALIZABLE -> Messages.get("validation_unrealizable_port");
-    };
-    markTuningError(message);
-  }
-
-  private void markTuningError(String message) {
-    tuningField.setTooltip(message == null ? null : new Tooltip(message));
-    tuningField.getStyleClass().remove("validation-error");
-    if (message != null) tuningField.getStyleClass().add("validation-error");
-  }
-
   private void clearControls() {
     enclosureType.setValue(null);
 
     volumeField.setQuantity(null);
     tuningField.clear();
-    markTuningError(null);
 
     showTuning(false);
   }

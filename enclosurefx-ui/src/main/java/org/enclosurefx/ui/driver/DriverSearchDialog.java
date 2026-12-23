@@ -4,7 +4,7 @@ import org.enclosurefx.ui.i18n.Messages;
 
 import java.io.IOException;
 import java.util.Optional;
-import org.enclosurefx.ui.fxml.FxmlViews;
+import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.stage.Window;
 import org.enclosurefx.domain.catalog.DriverCatalogEntry;
@@ -19,10 +19,11 @@ public final class DriverSearchDialog {
   public static Optional<DriverCatalogEntry> show(DialogWindowManager dialogWindowManager, Window owner,
       DriverService driverService) {
     try {
-      var view = FxmlViews.load(DriverSearchDialog.class, "DriverSearchDialog.fxml",
-          DriverSearchController.class);
-      Parent root = view.root();
-      var controller = view.controller();
+      var loader = new FXMLLoader(DriverSearchDialog.class.getResource("/org/enclosurefx/ui/driver/DriverSearchDialog.fxml"), Messages.bundle());
+
+      Parent root = loader.load();
+
+      var controller = loader.<DriverSearchController>getController();
 
       controller.setDriverService(driverService);
 
