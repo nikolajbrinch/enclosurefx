@@ -2,13 +2,45 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "FRS8-4",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "FRS 8",
+  "aliases": [
+    "FRS8-4"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/fullrange-systems/frs-8-4-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.61"
+        },
+        "xmax": {
+          "value": "0.25",
+          "unit": "mm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 4.5 mm - pole plate 4 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

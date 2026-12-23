@@ -2,13 +2,71 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "FRS5X",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "model": "FRS 5 X",
+  "aliases": [
+    "FRS5X"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://visaton.de/index.php/en/products/drivers/fullrange-systems/frs-5-x-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "190",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.7",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.49"
+        },
+        "qes": {
+          "value": "0.88"
+        },
+        "qts": {
+          "value": "0.7"
+        },
+        "vas": {
+          "value": "0.23",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "12.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "0.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.67",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 3 mm - pole plate 2.5 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,7 +138,8 @@
         "USPL [dB]": "84.7",
         "BL²/Re": "0.91",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Xmax 1 against 0.25."
     }
   ],
   "rejected": []

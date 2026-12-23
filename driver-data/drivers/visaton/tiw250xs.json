@@ -2,13 +2,46 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Visaton",
-  "model": "TIW250XS",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "TIW 250 XS",
+  "aliases": [
+    "TIW250XS"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.visaton.de/en/products/drivers/woofers/tiw-250-xs-8-ohm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "xmax": {
+          "value": "8.5",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "13",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 25 mm - pole plate 8 mm) / 2."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
