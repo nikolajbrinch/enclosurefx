@@ -8,10 +8,55 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.bsacoustic.com/professional-subwoofers/wpu1507/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "8.517",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "27.07"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "170",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "814",
+          "unit": "cm2"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -103,8 +148,10 @@
         "Magnet": "0.23",
         "Basket": "0.354",
         "Outer": "0.388"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.45 against 0.33, Qms 13.94 against 27.07, Vas 151 against 170."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The dealer lists a later version with a lower Qes (0.33). The complete WinISD set is kept as default."
 }

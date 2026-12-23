@@ -10,10 +10,66 @@
   },
   "status": "verified",
   "verifiedBy": [
+    "dealer-datasheet",
     "dealer"
   ],
-  "default": "dealer",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pdf/selenium/selenium_wpu1509.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "5.668",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "14.70"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "164",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "814",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "113.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.1",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet lists the excursion before damage separately, so Xmax here is the linear excursion. The English page states Qms 18.34."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
