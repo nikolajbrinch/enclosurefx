@@ -2,13 +2,63 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "SB Acoustics",
-  "model": "SW26DAC76-3-DV (series)",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "SW26DAC76-3-DV",
+  "aliases": [
+    "SW26DAC76-3-DV (series)"
+  ],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/sbacoustics_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.96"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "49.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "312",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "185",
+          "unit": "g"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -84,5 +134,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Two 3 ohm voice coils. VituixCAD lists the values as the coils in series."
 }

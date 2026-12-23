@@ -4,11 +4,60 @@
   "manufacturer": "SB Acoustics",
   "model": "SATORI WO24TX-4",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/speaker-sb-acoustics-satori-wo24tx-4-impedance-4-ohm-9-5-inch.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.29",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.66"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "sd": {
+          "value": "255",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "42.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.9",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
