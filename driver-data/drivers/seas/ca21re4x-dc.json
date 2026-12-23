@@ -10,10 +10,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h0373_ca21re4xdc.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.30"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "76.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "230",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "6.9",
+          "unit": "Tm"
+        }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that. It gives the nominal impedance as 8/8 ohm, one value per coil."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -89,7 +146,8 @@
         "Size [in]": "8",
         "USPL [dB]": "88.4",
         "BL²/Re": "8.5"
-      }
+      },
+      "note": "Differs from the published values: Re 5.6 against 2.8, Qes 0.62 against 0.31."
     },
     {
       "id": "winisd",
@@ -180,9 +238,9 @@
         "roo": "1.20095",
         "Outer": "0.2154"
       },
-      "note": "Xmax is probably the peak-to-peak coil travel, as in SEAS's own datasheets. Not confirmed for this driver."
+      "note": "Differs from the published values: Xmax 6 against 3."
     }
   ],
   "rejected": [],
-  "note": "Re differs between the datasets. Probably different connections of two voice coils, or versions with different impedance."
+  "note": "The driver has two voice coils. The datasheet values are for both coils in parallel, the VituixCAD values fit one coil."
 }
