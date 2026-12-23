@@ -2,13 +2,67 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "SEAS",
-  "model": "FU10RB, 4 ohm",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "FU10RB",
+  "aliases": [
+    "FU10RB, 4 ohm"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dome-acoustique",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "102",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.30",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.150"
+        },
+        "qes": {
+          "value": "1.280"
+        },
+        "vas": {
+          "value": "1.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "38.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "5.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.9",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -88,7 +142,8 @@
         "BL²/Re": "2.24",
         "Revision": "Jun 2011-1",
         "Updated": "2016-02-27/Datasheet Import"
-      }
+      },
+      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher. Differs from the published values: Bl 2.72 against 2.9."
     }
   ],
   "rejected": []

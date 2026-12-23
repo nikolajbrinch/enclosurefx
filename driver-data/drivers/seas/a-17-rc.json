@@ -8,10 +8,59 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
+  "default": "dome-acoustique",
   "datasets": [
+    {
+      "id": "dome-acoustique",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.70",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.200"
+        },
+        "qes": {
+          "value": "0.450"
+        },
+        "vas": {
+          "value": "46.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "140",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "9.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

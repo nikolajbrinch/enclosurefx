@@ -3,12 +3,92 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "M15CH002",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "aliases": [
+    "E0043-06S"
+  ],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer",
+    "database"
+  ],
+  "default": "dome-acoustique",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/index.php?option=com_content&view=category&id=47&Itemid=168",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "67",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "6",
+          "unit": "l"
+        },
+        "qts": {
+          "value": "0.40"
+        }
+      },
+      "note": "Product overview; states only these values."
+    },
+    {
+      "id": "dome-acoustique",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "67",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.60",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "1.700"
+        },
+        "qes": {
+          "value": "0.520"
+        },
+        "vas": {
+          "value": "6.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "75",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "7.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -88,7 +168,8 @@
         "BL²/Re": "5.73",
         "Revision": "Jul 2007-1",
         "Updated": "2016-02-27/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Re 4.9 against 4.6, Mms 6.75 against 7.4."
     }
   ],
   "rejected": []

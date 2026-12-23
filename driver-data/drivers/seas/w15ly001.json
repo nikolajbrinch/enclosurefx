@@ -3,12 +3,92 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "W15LY001",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "aliases": [
+    "E0041-08S"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer",
+    "database"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://seas.no/index.php?option=com_content&view=category&id=49",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "49",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "12",
+          "unit": "l"
+        },
+        "qts": {
+          "value": "0.45"
+        }
+      },
+      "note": "Product overview; states only these values."
+    },
+    {
+      "id": "dome-acoustique",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "49",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.70",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.210"
+        },
+        "qes": {
+          "value": "0.560"
+        },
+        "vas": {
+          "value": "12.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "75",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -88,7 +168,8 @@
         "BL²/Re": "3.71",
         "Revision": "Jul 2007-1",
         "Updated": "2016-02-27/Datasheet Import"
-      }
+      },
+      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher."
     }
   ],
   "rejected": []

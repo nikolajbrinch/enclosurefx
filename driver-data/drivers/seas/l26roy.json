@@ -4,11 +4,63 @@
   "manufacturer": "SEAS",
   "model": "L26ROY",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dome-acoustique",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.10",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.140"
+        },
+        "qes": {
+          "value": "0.330"
+        },
+        "vas": {
+          "value": "87.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "363",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "111.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.0",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -88,8 +140,10 @@
         "BL²/Re": "46.45",
         "Revision": "Sept 2008-1",
         "Updated": "2016-02-27/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Xmax 14 against 7."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Xmax is not confirmed: 14 mm in VituixCAD, 7 mm in the database."
 }

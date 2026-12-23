@@ -3,12 +3,92 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "CA22RNY",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "aliases": [
+    "H1471-08"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer",
+    "database"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/index.php?option=com_content&view=category&id=44&Itemid=238",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "82",
+          "unit": "l"
+        },
+        "qts": {
+          "value": "0.30"
+        }
+      },
+      "note": "Product overview; states only these values."
+    },
+    {
+      "id": "dome-acoustique",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.20",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "1.690"
+        },
+        "qes": {
+          "value": "0.360"
+        },
+        "vas": {
+          "value": "82.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "230",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "19.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

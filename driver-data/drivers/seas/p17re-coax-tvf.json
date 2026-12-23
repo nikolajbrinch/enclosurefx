@@ -4,11 +4,63 @@
   "manufacturer": "SEAS",
   "model": "P17RE COAX/TVF",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dome-acoustique",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.10",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "1.700"
+        },
+        "qes": {
+          "value": "0.380"
+        },
+        "vas": {
+          "value": "26.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "120",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "15.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

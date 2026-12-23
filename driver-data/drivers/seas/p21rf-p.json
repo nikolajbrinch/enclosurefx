@@ -2,16 +2,67 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "SEAS",
-  "model": "P21RF-P",
-  "aliases": [],
+  "model": "P21RF/P",
+  "aliases": [
+    "P21RF-P"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
+  "default": "dome-acoustique",
   "datasets": [
+    {
+      "id": "dome-acoustique",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.40",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "1.700"
+        },
+        "qes": {
+          "value": "0.420"
+        },
+        "vas": {
+          "value": "48.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "194",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "23.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -100,7 +151,8 @@
         "Magnet": "0.11",
         "Basket": "0.1868",
         "Outer": "0.2164"
-      }
+      },
+      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half."
     }
   ],
   "rejected": []

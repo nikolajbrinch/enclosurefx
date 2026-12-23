@@ -3,15 +3,92 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "CA15RLY",
-  "aliases": [],
+  "aliases": [
+    "H1216-08"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer",
+    "database"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/index.php?option=com_content&view=category&id=44&Itemid=238",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "vas": {
+          "value": "14",
+          "unit": "l"
+        },
+        "qts": {
+          "value": "0.34"
+        }
+      },
+      "note": "Product overview; states only these values."
+    },
+    {
+      "id": "dome-acoustique",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.60",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "1.880"
+        },
+        "qes": {
+          "value": "0.420"
+        },
+        "vas": {
+          "value": "14.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "80",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "8.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.6",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -91,7 +168,8 @@
         "BL²/Re": "5.4",
         "Revision": "Dec 2011",
         "Updated": "2016-02-27/Datasheet Import"
-      }
+      },
+      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher."
     },
     {
       "id": "winisd",
@@ -181,7 +259,8 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.146"
-      }
+      },
+      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half. Differs from the published values: Fs 47 against 44, Qes 0.48 against 0.42, Qms 1.7 against 1.88, Vas 12 against 14."
     }
   ],
   "rejected": []

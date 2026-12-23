@@ -3,12 +3,66 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "CA25FEY",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "aliases": [
+    "CA35FEY"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dome-acoustique",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.00",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "1.830"
+        },
+        "qes": {
+          "value": "0.330"
+        },
+        "vas": {
+          "value": "150.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "350",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "30.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -84,7 +138,99 @@
         "Size [in]": "10",
         "USPL [dB]": "94.7",
         "BL²/Re": "17.68"
-      }
+      },
+      "note": "Differs from the published values: Xmax 4 against 6."
+    },
+    {
+      "id": "winisd",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "plain",
+        "version": null,
+        "encoding": "ascii",
+        "file": "sources/winisd/Seas  CA35FEY.wdr"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.83"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "0.1507",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0008",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "10.37471",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.0304",
+          "unit": "kg"
+        },
+        "cms": {
+          "value": "0.0008672",
+          "unit": "m/N"
+        },
+        "rms": {
+          "value": "3.23492",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.035",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.008",
+          "unit": "m"
+        },
+        "pe": {
+          "value": "80",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Manufacturer": "Seas of Norway",
+        "ProvidedBy": "Choong Keat Yian",
+        "Comment": "30-3000Hz",
+        "DateAdded": "20040331",
+        "DateModified": "20040331",
+        "Znom": "8",
+        "SPL": "93.37",
+        "Vd": "0.00028",
+        "no": "0.013231",
+        "Dd": "0.211074422148844",
+        "EBP": "93.94",
+        "numVC": "1",
+        "SPLmax": "109.4",
+        "SPLmaxLF": "89.51",
+        "USPL": "94.62",
+        "gamma": "341.35232",
+        "Rme": "17.93911",
+        "Mpow": "4.23546",
+        "Gloss": "0.032311",
+        "c": "343.68",
+        "roo": "1.20095",
+        "Outer": "0.2612"
+      },
+      "note": "Xmax here is the peak-to-peak coil travel, as in SEAS's own datasheets. The usual one-way value is half."
     }
   ],
   "rejected": []

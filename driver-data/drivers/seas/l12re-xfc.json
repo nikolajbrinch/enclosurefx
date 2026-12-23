@@ -4,11 +4,63 @@
   "manufacturer": "SEAS",
   "model": "L12RE/XFC",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dome-acoustique",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.10",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.990"
+        },
+        "qes": {
+          "value": "0.330"
+        },
+        "vas": {
+          "value": "3.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "47",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "8.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -88,7 +140,8 @@
         "BL²/Re": "9.76",
         "Revision": "Feb 2011-1",
         "Updated": "2016-02-27/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Mms 9.2 against 8.6."
     }
   ],
   "rejected": []

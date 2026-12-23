@@ -1,0 +1,203 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "L16RNX",
+  "aliases": [
+    "H1488-04",
+    "L16RNX4"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer",
+    "database"
+  ],
+  "default": "vituixcad",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/prestige/pdfdatasheet/h1488-04_l16rnx_.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.32",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.4",
+          "unit": "Tm"
+        },
+        "qms": {
+          "value": "2.31"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "18",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "104",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        }
+      },
+      "note": "The datasheet states the linear coil travel peak to peak (12 mm). Xmax here is half of that."
+    },
+    {
+      "id": "dome-acoustique",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.10",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.310"
+        },
+        "qes": {
+          "value": "0.380"
+        },
+        "vas": {
+          "value": "16.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "104",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "17.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.8",
+          "unit": "Tm"
+        }
+      }
+    },
+    {
+      "id": "vituixcad",
+      "kind": "database",
+      "origin": {
+        "format": "vituixcad-drivers",
+        "variant": "columns-29",
+        "version": "2025-10-31",
+        "encoding": "utf-8",
+        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
+        "record": {
+          "manufacturer": "Seas",
+          "model": "L16RNX4"
+        }
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.31"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "18",
+          "unit": "l"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.32",
+          "unit": "mH"
+        },
+        "bl": {
+          "value": "5.4",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "14.7",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "1.3",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "1.54",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "104",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "pe": {
+          "value": "80",
+          "unit": "W"
+        }
+      },
+      "extra": {
+        "Type": "W",
+        "Status": "Active",
+        "Size [in]": "5.5",
+        "Z1k [ohm]": "4.3",
+        "Z10k [ohm]": "12.9",
+        "USPL [dB]": "89.9",
+        "BL²/Re": "9.41",
+        "Revision": "Dec 2007-1",
+        "Updated": "2016-02-27/Datasheet Import"
+      },
+      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher."
+    }
+  ],
+  "rejected": []
+}

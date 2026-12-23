@@ -2,13 +2,67 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "SEAS",
-  "model": "Exotic F8, 4 ohm",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "Exotic F8",
+  "aliases": [
+    "Exotic F8, 4 ohm"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "database"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dome-acoustique",
+      "kind": "database",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://petoindominique.fr/php/mysql_listehp5.php?marque=SEAS",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.00",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.240"
+        },
+        "qes": {
+          "value": "0.430"
+        },
+        "vas": {
+          "value": "146.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "222",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "12.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.1",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -88,8 +142,10 @@
         "BL²/Re": "5.88",
         "Revision": "Nov 2007-1",
         "Updated": "2016-02-27/Datasheet Import"
-      }
+      },
+      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher. Differs from the published values: Xmax 2.1 against 3.5."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Xmax is not confirmed: 2.1 mm in VituixCAD, 3.5 mm in the database."
 }
