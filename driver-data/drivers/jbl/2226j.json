@@ -5,13 +5,69 @@
   "model": "2226J",
   "aliases": [],
   "nominalImpedance": {
-    "value": "8",
+    "value": "16",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.solaris.no/electronics/speaker/jbl/thiele.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "10",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "175.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "880",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.62",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "98",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "27.1",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -85,7 +141,8 @@
         "Size [in]": "15",
         "USPL [dB]": "96.2",
         "BL²/Re": "73.44"
-      }
+      },
+      "note": "Differs from the published values: Qms 5.7 against 5."
     },
     {
       "id": "matt",
@@ -164,7 +221,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CEECCENNEEECEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Bl 19.2 against 27.1."
     }
   ],
   "rejected": []

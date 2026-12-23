@@ -5,13 +5,46 @@
   "model": "W12GTi",
   "aliases": [],
   "nominalImpedance": {
-    "value": "4",
+    "value": "3",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf99fbd4d/pdfs/W12GTI,W12GTI%20II%5EJBL%5Ees%5Esound%20quality%5E%5E%5E.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "re": {
+          "value": "3.20",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.68"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.51"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
