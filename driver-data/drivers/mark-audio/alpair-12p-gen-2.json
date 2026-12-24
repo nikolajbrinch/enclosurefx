@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "Alpair 12P Gen. 2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/markaudio_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.054",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.98"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "43",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "147.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "10.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.54",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

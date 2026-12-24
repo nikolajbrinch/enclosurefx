@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "Alpair 10P Gen. 1",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/markaudio_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.05",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.425"
+        },
+        "qes": {
+          "value": "0.382"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "29.99",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "88.25",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "5.19",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.74",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

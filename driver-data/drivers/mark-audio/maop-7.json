@@ -1,0 +1,65 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "MAOP 7",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.markaudio.com/online_shop/7-cm/maop-7/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "76.533",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.556"
+        },
+        "qes": {
+          "value": "0.711"
+        },
+        "qts": {
+          "value": "0.556"
+        },
+        "vas": {
+          "value": "3.915",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "50.265",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "3.963",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.805",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

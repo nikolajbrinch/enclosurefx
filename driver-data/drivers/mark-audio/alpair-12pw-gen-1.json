@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "Alpair 12PW Gen. 1",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/markaudio_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.049",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.44"
+        },
+        "qes": {
+          "value": "0.54"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "45.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "147.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.31",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

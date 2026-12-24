@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "MAOP 5",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.markaudio.com/online_shop/5-cm/maop-5-2/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "114.3982",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0681",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.7096"
+        },
+        "qes": {
+          "value": "0.6916"
+        },
+        "qts": {
+          "value": "0.4924"
+        },
+        "vas": {
+          "value": "1.5008",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "28",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "1.4396",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.2555",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

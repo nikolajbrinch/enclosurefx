@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "MAOP 11",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.markaudio.com/online_shop/11-cm/maop-11/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44.3146",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.3671",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.0043"
+        },
+        "qes": {
+          "value": "0.3523"
+        },
+        "qts": {
+          "value": "0.2996"
+        },
+        "vas": {
+          "value": "18.4481",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "111",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "12.0624",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.0545",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

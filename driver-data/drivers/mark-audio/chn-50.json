@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "CHN-50",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/markaudio_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "113.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.06",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.8318"
+        },
+        "qes": {
+          "value": "0.6865"
+        },
+        "qts": {
+          "value": "0.55"
+        },
+        "vas": {
+          "value": "1.0965",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "28",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.0871",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.687",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

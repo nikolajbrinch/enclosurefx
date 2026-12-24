@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "Alpair 10M Gen. 3",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/markaudio_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.07",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.93"
+        },
+        "qes": {
+          "value": "0.378"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "26.32",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "88.25",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "7.27",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.77",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

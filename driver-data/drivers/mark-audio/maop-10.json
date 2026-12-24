@@ -1,0 +1,66 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "MAOP 10",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.markaudio.com/online_shop/archive/maop-10/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39.8664",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0681",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.0048"
+        },
+        "qes": {
+          "value": "0.4497"
+        },
+        "qts": {
+          "value": "0.3673"
+        },
+        "vas": {
+          "value": "26.1871",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "90",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "5.6521",
+          "unit": "Tm"
+        }
+      },
+      "note": "The stated Mms of 5.4051 g contradicts Fs, Vas and Qes and is left out."
+    }
+  ],
+  "rejected": []
+}

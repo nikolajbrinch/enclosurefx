@@ -1,0 +1,72 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "Alpair 6M Gen. 2",
+  "aliases": [
+    "Alpair 6.2"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/markaudio_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "63",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.76"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "4.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "36.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.57",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.81",
+          "unit": "Tm"
+        }
+      },
+      "note": "The Le stated by the dealer is implausibly low and is left out."
+    }
+  ],
+  "rejected": []
+}
