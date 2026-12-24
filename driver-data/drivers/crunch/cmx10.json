@@ -2,16 +2,67 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Crunch",
-  "model": "CMX10",
-  "aliases": [],
+  "model": "CMX 10",
+  "aliases": [
+    "CMX10"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://www.toms-car-hifi.de/media/pdf/products/0049637001260714453.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.12",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.27"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "35",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "326",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "88",
+          "unit": "g"
+        }
+      },
+      "note": "The sheet lists an Xmax of 18 mm without saying how it is measured, so it is left out."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -92,7 +143,8 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.254000508001016"
-      }
+      },
+      "note": "Differs from the published values: Re 4 against 3.2, Sd 289.226 against 326, Mms 70 against 88."
     }
   ],
   "rejected": []

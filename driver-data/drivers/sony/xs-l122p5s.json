@@ -2,16 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Sony",
-  "model": "XSL122P5S",
-  "aliases": [],
+  "model": "XS-L122P5S",
+  "aliases": [
+    "XSL122P5S"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.sony.co.uk/electronics/support/car-marine-entertainment-in-car-speakers/xs-l122p5s/specifications",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.02"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "86.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "490.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "162.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.1",
+          "unit": "Tm"
+        }
+      },
+      "note": "Sd is calculated from the stated diameter of 250 mm."
+    },
     {
       "id": "winisd",
       "kind": "database",

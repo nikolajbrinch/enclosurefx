@@ -2,18 +2,76 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "TC Sounds",
-  "model": "Epic",
+  "model": "Epic 12",
   "aliases": [
-    "Epic 12in"
+    "Epic 12in",
+    "Epic"
   ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://community.klipsch.com/index.php?%2Ftopic%2F143926-sold-tc-sounds-epic-12-subwoofer-driver-125-obo%2F=",
+        "retrieved": "2026-12-24"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.66",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.24",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.80"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "91.18",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "18.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "163.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "Copied from the dealer listing. Vas is stated as 3.22 cubic feet. Other copies give Le 3.2 mH and Xmax 22.9 mm."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -92,7 +150,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEEEEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Xmax 22.9 against 18.1."
     }
   ],
   "rejected": []

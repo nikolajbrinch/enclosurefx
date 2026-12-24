@@ -8,10 +8,37 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://de.scribd.com/document/145877973/Crunch-2004b",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "151",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page. From a copy of the 2004 catalogue."
+    },
     {
       "id": "winisd",
       "kind": "database",
