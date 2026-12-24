@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Acoustics",
+  "model": "SB10PGC21-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/product/3in-sb10pgc21-4/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "89",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.15",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.2"
+        },
+        "qes": {
+          "value": "1.01"
+        },
+        "qts": {
+          "value": "0.92"
+        },
+        "vas": {
+          "value": "1.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "27",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.3",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax is half of the stated linear coil travel of 4.5 mm peak to peak."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Acoustics",
+  "model": "SB26SFCL38-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/product/10-sb26sfcl38-4-paper/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.0",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.59"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "104",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "55.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.2",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax is half of the stated linear coil travel of 15.8 mm peak to peak."
+    }
+  ],
+  "rejected": []
+}
