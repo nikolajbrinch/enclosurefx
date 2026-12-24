@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "UMII15-22",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-714--dayton-audio-UMII15-22-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.70",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.34"
+        },
+        "qes": {
+          "value": "1.00"
+        },
+        "qts": {
+          "value": "0.70"
+        },
+        "vas": {
+          "value": "96",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "791",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "24",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "279",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.6",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
