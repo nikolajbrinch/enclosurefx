@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Audience",
+  "model": "ROSSO-15W400",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/sbaudience_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.15"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "140.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "907.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "107.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax is the linear excursion stated by the dealer; the manufacturer uses a formula that gives a higher value."
+    }
+  ],
+  "rejected": []
+}

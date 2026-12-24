@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Audience",
+  "model": "BIANCO-8MW250",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/sbaudience_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "74",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.53",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.86"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "13.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "211.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "20.97",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax is the linear excursion stated by the dealer; the manufacturer uses a formula that gives a higher value."
+    }
+  ],
+  "rejected": []
+}

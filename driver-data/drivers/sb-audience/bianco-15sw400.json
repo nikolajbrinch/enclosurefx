@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Audience",
+  "model": "BIANCO-15SW400",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "8785256846351",
+      "url": "https://www.soundimports.eu/en/sb-audience-bianco-15sw400.html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/sbaudience_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.29",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "22.45"
+        },
+        "qes": {
+          "value": "0.49"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "111.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "845",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "134.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax is the linear excursion stated by the dealer; the manufacturer uses a formula that gives a higher value."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Audience",
+  "model": "BIANCO-12OB150",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/sbaudience_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.14",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.06"
+        },
+        "qes": {
+          "value": "0.66"
+        },
+        "qts": {
+          "value": "0.54"
+        },
+        "vas": {
+          "value": "99.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "539.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "55.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.9",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax is the linear excursion stated by the dealer; the manufacturer uses a formula that gives a higher value."
+    }
+  ],
+  "rejected": []
+}
