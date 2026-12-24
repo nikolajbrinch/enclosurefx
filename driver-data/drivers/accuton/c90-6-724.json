@@ -1,0 +1,62 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Accuton",
+  "model": "C90-6-724",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://accuton.com/home-audio/drivers/ceramic/C90-6-724-cell",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "82.58",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.44",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.13"
+        },
+        "qes": {
+          "value": "0.67"
+        },
+        "qts": {
+          "value": "0.60"
+        },
+        "vas": {
+          "value": "5.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "81",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "8.45",
+          "unit": "g"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}
