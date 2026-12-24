@@ -7,6 +7,7 @@ The generator that builds that file from this folder does not exist yet, so noth
 
     driver-data/
       catalog-rules.json                      which drivers the catalogue includes
+      same-driver.json                        which files describe the same driver
       drivers/<manufacturer>/<model>.json     one file per driver
       sources/                                original files, never edited (planned)
         winisd/                               .wdr
@@ -62,6 +63,27 @@ normal for discontinued drivers. Each code has `type`, `value`, and the `url` an
 - Codes are never calculated, even when a manufacturer builds its EAN from the part number.
 - A driver may have several codes of the same type.
 - Prices are not stored here. They change too often, so the application looks them up.
+
+## Same driver in several files
+
+Some drivers have several files, because the source records use different names for them. The files are not merged.
+`same-driver.json` lists the groups, and they are joined when the data is read.
+
+| Field | Meaning |
+|---|---|
+| `primary` | The file that gives the driver its name, impedance, status and default dataset. |
+| `same` | The other files that describe the same driver. |
+| `reason` | Why they are the same driver. |
+
+When the data is read, each group becomes one driver:
+
+- `model` and `aliases` of the files in `same` become aliases of the driver.
+- All datasets and product codes are kept. Dataset ids are only unique within a file, so they are identified by file and id.
+- Values from different datasets are never mixed. Differences between editions are expected and are not an error.
+- A path that does not exist, or a file that is in more than one group, must stop the import with an error.
+
+Groups are written by hand and are never derived from the data. Equal values do not show that two models are the same driver,
+and versions with different impedance are separate drivers.
 
 ## Dataset
 
