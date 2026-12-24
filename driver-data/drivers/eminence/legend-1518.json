@@ -2,16 +2,82 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "Legend 151",
-  "aliases": [],
+  "model": "Legend 1518",
+  "aliases": [
+    "Legend 151"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "151153B-U",
+      "url": "https://en.toutlehautparleur.com/guitare-speaker-eminence-legend-1518-8-ohm-15-inch.html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/guitare-speaker-eminence-legend-1518-8-ohm-15-inch.html",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "82",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.16",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.86",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.12"
+        },
+        "qes": {
+          "value": "1.02"
+        },
+        "qts": {
+          "value": "0.93"
+        },
+        "vas": {
+          "value": "65.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "823.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "55",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.1",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

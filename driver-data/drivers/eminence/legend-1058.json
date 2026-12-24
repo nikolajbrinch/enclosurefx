@@ -2,16 +2,55 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "Legend 105",
-  "aliases": [],
+  "model": "Legend 1058",
+  "aliases": [
+    "Legend 105"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eminence.com/products/legend_1058/1000",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "re": {
+          "value": "7.49",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.56",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "17.78"
+        },
+        "qes": {
+          "value": "1.21"
+        },
+        "qts": {
+          "value": "1.13"
+        },
+        "vas": {
+          "value": "26.4",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

@@ -8,10 +8,58 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://speakershop.bluearan.co.uk/index.php?id=EMILEGGB12",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "86",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.37",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.64",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "19.54"
+        },
+        "qes": {
+          "value": "0.67"
+        },
+        "qts": {
+          "value": "0.65"
+        },
+        "vas": {
+          "value": "43.9",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "28",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
