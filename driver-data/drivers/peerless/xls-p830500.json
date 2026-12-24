@@ -4,11 +4,45 @@
   "manufacturer": "Peerless",
   "model": "XLS-P830500",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.loudmagnet.com/html/pdf/tym/TymphanyCatalog%202015.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "xmax": {
+          "value": "12.5",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

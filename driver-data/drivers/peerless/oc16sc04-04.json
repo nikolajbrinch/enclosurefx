@@ -4,11 +4,58 @@
   "manufacturer": "Peerless",
   "model": "OC16SC04-04",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848864045092",
+      "url": "https://www.parts-express.com/Peerless-OC16SC04-04-16mm-Fabric-Dome-OC-Tweeter-4-Ohm-264-1524",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/Peerless-OC16SC04-04-16mm-Fabric-Dome-OC-Tweeter-4-Ohm-264-1524",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "2153",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.93",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.02",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.94"
+        },
+        "qes": {
+          "value": "4.19"
+        },
+        "qts": {
+          "value": "1.73"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -2,13 +2,70 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Peerless",
-  "model": "SDS-160PR01-08",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "model": "SDS-160F25PR01-08",
+  "aliases": [
+    "SDS-160PR01-08"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.digikey.com/htmldatasheets/production/2013081/0/0/1/sds-160f25pr01-08.html",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41.76",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.12",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.41",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.97"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "vas": {
+          "value": "29.56",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "141",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "13.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.64",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",

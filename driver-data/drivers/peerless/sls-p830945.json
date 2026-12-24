@@ -4,11 +4,53 @@
   "manufacturer": "Peerless",
   "model": "SLS-P830945",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848864045009",
+      "url": "https://www.soundimports.eu/en/peerless-by-tymphany-sls-p830945.html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.loudmagnet.com/html/pdf/tym/TymphanyCatalog%202015.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "51",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.7",
+          "unit": "ohm"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Newer production has other values (Fs 56 Hz, Qts 0.40 at SoundImports)."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
