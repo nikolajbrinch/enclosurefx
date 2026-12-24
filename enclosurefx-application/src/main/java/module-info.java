@@ -2,6 +2,7 @@ module org.enclosurefx.application {
   requires org.enclosurefx.platform;
   requires org.enclosurefx.domain;
   requires org.enclosurefx.driver.catalog;
+  requires org.enclosurefx.driver.catalog.domain;
   requires org.enclosurefx.workspace;
   requires org.enclosurefx.physics;
   requires org.enclosurefx.physics.vented;
@@ -19,7 +20,6 @@ module org.enclosurefx.application {
   requires tools.jackson.dataformat.yaml;
   requires tools.jackson.databind;
   exports org.enclosurefx.application.calculation;
-  exports org.enclosurefx.application.services;
   exports org.enclosurefx.application.context;
   exports org.enclosurefx.application.design;
   exports org.enclosurefx.application.platform;

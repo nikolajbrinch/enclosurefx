@@ -2,7 +2,7 @@ module org.enclosurefx.serialization {
   requires org.enclosurefx.platform;
   requires org.enclosurefx.workspace;
   requires org.enclosurefx.domain;
-  requires org.enclosurefx.driver.catalog;
+  requires org.enclosurefx.driver.catalog.domain;
   requires org.jspecify;
   requires tools.jackson.databind;
   requires static org.mapstruct;

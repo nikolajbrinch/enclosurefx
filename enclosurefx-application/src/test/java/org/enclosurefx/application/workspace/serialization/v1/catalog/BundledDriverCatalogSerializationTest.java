@@ -4,8 +4,8 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import java.util.List;
 import java.util.UUID;
-import org.enclosurefx.driver.catalog.DriverCatalogEntry;
-import org.enclosurefx.driver.catalog.DriverSource;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.domain.DriverSource;
 import org.enclosurefx.domain.loudspeaker.DriverId;
 import org.enclosurefx.serialization.v1.catalog.BundledDriverCatalogDocument;
 import org.enclosurefx.serialization.v1.catalog.DriverCatalogEntryDocumentMapper;

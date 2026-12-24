@@ -1,4 +1,4 @@
-package org.enclosurefx.driver.catalog;
+package org.enclosurefx.driver.catalog.domain;
 
 import java.util.Objects;
 import org.enclosurefx.domain.driver.Driver;

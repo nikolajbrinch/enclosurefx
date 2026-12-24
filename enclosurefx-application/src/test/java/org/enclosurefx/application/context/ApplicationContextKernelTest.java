@@ -11,7 +11,7 @@ import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicInteger;
-import org.enclosurefx.application.services.DriverService;
+import org.enclosurefx.driver.catalog.DriverService;
 import org.enclosurefx.application.settings.ApplicationSettings;
 import org.enclosurefx.application.settings.ApplicationSettingsStore;
 import org.enclosurefx.application.settings.DefaultApplicationSettingsService;

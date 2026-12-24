@@ -1,5 +1,8 @@
 module org.enclosurefx.driver.catalog {
-  requires transitive org.enclosurefx.domain;
+  requires org.enclosurefx.domain;
+  requires transitive org.enclosurefx.driver.catalog.domain;
+  requires org.enclosurefx.persistence;
+  requires org.enclosurefx.driver.io;
 
   exports org.enclosurefx.driver.catalog;
 }

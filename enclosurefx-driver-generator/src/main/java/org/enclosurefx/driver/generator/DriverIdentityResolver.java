@@ -1,6 +1,6 @@
 package org.enclosurefx.driver.generator;
 
-import org.enclosurefx.persistence.identity.DriverModelNormalizer;
+import org.enclosurefx.driver.catalog.domain.identity.DriverModelNormalizer;
 
 import java.math.BigDecimal;
 import java.util.ArrayList;
@@ -8,7 +8,7 @@ import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
-import org.enclosurefx.driver.catalog.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogEntry;
 import org.enclosurefx.domain.driver.Driver;
 import org.enclosurefx.domain.driver.LoudspeakerDriver;
 import org.enclosurefx.domain.quantity.NominalImpedance;

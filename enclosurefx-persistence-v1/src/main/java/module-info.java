@@ -5,7 +5,7 @@ module org.enclosurefx.persistence.v1 {
   requires tools.jackson.databind;
   requires org.enclosurefx.persistence;
   requires org.enclosurefx.domain;
-  requires org.enclosurefx.driver.catalog;
+  requires org.enclosurefx.driver.catalog.domain;
   requires org.enclosurefx.math;
 
   exports org.enclosurefx.persistence.v1;

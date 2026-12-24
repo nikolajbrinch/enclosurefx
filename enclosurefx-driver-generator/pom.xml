@@ -5,13 +5,12 @@
   <dependencies>
     <dependency>
       <groupId>org.enclosurefx</groupId>
-      <artifactId>enclosurefx-driver-catalog</artifactId>
+      <artifactId>enclosurefx-driver-catalog-domain</artifactId>
     </dependency>
     <dependency><groupId>tools.jackson.core</groupId><artifactId>jackson-databind</artifactId></dependency>
     <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-driver-io</artifactId></dependency>
     <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-domain</artifactId></dependency>
     <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-math</artifactId></dependency>
-    <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-persistence</artifactId></dependency>
     <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-test-support-core</artifactId><scope>test</scope></dependency>
   </dependencies>
   <build><plugins><plugin>

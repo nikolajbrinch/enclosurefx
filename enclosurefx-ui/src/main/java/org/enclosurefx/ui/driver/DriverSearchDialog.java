@@ -7,8 +7,8 @@ import java.util.Optional;
 import org.enclosurefx.ui.fxml.FxmlViews;
 import javafx.scene.Parent;
 import javafx.stage.Window;
-import org.enclosurefx.driver.catalog.DriverCatalogEntry;
-import org.enclosurefx.application.services.DriverService;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.DriverService;
 import org.enclosurefx.ui.window.DialogWindowManager;
 
 public final class DriverSearchDialog {

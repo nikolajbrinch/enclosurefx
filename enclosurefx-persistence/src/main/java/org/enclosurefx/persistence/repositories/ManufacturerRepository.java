@@ -1,7 +1,7 @@
 package org.enclosurefx.persistence.repositories;
 
 import java.util.UUID;
-import org.enclosurefx.driver.catalog.DriverSource;
+import org.enclosurefx.driver.catalog.domain.DriverSource;
 
 /** Repository responsible exclusively for MANUFACTURERS. */
 public interface ManufacturerRepository {

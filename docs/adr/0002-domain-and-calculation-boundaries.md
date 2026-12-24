@@ -45,11 +45,35 @@ Catalogue **ownership** (`SYSTEM` versus `USER`) is distinct from data **provena
 
 ### Driver catalogue boundary
 
-The `enclosurefx-driver-catalog` module owns `DriverCatalogEntry`, `DriverSource`
-and `DriverCatalogData`: product identifiers, aliases, source datasets and their
-provenance. It depends on `enclosurefx-domain`, not the other way around. The
-physical `Driver` remains in the domain, and the workspace and simulation
-modules do not depend on the catalogue module.
+The dependency direction is:
+
+```text
+enclosurefx-application
+    -> enclosurefx-driver-catalog
+         -> enclosurefx-persistence
+              -> enclosurefx-driver-catalog-domain
+         -> enclosurefx-driver-io
+              -> enclosurefx-driver-catalog-domain
+         -> enclosurefx-driver-catalog-domain
+              -> enclosurefx-domain
+```
+
+The catalogue service module owns driver query, maintenance, synchronisation
+and import/export operations. Persistence owns the repository contracts and
+their implementations; the application assembles services with repositories
+and manages the database lifetime. The offline bundle generator only needs
+driver IO and the catalogue domain, not database access.
+
+The catalogue domain owns `DriverCatalogEntry`, `DriverSource`, `DriverCatalogData`
+and the existing versioned catalogue identity and normalization rules. It owns
+product identifiers, aliases, source datasets and provenance, and depends on
+the physical domain, not the other way around. The physical `Driver` remains in
+the domain; workspace and simulation modules do not depend on the catalogue.
+
+Future adapters, such as an embedded HTTP API for automation, should use the
+same service boundaries as the application rather than calling database
+repositories or depending on JavaFX controllers. Transport, authentication
+and remote access policy are separate decisions.
 
 A design's `DriverSelection` retains a `DriverId catalogId` and an independent
 physical `Driver` snapshot. The ID identifies the database catalogue entry;

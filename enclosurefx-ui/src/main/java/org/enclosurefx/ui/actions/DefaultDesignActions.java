@@ -6,7 +6,7 @@ import javafx.stage.Window;
 import org.enclosurefx.domain.loudspeaker.DriverSelection;
 import org.enclosurefx.application.command.SelectDriverCommand;
 import org.enclosurefx.application.command.ConfigureDriverCommand;
-import org.enclosurefx.application.services.DriverService;
+import org.enclosurefx.driver.catalog.DriverService;
 import org.enclosurefx.application.command.WorkspaceCommand;
 import org.enclosurefx.ui.design.DesignSelectionPanelController;
 import org.enclosurefx.ui.driver.DriverConfigurationDialog;

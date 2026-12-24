@@ -1,7 +1,7 @@
 package org.enclosurefx.serialization.v1.catalog;
 
 import java.util.LinkedHashMap;
-import org.enclosurefx.driver.catalog.DriverCatalogData;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData;
 
 final class DriverCatalogDataDocumentMapper {
 

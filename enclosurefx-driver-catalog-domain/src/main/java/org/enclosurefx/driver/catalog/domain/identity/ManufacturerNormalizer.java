@@ -1,4 +1,4 @@
-package org.enclosurefx.persistence.identity;
+package org.enclosurefx.driver.catalog.domain.identity;
 
 import java.util.Locale;
 import java.util.Map;

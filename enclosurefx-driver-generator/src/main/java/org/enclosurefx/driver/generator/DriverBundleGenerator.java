@@ -11,8 +11,8 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.UUID;
-import org.enclosurefx.driver.catalog.DriverCatalogEntry;
-import org.enclosurefx.driver.catalog.DriverSource;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.domain.DriverSource;
 import org.enclosurefx.domain.loudspeaker.DriverId;
 import org.enclosurefx.driver.importing.DriverLimitsResolver;
 import org.enclosurefx.driver.importing.DriverMapper;
@@ -24,8 +24,8 @@ import org.enclosurefx.driver.importing.vituixcad.VituixCadDriverParser;
 import org.enclosurefx.driver.importing.winisd.WinIsdDriverParser;
 import org.enclosurefx.math.DecimalMath;
 import org.enclosurefx.math.function.BigDecimalEvaluator;
-import org.enclosurefx.persistence.identity.DriverModelNormalizer;
-import org.enclosurefx.persistence.identity.ManufacturerNormalizer;
+import org.enclosurefx.driver.catalog.domain.identity.DriverModelNormalizer;
+import org.enclosurefx.driver.catalog.domain.identity.ManufacturerNormalizer;
 
 /**
  * Offline build of a distribution candidate. No application services, database,

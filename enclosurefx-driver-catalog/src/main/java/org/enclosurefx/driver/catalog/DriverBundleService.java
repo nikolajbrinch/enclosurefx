@@ -1,15 +1,15 @@
-package org.enclosurefx.application.services;
+package org.enclosurefx.driver.catalog;
 
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 import java.util.List;
 import java.util.Objects;
-import org.enclosurefx.driver.catalog.DriverCatalogEntry;
-import org.enclosurefx.driver.catalog.DriverSource;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.domain.DriverSource;
 import org.enclosurefx.driver.io.bundle.DriverBundleCodec;
 
-/** Integrates the shared bundle format with application-owned driver persistence. */
+/** Integrates the shared bundle format with catalog driver persistence. */
 public final class DriverBundleService {
   private final DriverService drivers;
   private final DriverBundleCodec codec = new DriverBundleCodec();

@@ -27,7 +27,7 @@ import org.enclosurefx.workspace.WorkspaceState;
 import org.enclosurefx.kernel.Execution;
 import org.enclosurefx.kernel.Kernel;
 import org.enclosurefx.math.function.DoubleEvaluator;
-import org.enclosurefx.application.services.DriverService;
+import org.enclosurefx.driver.catalog.DriverService;
 import org.enclosurefx.physics.CalculatedDesign;
 import org.enclosurefx.physics.calculations.DesignCalculation;
 import org.enclosurefx.ui.actions.ApplicationActions;

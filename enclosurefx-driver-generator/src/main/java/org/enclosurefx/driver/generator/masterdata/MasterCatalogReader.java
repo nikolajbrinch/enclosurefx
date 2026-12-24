@@ -10,8 +10,8 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import org.enclosurefx.driver.catalog.DriverCatalogData;
-import org.enclosurefx.driver.catalog.DriverCatalogData.VerificationStatus;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.VerificationStatus;
 import tools.jackson.databind.ObjectMapper;
 
 /** Reads the offline masterdata format; no application or workspace I/O. */

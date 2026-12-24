@@ -1,4 +1,4 @@
-package org.enclosurefx.driver.catalog;
+package org.enclosurefx.driver.catalog.domain;
 
 import static org.junit.jupiter.api.Assertions.*;
 

@@ -1,10 +1,10 @@
-package org.enclosurefx.application.services;
+package org.enclosurefx.driver.catalog;
 
 import java.io.IOException;
 import java.io.InputStream;
 import java.util.List;
 import java.util.Objects;
-import org.enclosurefx.driver.catalog.DriverSource;
+import org.enclosurefx.driver.catalog.domain.DriverSource;
 import org.enclosurefx.domain.loudspeaker.DriverId;
 import org.enclosurefx.driver.importing.DriverLimitsResolver;
 import org.enclosurefx.driver.importing.DriverMapper;
@@ -12,7 +12,7 @@ import org.enclosurefx.driver.importing.NominalDiameterResolver;
 import org.enclosurefx.driver.importing.NominalImpedanceResolver;
 import org.enclosurefx.driver.importing.vituixcad.VituixCadDriverParser;
 import org.enclosurefx.driver.importing.winisd.WinIsdDriverParser;
-import org.enclosurefx.persistence.identity.ManufacturerNormalizer;
+import org.enclosurefx.driver.catalog.domain.identity.ManufacturerNormalizer;
 
 /** Import individual external driver files as user-owned database entries. */
 public final class DriverFileImportService {

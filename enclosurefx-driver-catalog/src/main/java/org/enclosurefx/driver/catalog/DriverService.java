@@ -1,21 +1,21 @@
-package org.enclosurefx.application.services;
+package org.enclosurefx.driver.catalog;
 
 import java.util.List;
 import java.util.Objects;
 import java.util.Optional;
 import java.util.function.Consumer;
-import org.enclosurefx.driver.catalog.DriverCatalogEntry;
-import org.enclosurefx.driver.catalog.DriverSource;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.domain.DriverSource;
 import org.enclosurefx.domain.driver.Driver;
 import org.enclosurefx.domain.loudspeaker.DriverId;
 import org.enclosurefx.persistence.repositories.DriverRepository;
 import org.enclosurefx.persistence.repositories.ManufacturerRepository;
 
 /**
- * Application boundary for driver catalog operations.
+ * Service boundary for driver catalog operations.
  *
- * <p>The repository remains the existing combined repository until manufacturer
- * persistence is extracted. Transaction boundaries belong to this service.
+ * <p>Transaction boundaries belong to this service; repository implementations
+ * and database lifecycle are supplied by the application.
  */
 public final class DriverService {
   private final DriverRepository repository;

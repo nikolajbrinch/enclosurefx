@@ -1,4 +1,4 @@
-package org.enclosurefx.persistence.identity;
+package org.enclosurefx.driver.catalog.domain.identity;
 
 import static org.junit.jupiter.api.Assertions.*;
 import java.math.BigDecimal;

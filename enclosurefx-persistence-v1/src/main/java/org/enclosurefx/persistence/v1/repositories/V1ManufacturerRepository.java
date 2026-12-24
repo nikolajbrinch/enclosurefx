@@ -2,10 +2,10 @@ package org.enclosurefx.persistence.v1.repositories;
 
 import java.util.Optional;
 import java.util.UUID;
-import org.enclosurefx.driver.catalog.DriverSource;
-import org.enclosurefx.persistence.identity.CatalogIdentityResolver;
-import org.enclosurefx.persistence.identity.DriverModelNormalizer;
-import org.enclosurefx.persistence.identity.ManufacturerNormalizer;
+import org.enclosurefx.driver.catalog.domain.DriverSource;
+import org.enclosurefx.driver.catalog.domain.identity.CatalogIdentityResolver;
+import org.enclosurefx.driver.catalog.domain.identity.DriverModelNormalizer;
+import org.enclosurefx.driver.catalog.domain.identity.ManufacturerNormalizer;
 import org.enclosurefx.persistence.jdbc.SqlExecutor;
 import org.enclosurefx.persistence.repositories.ManufacturerRepository;
 

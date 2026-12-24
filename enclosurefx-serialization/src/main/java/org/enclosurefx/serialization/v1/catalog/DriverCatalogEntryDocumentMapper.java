@@ -1,8 +1,8 @@
 package org.enclosurefx.serialization.v1.catalog;
 
 import java.util.Objects;
-import org.enclosurefx.driver.catalog.DriverCatalogEntry;
-import org.enclosurefx.driver.catalog.DriverSource;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.domain.DriverSource;
 import org.enclosurefx.domain.loudspeaker.DriverId;
 import org.enclosurefx.serialization.v1.driver.DriverDocumentMapper;
 
