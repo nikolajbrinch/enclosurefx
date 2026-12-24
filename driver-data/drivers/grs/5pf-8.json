@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "GRS",
+  "model": "5PF-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/GRS%20Spec%20Sheets/292-405--grs-5pf-8-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "162",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.96"
+        },
+        "qes": {
+          "value": "3.09"
+        },
+        "qts": {
+          "value": "2.04"
+        },
+        "vas": {
+          "value": "1.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "75.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.8",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

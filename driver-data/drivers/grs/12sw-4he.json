@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "GRS",
+  "model": "12SW-4HE",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/Spec%20Sheets/292-820--grs-12sw-4he-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.08"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "80.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "504",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "237",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.2",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

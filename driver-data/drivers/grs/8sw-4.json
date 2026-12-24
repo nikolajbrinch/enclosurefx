@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "GRS",
+  "model": "8SW-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/GRS%20Spec%20Sheets/292-480--grs-8sw-4-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.33"
+        },
+        "qes": {
+          "value": "1.13"
+        },
+        "qts": {
+          "value": "0.89"
+        },
+        "vas": {
+          "value": "22",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "216.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "33.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.8",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "GRS",
+  "model": "10SW-4HE",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/Spec%20Sheets/292-818--grs-10sw-4he-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.00"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "qts": {
+          "value": "0.50"
+        },
+        "vas": {
+          "value": "60.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "110.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.8",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

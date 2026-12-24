@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "GRS",
+  "model": "3FR-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848864015194",
+      "url": "https://www.parts-express.com/GRS-3FR-4-Full-Range-3-Speaker-4-Ohm-292-436",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/GRS%20Spec%20Sheets/292-436--grs-3fr-4-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "145",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.76"
+        },
+        "qes": {
+          "value": "1.03"
+        },
+        "qts": {
+          "value": "0.85"
+        },
+        "vas": {
+          "value": "0.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "31.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "3.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.0",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
