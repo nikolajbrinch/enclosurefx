@@ -20,7 +20,8 @@ import tools.jackson.databind.ObjectMapper;
  */
 public final class DriverBundleCodec {
   public static final String FORMAT = "enclosurefx-driver-catalog";
-  public static final int VERSION = 1;
+  public static final int VERSION = 2;
+  private static final int LEGACY_VERSION = 1;
 
   private final ObjectMapper objectMapper = ObjectMapperFactory.create();
   private final DriverCatalogEntryDocumentMapper mapper =
@@ -33,7 +34,7 @@ public final class DriverBundleCodec {
     if (!FORMAT.equals(document.format())) {
       throw new IllegalArgumentException("Unexpected driver bundle format: " + document.format());
     }
-    if (document.version() != VERSION) {
+    if (document.version() != VERSION && document.version() != LEGACY_VERSION) {
       throw new IllegalArgumentException("Unsupported driver bundle version: " + document.version());
     }
     return document.drivers().stream().map(mapper::toDomain).toList();

@@ -34,3 +34,18 @@ The existing driver-value serializers are **reused** from
 duplicated or altered. This does not make the generator dependent on the
 application. DATS measurement import and JavaFX file pickers are outside
 this refactor.
+
+## Curated masterdata candidate (integration work)
+
+The `--master-data <directory>` input reads `catalog-rules.json` and driver JSON files under `drivers/`. Only the explicitly selected default dataset supplies the physical `Driver`; no values are copied from other datasets. Every dataset, its original measurement strings, units, origin and supplemental fields, product codes, verification state, aliases and rejected source records are retained in `DriverCatalogEntry.catalogData()` and in the version 2 bundle. Version 1 bundles remain readable.
+
+Example, after installing the generator reactor with JDK 27:
+
+```sh
+sh ./mvnw -pl enclosurefx-driver-generator -am -DskipTests install
+sh ./mvnw -pl enclosurefx-driver-generator exec:java \
+  -Dexec.args="target/master-candidate.json.gz --master-data driver-data"
+```
+
+This produces a candidate only. Do not install a masterdata bundle until catalog database persistence, identity reconciliation, full-catalog unit validation and review of physical parameter projection are complete. The current generator does not alter source files, import or select competing datasets, infer unknown nominal impedance or require workspace serialization changes. Nominal size projection and power-rating semantics require review against the final data.
+

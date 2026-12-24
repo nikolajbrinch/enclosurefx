@@ -33,9 +33,24 @@ final class DriverBundleCodecTest {
   }
 
   @Test
+  void readsLegacyVersionOneWithoutCatalogData() throws Exception {
+    var entries = List.of(new DriverCatalogEntry(DriverId.create(), DriverSource.SYSTEM,
+        TestDrivers.eighteenSound10NW650Supplied()));
+    var json = new ByteArrayOutputStream();
+    codec.write(json, entries);
+    var legacy = json.toString(StandardCharsets.UTF_8)
+        .replaceFirst("\"version\"\\s*:\\s*2", "\"version\":1")
+        .replaceFirst(",\\s*\"catalogData\"\\s*:\\s*null", "");
+    assertTrue(legacy.contains("\"version\":1"));
+    assertTrue(!legacy.contains("\"catalogData\""));
+    assertEquals(entries, codec.read(new ByteArrayInputStream(legacy.getBytes(StandardCharsets.UTF_8))));
+  }
+
+  @Test
   void rejectsWrongEnvelope() {
     var wrong = "{\"format\":\"enclosurefx-workspace\",\"version\":1,\"drivers\":[]}";
     assertThrows(IllegalArgumentException.class,
         () -> codec.read(new ByteArrayInputStream(wrong.getBytes(StandardCharsets.UTF_8))));
   }
 }
+

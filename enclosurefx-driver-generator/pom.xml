@@ -3,6 +3,7 @@
   <parent/>
   <artifactId>enclosurefx-driver-generator</artifactId>
   <dependencies>
+    <dependency><groupId>tools.jackson.core</groupId><artifactId>jackson-databind</artifactId></dependency>
     <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-driver-io</artifactId></dependency>
     <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-domain</artifactId></dependency>
     <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-math</artifactId></dependency>

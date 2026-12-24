@@ -1,6 +1,5 @@
 package org.enclosurefx.serialization.v1.catalog;
 
-
 import java.util.Objects;
 import org.enclosurefx.domain.catalog.DriverCatalogEntry;
 import org.enclosurefx.domain.catalog.DriverSource;
@@ -10,20 +9,18 @@ import org.enclosurefx.serialization.v1.driver.DriverDocumentMapper;
 public final class DriverCatalogEntryDocumentMapper {
 
   private final DriverDocumentMapper driverMapper;
+  private final DriverCatalogDataDocumentMapper catalogMapper = new DriverCatalogDataDocumentMapper();
 
-  public DriverCatalogEntryDocumentMapper(
-      DriverDocumentMapper driverMapper
-  ) {
+  public DriverCatalogEntryDocumentMapper(DriverDocumentMapper driverMapper) {
     this.driverMapper = Objects.requireNonNull(driverMapper);
   }
 
-  public DriverCatalogEntryDocument toDocument(
-      DriverCatalogEntry entry
-  ) {
+  public DriverCatalogEntryDocument toDocument(DriverCatalogEntry entry) {
     return new DriverCatalogEntryDocument(
         entry.id().value(),
         entry.source().name(),
-        driverMapper.toDocument(entry.driver())
+        driverMapper.toDocument(entry.driver()),
+        catalogMapper.toDocument(entry.catalogData())
     );
   }
 
@@ -31,24 +28,17 @@ public final class DriverCatalogEntryDocumentMapper {
     return new DriverCatalogEntry(
         new DriverId(document.id()),
         parseSource(document.source()),
-        driverMapper.toDomain(document.driver())
+        driverMapper.toDomain(document.driver()),
+        catalogMapper.toDomain(document.catalogData())
     );
   }
 
-  /**
-   * XXX: Get rid of bundled
-   *
-   * @param source
-   * @return
-   */
+  /** Read the historical BUNDLED spelling as SYSTEM. */
   private static DriverSource parseSource(String source) {
     return switch (source) {
       case "BUNDLED", "SYSTEM" -> DriverSource.SYSTEM;
       case "USER" -> DriverSource.USER;
-      default -> throw new IllegalArgumentException(
-          "Unknown driver source: " + source
-      );
+      default -> throw new IllegalArgumentException("Unknown driver source: " + source);
     };
   }
-
 }
