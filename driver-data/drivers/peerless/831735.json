@@ -8,10 +8,38 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://techtalk.parts-express.com/forum/tech-talk-forum/64666-peerless-831735-with-rs28f",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.88",
+          "unit": "mH"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Copied from the Parts Express listing."
+    },
     {
       "id": "matt",
       "kind": "database",

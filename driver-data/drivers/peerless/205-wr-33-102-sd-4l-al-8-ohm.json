@@ -4,11 +4,66 @@
   "manufacturer": "Peerless",
   "model": "205 WR 33 102 SD 4L AL 8 ohm",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/pdf/peerless/850490.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.02"
+        },
+        "qes": {
+          "value": "0.30"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "76.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "235",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "27.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.9",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,7 +135,8 @@
         "USPL [dB]": "91.3",
         "BL²/Re": "17.9",
         "Updated": "2017-07-02/Data import"
-      }
+      },
+      "note": "Differs from the published values: Vas 67 against 76.7, Sd 220 against 235."
     }
   ],
   "rejected": []

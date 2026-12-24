@@ -8,10 +8,62 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/pdf/peerless/830452.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18.9",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.63"
+        },
+        "qes": {
+          "value": "0.18"
+        },
+        "qts": {
+          "value": "0.17"
+        },
+        "vas": {
+          "value": "89.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "352",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "135.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
