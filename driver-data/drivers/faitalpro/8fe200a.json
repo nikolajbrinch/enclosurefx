@@ -4,8 +4,11 @@
   "manufacturer": "FaitalPRO",
   "model": "8FE200A",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -85,5 +88,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found. The 8FE200 has a different Bl, Mms and Sd and is a separate driver."
 }

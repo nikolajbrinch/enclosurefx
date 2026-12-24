@@ -8,10 +8,53 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/en/products/LF_Loudspeakers/product_details/index.php?id=401010110",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "le": {
+          "value": "0.41",
+          "unit": "mH"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "5.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "84",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.9",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -89,7 +132,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNCENEEECCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Sd 79.8 against 84."
     }
   ],
   "rejected": []
