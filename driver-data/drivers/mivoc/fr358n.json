@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Mivoc",
+  "model": "FR358N",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/mivoc_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "88",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.23",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.2"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "2.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "36.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.2",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

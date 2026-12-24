@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Mivoc",
+  "model": "WPN 80",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/mivoc_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "88",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.73"
+        },
+        "qes": {
+          "value": "0.88"
+        },
+        "qts": {
+          "value": "0.71"
+        },
+        "vas": {
+          "value": "1.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "23.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.76",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.8",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

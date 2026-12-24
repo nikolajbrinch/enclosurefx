@@ -2,13 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "mivoc",
-  "model": "AW3000",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "AW 3000",
+  "aliases": [
+    "AW3000"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pdf/mivoc/aw3000.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.1"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "97",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "507",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "129",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.1",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

@@ -2,13 +2,70 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "mivoc",
-  "model": "WAL416",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "WAL 416",
+  "aliases": [
+    "WAL416"
+  ],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/mivoc_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "61",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "11.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.45"
+        },
+        "qes": {
+          "value": "0.62"
+        },
+        "qts": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "53",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.9",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

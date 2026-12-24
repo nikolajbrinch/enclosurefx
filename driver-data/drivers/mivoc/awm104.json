@@ -2,13 +2,73 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "mivoc",
-  "model": "AWM104",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "model": "AWM 104",
+  "aliases": [
+    "AWM104"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/mivoc_en.htm",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.65"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "21.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "119",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.3",
+          "unit": "Tm"
+        }
+      },
+      "note": "The stated Vas and Qes do not follow from the other values."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,8 +140,10 @@
         "USPL [dB]": "92.2",
         "BL²/Re": "86.13",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Fs 31 against 36, Qes 0.27 against 0.37, Qms 7.4 against 4.65, Vas 37 against 21.8."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "A dealer gives Fs 36 Hz and Vas 21.8 l, but that set contradicts itself, so the VituixCAD values are kept."
 }
