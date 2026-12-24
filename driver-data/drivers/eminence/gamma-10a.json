@@ -2,16 +2,74 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "Gamma 10",
-  "aliases": [],
+  "model": "Gamma-10A",
+  "aliases": [
+    "Gamma 10"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pa/eminence_en.htm",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "63",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.43",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.84",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.04"
+        },
+        "qes": {
+          "value": "0.54"
+        },
+        "qts": {
+          "value": "0.51"
+        },
+        "vas": {
+          "value": "36.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "344.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "29",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

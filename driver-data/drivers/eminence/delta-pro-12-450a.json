@@ -2,15 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "DELTA PRO 12 450A",
+  "model": "Delta Pro 12-450A",
   "aliases": [
-    "DELTA_PRO_12_450A"
+    "DELTA_PRO_12_450A",
+    "DELTA PRO 12 450A"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pa/eminence_en.htm",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.04",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.54",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.59"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "142",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "532.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "36",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.47",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

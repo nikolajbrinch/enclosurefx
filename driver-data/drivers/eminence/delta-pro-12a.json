@@ -2,16 +2,76 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "DELTA PRO 12A",
+  "model": "Delta Pro-12A",
   "aliases": [
     "DELTA_PRO_12A",
-    "Delta PRO 12"
+    "Delta PRO 12",
+    "DELTA PRO 12A"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pa/eminence_en.htm",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "51",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.71",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.84",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.56"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "81.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "532.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "48",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -178,7 +238,8 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.3048"
-      }
+      },
+      "note": "Differs from the published values: Xmax 3.2 against 4.6."
     }
   ],
   "rejected": []

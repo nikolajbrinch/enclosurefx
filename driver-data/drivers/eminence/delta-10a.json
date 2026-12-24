@@ -12,10 +12,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pa/eminence_en.htm",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "66",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.42",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.74",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.53"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "30.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "344.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "32",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -245,7 +301,8 @@
         "USPL [dB]": "97.9",
         "BL²/Re": "33.12",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Re 5.7 against 5.42, Qms 8.3 against 6.53, Vas 35 against 30.5, Xmax 0.9 against 3.5, Mms 28.4 against 32."
     },
     {
       "id": "winisd",
@@ -331,7 +388,8 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.254"
-      }
+      },
+      "note": "Differs from the published values: Xmax 1.6 against 3.5."
     }
   ],
   "rejected": []

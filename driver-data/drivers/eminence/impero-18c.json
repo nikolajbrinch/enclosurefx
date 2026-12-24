@@ -2,13 +2,62 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "IMPERO 18C",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "Impero 18C",
+  "aliases": [
+    "IMPERO 18C"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.bluearan.co.uk/index.php?id=EMIIMP18C",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.48",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.13",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.09",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.13"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "317.02",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "8.1",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

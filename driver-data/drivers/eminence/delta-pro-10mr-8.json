@@ -2,15 +2,50 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "DELTA PRO 10MR 8",
+  "model": "Delta Pro 10MR-8",
   "aliases": [
-    "DELTA_PRO_10MR_8"
+    "DELTA_PRO_10MR_8",
+    "DELTA PRO 10MR 8"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/buyer-guides/eminence-loudspeaker-selection-guide.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "53",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "61.37",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "1.3",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

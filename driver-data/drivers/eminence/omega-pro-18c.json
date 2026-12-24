@@ -2,15 +2,75 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "OMEGA PRO 18C",
+  "model": "Omega Pro-18C",
   "aliases": [
-    "OMEGA_PRO_18C"
+    "OMEGA_PRO_18C",
+    "OMEGA PRO 18C"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pa/eminence_en.htm",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.61",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.41"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "639",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1159",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "137",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -87,7 +147,8 @@
         "USPL [dB]": "101.3",
         "BL²/Re": "71.82",
         "Updated": "2016-02-28/Datasheet Import"
-      }
+      },
+      "note": "Differs from the published values: Mms 146 against 137."
     }
   ],
   "rejected": []

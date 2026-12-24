@@ -8,10 +8,74 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "122373-U",
+      "url": "https://en.toutlehautparleur.com/haut-parleur-guitare-basse-eminence-basslite-s2012-8-ohm-12-pouce.html?___store=tlhp_en&___from_store=v2",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/haut-parleur-guitare-basse-eminence-basslite-s2012-8-ohm-12-pouce.html?___store=tlhp_en&___from_store=v2",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.43",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.5"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "91",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "519.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "46",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",

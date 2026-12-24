@@ -2,13 +2,62 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "IMPERO 12A",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "Impero 12A",
+  "aliases": [
+    "IMPERO 12A"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.bluearan.co.uk/index.php?id=EMIIMP12A",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42.75",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.58",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.46",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "13.84"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "70.2",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "6.2",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

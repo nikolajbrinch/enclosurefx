@@ -7,13 +7,69 @@
     "DELTA_PRO_18C"
   ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pa/eminence_en.htm",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.65",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "13.24"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "488.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1188",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "137",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
