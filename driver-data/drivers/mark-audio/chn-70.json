@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "CHN-70",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.markaudio.com/online_shop/ch/chn-70-paper-pair/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "71.62",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.017917",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.848"
+        },
+        "qes": {
+          "value": "0.649"
+        },
+        "qts": {
+          "value": "0.480"
+        },
+        "vas": {
+          "value": "5.31",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "50.270",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "3.339",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.403",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

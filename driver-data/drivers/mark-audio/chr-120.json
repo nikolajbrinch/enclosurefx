@@ -1,0 +1,66 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "CHR-120",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.markaudio.com/online_shop/ch/chr-120/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42.149",
+          "unit": "Hz"
+        },
+        "le": {
+          "value": "0.053952",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.981"
+        },
+        "qes": {
+          "value": "0.333"
+        },
+        "qts": {
+          "value": "0.285"
+        },
+        "vas": {
+          "value": "43.060",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "147.410",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.4",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "7.540",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}

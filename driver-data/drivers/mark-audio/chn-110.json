@@ -1,0 +1,65 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "CHN-110",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.markaudio.com/online_shop/ch/chn-110-2/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44.1601",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.86"
+        },
+        "qes": {
+          "value": "0.4884"
+        },
+        "qts": {
+          "value": "0.4172"
+        },
+        "vas": {
+          "value": "24.7335",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "109",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "8.7700",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.8206",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

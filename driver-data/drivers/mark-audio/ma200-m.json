@@ -1,0 +1,62 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "MA200-M",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.markaudio.com/online_shop/20-cm/ma200-m-multi-midnight-copper/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.239"
+        },
+        "qes": {
+          "value": "0.4086"
+        },
+        "qts": {
+          "value": "0.3455"
+        },
+        "vas": {
+          "value": "45.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "147.41",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11.687",
+          "unit": "g"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}

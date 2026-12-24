@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "Alpair 11MS",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "7.2",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.markaudio.com/online_shop/alpair/alpair-11-ms/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43.748",
+          "unit": "Hz"
+        },
+        "le": {
+          "value": "0.063087",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.215"
+        },
+        "qes": {
+          "value": "0.407"
+        },
+        "qts": {
+          "value": "0.344"
+        },
+        "vas": {
+          "value": "17.709",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "111.22",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "12.005",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.812",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}
