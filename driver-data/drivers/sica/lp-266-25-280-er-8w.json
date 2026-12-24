@@ -8,10 +8,51 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.spectrumaudio.de/breit/sica/sicaLP266.25-8.html",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "76",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.9",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "19.52"
+        },
+        "qes": {
+          "value": "1.70"
+        },
+        "qts": {
+          "value": "1.56"
+        },
+        "vas": {
+          "value": "43.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "330",
+          "unit": "cm2"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,9 +142,10 @@
         "Depth": "0.235",
         "Magnet": "0.056",
         "Outer": "0.266"
-      }
+      },
+      "note": "Differs from the published values: Qes 1.52 against 1.7, Qms 14.06 against 19.52."
     }
   ],
   "rejected": [],
-  "note": "The model name is from an older Sica range that is not in the 2023 catalogue. No data sheet was found."
+  "note": "The older WinISD values differ slightly, most in Qms."
 }
