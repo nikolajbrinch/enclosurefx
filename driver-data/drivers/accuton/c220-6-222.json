@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Accuton",
+  "model": "C220-6-222",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://accuton.com/home-audio/drivers/ceramic/C220-6-222",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.23",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.37",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.61"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "74.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "224",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "28.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "A dealer page gives other values (Fs 24 Hz, Vas 115 l)."
+    }
+  ],
+  "rejected": []
+}

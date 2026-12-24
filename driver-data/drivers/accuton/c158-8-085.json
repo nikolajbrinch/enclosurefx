@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Accuton",
+  "model": "C158-8-085",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://accuton.com/home-audio/drivers/ceramic/C158-8-085",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "8.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.54",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.91"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "27.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "113",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "12.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.7",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
