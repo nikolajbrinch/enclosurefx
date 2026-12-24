@@ -4,11 +4,51 @@
   "manufacturer": "PHY-HP",
   "model": "H30LB15SAG",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.phy-hp.com/h30coaxialsag.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "13.8",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.60"
+        },
+        "qes": {
+          "value": "0.62"
+        },
+        "qts": {
+          "value": "0.59"
+        },
+        "vas": {
+          "value": "224",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

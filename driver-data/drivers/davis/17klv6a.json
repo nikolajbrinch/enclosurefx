@@ -1,14 +1,55 @@
 {
   "format": "enclosurefx-driver",
   "version": 1,
-  "manufacturer": "Davis",
-  "model": "17klv6a",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "manufacturer": "Davis Acoustics",
+  "model": "17KLV6A",
+  "aliases": [
+    "17klv6a"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiophonics.fr/en/midrange-midbass-full-range/davis-acoustics-17klv6a-speaker-driver-midbass-kevlar-8-ohm-o17cm-p-3232.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.16",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.46"
+        },
+        "qes": {
+          "value": "0.61"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "6.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page. The stated Qts of 0.4 contradicts Qms and Qes and is left out."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -80,8 +121,10 @@
         "USPL [dB]": "90.8",
         "BL²/Re": "7.28",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Fs 47 against 43, Qes 0.48 against 0.61, Qms 5.42 against 2.46, Xmax 3 against 6."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Two dealers give Qms 2.46 and Qes 0.61, so the stored values are not confirmed."
 }

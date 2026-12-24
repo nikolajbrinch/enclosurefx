@@ -4,11 +4,71 @@
   "manufacturer": "Supravox",
   "model": "400 GMF",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0660042796745",
+      "url": "https://www.audiokit.it/gb/index.php?controller=attachment%3Fid_attachment%3D1810",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiokit.it/gb/index.php?controller=attachment%3Fid_attachment%3D1810",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "10"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "489",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "70",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet states a linear excursion of 10 mm."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

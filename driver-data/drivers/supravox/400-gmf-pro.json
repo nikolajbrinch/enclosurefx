@@ -4,11 +4,67 @@
   "manufacturer": "Supravox",
   "model": "400 GMF Pro",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0660042796752",
+      "url": "https://loudspeakershop.eu/pobieranie/supravox-400gmf-pro.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://loudspeakershop.eu/pobieranie/supravox-400gmf-pro.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "9.5"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "70",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet states a linear excursion of 10 mm. Its Vas of 18 l is a misprint and is left out."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

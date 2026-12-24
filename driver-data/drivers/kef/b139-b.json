@@ -4,11 +4,61 @@
   "manufacturer": "KEF",
   "model": "B139-B",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://techtalk.parts-express.com/forum/tech-talk-forum/67781-kef-b139-sp1044",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.95",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.23",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.669",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.099"
+        },
+        "qes": {
+          "value": "0.554"
+        },
+        "qts": {
+          "value": "0.50"
+        },
+        "vas": {
+          "value": "62.5",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "53.63",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.67",
+          "unit": "Tm"
+        }
+      },
+      "note": "A measurement of a used SP1044."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -82,8 +132,10 @@
         "Size [in]": "10",
         "USPL [dB]": "92.2",
         "BL²/Re": "22.92"
-      }
+      },
+      "note": "Differs from the published values: Fs 25 against 30.95, Re 6.6 against 7.23, Qes 0.3 against 0.554, Qms 5.5 against 5.099, Vas 164 against 62.5, Mms 43.5 against 53.63, Bl 12.3 against 11.67."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "A measurement of a used SP1044 gives Fs 31 Hz, Qts 0.50 and Vas 62.5 l, so the stored values are not confirmed."
 }
