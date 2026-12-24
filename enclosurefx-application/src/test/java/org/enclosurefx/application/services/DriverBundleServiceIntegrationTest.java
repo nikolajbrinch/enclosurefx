@@ -11,12 +11,21 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 import java.util.List;
+import java.util.LinkedHashMap;
+import java.util.Map;
 import java.util.UUID;
 import javax.sql.DataSource;
 import org.enclosurefx.driver.catalog.DriverService;
 import org.enclosurefx.driver.catalog.DriverBundleService;
 import org.enclosurefx.driver.catalog.DriverFileImportService;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.Dataset;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.ProductCode;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.SourceQuantity;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.VerificationStatus;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.VoiceCoils;
+import org.enclosurefx.domain.driver.LoudspeakerDriver;
 import org.enclosurefx.driver.catalog.domain.DriverSource;
 import org.enclosurefx.domain.enclosure.EnclosureLosses;
 import org.enclosurefx.domain.enclosure.SealedEnclosure;
@@ -71,6 +80,142 @@ class DriverBundleServiceIntegrationTest {
     new DriverBundleCodec().write(output, entries);
     new DriverBundleService(repository)
         .importSystem(new ByteArrayInputStream(output.toByteArray()));
+  }
+
+  private static DriverCatalogData catalogData() {
+    var original = new Dataset("import", "database",
+        Map.of("file", "sources/winisd/driver.wdr", "record", 4),
+        Map.of("fs", new SourceQuantity("51.00", "Hz")), null, List.of(),
+        Map.of("sourceFields", List.of("Fs", "Re")), null, Map.of());
+    var source = new Dataset("manufacturer", "datasheet",
+        Map.of("url", "https://example.test/driver.pdf", "pages", List.of(1, 2),
+            "version", "2026-01"),
+        Map.of("fs", new SourceQuantity("50.0", "Hz"),
+            "le", new SourceQuantity("0.000", "mH", Map.of("frequencyHz", 1000))),
+        new VoiceCoils(2, "series", Map.of("variant", "8 ohm")),
+        List.of("qts"), Map.of("curve", List.of(Map.of("x", 1, "y", 1.25))),
+        "Original data as published", Map.of("sourceNote", "Keep"));
+    var attributes = new LinkedHashMap<String, Object>();
+    attributes.put("unavailable", null);
+    attributes.put("flags", List.of(true, false));
+    return new DriverCatalogData(VerificationStatus.VERIFIED, List.of("10 NW 650", "Alias"),
+        List.of("manufacturer", "datasheet comparison"), List.of(
+            new ProductCode("EAN", "0012345678905", "https://example.test/product",
+                "2026-12-24", Map.of("region", "EU")),
+            new ProductCode("MPN", "10NW650-8", null, null, Map.of())),
+        new SourceQuantity("8.0", "ohm", Map.of("asPublished", true)),
+        "manufacturer", List.of(original, source),
+        List.of(Map.of("origin", Map.of("file", "sources/old.txt"), "reason", "wrong variant")),
+        "Review note", attributes);
+  }
+
+  private static DriverCatalogData revisedData(DriverCatalogData data) {
+    return new DriverCatalogData(VerificationStatus.VERIFIED, List.of("Revised alias"),
+        data.verifiedBy(), List.of(data.productCodes().getLast()), data.nominalImpedance(),
+        "manufacturer", List.of(data.datasets().getLast()), data.rejected(),
+        "Revised review", data.attributes());
+  }
+
+  private long rows(String table) throws SQLException {
+    try (var connection = dataSource.getConnection();
+         var statement = connection.createStatement();
+         var result = statement.executeQuery("SELECT COUNT(*) FROM " + table)) {
+      result.next();
+      return result.getLong(1);
+    }
+  }
+
+  @Test
+  void databaseRetainsCompleteCatalogStructureAndReplacesItAtomically() throws Exception {
+    var driver = TestDrivers.eighteenSound10NW650Supplied();
+    var id = DriverId.create();
+    var original = new DriverCatalogEntry(id, DriverSource.USER, driver, catalogData());
+    repository.save(original);
+
+    assertEquals(original, repository.findById(id).orElseThrow());
+    assertEquals(List.of(original), repository.findAll());
+    assertEquals(1, rows("DRIVER_CATALOG_METADATA"));
+    assertEquals(2, rows("DRIVER_DATASETS"));
+    assertEquals(2, rows("DRIVER_PRODUCT_CODES"));
+    try (var connection = dataSource.getConnection();
+         var statement = connection.prepareStatement(
+             "SELECT DRIVER_ID FROM DRIVER_PRODUCT_CODES WHERE CODE_TYPE = ? AND CODE_VALUE = ?")) {
+      statement.setString(1, "EAN");
+      statement.setString(2, "0012345678905");
+      try (var result = statement.executeQuery()) {
+        assertTrue(result.next());
+        assertEquals(id.value(), UUID.fromString(result.getString(1)));
+        assertFalse(result.next());
+      }
+    }
+
+    var updated = new DriverCatalogEntry(id, DriverSource.USER, driver, revisedData(original.catalogData()));
+    repository.update(updated);
+    assertEquals(updated, repository.findById(id).orElseThrow());
+    assertEquals(List.of(updated), repository.findAll());
+    assertEquals(1, rows("DRIVER_DATASETS"));
+    assertEquals(1, rows("DRIVER_PRODUCT_CODES"));
+
+    repository.update(new DriverCatalogEntry(id, DriverSource.USER, driver));
+    assertEquals(DriverCatalogData.empty(), repository.findById(id).orElseThrow().catalogData());
+    assertEquals(0, rows("DRIVER_CATALOG_METADATA"));
+    assertEquals(0, rows("DRIVER_DATASETS"));
+    assertEquals(0, rows("DRIVER_PRODUCT_CODES"));
+
+    repository.update(original);
+    repository.delete(id);
+    assertTrue(repository.findById(id).isEmpty());
+    assertEquals(0, rows("DRIVER_CATALOG_METADATA"));
+    assertEquals(0, rows("DRIVER_DATASETS"));
+    assertEquals(0, rows("DRIVER_PRODUCT_CODES"));
+  }
+
+  @Test
+  void bundleSynchronizationKeepsAllMetadataForNewAndMatchingEntries() throws Exception {
+    var driver = TestDrivers.eighteenSound10NW650Supplied();
+    var original = catalogData();
+    var user = new DriverCatalogEntry(DriverId.create(), DriverSource.USER, driver, original);
+    repository.save(user);
+    importCatalog(List.of(new DriverCatalogEntry(DriverId.create(), DriverSource.SYSTEM, driver, original)));
+
+    var id = repository.findMatchingId(DriverSource.SYSTEM, driver).orElseThrow();
+    assertEquals(original, repository.findById(id).orElseThrow().catalogData());
+    var updated = revisedData(original);
+    importCatalog(List.of(new DriverCatalogEntry(DriverId.create(), DriverSource.SYSTEM, driver, updated)));
+    var reopenedFactory = new V1RepositoryFactory(dataSource);
+    var reopened = new DriverService(reopenedFactory.createDriverRepository(),
+        reopenedFactory.createManufacturerRepository(), reopenedFactory::inTransaction);
+    assertEquals(2, reopened.count());
+    assertEquals(new DriverCatalogEntry(id, DriverSource.SYSTEM, driver, updated),
+        reopened.findById(id).orElseThrow());
+    assertEquals(user, reopened.findById(user.id()).orElseThrow());
+    assertEquals(3, rows("DRIVER_DATASETS"));
+    assertEquals(3, rows("DRIVER_PRODUCT_CODES"));
+
+    importCatalog(List.of());
+    assertTrue(repository.findById(id).isEmpty());
+    assertEquals(user, repository.findById(user.id()).orElseThrow());
+    assertEquals(1, rows("DRIVER_CATALOG_METADATA"));
+    assertEquals(2, rows("DRIVER_DATASETS"));
+    assertEquals(2, rows("DRIVER_PRODUCT_CODES"));
+  }
+
+  @Test
+  void failedSynchronizationRollsBackPhysicalDriverAndMetadataTogether() throws Exception {
+    var driver = TestDrivers.eighteenSound10NW650Supplied();
+    var original = new DriverCatalogEntry(DriverId.create(), DriverSource.SYSTEM, driver, catalogData());
+    repository.save(original);
+    var invalid = new LoudspeakerDriver("", driver.model(), driver.active(),
+        driver.nominalDiameter(), driver.nominalImpedance(), driver.parameters(),
+        driver.limits(), driver.characteristics());
+    var revised = new DriverCatalogEntry(DriverId.create(), DriverSource.SYSTEM,
+        TestDrivers.eighteenSound10NW650Minimal(), revisedData(original.catalogData()));
+    assertThrows(IllegalArgumentException.class, () -> repository.synchronize(DriverSource.SYSTEM,
+        List.of(revised, new DriverCatalogEntry(DriverId.create(), DriverSource.SYSTEM, invalid))));
+    assertEquals(original, repository.findById(original.id()).orElseThrow());
+    assertEquals(1, repository.count());
+    assertEquals(2, rows("DRIVER_DATASETS"));
+    assertEquals(2, rows("DRIVER_PRODUCT_CODES"));
   }
 
   @Test
@@ -157,7 +302,8 @@ class DriverBundleServiceIntegrationTest {
   @Test
   void exportsOnlyUserDriversThroughTheSharedBundleReader() throws Exception {
     var driver = TestDrivers.eighteenSound10NW650Supplied();
-    repository.save(new DriverCatalogEntry(DriverId.create(), DriverSource.USER, driver));
+    var user = new DriverCatalogEntry(DriverId.create(), DriverSource.USER, driver, catalogData());
+    repository.save(user);
     repository.save(new DriverCatalogEntry(DriverId.create(), DriverSource.SYSTEM, driver));
 
     var output = new ByteArrayOutputStream();
@@ -165,8 +311,7 @@ class DriverBundleServiceIntegrationTest {
     var restored = new DriverBundleCodec()
         .readCompressed(new ByteArrayInputStream(output.toByteArray()));
     assertEquals(1, restored.size());
-    assertEquals(DriverSource.USER, restored.getFirst().source());
-    assertEquals(driver, restored.getFirst().driver());
+    assertEquals(user, restored.getFirst());
   }
 
   @Test

@@ -94,11 +94,12 @@ public final class DriverService {
         var existing = repository.findMatchingId(source, entry.driver());
         if (existing.isPresent()) {
           var id = existing.orElseThrow();
-          repository.update(new DriverCatalogEntry(id, source, entry.driver()),
+          repository.update(new DriverCatalogEntry(id, source, entry.driver(), entry.catalogData()),
               manufacturers.ensure(source, entry.driver().manufacturer()));
           retained.add(id);
         } else {
-          retained.add(repository.save(source, entry.driver(), manufacturers.ensure(source, entry.driver().manufacturer())));
+          retained.add(repository.save(source, entry.driver(), entry.catalogData(),
+              manufacturers.ensure(source, entry.driver().manufacturer())));
         }
       }
       for (var id : repository.findIdsBySource(source)) {

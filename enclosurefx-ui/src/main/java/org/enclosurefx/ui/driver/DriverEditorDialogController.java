@@ -23,6 +23,7 @@ import org.enclosurefx.physics.calculations.PhysicalInputValidation;
 import org.enclosurefx.physics.calculations.ThieleSmallQValidation;
 import org.enclosurefx.ui.i18n.Messages;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData;
 import org.enclosurefx.driver.catalog.domain.DriverSource;
 import org.enclosurefx.domain.driver.DriverCharacteristics;
 import org.enclosurefx.domain.driver.DriverLimits;
@@ -613,7 +614,8 @@ public final class DriverEditorDialogController {
             parameterEditor.parameters(),
             limits(),
             characteristics
-        )
+        ),
+        editing ? template.catalogData() : DriverCatalogData.empty()
     );
 
     close();

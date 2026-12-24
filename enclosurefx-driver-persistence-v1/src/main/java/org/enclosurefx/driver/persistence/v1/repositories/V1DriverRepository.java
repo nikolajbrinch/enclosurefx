@@ -4,6 +4,7 @@ import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData;
 import org.enclosurefx.driver.catalog.domain.DriverSource;
 import org.enclosurefx.domain.driver.Driver;
 import org.enclosurefx.domain.loudspeaker.DriverId;
@@ -26,15 +27,18 @@ public final class V1DriverRepository implements DriverRepository {
   private final SqlExecutor sql;
   private final TransactionManager transactions;
   private final DriverRowMapper mapper;
+  private final CatalogMetadataRepository metadata;
   private final ManufacturerNormalizer manufacturerNormalizer = new ManufacturerNormalizer();
   private final CatalogIdentityResolver identities =
       new CatalogIdentityResolver(manufacturerNormalizer, new DriverModelNormalizer());
   private final BigDecimalEvaluator evaluator = new BigDecimalEvaluator(DecimalMath.MC);
 
-  V1DriverRepository(SqlExecutor sql, TransactionManager transactions, DriverRowMapper mapper) {
+  V1DriverRepository(SqlExecutor sql, TransactionManager transactions, DriverRowMapper mapper,
+      CatalogMetadataRepository metadata) {
     this.sql = sql;
     this.transactions = transactions;
     this.mapper = mapper;
+    this.metadata = metadata;
   }
 
   private static DriverId id(String value) {
@@ -42,12 +46,24 @@ public final class V1DriverRepository implements DriverRepository {
   }
 
   @Override public Optional<DriverCatalogEntry> findById(DriverId id) {
-    return sql.query(SELECT + " WHERE D.ID = ?", s -> s.setObject(1, id.value()), mapper)
-        .stream().findFirst();
+    return transactions.inTransaction(() -> {
+      return sql.query(SELECT + " WHERE D.ID = ?", s -> s.setObject(1, id.value()), mapper)
+          .stream().findFirst().map(entry -> withMetadata(entry, metadata.findById(id)));
+    });
   }
 
   @Override public List<DriverCatalogEntry> findAll() {
-    return sql.query(SELECT, mapper);
+    return transactions.inTransaction(() -> {
+      var entries = sql.query(SELECT, mapper);
+      var data = metadata.findAll();
+      return entries.stream()
+          .map(entry -> withMetadata(entry, data.getOrDefault(entry.id(), DriverCatalogData.empty())))
+          .toList();
+    });
+  }
+
+  private static DriverCatalogEntry withMetadata(DriverCatalogEntry entry, DriverCatalogData data) {
+    return new DriverCatalogEntry(entry.id(), entry.source(), entry.driver(), data);
   }
 
   @Override public long count() {
@@ -93,15 +109,22 @@ public final class V1DriverRepository implements DriverRepository {
   }
 
   @Override public DriverId save(DriverCatalogEntry entry, UUID manufacturerId) {
-    transactions.inTransaction(() -> write(entry, false, false, manufacturerId));
+    transactions.inTransaction(() -> {
+      write(entry, false, false, manufacturerId);
+      metadata.insert(entry.id(), entry.catalogData());
+    });
     return entry.id();
   }
 
-  @Override public DriverId save(DriverSource source, Driver driver, UUID manufacturerId) {
+  @Override public DriverId save(DriverSource source, Driver driver, DriverCatalogData catalogData,
+      UUID manufacturerId) {
     return transactions.inTransaction(() -> {
-      // Omit ID so HSQLDB's UUID() default generates it.
-      write(new DriverCatalogEntry(new DriverId(new UUID(0, 0)), source, driver), false, true, manufacturerId);
-      return findMatchingId(source, driver).orElseThrow();
+      // The physical insert uses HSQLDB's UUID() function; attach the metadata to that ID.
+      write(new DriverCatalogEntry(new DriverId(new UUID(0, 0)), source, driver, catalogData),
+          false, true, manufacturerId);
+      var id = findMatchingId(source, driver).orElseThrow();
+      metadata.insert(id, catalogData);
+      return id;
     });
   }
 
@@ -110,6 +133,7 @@ public final class V1DriverRepository implements DriverRepository {
       if (write(entry, true, false, manufacturerId) != 1) {
         throw new IllegalArgumentException("Unknown driver " + entry.id());
       }
+      metadata.replace(entry.id(), entry.catalogData());
     });
   }
 

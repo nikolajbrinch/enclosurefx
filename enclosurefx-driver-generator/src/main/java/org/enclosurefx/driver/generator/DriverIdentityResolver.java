@@ -92,7 +92,8 @@ public final class DriverIdentityResolver {
             loudspeaker.parameters(),
             loudspeaker.limits(),
             loudspeaker.characteristics()
-        )
+        ),
+        entry.catalogData()
     );
   }
 

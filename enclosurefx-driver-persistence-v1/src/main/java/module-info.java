@@ -13,4 +13,5 @@ module org.enclosurefx.driver.persistence.v1 {
 
   opens org.enclosurefx.driver.persistence.v1.documents.math to tools.jackson.databind;
   opens org.enclosurefx.driver.persistence.v1.documents.parameter to tools.jackson.databind;
+  opens org.enclosurefx.driver.persistence.v1.documents.catalog to tools.jackson.databind;
 }

@@ -29,6 +29,8 @@ public final class V1RepositoryFactory {
   }
 
   public DriverRepository createDriverRepository() {
-    return new V1DriverRepository(executor, transactions, new DriverRowMapper(JsonMapperFactory.create()));
+    var json = JsonMapperFactory.create();
+    return new V1DriverRepository(executor, transactions, new DriverRowMapper(json),
+        new CatalogMetadataRepository(executor, json));
   }
 }

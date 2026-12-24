@@ -84,6 +84,16 @@ Matching existing catalogue entries retain their database UUID when synchronizin
 the strategy for persistent identity across independent installations and
 curated masterdata revisions remains a separate decision.
 
+The pre-release driver database format 1.1 retains the physical driver row
+and adds relational catalogue metadata, datasets and product codes. Dataset
+and product-code positions preserve source order; source-specific structures
+are stored as JSON without converting source measurements to simulation units.
+Catalogue writes and synchronization update both the physical row and the
+metadata in the same transaction. The database refuses unsupported versions;
+there is no automatic migration or deletion yet. Export and retain USER
+entries before explicitly recreating a pre-release database. A future USER
+bundle import/restore must preserve their UUIDs and handle collisions.
+
 ## Mathematical model boundary
 
 **Model configuration selects the calculation; mathematical functions evaluate it.**

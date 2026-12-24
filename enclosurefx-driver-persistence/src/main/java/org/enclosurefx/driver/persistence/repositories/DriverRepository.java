@@ -4,6 +4,7 @@ import java.util.List;
 import java.util.UUID;
 import java.util.Optional;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData;
 import org.enclosurefx.driver.catalog.domain.DriverSource;
 import org.enclosurefx.domain.driver.Driver;
 import org.enclosurefx.domain.loudspeaker.DriverId;
@@ -21,7 +22,12 @@ public interface DriverRepository
 
   List<DriverId> findIdsBySource(DriverSource source);
 
-  DriverId save(DriverSource source, Driver driver, UUID manufacturerId);
+  default DriverId save(DriverSource source, Driver driver, UUID manufacturerId) {
+    return save(source, driver, DriverCatalogData.empty(), manufacturerId);
+  }
+
+  /** Allocate a database ID and persist both the physical driver and its full catalog data. */
+  DriverId save(DriverSource source, Driver driver, DriverCatalogData catalogData, UUID manufacturerId);
 
   DriverId save(DriverCatalogEntry entry, UUID manufacturerId);
 

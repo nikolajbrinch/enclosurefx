@@ -25,17 +25,6 @@ public final class ApplicationContextFactory {
     source.setUrl(url);
     source.setUser("SA");
     source.setPassword("");
-    try (var connection = source.getConnection()) {
-      try (var tables = connection.getMetaData().getTables(null, null, "DATABASE_VERSION", new String[]{"TABLE"})) {
-        if (!tables.next()) {
-          new V1DatabaseInitializer().initialize(connection);
-        }
-      }
-    }
-    var repositories = new V1RepositoryFactory(source);
-    var drivers = new DriverService(repositories.createDriverRepository(), repositories.createManufacturerRepository(), repositories::inTransaction);
-    var workspaceSerializer = WorkspaceSerializerFactory.create();
-    var settings = new DefaultApplicationSettingsService(new FileApplicationSettingsStore(ApplicationPaths.settingsFile()));
     // HSQLDB file databases are explicitly shut down when the context closes.
     AutoCloseable database = () -> {
       try (var connection = DriverManager.getConnection(url, "SA", "");
@@ -44,6 +33,13 @@ public final class ApplicationContextFactory {
       }
     };
     try {
+      try (var connection = source.getConnection()) {
+        new V1DatabaseInitializer().initializeOrValidate(connection);
+      }
+      var repositories = new V1RepositoryFactory(source);
+      var drivers = new DriverService(repositories.createDriverRepository(), repositories.createManufacturerRepository(), repositories::inTransaction);
+      var workspaceSerializer = WorkspaceSerializerFactory.create();
+      var settings = new DefaultApplicationSettingsService(new FileApplicationSettingsStore(ApplicationPaths.settingsFile()));
       importBundledDriverCatalog(drivers);
       // One kernel per application, independent of workspace windows.
       return new ApplicationContext(drivers, database, workspaceSerializer, settings, Kernel.create());
