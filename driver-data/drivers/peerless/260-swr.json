@@ -8,10 +8,41 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://russbutton.com/Russ/img/831727.html",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "h": {
+          "value": "22.3"
+        },
+        "t": {
+          "value": "3.3"
+        },
+        "p": {
+          "value": "2.62"
+        },
+        "s": {
+          "value": "0.38"
+        },
+        ":": {
+          "value": "0.34"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

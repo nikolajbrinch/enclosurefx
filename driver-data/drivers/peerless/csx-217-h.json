@@ -2,16 +2,62 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Peerless",
-  "model": "CSX 217 H WR 33 102 SD 4L AL 8 ohm 850136",
-  "aliases": [],
+  "model": "CSX 217 H",
+  "aliases": [
+    "CSX 217 H WR 33 102 SD 4L AL 8 ohm 850136"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "850136",
+      "url": "https://www.diyparadiso.com/datasheets/speaker/peerless/csx%20217h.htm",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.diyparadiso.com/datasheets/speaker/peerless/csx%20217h.htm",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "h": {
+          "value": "28.2"
+        },
+        "t": {
+          "value": "2.6"
+        },
+        "p": {
+          "value": "3.50"
+        },
+        "s": {
+          "value": "0.29"
+        },
+        ":": {
+          "value": "0.27"
+        },
+        "/": {
+          "value": "235"
+        },
+        "w": {
+          "value": "10.4"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

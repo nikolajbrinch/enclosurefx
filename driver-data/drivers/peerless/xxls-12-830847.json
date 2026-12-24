@@ -4,11 +4,50 @@
   "manufacturer": "Peerless",
   "model": "XXLS-12\" 830847",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.samodelka.ru/pictures/peerless/peerless_830847.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "h": {
+          "value": "21.8"
+        },
+        "t": {
+          "value": "1.8"
+        },
+        "p": {
+          "value": "10.24"
+        },
+        "s": {
+          "value": "0.37"
+        },
+        ":": {
+          "value": "0.36"
+        },
+        "/": {
+          "value": "466"
+        },
+        "w": {
+          "value": "10.2"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

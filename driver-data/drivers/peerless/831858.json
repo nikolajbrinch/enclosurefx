@@ -4,11 +4,39 @@
   "manufacturer": "Peerless",
   "model": "831858",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://www.geocities.ws/pd071/peerless.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "h": {
+          "value": "22"
+        },
+        ":": {
+          "value": "0.23"
+        },
+        "/": {
+          "value": "79.8"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

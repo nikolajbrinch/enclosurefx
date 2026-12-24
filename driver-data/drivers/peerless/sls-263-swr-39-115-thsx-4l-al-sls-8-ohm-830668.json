@@ -8,10 +8,44 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/pdf/printcatalog/peerlesscatalog.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "h": {
+          "value": "33.3"
+        },
+        "t": {
+          "value": "3.3"
+        },
+        "p": {
+          "value": "4.85"
+        },
+        ":": {
+          "value": "0.51"
+        },
+        "/": {
+          "value": "335"
+        },
+        "w": {
+          "value": "10.2"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -93,5 +127,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The WinISD values differ in Fs and Qms from the data sheet found. They are probably from an earlier edition."
 }

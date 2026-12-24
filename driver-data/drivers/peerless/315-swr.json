@@ -8,10 +8,54 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "831857",
+      "url": "https://www.ln271828.net/Wharfedale/W70/Slant%20Front/Box%20Options/Peerless%20831857.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.ln271828.net/Wharfedale/W70/Slant%20Front/Box%20Options/Peerless%20831857.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "h": {
+          "value": "24.0"
+        },
+        "t": {
+          "value": "2.8"
+        },
+        "p": {
+          "value": "3.72"
+        },
+        "s": {
+          "value": "0.49"
+        },
+        ":": {
+          "value": "0.44"
+        },
+        "/": {
+          "value": "520"
+        },
+        "w": {
+          "value": "11.6"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

@@ -4,8 +4,11 @@
   "manufacturer": "Peerless",
   "model": "315 SWR 39 134 THSX 4L AL SLS 8 Ohm",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -87,5 +90,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found. The sheet for this type (830669) gives Fs 28 Hz, Qts 0.47 and Vas 172.4 l."
 }

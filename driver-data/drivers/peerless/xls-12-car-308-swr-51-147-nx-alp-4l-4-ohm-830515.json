@@ -8,10 +8,44 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.diyparadiso.com/datasheets/speaker/peerless/xls12%20car.htm",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "h": {
+          "value": "28.2"
+        },
+        "t": {
+          "value": "1.9"
+        },
+        "p": {
+          "value": "4.81"
+        },
+        "s": {
+          "value": "0.32"
+        },
+        ":": {
+          "value": "0.30"
+        },
+        "w": {
+          "value": "118.5"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

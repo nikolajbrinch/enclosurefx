@@ -4,11 +4,42 @@
   "manufacturer": "Peerless",
   "model": "HDS 5.25\" Exclusive 831882",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.wes.com.au/mediapub/ebook/peerless/",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "p": {
+          "value": "3.85"
+        },
+        "s": {
+          "value": "0.43"
+        },
+        ":": {
+          "value": "0.39"
+        },
+        "/": {
+          "value": "7.2"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

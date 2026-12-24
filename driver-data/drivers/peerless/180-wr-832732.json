@@ -4,11 +4,45 @@
   "manufacturer": "Peerless",
   "model": "180 WR/832732",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://spicaspeakers.com/drivers/peerless-832732.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "h": {
+          "value": "35.2"
+        },
+        "t": {
+          "value": "0.9"
+        },
+        "p": {
+          "value": "1.63"
+        },
+        "s": {
+          "value": "0.35"
+        },
+        ":": {
+          "value": "0.29"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

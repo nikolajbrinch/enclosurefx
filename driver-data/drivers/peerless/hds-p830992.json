@@ -4,11 +4,64 @@
   "manufacturer": "Peerless",
   "model": "HDS-P830992",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0844632083945",
+      "url": "https://www.opentip.com/Peerless-by-Tymphany-830992-4-GFC-Cone-HDS-Woofer-p-2353134.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "type": "mpn",
+      "value": "T04-1B0040005",
+      "url": "https://en.toutlehautparleur.com/speaker-peerless-hds-p830992-8-ohm-4-88-x-4-2-inch.html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.theloudspeakerkit.com/830992-peerless-4-mid-woofer-hds-gfc",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "h": {
+          "value": "89"
+        },
+        "t": {
+          "value": "0.24"
+        },
+        "p": {
+          "value": "3.00"
+        },
+        "s": {
+          "value": "0.72"
+        },
+        ":": {
+          "value": "0.58"
+        },
+        "/": {
+          "value": "56.1"
+        },
+        "w": {
+          "value": "5.91"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -89,5 +142,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The current version has Fs 120 Hz, Qts 0.66 and Vas 1.39 l."
 }
