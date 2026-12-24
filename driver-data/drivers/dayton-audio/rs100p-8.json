@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "RS100P-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848791001222",
+      "url": "https://www.daytonaudio.com/product/1203/rs100p-8-4-reference-paper-midwoofer-8-ohm",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-359--dayton-audio-rs100p-8-specifications.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "95.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.51",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.18"
+        },
+        "qes": {
+          "value": "0.71"
+        },
+        "qts": {
+          "value": "0.54"
+        },
+        "vas": {
+          "value": "1.82",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "37.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.95",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

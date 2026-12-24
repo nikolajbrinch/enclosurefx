@@ -1,0 +1,78 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "MX15-22",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/295-168--dayton-audio-mx15-22-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.7",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.99",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "5.51",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.27"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.40"
+        },
+        "vas": {
+          "value": "146",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "819.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "19",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "348",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet also gives 24.4 mm at 70 % Bl."
+    }
+  ],
+  "rejected": []
+}

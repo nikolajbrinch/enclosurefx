@@ -1,0 +1,78 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "MX10-22",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-164--dayton-audio-mx10-22-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.76",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.33",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.59"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "23.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "356.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "179",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.2",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet also gives 13.7 mm at 70 % Bl."
+    }
+  ],
+  "rejected": []
+}
