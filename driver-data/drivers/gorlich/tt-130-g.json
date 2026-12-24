@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Görlich",
+  "model": "TT 130 G",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pdf/goerlich/goerlich_tt130g.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.71",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.7"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "29",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "82",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "7.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.3",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
