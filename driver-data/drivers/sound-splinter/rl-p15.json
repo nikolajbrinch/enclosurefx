@@ -1,14 +1,16 @@
 {
   "format": "enclosurefx-driver",
   "version": 1,
-  "manufacturer": "Sound Splinter",
-  "model": "RL-P15",
-  "aliases": [],
+  "manufacturer": "SoundSplinter",
+  "model": "RL-p15",
+  "aliases": [
+    "RL-P15"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "winisd",
   "datasets": [
@@ -92,5 +94,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found. The published values for the RL-p15 D2 are different and are stored as their own driver."
 }

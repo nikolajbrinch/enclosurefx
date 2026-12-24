@@ -1,0 +1,67 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SoundSplinter",
+  "model": "RL-s12",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
+  "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundsolutionsaudio.com/forum/topic/4239-specs-rl-s12-rl-s15-lmt/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.972",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.88",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.542",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.459"
+        },
+        "qes": {
+          "value": "1.114"
+        },
+        "qts": {
+          "value": "0.970"
+        },
+        "vas": {
+          "value": "27.65",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "507",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "344.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.15",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}

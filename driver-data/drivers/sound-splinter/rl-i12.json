@@ -1,14 +1,16 @@
 {
   "format": "enclosurefx-driver",
   "version": 1,
-  "manufacturer": "Sound Splinter",
-  "model": "RL-I12",
-  "aliases": [],
+  "manufacturer": "SoundSplinter",
+  "model": "RL-i12",
+  "aliases": [
+    "RL-I12"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "winisd",
   "datasets": [
@@ -92,5 +94,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found. The published values for the RL-i12 D4 are different and are stored as their own driver."
 }

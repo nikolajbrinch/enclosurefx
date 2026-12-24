@@ -1,14 +1,16 @@
 {
   "format": "enclosurefx-driver",
   "version": 1,
-  "manufacturer": "Sound Splinter",
-  "model": "RL-P10",
-  "aliases": [],
+  "manufacturer": "SoundSplinter",
+  "model": "RL-p10",
+  "aliases": [
+    "RL-P10"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "winisd",
   "datasets": [
@@ -92,5 +94,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found."
 }

@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SoundSplinter",
+  "model": "RL-p15 D2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
+  "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.avsforum.com/threads/soundsplinter-rlp15-specs.3175204/",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23.426",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.66",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.032"
+        },
+        "qes": {
+          "value": "0.363"
+        },
+        "qts": {
+          "value": "0.333"
+        },
+        "vas": {
+          "value": "163.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "806",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "24.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "290.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.76",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

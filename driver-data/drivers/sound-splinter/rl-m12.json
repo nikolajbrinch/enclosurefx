@@ -1,14 +1,16 @@
 {
   "format": "enclosurefx-driver",
   "version": 1,
-  "manufacturer": "Sound Splinter",
-  "model": "RL-M12",
-  "aliases": [],
+  "manufacturer": "SoundSplinter",
+  "model": "RL-m12",
+  "aliases": [
+    "RL-M12"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "winisd",
   "datasets": [
@@ -92,5 +94,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found."
 }
