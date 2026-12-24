@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PRV Audio",
+  "model": "10MB1000FT",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://prvaudio.com/products/10mb1000ft-10-midbass-pro-audio-speaker/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "75.0",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.26",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "12.41"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "32.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "380",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.87",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "28.10",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.49",
+          "unit": "Tm"
+        }
+      },
+      "note": "PRV calculates Xmax as (winding depth - gap depth) / 2 + gap depth / 4."
+    }
+  ],
+  "rejected": []
+}

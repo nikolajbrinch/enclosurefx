@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PRV Audio",
+  "model": "12MB2000FT-NDY",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://prvaudio.com/products/12mb2000ft-ndy-the-loudest-12-inch-neodymium-midbass-speaker/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.813",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.30"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "vas": {
+          "value": "71.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "585",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.00",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "55.69",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.74",
+          "unit": "Tm"
+        }
+      },
+      "note": "PRV calculates Xmax as (winding depth - gap depth) / 2 + gap depth / 4."
+    }
+  ],
+  "rejected": []
+}

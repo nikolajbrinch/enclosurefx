@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PRV Audio",
+  "model": "12W1600",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://prvaudio.com/products/12w1600-low-frequency-midbass-12-inch-woofer/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "51.22",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.26",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "14.98"
+        },
+        "qes": {
+          "value": "0.40"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "46.99",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "594",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.50",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "101.16",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.35",
+          "unit": "Tm"
+        }
+      },
+      "note": "PRV calculates Xmax as (winding depth - gap depth) / 2 + gap depth / 4."
+    }
+  ],
+  "rejected": []
+}

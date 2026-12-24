@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PRV Audio",
+  "model": "12W5000-2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://prvaudio.com/products/12w5000-2/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "86.9",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.81",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "19.19"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "11.76",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "573",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.00",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "138.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.01",
+          "unit": "Tm"
+        }
+      },
+      "note": "PRV calculates Xmax as (winding depth - gap depth) / 2 + gap depth / 4."
+    }
+  ],
+  "rejected": []
+}

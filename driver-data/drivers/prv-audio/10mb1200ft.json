@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PRV Audio",
+  "model": "10MB1200FT",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://prvaudio.com/products/10mb1200ft-10-inch-high-excursion-midbass-speaker/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "57.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.81",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.97"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "37.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "398",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.50",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "45.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.50",
+          "unit": "Tm"
+        }
+      },
+      "note": "PRV calculates Xmax as (winding depth - gap depth) / 2 + gap depth / 4."
+    }
+  ],
+  "rejected": []
+}

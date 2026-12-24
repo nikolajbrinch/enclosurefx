@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "PRV Audio",
+  "model": "12W2000",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://prvaudio.com/products/12w2000-low-frequency-midbass-12-inch-woofer-2000-watts/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "53.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.50",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "12.25"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "38.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "594",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "113.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.65",
+          "unit": "Tm"
+        }
+      },
+      "note": "PRV calculates Xmax as (winding depth - gap depth) / 2 + gap depth / 4."
+    }
+  ],
+  "rejected": []
+}
