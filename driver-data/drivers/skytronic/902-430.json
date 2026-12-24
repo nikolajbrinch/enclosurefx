@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Skytronic",
+  "model": "902.430",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.billebro.se/proddoc/PRID_3030_doc_thielesmall_902127.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "70",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.15"
+        },
+        "qes": {
+          "value": "1.9"
+        },
+        "qts": {
+          "value": "1.5"
+        },
+        "vas": {
+          "value": "5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "211",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "65",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "Table covering the whole series, item 902.430."
+    }
+  ],
+  "rejected": []
+}
