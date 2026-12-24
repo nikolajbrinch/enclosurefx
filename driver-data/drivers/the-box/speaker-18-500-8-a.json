@@ -1,14 +1,62 @@
 {
   "format": "enclosurefx-driver",
   "version": 1,
-  "manufacturer": "The Box Speaker",
-  "model": "18-500/8-A",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "manufacturer": "the box",
+  "model": "Speaker 18-500/8-A",
+  "aliases": [
+    "18-500/8-A"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.diy-hifi-forum.eu/forum/showthread.php?15939-the-box-Speaker-18-500-8-A-TSP=",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.3",
+          "unit": "mH"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "208.3",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "184.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "Copied from an older sheet of the dealer Thomann."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
