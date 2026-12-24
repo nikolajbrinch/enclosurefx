@@ -8,10 +8,66 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.avsforum.com/threads/stryke-he15-dual-sub.1163354/",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.0"
+        },
+        "qes": {
+          "value": "0.345"
+        },
+        "qts": {
+          "value": "0.326"
+        },
+        "vas": {
+          "value": "106.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "720",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "22.85",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "257",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "27.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -24,7 +80,7 @@
       },
       "voiceCoils": {
         "count": 2,
-        "wiring": null
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {
