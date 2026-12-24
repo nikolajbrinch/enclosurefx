@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "Odeum Apollo 6N",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-638-dayton-audio-apollo-6n-specifications.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "102.9",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.29",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.02"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "3.497",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132.67",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.77",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "16.92",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.94",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
