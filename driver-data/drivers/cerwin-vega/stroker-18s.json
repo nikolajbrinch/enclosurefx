@@ -5,13 +5,58 @@
   "model": "Stroker 18S",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.stevemeadedesigns.com/board/topic/1494-18-inch-cerwin-vega-stroker/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.923"
+        },
+        "qes": {
+          "value": "0.196"
+        },
+        "qts": {
+          "value": "0.191"
+        },
+        "vas": {
+          "value": "163.67",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1094.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "19.05",
+          "unit": "mm"
+        }
+      },
+      "note": "Vas is stated as 5.78 cubic feet. Sd is stated as 169.65 square inches and Xmax as 1.5 inches peak to peak."
+    },
     {
       "id": "winisd",
       "kind": "database",

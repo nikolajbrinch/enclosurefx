@@ -8,10 +8,43 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.avsforum.com/threads/cerwin-vega-stroker-15-and-ep2500.1022757/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "8.248"
+        },
+        "qes": {
+          "value": "0.271"
+        },
+        "qts": {
+          "value": "0.262"
+        },
+        "vas": {
+          "value": "147.25",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Vas is stated as 5.20 cubic feet."
+    },
     {
       "id": "winisd",
       "kind": "database",

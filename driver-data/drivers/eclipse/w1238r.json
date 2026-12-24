@@ -4,11 +4,71 @@
   "manufacturer": "Eclipse",
   "model": "W1238R",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://docslide.us/documents/subwoofer-drivers-parameters.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.7",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.65"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.3072"
+        },
+        "vas": {
+          "value": "250",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "533",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "124.37",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.374",
+          "unit": "Tm"
+        }
+      },
+      "note": "From a copied listing of an older driver database."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -83,8 +143,10 @@
         "Size [in]": "8",
         "USPL [dB]": "90.9",
         "BL²/Re": "6.82"
-      }
+      },
+      "note": "Differs from the published values: Sd 209.9 against 533, Xmax 4 against 8, Mms 19.28 against 124.37, Bl 5.66 against 14.374."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The VituixCAD entry has the same Fs, Q and Vas but a wrong Sd, and therefore a wrong Mms and Bl."
 }

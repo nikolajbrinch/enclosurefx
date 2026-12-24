@@ -2,18 +2,64 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "TC Sounds",
-  "model": "LMS-R",
+  "model": "LMS-R 12 D2",
   "aliases": [
-    "LMS-R 12in"
+    "LMS-R 12in",
+    "LMS-R"
   ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.caraudioclassifieds.org/threads/fugly-tc-sounds-lms-r-12-d2-cheap-pics.136997/",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.96",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.7",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.70"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "39.08",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Vas is stated as 1.38 cubic feet."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -25,6 +71,10 @@
         "file": "sources/matt/TC Sounds LMS-R 12in.wdr",
         "sidecar": "sources/matt/TC Sounds LMS-R 12in_meta.yml",
         "url": "https://www.avsforum.com/posts/55004700/"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
       },
       "parameters": {
         "qms": {

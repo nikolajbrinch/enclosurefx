@@ -2,16 +2,79 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "TC Sounds",
-  "model": "LMS Ultra 5400",
-  "aliases": [],
+  "model": "LMS-Ultra 5400",
+  "aliases": [
+    "LMS Ultra 5400"
+  ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualsdir.com/manuals/400981/tc-sounds-lms-ultra-5400-18.html?page=2",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.78",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.6"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.325"
+        },
+        "vas": {
+          "value": "240",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1194.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "33.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "501",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "26.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "Sd is calculated from the stated effective diameter of 390 mm. The sheet also gives 38.1 mm at 70 % Bl."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -90,7 +153,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Xmax 38 against 33.7."
     }
   ],
   "rejected": []
