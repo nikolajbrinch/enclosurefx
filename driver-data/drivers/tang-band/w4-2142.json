@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W4-2142",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://tb-speaker.com/uploads/editor/files/W4-2142%20datasheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "60",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.022",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.20"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "6.41",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "57",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "4.61",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.41",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

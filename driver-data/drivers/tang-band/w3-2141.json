@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tang Band",
+  "model": "W3-2141",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.tb-speaker.com/uploads/files/3f6d8454c5797c9abef00c12c6cf5a0d.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "75",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.020",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.51"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "3.30",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "32",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "1.996",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.64",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
