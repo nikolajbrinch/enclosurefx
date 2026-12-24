@@ -1,0 +1,78 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tectonic Elements",
+  "model": "TEBM65C20F-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0844632098789",
+      "url": "https://www.soundimports.eu/en/tectonic-elements-tebm65c20f-8.html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/297-2156--tectonic-tebm65c20f-8-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "104",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.05",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.65"
+        },
+        "qes": {
+          "value": "1.11"
+        },
+        "qts": {
+          "value": "0.95"
+        },
+        "vas": {
+          "value": "1.01",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "37.2",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "5.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet gives only a maximum coil excursion of 10 mm peak to peak, so Xmax is left out. The stated Vas does not follow from Fs, Mms and Sd, which give 0.82 l."
+    }
+  ],
+  "rejected": []
+}

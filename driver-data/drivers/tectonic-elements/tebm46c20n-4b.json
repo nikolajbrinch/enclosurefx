@@ -1,0 +1,78 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Tectonic Elements",
+  "model": "TEBM46C20N-4B",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848864018782",
+      "url": "https://www.soundimports.eu/en/tectonic-electronics-tebm46c20n-4b.html?id=229531135",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/297-2157--tectonic-temb46c20n-4b-2-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "170",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.94",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.03",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "15.16"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "0.32",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "19.6",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "2.26",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.49",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet gives only a maximum coil excursion of 8 mm peak to peak, so Xmax is left out. The stated Vas does not follow from Fs, Mms and Sd, which give 0.21 l."
+    }
+  ],
+  "rejected": []
+}
