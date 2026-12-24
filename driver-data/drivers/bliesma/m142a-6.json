@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "BlieSMa",
+  "model": "M142A-6",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.bliesma.de/Datasheet%20M142A-6.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "65",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.03",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.3"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "24.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "180.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.85",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax is half of the stated linear excursion of 3.7 mm peak to peak."
+    }
+  ],
+  "rejected": []
+}
