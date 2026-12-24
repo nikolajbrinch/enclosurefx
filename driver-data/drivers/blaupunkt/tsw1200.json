@@ -8,10 +8,51 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.diyaudio.com/community/threads/filters-which-one-to-use.82331/",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.69",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.06"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.347"
+        },
+        "vas": {
+          "value": "118.31",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "5.59",
+          "unit": "mm"
+        }
+      },
+      "note": "Vas is stated as 4.178 cubic feet and Xmax as 0.22 inches."
+    },
     {
       "id": "winisd",
       "kind": "database",
