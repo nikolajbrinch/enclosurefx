@@ -5,13 +5,54 @@
   "model": "Eminator 2515",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://reverb.com/item/2053874-eminence-eminator-2515",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.73",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.73",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.49",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.72"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "274.84",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "matt",
       "kind": "database",

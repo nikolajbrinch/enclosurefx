@@ -8,10 +8,51 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.guitarcenter.com/Eminence/Kappalite-3015LF-Replacement-PA-Speaker.gc",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.31",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.92",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.82"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "158.8",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -93,5 +134,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Older edition of the KappaLITE 3015LF."
 }

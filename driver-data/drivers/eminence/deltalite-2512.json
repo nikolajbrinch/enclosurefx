@@ -2,16 +2,38 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "DeltaLite 2512",
-  "aliases": [],
+  "model": "Deltalite 2512",
+  "aliases": [
+    "DeltaLite 2512"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.usspeaker.com/delta%20lite2512-1.htm",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "vas": {
+          "value": "154.52",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

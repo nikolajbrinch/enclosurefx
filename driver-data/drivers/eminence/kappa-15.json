@@ -8,10 +8,44 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.velleman.eu/products/view/eminence-lautsprecher-kappa-15-15-450wrms-8-ohm-emnkappa15/?id=346617&country=be&lang=de",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.21",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.05",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.60"
+        },
+        "qes": {
+          "value": "0.31"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -189,5 +223,6 @@
       "note": "The file is named Kappa 15 but says Kappa 12 inside. The cone area belongs to the 15 inch driver."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Older edition of the Kappa-15A."
 }

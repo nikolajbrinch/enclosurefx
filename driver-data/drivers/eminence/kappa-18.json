@@ -8,10 +8,59 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://usspeaker.com/Kappa-18-1.htm",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.82",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.98",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.84"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "475.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1140.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.8",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

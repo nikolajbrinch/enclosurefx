@@ -2,16 +2,46 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "DeltaLite 2510",
-  "aliases": [],
+  "model": "Deltalite 2510",
+  "aliases": [
+    "DeltaLite 2510"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.usspeaker.com/delta%20lite2510-1.htm",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41.17",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.47",
+          "unit": "ohm"
+        },
+        "xmax": {
+          "value": "3.9",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
