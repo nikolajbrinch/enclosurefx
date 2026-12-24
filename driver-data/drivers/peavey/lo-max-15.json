@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "Lo Max 15",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "00560290",
+      "url": "https://assets.peavey.com/literature/specs/116622_7096.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://assets.peavey.com/literature/specs/116622_7096.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.40",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.75",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.00"
+        },
+        "qes": {
+          "value": "0.364"
+        },
+        "qts": {
+          "value": "0.385"
+        },
+        "vas": {
+          "value": "124.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "890",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "146.00",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23.40",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

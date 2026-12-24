@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "Black Widow 1505KA-8DT",
+  "aliases": [
+    "1505KA-8DT"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://assets.peavey.com/literature/specs/116628_13614.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.23",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.28",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.60"
+        },
+        "qes": {
+          "value": "0.367"
+        },
+        "qts": {
+          "value": "0.350"
+        },
+        "vas": {
+          "value": "143.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "840",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "68.50",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.70",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

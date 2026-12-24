@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "1808-4 SPS BWX",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "00560640",
+      "url": "https://assets.peavey.com/literature/specs/116654_13592.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://assets.peavey.com/literature/specs/116654_13592.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.9",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.47",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.16",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.22"
+        },
+        "qes": {
+          "value": "0.509"
+        },
+        "qts": {
+          "value": "0.485"
+        },
+        "vas": {
+          "value": "311.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1240",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "116.60",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.94",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

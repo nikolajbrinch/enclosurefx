@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "Black Widow 1203-4",
+  "aliases": [
+    "1203-4"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://assets.peavey.com/literature/specs/116628_13614.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.20",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.32",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.33"
+        },
+        "qes": {
+          "value": "0.210"
+        },
+        "qts": {
+          "value": "0.204"
+        },
+        "vas": {
+          "value": "82.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "520",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.44",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "49.60",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.43",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

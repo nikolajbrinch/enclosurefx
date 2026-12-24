@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "1508-8 CUCP Pro Rider",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://assets.peavey.com/literature/manuals/proRider.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.50",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.782"
+        },
+        "qes": {
+          "value": "0.241"
+        },
+        "qts": {
+          "value": "0.235"
+        },
+        "vas": {
+          "value": "208.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "840",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "100.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}

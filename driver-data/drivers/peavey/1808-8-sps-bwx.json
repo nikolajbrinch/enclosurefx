@@ -1,0 +1,78 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "1808-8 SPS BWX",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "00560580",
+      "url": "https://peavey.com/wp-content/uploads/2023/10/Transducer-Cat-2019.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://peavey.com/wp-content/uploads/2023/10/Transducer-Cat-2019.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.71",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.55"
+        },
+        "qes": {
+          "value": "0.637"
+        },
+        "qts": {
+          "value": "0.587"
+        },
+        "vas": {
+          "value": "368.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1240",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "106.70",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.26",
+          "unit": "Tm"
+        }
+      },
+      "note": "The separate BWX sheet states Fs 34.4 Hz, which does not follow from its other values. Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}

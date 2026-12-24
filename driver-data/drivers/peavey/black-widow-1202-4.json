@@ -1,0 +1,60 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "Black Widow 1202-4",
+  "aliases": [
+    "1202-4"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://peavey.com/blogs/tech-notes/black-widow-super-structure",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "47.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "8.2"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "100",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "2.6",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}

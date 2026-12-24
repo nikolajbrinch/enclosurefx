@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "Pro 15",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://peavey.com/product/pro-15/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.00",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.74",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.58"
+        },
+        "qes": {
+          "value": "0.482"
+        },
+        "qts": {
+          "value": "0.425"
+        },
+        "vas": {
+          "value": "331.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "860",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "66.50",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.35",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

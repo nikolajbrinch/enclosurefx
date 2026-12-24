@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "Sheffield Pro 1200+",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "00577900",
+      "url": "https://assets.peavey.com/category/manuals/720_17513.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://peavey.com/product/sheffield-pro-1200/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "53.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.21",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.33",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.75"
+        },
+        "qes": {
+          "value": "0.451"
+        },
+        "qts": {
+          "value": "0.423"
+        },
+        "vas": {
+          "value": "70.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "520",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "49.96",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.89",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

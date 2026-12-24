@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "1808-8 HE BWX",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "00560620",
+      "url": "https://assets.peavey.com/literature/specs/116654_13592.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://assets.peavey.com/literature/specs/116654_13592.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39.9",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.10",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.32",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.95"
+        },
+        "qes": {
+          "value": "0.497"
+        },
+        "qts": {
+          "value": "0.473"
+        },
+        "vas": {
+          "value": "281.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1240",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "122.60",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.77",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

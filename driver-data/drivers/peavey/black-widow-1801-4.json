@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "Black Widow 1801-4",
+  "aliases": [
+    "1801-4"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://assets.peavey.com/literature/specs/116628_13614.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.72",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.20",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.19"
+        },
+        "qes": {
+          "value": "0.474"
+        },
+        "qts": {
+          "value": "0.448"
+        },
+        "vas": {
+          "value": "335.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1240",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "117.80",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.72",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

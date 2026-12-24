@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "1208-8 SPS BWX",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "00560760",
+      "url": "https://assets.peavey.com/literature/specs/116642_13778.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://assets.peavey.com/literature/specs/116642_13778.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "56.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.43",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.36",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.51"
+        },
+        "qes": {
+          "value": "0.448"
+        },
+        "qts": {
+          "value": "0.428"
+        },
+        "vas": {
+          "value": "54.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "520",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "50.70",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.13",
+          "unit": "Tm"
+        }
+      },
+      "note": "The stated Fs does not follow from the moving mass and compliance, which give about 59.3 Hz."
+    }
+  ],
+  "rejected": []
+}

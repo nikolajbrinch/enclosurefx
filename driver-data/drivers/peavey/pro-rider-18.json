@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "Pro Rider 18",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "00560440",
+      "url": "https://peavey.com/product/18-pro-rider/",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://peavey.com/product/18-pro-rider/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.60",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.41",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.14"
+        },
+        "qes": {
+          "value": "0.579"
+        },
+        "qts": {
+          "value": "0.551"
+        },
+        "vas": {
+          "value": "296.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1260",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "142.60",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.90",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

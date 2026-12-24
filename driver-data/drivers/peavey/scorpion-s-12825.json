@@ -1,0 +1,83 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "Scorpion S-12825",
+  "aliases": [
+    "S-12825"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "00013750",
+      "url": "https://assets.peavey.com/literature/specs/1153_26350.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://assets.peavey.com/literature/specs/1153_26350.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "59.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.34",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.30",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.25"
+        },
+        "qes": {
+          "value": "0.691"
+        },
+        "qts": {
+          "value": "0.611"
+        },
+        "vas": {
+          "value": "66.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "500",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "38.30",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.51",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

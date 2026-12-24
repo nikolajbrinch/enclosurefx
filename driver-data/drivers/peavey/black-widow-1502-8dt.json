@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "Black Widow 1502-8DT",
+  "aliases": [
+    "1502-8DT"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://assets.peavey.com/literature/specs/116628_13614.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "47.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.83",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.32",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.23"
+        },
+        "qes": {
+          "value": "0.346"
+        },
+        "qts": {
+          "value": "0.325"
+        },
+        "vas": {
+          "value": "162.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "840",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "68.40",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.13",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

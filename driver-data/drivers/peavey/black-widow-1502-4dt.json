@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "Black Widow 1502-4DT",
+  "aliases": [
+    "1502-4DT"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://assets.peavey.com/literature/specs/116628_13614.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.66",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.17",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.69"
+        },
+        "qes": {
+          "value": "0.396"
+        },
+        "qts": {
+          "value": "0.373"
+        },
+        "vas": {
+          "value": "179.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "840",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "65.90",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.32",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

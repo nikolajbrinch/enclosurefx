@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "1808-8 CU BWX",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "00560660",
+      "url": "https://assets.peavey.com/literature/specs/116654_13592.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://assets.peavey.com/literature/specs/116654_13592.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.93",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.66",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.93"
+        },
+        "qes": {
+          "value": "0.350"
+        },
+        "qts": {
+          "value": "0.338"
+        },
+        "vas": {
+          "value": "312.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1240",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "143.20",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23.12",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

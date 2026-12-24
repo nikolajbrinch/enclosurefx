@@ -1,0 +1,78 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "Pro 18",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "00497090",
+      "url": "https://assets.peavey.com/category/manuals/720_17513.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://peavey.com/product/pro-18-woofer-8-ohm-speaker/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.30",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.96",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.29"
+        },
+        "qes": {
+          "value": "0.391"
+        },
+        "qts": {
+          "value": "0.375"
+        },
+        "sd": {
+          "value": "1260",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "239.01",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.10",
+          "unit": "Tm"
+        }
+      },
+      "note": "The stated Vas of 365.1 l does not follow from Cms and Sd, which give about 266 l, so it is left out."
+    }
+  ],
+  "rejected": []
+}

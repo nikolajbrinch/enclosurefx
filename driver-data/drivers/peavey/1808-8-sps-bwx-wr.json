@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "1808-8 SPS BWX WR",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "03609660",
+      "url": "https://assets.peavey.com/literature/specs/118460_26303.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://assets.peavey.com/literature/specs/118460_26303.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.27",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.61",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.76"
+        },
+        "qes": {
+          "value": "0.865"
+        },
+        "qts": {
+          "value": "0.794"
+        },
+        "vas": {
+          "value": "200.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1340",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "149.21",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.16",
+          "unit": "Tm"
+        }
+      },
+      "note": "The stated Fs does not follow from the moving mass and compliance, which give about 46.4 Hz."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peavey",
+  "model": "1208-4 SPS BWX",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "00560780",
+      "url": "https://assets.peavey.com/literature/specs/116642_13778.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://assets.peavey.com/literature/specs/116642_13778.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.47",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.19",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.09"
+        },
+        "qes": {
+          "value": "0.311"
+        },
+        "qts": {
+          "value": "0.298"
+        },
+        "vas": {
+          "value": "66.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "520",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "47.90",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.09",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
