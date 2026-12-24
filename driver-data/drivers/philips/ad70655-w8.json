@@ -2,13 +2,15 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Philips",
-  "model": "AD70655-W8",
-  "aliases": [],
+  "model": "AD70655/W8",
+  "aliases": [
+    "AD70655-W8"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "winisd",
   "datasets": [
@@ -91,5 +93,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found."
 }
