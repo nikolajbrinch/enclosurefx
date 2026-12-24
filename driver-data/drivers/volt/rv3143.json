@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Volt Loudspeakers",
+  "model": "RV3143",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://voltloudspeakers.co.uk/speaker/rv3143-12inch/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.35"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "86",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "479",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "76",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18",
+          "unit": "Tm"
+        }
+      },
+      "note": "Vas, Fs and Q are from the Thiele-Small table; Mms and Bl from the specification list on the same page."
+    }
+  ],
+  "rejected": []
+}

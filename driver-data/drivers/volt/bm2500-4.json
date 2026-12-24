@@ -1,0 +1,76 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Volt Loudspeakers",
+  "model": "BM2500.4",
+  "aliases": [
+    "BM25004"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://voltloudspeakers.co.uk/loudspeakers/bm25004-10/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.9",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.43"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "37",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "337",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "54",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "Vas, Fs and Q are from the Thiele-Small table; Mms and Bl from the specification list on the same page."
+    }
+  ],
+  "rejected": []
+}
