@@ -11,10 +11,42 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "matt-measurement",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.youtube.com/watch?v=PR6z8ds3E-I",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "74",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.53",
+          "unit": "mH"
+        },
+        "vas": {
+          "value": "7.93",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Copied from the Parts Express listing. Vas is stated as 0.28 cubic feet."
+    },
     {
       "id": "matt-measurement",
       "kind": "measurement",
