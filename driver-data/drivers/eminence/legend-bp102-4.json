@@ -2,18 +2,62 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "LEGEND BP102-4",
+  "model": "Legend BP102-4",
   "aliases": [
-    "Legend BP102-4"
+    "LEGEND BP102-4"
   ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "101467-U",
+      "url": "https://en.toutlehautparleur.com/guitare-speaker-eminence-legend-bp102-4-ohm-10-inch.html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/guitare-speaker-eminence-legend-bp102-4-ohm-10-inch.html",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "h": {
+          "value": "35"
+        },
+        "t": {
+          "value": "0.68"
+        },
+        "p": {
+          "value": "10.61"
+        },
+        "s": {
+          "value": "0.4"
+        },
+        ":": {
+          "value": "0.38"
+        },
+        "/": {
+          "value": "344.9"
+        },
+        "w": {
+          "value": "7.1"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
