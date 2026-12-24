@@ -5,13 +5,70 @@
   "model": "S15L72",
   "aliases": [],
   "nominalImpedance": {
-    "value": "2",
+    "value": "1",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualsdir.com/manuals/161668/kicker-l7.html?page=32",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.6",
+          "unit": "Hz"
+        },
+        "le": {
+          "value": "4.75",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "12.452"
+        },
+        "qes": {
+          "value": "0.519"
+        },
+        "qts": {
+          "value": "0.498"
+        },
+        "vas": {
+          "value": "129.559",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1056",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "16.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "384.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.348",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page. The stated Vas of 129.6 l does not follow from Fs, Mms and Sd, which give about 204 l."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -24,7 +81,7 @@
       },
       "voiceCoils": {
         "count": 2,
-        "wiring": null
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {

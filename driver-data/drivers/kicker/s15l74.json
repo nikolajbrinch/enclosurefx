@@ -8,10 +8,67 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualsdir.com/manuals/161668/kicker-l7.html?page=32",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.9",
+          "unit": "Hz"
+        },
+        "le": {
+          "value": "7.34",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.652"
+        },
+        "qes": {
+          "value": "0.549"
+        },
+        "qts": {
+          "value": "0.524"
+        },
+        "vas": {
+          "value": "213.232",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1056",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "16.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "357.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.493",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -24,7 +81,7 @@
       },
       "voiceCoils": {
         "count": 2,
-        "wiring": null
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {

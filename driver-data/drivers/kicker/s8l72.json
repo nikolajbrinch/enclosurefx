@@ -5,13 +5,66 @@
   "model": "S8L72",
   "aliases": [],
   "nominalImpedance": {
-    "value": "2",
+    "value": "1",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualsdir.com/manuals/161668/kicker-l7.html?page=32",
+        "retrieved": "2026-12-23"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.0",
+          "unit": "Hz"
+        },
+        "le": {
+          "value": "3.18",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.262"
+        },
+        "qes": {
+          "value": "0.506"
+        },
+        "qts": {
+          "value": "0.479"
+        },
+        "vas": {
+          "value": "14.762",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "273",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "125.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.066",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -24,7 +77,7 @@
       },
       "voiceCoils": {
         "count": 2,
-        "wiring": null
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {
