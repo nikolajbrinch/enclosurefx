@@ -2,13 +2,59 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Jordan (EAD)",
-  "model": "jx92s",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "JX92S",
+  "aliases": [
+    "jx92s"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://cdn.abicart.com/shop/17596/art98/5057998-970e45-Jordan_JX92S_Acrobat4.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "51.0",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.1"
+        },
+        "qes": {
+          "value": "0.76"
+        },
+        "qts": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "12",
+          "unit": "l"
+        },
+        "bl": {
+          "value": "4.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -77,5 +123,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "An earlier sheet gives Fs 45 Hz, Qms 1.35, Qes 0.58 and Qts 0.40."
 }

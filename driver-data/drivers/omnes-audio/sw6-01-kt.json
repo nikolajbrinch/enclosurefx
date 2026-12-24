@@ -2,12 +2,16 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Omnes Audio",
-  "model": "SW6.01 KT",
+  "model": "SW 6.01 KT",
   "aliases": [
-    "SW6.01_KT"
+    "SW6.01_KT",
+    "SW6.01 KT"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -85,5 +89,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found."
 }
