@@ -3,12 +3,66 @@
   "version": 1,
   "manufacturer": "Klipsch",
   "model": "KP-1543",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "aliases": [
+    "K-43-KP"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://community.klipsch.com/topic/58826-k-43/",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.314"
+        },
+        "qes": {
+          "value": "0.333"
+        },
+        "qts": {
+          "value": "0.314"
+        },
+        "vas": {
+          "value": "198.474",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "890",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.37",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "15.94",
+          "unit": "Tm"
+        }
+      },
+      "note": "Listed for the K-43-KP. Xmax is stated as 0.29 inches."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -82,8 +136,10 @@
         "Size [in]": "10",
         "USPL [dB]": "100.3",
         "BL²/Re": "11.45"
-      }
+      },
+      "note": "Differs from the published values: Sd 350.5 against 890, Xmax 3.7 against 7.37, Bl 6.24 against 15.94."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The VituixCAD entry has the same Fs, Re, Q and Vas but a much too small Sd, and therefore a wrong Mms and Bl. The nominal impedance is taken from the Re of 3.4 ohm."
 }
