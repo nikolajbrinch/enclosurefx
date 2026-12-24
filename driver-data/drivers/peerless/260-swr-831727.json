@@ -25,19 +25,25 @@
         "retrieved": "2026-12-24"
       },
       "parameters": {
-        "h": {
-          "value": "22.3"
+        "fs": {
+          "value": "22.3",
+          "unit": "Hz"
         },
-        "t": {
-          "value": "3.3"
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
         },
-        "p": {
+        "le": {
+          "value": "3.3",
+          "unit": "mH"
+        },
+        "qms": {
           "value": "2.62"
         },
-        "s": {
+        "qes": {
           "value": "0.38"
         },
-        ":": {
+        "qts": {
           "value": "0.34"
         }
       },
@@ -117,7 +123,8 @@
         "Size [in]": "10",
         "USPL [dB]": "88.9",
         "BL²/Re": "18.52"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.4 against 0.38."
     }
   ],
   "rejected": []

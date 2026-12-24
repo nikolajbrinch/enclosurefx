@@ -35,26 +35,42 @@
         "retrieved": "2026-12-24"
       },
       "parameters": {
-        "h": {
-          "value": "28.2"
+        "fs": {
+          "value": "28.2",
+          "unit": "Hz"
         },
-        "t": {
-          "value": "2.6"
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
         },
-        "p": {
+        "le": {
+          "value": "2.6",
+          "unit": "mH"
+        },
+        "qms": {
           "value": "3.50"
         },
-        "s": {
+        "qes": {
           "value": "0.29"
         },
-        ":": {
+        "qts": {
           "value": "0.27"
         },
-        "/": {
-          "value": "235"
+        "vas": {
+          "value": "79.7",
+          "unit": "l"
         },
-        "w": {
-          "value": "10.4"
+        "sd": {
+          "value": "235",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "30.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.4",
+          "unit": "Tm"
         }
       }
     },
@@ -143,7 +159,8 @@
         "Vcd": "0.033",
         "DVol": "0.000845937931167592",
         "ParState": "CEECEENNECNCECCCEECCNCCEEECCCNNNCCCCCCEEEEEEECNCC"
-      }
+      },
+      "note": "Differs from the published values: Mms 32.4 against 30.5."
     }
   ],
   "rejected": []
