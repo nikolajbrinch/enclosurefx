@@ -5,13 +5,60 @@
   "model": "10PR-8",
   "aliases": [],
   "nominalImpedance": {
-    "value": "12",
+    "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "matt",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/GRS-10PR-8-10-Poly-Cone-Rubber-Surround-Woofer-292-421",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.68"
+        },
+        "qes": {
+          "value": "1.32"
+        },
+        "qts": {
+          "value": "0.97"
+        },
+        "vas": {
+          "value": "57.20",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "45.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Vas is stated as 2.02 cubic feet."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -89,8 +136,10 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CEECEENNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Fs 37 against 40, Qes 1.5 against 1.32, Qms 4.8 against 3.68, Vas 60.8812 against 57.2."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The dealer page gives Fs 40 Hz and Qes 1.32, so the stored values are not confirmed."
 }

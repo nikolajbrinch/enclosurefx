@@ -8,13 +8,70 @@
     "8PF-8 #2"
   ],
   "nominalImpedance": {
-    "value": "12",
+    "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0844632088476",
+      "url": "https://www.parts-express.com/GRS-8PF-8-8-Paper-Cone-Foam-Surround-Woofer-292-408",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/GRS-8PF-8-8-Paper-Cone-Foam-Surround-Woofer-292-408",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "51",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.59",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.11",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.58"
+        },
+        "qes": {
+          "value": "1.17"
+        },
+        "qts": {
+          "value": "0.93"
+        },
+        "vas": {
+          "value": "26.90",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "215.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Vas is stated as 0.95 cubic feet."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -171,7 +228,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CEECEENNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Qes 1.45 against 1.17, Vas 21.5208 against 26.9."
     },
     {
       "id": "matt-measurement",
@@ -410,7 +468,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CEECEENNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Re 3.86 against 7.59, Qms 4.22 against 4.58."
     }
   ],
   "rejected": [],

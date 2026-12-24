@@ -5,13 +5,52 @@
   "model": "12PF-8",
   "aliases": [],
   "nominalImpedance": {
-    "value": "12",
+    "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
   "default": "matt",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/GRS-12PF-8-12-Paper-Cone-Foam-Surround-Woofer-292-412?quantity=1",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.49"
+        },
+        "qes": {
+          "value": "2.76"
+        },
+        "qts": {
+          "value": "1.93"
+        },
+        "vas": {
+          "value": "112.42",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Vas is stated as 3.97 cubic feet."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -85,8 +124,10 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CEECENNNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Fs 35 against 38, Qes 2.08 against 2.76, Qms 5.97 against 6.49, Vas 149.513 against 112.42."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The dealer page gives Fs 38 Hz, Qts 1.93 and Vas 112 l, so the stored values are not confirmed. The published set lacks Bl and is kept beside it."
 }

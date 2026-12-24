@@ -5,13 +5,69 @@
   "model": "12SW-4",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/GRS%20Spec%20Sheets/292-484--grs-12sw-4-spec-sheet.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.01"
+        },
+        "qes": {
+          "value": "1.02"
+        },
+        "qts": {
+          "value": "0.82"
+        },
+        "vas": {
+          "value": "69.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "501.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "124.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -89,7 +145,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CEECEENNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Fs 29.6 against 32, Qes 1.27 against 1.02, Qms 4.51 against 4.01, Vas 90.0475 against 69.2."
     }
   ],
   "rejected": []
