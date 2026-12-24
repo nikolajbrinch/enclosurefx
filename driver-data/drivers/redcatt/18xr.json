@@ -1,0 +1,78 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "18XR",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-18-001-4R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-18-001-4r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-18-001-4r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20.32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.30",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.826",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "15.50"
+        },
+        "qes": {
+          "value": "0.259"
+        },
+        "qts": {
+          "value": "0.255"
+        },
+        "vas": {
+          "value": "336.45",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1256.64",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "407.53",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.75",
+          "unit": "Tm"
+        }
+      },
+      "note": "An older page for the order code 18XRX4-304B gives Fs 21 Hz, Qes 0.36, Vas 300 l and Bl 22.2 Tm."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "181XR",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-18-007-4R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-18-007-4r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-18-007-4r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.30",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.300",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "13.20"
+        },
+        "qes": {
+          "value": "0.240"
+        },
+        "qts": {
+          "value": "0.230"
+        },
+        "vas": {
+          "value": "195.00",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1256.60",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "306.00",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "28.30",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

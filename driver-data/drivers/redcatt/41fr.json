@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "41FR",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-4-003-8R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-4-003-8r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-4-003-8r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "134.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.60",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.090",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.60"
+        },
+        "qes": {
+          "value": "0.810"
+        },
+        "qts": {
+          "value": "0.750"
+        },
+        "vas": {
+          "value": "1.30",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "50.30",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "3.80",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.78",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

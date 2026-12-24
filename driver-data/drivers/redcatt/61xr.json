@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "61XR",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-6-006-4R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-6-006-4r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-6-006-4r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "64.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.10",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.060",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.88"
+        },
+        "qes": {
+          "value": "0.960"
+        },
+        "qts": {
+          "value": "0.720"
+        },
+        "vas": {
+          "value": "8.60",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132.70",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "17.30",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.77",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

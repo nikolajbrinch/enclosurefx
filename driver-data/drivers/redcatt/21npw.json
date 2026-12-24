@@ -1,0 +1,62 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "21NPW",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/21npw.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "12"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "168",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1665",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "480",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "32",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

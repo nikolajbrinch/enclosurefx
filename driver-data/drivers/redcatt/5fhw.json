@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "5FHW",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-5-005-4R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-5-005-4r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-5-005-4r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.20",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.660",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.94"
+        },
+        "qes": {
+          "value": "0.380"
+        },
+        "qts": {
+          "value": "0.350"
+        },
+        "vas": {
+          "value": "6.55",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "86.60",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "15.80",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.55",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

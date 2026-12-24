@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "12XR",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-12-043-8R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-12-043-8r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-12-043-8r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.70",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.240",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.50"
+        },
+        "qes": {
+          "value": "0.730"
+        },
+        "qts": {
+          "value": "0.680"
+        },
+        "vas": {
+          "value": "89.70",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "531.00",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "88.30",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.30",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

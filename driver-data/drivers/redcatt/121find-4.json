@@ -1,0 +1,79 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "121FIND",
+  "aliases": [
+    "121FINDX4"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-12-012-4R-B2-C0001",
+      "url": "https://www.redcatt.net/index.php/products/dr-12-012-4r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/index.php/products/dr-12-012-4r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "59.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.10",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.320",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.34"
+        },
+        "qes": {
+          "value": "0.560"
+        },
+        "qts": {
+          "value": "0.520"
+        },
+        "vas": {
+          "value": "59.10",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "531.00",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "49.10",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.20",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

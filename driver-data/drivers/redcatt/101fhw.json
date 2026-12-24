@@ -1,0 +1,83 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "101FHW",
+  "aliases": [
+    "101FHWX8"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-10-006-8R-B2-C0001",
+      "url": "https://redcatt.net/101fhw.html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://redcatt.net/101fhw.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.80",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.630",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.76"
+        },
+        "qes": {
+          "value": "0.430"
+        },
+        "qts": {
+          "value": "0.340"
+        },
+        "vas": {
+          "value": "73.30",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "363.00",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.15",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "100.20",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.60",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "81XR",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-8-012-8R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-8-012-8r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-8-012-8r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "73.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.50",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.190",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.47"
+        },
+        "qes": {
+          "value": "0.370"
+        },
+        "qts": {
+          "value": "0.300"
+        },
+        "vas": {
+          "value": "7.20",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "201.00",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.35",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "38.00",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.00",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
