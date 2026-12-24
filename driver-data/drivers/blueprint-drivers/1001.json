@@ -8,10 +8,63 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://diyaudio.com/forums/subwoofers/77405-ts-blueprint-1001-driver.html",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.20",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.17"
+        },
+        "qes": {
+          "value": "0.40"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "69.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "310",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "16.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "103",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax is stated as 33 mm peak to peak."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -92,8 +145,10 @@
         "Mpow": "7.06597",
         "c": "343.68",
         "roo": "1.20095"
-      }
+      },
+      "note": "Differs from the published values: Fs 18.78 against 21.8, Qes 0.285 against 0.4, Qms 3.71 against 4.17, Vas 80.39 against 69.5, Xmax 12 against 16.5, Mms 120.6 against 103, Bl 12.64 against 10.6."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "An owner reports that the manufacturer changed the values a few times. The WinISD values are probably another edition."
 }

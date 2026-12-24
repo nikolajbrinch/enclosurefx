@@ -5,13 +5,62 @@
   "model": "1803",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://htguide.com/forum/forum/mission-possible-diy/3277-comparing-the-new-18-drivers-the-adire-maelstrom-and-the-blueprint-1803?3189-Comparing-the-new-18-drivers-the-Adire-Maelstrom-and-the-BluePrint-1803=",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.0",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.22"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "279.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1217",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "22.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "300",
+          "unit": "g"
+        }
+      },
+      "note": "Xmax is stated as 45 mm peak to peak. Another listing gives 51.9 mm."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -92,7 +141,8 @@
         "Mpow": "11.24253",
         "c": "343.68",
         "roo": "1.20095"
-      }
+      },
+      "note": "Differs from the published values: Xmax 25.9 against 22.5."
     }
   ],
   "rejected": []
