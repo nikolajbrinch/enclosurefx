@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eton",
+  "model": "5-312/C8/25 HEX",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "1.1354.02",
+      "url": "http://www.madisound.com/library/stacks/Eton2017Catalog.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://www.madisound.com/library/stacks/Eton2017Catalog.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "54",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.45",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.56"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "8.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "80",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "9.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "Fs is the resonance given for the Thiele-Small set, not the lower one measured at 1 W. Xmax is the electrical value."
+    }
+  ],
+  "rejected": []
+}

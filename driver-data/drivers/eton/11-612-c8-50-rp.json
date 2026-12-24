@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eton",
+  "model": "11-612/C8/50 RP",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "1.2481.05",
+      "url": "http://www.madisound.com/library/stacks/Eton2017Catalog.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://www.madisound.com/library/stacks/Eton2017Catalog.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.03",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.87"
+        },
+        "qes": {
+          "value": "0.30"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "152",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "366",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "54",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "Fs is the resonance given for the Thiele-Small set, not the lower one measured at 1 W. Xmax is the electrical value."
+    }
+  ],
+  "rejected": []
+}

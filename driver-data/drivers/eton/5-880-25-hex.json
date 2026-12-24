@@ -2,13 +2,67 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eton",
-  "model": "5-880-25HEX",
-  "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "model": "5-880/25 HEX",
+  "aliases": [
+    "5-880-25HEX"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.yumpu.com/de/document/view/19536695/5-880-25-hex-eton-gmbh",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "58",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.44"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.40"
+        },
+        "vas": {
+          "value": "7.49",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "80",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "8.87",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.64",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -81,8 +135,10 @@
         "USPL [dB]": "86.7",
         "BL²/Re": "6.68",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Fs 54 against 58."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Eton states Fs 58 Hz, which also follows from the moving mass and compliance. VituixCAD has 54 Hz."
 }
