@@ -1,0 +1,72 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Volt Loudspeakers",
+  "model": "SB220.1",
+  "aliases": [
+    "SB2201"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://voltloudspeakers.co.uk/wp-content/uploads/SB2201_v2.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.8",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.94"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "sd": {
+          "value": "227",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "50.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.72",
+          "unit": "Tm"
+        },
+        "cms": {
+          "value": "0.58",
+          "unit": "mm/N"
+        }
+      },
+      "note": "The stated Qes does not follow from Fs, Mms, Re and Bl, which give 0.43."
+    }
+  ],
+  "rejected": []
+}
