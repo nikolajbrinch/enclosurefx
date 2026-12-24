@@ -4,11 +4,59 @@
   "manufacturer": "Creative Sound Solutions",
   "model": "SDX12 XBL2",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.css-audio.com/online-store/CSS-SDX12-12-XBL%5E2-Subwoofer-p110031759",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.962"
+        },
+        "qes": {
+          "value": "0.414"
+        },
+        "qts": {
+          "value": "0.374"
+        },
+        "vas": {
+          "value": "67.5",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "28",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "275.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Xmax is half of the stated 56 mm peak to peak."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -85,8 +133,10 @@
         "USPL [dB]": "87.4",
         "BL²/Re": "91.5",
         "Updated": "2017-06-09/Damian Demendecki"
-      }
+      },
+      "note": "Differs from the published values: Xmax 14 against 28."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The manufacturer states an Xmax of 28 mm; the VituixCAD entry has 14 mm."
 }
