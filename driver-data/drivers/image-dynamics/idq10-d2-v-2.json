@@ -5,13 +5,58 @@
   "model": "IDQ10 D2 V.2",
   "aliases": [],
   "nominalImpedance": {
-    "value": "2",
+    "value": "1",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.clublexus.com/forums/lexus-audio-video-security-and-electronics/196077-recommended-amp-for-image-dynamics.html",
+        "retrieved": "2026-12-24"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "0.925",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.77"
+        },
+        "qes": {
+          "value": "0.345"
+        },
+        "qts": {
+          "value": "0.322"
+        },
+        "vas": {
+          "value": "64.0",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "13.2",
+          "unit": "mm"
+        }
+      },
+      "note": "Copied from the specifications in a forum post, with the coils in parallel (1 ohm). Vas is converted from 2.26 cubic feet."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -99,6 +144,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found. The manufacturer now documents only the V4 series."
+  "rejected": []
 }
