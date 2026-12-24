@@ -4,8 +4,11 @@
   "manufacturer": "Exodus Audio",
   "model": "Anarchy W06-017R-4",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -88,5 +91,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found. Fs, Le, Q and Vas are those of a measured 8 ohm sample, so the set mixes two versions."
 }

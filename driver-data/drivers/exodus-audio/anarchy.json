@@ -4,11 +4,71 @@
   "manufacturer": "Exodus Audio",
   "model": "Anarchy",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "measurement",
   "datasets": [
+    {
+      "id": "measurement",
+      "kind": "measurement",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://techtalk.parts-express.com/forum/tech-talk-forum/46457-exodus-anarchy-klippel-testing",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.9149",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4279",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.7737",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.5898"
+        },
+        "qes": {
+          "value": "0.4578"
+        },
+        "qts": {
+          "value": "0.4281"
+        },
+        "vas": {
+          "value": "10.6453",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "139.66",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "29.9557",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.1346",
+          "unit": "Tm"
+        }
+      },
+      "note": "A Klippel measurement of a sample."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -82,7 +142,8 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CEECENNNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Vas 9.61 against 10.6453, Sd 131 against 139.66, Xmax 12.5 against 11.6."
     }
   ],
   "rejected": []

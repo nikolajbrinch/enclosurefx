@@ -5,13 +5,55 @@
   "model": "W17RC38-04",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://diyaudio.com/forums/multi-way/146473-winisd-reduce-spl-time.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37.5",
+          "unit": "Hz"
+        },
+        "le": {
+          "value": "0.52",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.52"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "25.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "matt",
       "kind": "database",

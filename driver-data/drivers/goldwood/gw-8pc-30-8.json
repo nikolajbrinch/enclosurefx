@@ -4,8 +4,11 @@
   "manufacturer": "Goldwood",
   "model": "GW-8PC-30-8",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "matt",
   "datasets": [
@@ -90,5 +93,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No usable source for the values was found."
 }

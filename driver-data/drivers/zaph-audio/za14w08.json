@@ -4,11 +4,70 @@
   "manufacturer": "Zaph Audio",
   "model": "ZA14W08",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/store/manuals/ZA14W08.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "65.835",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.37",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.1318"
+        },
+        "qes": {
+          "value": "0.5584"
+        },
+        "qts": {
+          "value": "0.4425"
+        },
+        "vas": {
+          "value": "5.23",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "68",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "7.200",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.154",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
