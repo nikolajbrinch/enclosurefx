@@ -1,0 +1,81 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "18NPW",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-18-019-8R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-18-019-8r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-18-019-8r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.10",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.510",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.39"
+        },
+        "qes": {
+          "value": "0.280"
+        },
+        "qts": {
+          "value": "0.278"
+        },
+        "vas": {
+          "value": "211.50",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1257.00",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.85",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "199.40",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "27.30",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

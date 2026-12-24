@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "CX6F140F",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-6-010-8R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-6-010-8r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-6-010-8r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "121",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.45",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.73"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "4.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "141",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "10.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.27",
+          "unit": "Tm"
+        }
+      },
+      "note": "Values of the LF section."
+    }
+  ],
+  "rejected": []
+}

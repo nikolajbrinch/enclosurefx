@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "CX10F140F",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.redcatt.net/products/463.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "75",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.49",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.03"
+        },
+        "qes": {
+          "value": "0.75"
+        },
+        "qts": {
+          "value": "0.65"
+        },
+        "vas": {
+          "value": "24.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346.4",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "31.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.36",
+          "unit": "Tm"
+        }
+      },
+      "note": "Values of the LF section."
+    }
+  ],
+  "rejected": []
+}

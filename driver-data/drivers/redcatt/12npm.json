@@ -1,0 +1,69 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "12NPM",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://redcatt.net/12npm.html",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "49.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.70",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.650",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.95"
+        },
+        "qes": {
+          "value": "0.320"
+        },
+        "qts": {
+          "value": "0.310"
+        },
+        "vas": {
+          "value": "63.60",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "531.00",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "65.60",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.30",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

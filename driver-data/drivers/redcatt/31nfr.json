@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "31NFR",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-3-005-8R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-3-005-8r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-3-005-8r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "115.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.30",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.090",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "15.10"
+        },
+        "qes": {
+          "value": "0.940"
+        },
+        "qts": {
+          "value": "0.880"
+        },
+        "vas": {
+          "value": "0.85",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "28.30",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "2.50",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.50",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "15FIND",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-15-017-8R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-15-017-8r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-15-017-8r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.40",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.180",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.31"
+        },
+        "qes": {
+          "value": "0.370"
+        },
+        "qts": {
+          "value": "0.360"
+        },
+        "vas": {
+          "value": "96.40",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "881.00",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "159.60",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "24.60",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

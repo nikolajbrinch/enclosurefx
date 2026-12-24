@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "8FHM",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-8-017-4R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-8-017-4r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-8-017-4r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.60",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.460",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "12.90"
+        },
+        "qes": {
+          "value": "0.410"
+        },
+        "qts": {
+          "value": "0.390"
+        },
+        "vas": {
+          "value": "32.10",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "206.10",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "31.50",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.19",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

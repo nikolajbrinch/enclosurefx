@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "35FR-1",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-3.5-002-4R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-35-002-4r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-35-002-4r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "67.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.50",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.140",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.35"
+        },
+        "qes": {
+          "value": "0.370"
+        },
+        "qts": {
+          "value": "0.340"
+        },
+        "vas": {
+          "value": "1.60",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "38.50",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "7.50",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.46",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

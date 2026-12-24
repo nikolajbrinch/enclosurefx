@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "Twiggy10",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-10-025-4R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-10-025-4r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-10-025-4r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40.70",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.50",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.900",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "16.61"
+        },
+        "qes": {
+          "value": "0.330"
+        },
+        "qts": {
+          "value": "0.330"
+        },
+        "vas": {
+          "value": "14.57",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "305.42",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "138.30",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.24",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

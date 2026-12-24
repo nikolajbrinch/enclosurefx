@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "REDCATT",
+  "model": "5FR",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "DR-5-002-8R-B2-C0001",
+      "url": "https://www.redcatt.net/products/dr-5-002-8r-b2-c0001",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-5-002-8r-b2-c0001",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "92.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.60",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.280",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.40"
+        },
+        "qes": {
+          "value": "0.730"
+        },
+        "qts": {
+          "value": "0.690"
+        },
+        "vas": {
+          "value": "3.80",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "90.00",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "8.80",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.30",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
