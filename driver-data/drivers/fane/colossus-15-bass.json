@@ -6,11 +6,41 @@
   "aliases": [
     "Colossus 15 BASS"
   ],
-  "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://groups.google.com/g/rec.audio.tech/c/wv7ip1KrM8I/m/my-groups",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "122.0",
+          "unit": "l"
+        }
+      },
+      "note": "Reader-supplied driver list from 1995, where it is listed as Colossus 15 Bass. Vas is converted from 4.31 cubic feet."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -89,6 +119,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

@@ -4,11 +4,41 @@
   "manufacturer": "Fane",
   "model": "KP12-100",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://groups.google.com/g/rec.audio.tech/c/wv7ip1KrM8I/m/my-groups",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "67",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "58.0",
+          "unit": "l"
+        }
+      },
+      "note": "Reader-supplied driver list from 1995, where it is listed as Classic 12/100. Vas is converted from 2.05 cubic feet."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -78,9 +108,9 @@
         "Size [in]": "12",
         "USPL [dB]": "99.4",
         "BL²/Re": "27.7"
-      }
+      },
+      "note": "Differs from the published values: Fs 70.5 against 67."
     }
   ],
-  "rejected": [],
-  "note": "A hobby table (selfmadehifi.de) lists Fs 75, Qts 0.45 and Vas 58. Qts and Vas agree within about 5 %, but Fs does not. No data sheet was found."
+  "rejected": []
 }
