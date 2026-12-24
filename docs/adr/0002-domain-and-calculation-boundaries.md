@@ -50,7 +50,7 @@ The dependency direction is:
 ```text
 enclosurefx-application
     -> enclosurefx-driver-catalog
-         -> enclosurefx-persistence
+         -> enclosurefx-driver-persistence
               -> enclosurefx-driver-catalog-domain
          -> enclosurefx-driver-io
               -> enclosurefx-driver-catalog-domain

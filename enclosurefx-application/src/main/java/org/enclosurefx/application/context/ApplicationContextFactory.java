@@ -10,8 +10,8 @@ import org.enclosurefx.application.platform.ApplicationPaths;
 import org.enclosurefx.application.settings.DefaultApplicationSettingsService;
 import org.enclosurefx.application.settings.FileApplicationSettingsStore;
 import org.enclosurefx.driver.catalog.DriverBundleService;
-import org.enclosurefx.persistence.v1.V1DatabaseInitializer;
-import org.enclosurefx.persistence.v1.repositories.V1RepositoryFactory;
+import org.enclosurefx.driver.persistence.v1.V1DatabaseInitializer;
+import org.enclosurefx.driver.persistence.v1.repositories.V1RepositoryFactory;
 import org.enclosurefx.serialization.v1.serialization.WorkspaceSerializerFactory;
 
 public final class ApplicationContextFactory {

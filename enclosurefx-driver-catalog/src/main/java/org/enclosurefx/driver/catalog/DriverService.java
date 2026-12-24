@@ -8,8 +8,8 @@ import org.enclosurefx.driver.catalog.domain.DriverCatalogEntry;
 import org.enclosurefx.driver.catalog.domain.DriverSource;
 import org.enclosurefx.domain.driver.Driver;
 import org.enclosurefx.domain.loudspeaker.DriverId;
-import org.enclosurefx.persistence.repositories.DriverRepository;
-import org.enclosurefx.persistence.repositories.ManufacturerRepository;
+import org.enclosurefx.driver.persistence.repositories.DriverRepository;
+import org.enclosurefx.driver.persistence.repositories.ManufacturerRepository;
 
 /**
  * Service boundary for driver catalog operations.

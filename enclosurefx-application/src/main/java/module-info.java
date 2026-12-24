@@ -10,8 +10,8 @@ module org.enclosurefx.application {
   requires org.enclosurefx.kernel;
   requires org.enclosurefx.math;
   requires org.enclosurefx.validation;
-  requires org.enclosurefx.persistence;
-  requires org.enclosurefx.persistence.v1;
+  requires org.enclosurefx.driver.persistence;
+  requires org.enclosurefx.driver.persistence.v1;
   requires java.sql;
   requires org.apache.logging.log4j;
   requires org.hsqldb;
