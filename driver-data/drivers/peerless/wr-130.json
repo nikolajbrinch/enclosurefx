@@ -8,10 +8,55 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/store/manuals/peerless/830512.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "67.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.48"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.50"
+        },
+        "vas": {
+          "value": "6.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "91",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "9.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -89,5 +134,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Order number 830512. The WR 130 with order number 832592 is the 8 ohm driver."
 }
