@@ -2,16 +2,59 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "Legend V2",
-  "aliases": [],
+  "model": "Legend V12",
+  "aliases": [
+    "Legend V2"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://bluearan.co.uk/index.php?id=EMILEGV128_2PK",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "89",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.37",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.64",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.98"
+        },
+        "qes": {
+          "value": "0.83"
+        },
+        "qts": {
+          "value": "0.77"
+        },
+        "vas": {
+          "value": "39.4",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd",
       "kind": "database",

@@ -2,18 +2,60 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "Omega PRO 15",
+  "model": "Omega Pro-15",
   "aliases": [
-    "OMEGA_PRO_15"
+    "OMEGA_PRO_15",
+    "Omega PRO 15"
   ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.velleman.eu/products/view/eminence-loudspeaker-omega-pro-15-15-800wrms-emnomegapro15/?id=346628&country=be&lang=en",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.98",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.48",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.57"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "196",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -85,7 +127,8 @@
         "USPL [dB]": "99",
         "BL²/Re": "57.32",
         "Updated": "2017-07-01/Data import"
-      }
+      },
+      "note": "Differs from the published values: Re 5.3 against 4.98, Qms 5 against 8.57."
     },
     {
       "id": "winisd",
@@ -178,5 +221,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The current Omega Pro-15A is another driver (Fs 33 Hz)."
 }

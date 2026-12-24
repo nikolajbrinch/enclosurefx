@@ -8,10 +8,58 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://pispeakers.com/Components/Legend875.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "88",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.88",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.34",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.27"
+        },
+        "qes": {
+          "value": "0.70"
+        },
+        "qts": {
+          "value": "0.60"
+        },
+        "vas": {
+          "value": "18.7",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "11",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.9",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",

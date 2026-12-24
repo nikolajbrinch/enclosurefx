@@ -2,16 +2,82 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "Legend CB15",
-  "aliases": [],
+  "model": "Legend CB158",
+  "aliases": [
+    "Legend CB15"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd",
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0876358000876",
+      "url": "https://www.canalsoundlight.com/product/eminence-legend-cb15/",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://vipproaudio.com/eminence-legend-cb158-15-bass-guitar-speaker-600-watts-8-ohm/",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.15",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.33",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.9"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "336.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "856.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "70",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -99,7 +165,8 @@
         "c": "343.68",
         "roo": "1.20095",
         "Outer": "0.389"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.31 against 0.36, Qms 9.63 against 5.9, Vas 268.3 against 336.1, Mms 84.9 against 70, Bl 18.788 against 16."
     },
     {
       "id": "matt",

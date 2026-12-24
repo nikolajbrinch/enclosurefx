@@ -2,18 +2,67 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "Sigma Pro 18-4",
+  "model": "Sigma Pro-18-4",
   "aliases": [
-    "SIGMA_PRO_18_4"
+    "SIGMA_PRO_18_4",
+    "Sigma Pro 18-4"
   ],
   "nominalImpedance": {
-    "value": "6",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://reverb.com/item/2054188-eminence-sigma-pro-18-4",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.35",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.85",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "14.79"
+        },
+        "qes": {
+          "value": "0.30"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "360.84",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "121",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.54",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",

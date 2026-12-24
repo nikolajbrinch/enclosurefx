@@ -2,18 +2,76 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Eminence",
-  "model": "CA15-4",
+  "model": "Legend CA154",
   "aliases": [
-    "CA154"
+    "CA154",
+    "CA15-4"
   ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "matt",
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "152037-U",
+      "url": "https://en.toutlehautparleur.com/haut-parleur-guitare-eminence-legend-ca154-4-ohm-15-pouce.html?___store=tlhp_en&___from_store=v2",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/haut-parleur-guitare-eminence-legend-ca154-4-ohm-15-pouce.html?___store=tlhp_en&___from_store=v2",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "51",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.92",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.94"
+        },
+        "qes": {
+          "value": "0.54"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "sd": {
+          "value": "823.7",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "86",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.21",
+          "unit": "Tm"
+        }
+      },
+      "note": "Vas is not recorded here; it follows from Fs, Mms and Sd."
+    },
     {
       "id": "matt",
       "kind": "database",
