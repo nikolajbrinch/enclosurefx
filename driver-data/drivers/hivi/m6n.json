@@ -6,11 +6,57 @@
   "aliases": [
     "M6N 6in woofer"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "matt",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/HiVi-M6N-6-Aluminum-Magnesium-Midbass-297-441",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.69"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "21.80",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "13.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Vas is stated as 0.77 cubic feet."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -85,8 +131,10 @@
         "c": "343.68275625794",
         "roo": "1.20096171470853",
         "ParState": "CCECENNNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      },
+      "note": "Differs from the published values: Qms 5.56 against 4.69, Mms 16.6 against 13.6."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The dealer gives Mms 13.6 g and Bl 7.8 Tm, so the stored values are not confirmed."
 }
