@@ -8,10 +8,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.mtx.com/i/mtxcom/archive/manuals/subs/Thunder8000Ref.pdf",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.71",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.06"
+        },
+        "qes": {
+          "value": "0.54"
+        },
+        "qts": {
+          "value": "0.50"
+        },
+        "vas": {
+          "value": "95.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "539",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "188.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.10",
+          "unit": "Tm"
+        }
+      },
+      "note": "The moving mass is the least certain value, because the sheet lists two masses side by side."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -100,7 +157,8 @@
         "Gloss": "0.041949",
         "c": "343.68",
         "roo": "1.20095"
-      }
+      },
+      "note": "Differs from the published values: Xmax 10.7 against 12.3."
     }
   ],
   "rejected": []
