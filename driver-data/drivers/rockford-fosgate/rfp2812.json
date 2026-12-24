@@ -2,16 +2,63 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Rockford Fosgate",
-  "model": "RFP 2812",
-  "aliases": [],
+  "model": "RFP2812",
+  "aliases": [
+    "RFP 2812"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://rockfordfosgate.com/rftech/library/1998/5_subwoofers/lit10191_rfpxlc_man.pdf",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "5.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.91"
+        },
+        "qes": {
+          "value": "0.71"
+        },
+        "qts": {
+          "value": "0.64"
+        },
+        "vas": {
+          "value": "120",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        }
+      },
+      "note": "The manual does not list Mms, Bl or Sd."
+    },
     {
       "id": "winisd",
       "kind": "database",
