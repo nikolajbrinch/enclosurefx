@@ -2,7 +2,6 @@ module org.enclosurefx.domain {
   requires transitive org.enclosurefx.math;
   requires static org.jspecify;
 
-  exports org.enclosurefx.domain.catalog;
   exports org.enclosurefx.domain.driver;
   exports org.enclosurefx.domain.enclosure;
   exports org.enclosurefx.domain.filter;

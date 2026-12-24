@@ -3,7 +3,7 @@ package org.enclosurefx.driver.generator;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
-import org.enclosurefx.domain.catalog.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.DriverCatalogEntry;
 import org.enclosurefx.driver.generator.masterdata.MasterCatalogReader;
 import org.enclosurefx.driver.generator.masterdata.MasterDriverMapper;
 import org.enclosurefx.driver.io.bundle.DriverBundleCodec;

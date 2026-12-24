@@ -7,7 +7,7 @@ import java.util.List;
 import java.util.Objects;
 import java.util.zip.GZIPInputStream;
 import java.util.zip.GZIPOutputStream;
-import org.enclosurefx.domain.catalog.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.DriverCatalogEntry;
 import org.enclosurefx.serialization.v1.catalog.BundledDriverCatalogDocument;
 import org.enclosurefx.serialization.v1.catalog.DriverCatalogEntryDocumentMapper;
 import org.enclosurefx.serialization.v1.catalog.DriverCatalogEntryMapperFactory;

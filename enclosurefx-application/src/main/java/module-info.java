@@ -1,6 +1,7 @@
 module org.enclosurefx.application {
   requires org.enclosurefx.platform;
   requires org.enclosurefx.domain;
+  requires org.enclosurefx.driver.catalog;
   requires org.enclosurefx.workspace;
   requires org.enclosurefx.physics;
   requires org.enclosurefx.physics.vented;

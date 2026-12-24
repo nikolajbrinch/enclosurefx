@@ -1,4 +1,4 @@
-package org.enclosurefx.domain.catalog;
+package org.enclosurefx.driver.catalog;
 
 public enum DriverSource {
   SYSTEM,

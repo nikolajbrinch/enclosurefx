@@ -3,8 +3,8 @@ package org.enclosurefx.persistence.repositories;
 import java.util.List;
 import java.util.UUID;
 import java.util.Optional;
-import org.enclosurefx.domain.catalog.DriverCatalogEntry;
-import org.enclosurefx.domain.catalog.DriverSource;
+import org.enclosurefx.driver.catalog.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.DriverSource;
 import org.enclosurefx.domain.driver.Driver;
 import org.enclosurefx.domain.loudspeaker.DriverId;
 

@@ -5,8 +5,8 @@ import java.io.InputStream;
 import java.io.OutputStream;
 import java.util.List;
 import java.util.Objects;
-import org.enclosurefx.domain.catalog.DriverCatalogEntry;
-import org.enclosurefx.domain.catalog.DriverSource;
+import org.enclosurefx.driver.catalog.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.DriverSource;
 import org.enclosurefx.driver.io.bundle.DriverBundleCodec;
 
 /** Integrates the shared bundle format with application-owned driver persistence. */

@@ -10,7 +10,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
 import java.util.Map;
-import org.enclosurefx.domain.catalog.DriverCatalogData.VerificationStatus;
+import org.enclosurefx.driver.catalog.DriverCatalogData.VerificationStatus;
 import org.enclosurefx.driver.io.bundle.DriverBundleCodec;
 import org.enclosurefx.math.DecimalMath;
 import org.enclosurefx.math.function.BigDecimalEvaluator;

@@ -8,7 +8,7 @@ import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
-import org.enclosurefx.domain.catalog.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.DriverCatalogEntry;
 import org.enclosurefx.domain.driver.Driver;
 import org.enclosurefx.domain.driver.LoudspeakerDriver;
 import org.enclosurefx.domain.quantity.NominalImpedance;

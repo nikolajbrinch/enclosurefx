@@ -8,6 +8,7 @@ module org.enclosurefx.ui {
   requires org.enclosurefx.physics.sealed;
   requires org.enclosurefx.physics.vented;
   requires org.enclosurefx.domain;
+  requires org.enclosurefx.driver.catalog;
   requires org.enclosurefx.physics;
   requires org.enclosurefx.persistence;
   requires static org.jspecify;

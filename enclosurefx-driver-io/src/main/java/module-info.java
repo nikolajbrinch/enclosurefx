@@ -1,5 +1,6 @@
 module org.enclosurefx.driver.io {
   requires org.enclosurefx.domain;
+  requires org.enclosurefx.driver.catalog;
   requires org.enclosurefx.math;
   requires org.enclosurefx.serialization;
   requires tools.jackson.databind;

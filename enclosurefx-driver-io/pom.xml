@@ -3,6 +3,10 @@
   <parent/>
   <artifactId>enclosurefx-driver-io</artifactId>
   <dependencies>
+    <dependency>
+      <groupId>org.enclosurefx</groupId>
+      <artifactId>enclosurefx-driver-catalog</artifactId>
+    </dependency>
     <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-domain</artifactId></dependency>
     <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-math</artifactId></dependency>
     <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-serialization</artifactId></dependency>

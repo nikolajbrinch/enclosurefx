@@ -2,23 +2,36 @@ package org.enclosurefx.application.services;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+import static org.enclosurefx.domain.parameter.Parameters.missing;
+
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
+import java.nio.file.Path;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 import java.util.List;
 import java.util.UUID;
 import javax.sql.DataSource;
-import org.enclosurefx.domain.catalog.DriverCatalogEntry;
-import org.enclosurefx.domain.catalog.DriverSource;
+import org.enclosurefx.driver.catalog.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.DriverSource;
+import org.enclosurefx.domain.enclosure.EnclosureLosses;
+import org.enclosurefx.domain.enclosure.SealedEnclosure;
+import org.enclosurefx.domain.loudspeaker.DriverConfigurations;
 import org.enclosurefx.domain.loudspeaker.DriverId;
+import org.enclosurefx.domain.loudspeaker.DriverSelection;
+import org.enclosurefx.domain.loudspeaker.Loudspeaker;
+import org.enclosurefx.domain.loudspeaker.LoudspeakerDesign;
+import org.enclosurefx.domain.loudspeaker.LoudspeakerDesignId;
 import org.enclosurefx.persistence.v1.V1DatabaseInitializer;
 import org.enclosurefx.persistence.v1.repositories.V1RepositoryFactory;
 import org.enclosurefx.driver.io.bundle.DriverBundleCodec;
+import org.enclosurefx.serialization.v1.serialization.WorkspaceSerializerFactory;
 import org.enclosurefx.test.domain.TestDrivers;
+import org.enclosurefx.workspace.Workspace;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.io.TempDir;
 
 class DriverBundleServiceIntegrationTest {
   private DataSource dataSource;
@@ -77,6 +90,37 @@ class DriverBundleServiceIntegrationTest {
     assertTrue(reopened.findById(newSystemId).isEmpty());
     assertEquals(DriverSource.SYSTEM, reopened.findById(oldSystemId).orElseThrow().source());
     assertEquals(2, reopened.count());
+  }
+
+  @Test
+  void workspaceRetainsCatalogIdAndSnapshotAfterCatalogReplacement(@TempDir Path temp) throws Exception {
+    var id = DriverId.create();
+    var original = TestDrivers.eighteenSound10NW650Supplied();
+    repository.save(new DriverCatalogEntry(id, DriverSource.SYSTEM, original));
+    var entry = repository.findById(id).orElseThrow();
+    var selection = new DriverSelection(entry.id(), entry.driver());
+    var enclosure = new SealedEnclosure(missing(), new EnclosureLosses(missing(), missing()));
+    var design = new LoudspeakerDesign(LoudspeakerDesignId.create(),
+        new Loudspeaker("Snapshot", enclosure, selection, DriverConfigurations.single()),
+        missing(), List.of());
+    var workspace = Workspace.create("Catalogue reference");
+    workspace.addDesign(design);
+    var file = temp.resolve("design.efx");
+    var serializer = WorkspaceSerializerFactory.create();
+    serializer.write(file, workspace);
+
+    var revised = TestDrivers.eighteenSound10NW650Minimal();
+    assertNotEquals(original, revised);
+    importCatalog(List.of(new DriverCatalogEntry(DriverId.create(), DriverSource.SYSTEM, revised)));
+
+    assertEquals(revised, repository.findById(id).orElseThrow().driver());
+    var restored = serializer.read(file).designs().getFirst().loudspeaker().driver();
+    assertEquals(id, restored.catalogId());
+    assertEquals(original, restored.driver());
+
+    repository.delete(id);
+    assertTrue(repository.findById(id).isEmpty());
+    assertEquals(selection, serializer.read(file).designs().getFirst().loudspeaker().driver());
   }
 
   @Test

@@ -4,7 +4,7 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.util.List;
 import java.util.Objects;
-import org.enclosurefx.domain.catalog.DriverSource;
+import org.enclosurefx.driver.catalog.DriverSource;
 import org.enclosurefx.domain.loudspeaker.DriverId;
 import org.enclosurefx.driver.importing.DriverLimitsResolver;
 import org.enclosurefx.driver.importing.DriverMapper;

@@ -43,6 +43,23 @@ These are modelling conventions for **identical drivers**, not rules for arbitra
 
 Catalogue **ownership** (`SYSTEM` versus `USER`) is distinct from data **provenance** (manufacturer datasheet, independent measurement, derivation) and **import format** (WinISD, VituixCAD, a future DATS export). A file's format does not determine whether its values are measured or manufacturer supplied.
 
+### Driver catalogue boundary
+
+The `enclosurefx-driver-catalog` module owns `DriverCatalogEntry`, `DriverSource`
+and `DriverCatalogData`: product identifiers, aliases, source datasets and their
+provenance. It depends on `enclosurefx-domain`, not the other way around. The
+physical `Driver` remains in the domain, and the workspace and simulation
+modules do not depend on the catalogue module.
+
+A design's `DriverSelection` retains a `DriverId catalogId` and an independent
+physical `Driver` snapshot. The ID identifies the database catalogue entry;
+the snapshot is the input to the simulation and is serialized with the design.
+A catalogue update or deletion must not silently change the saved snapshot.
+No catalogue metadata or database lookup is required to deserialize a workspace.
+Matching existing catalogue entries retain their database UUID when synchronizing;
+the strategy for persistent identity across independent installations and
+curated masterdata revisions remains a separate decision.
+
 ## Mathematical model boundary
 
 **Model configuration selects the calculation; mathematical functions evaluate it.**

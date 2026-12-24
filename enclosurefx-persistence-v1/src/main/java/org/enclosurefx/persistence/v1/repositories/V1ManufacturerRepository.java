@@ -2,7 +2,7 @@ package org.enclosurefx.persistence.v1.repositories;
 
 import java.util.Optional;
 import java.util.UUID;
-import org.enclosurefx.domain.catalog.DriverSource;
+import org.enclosurefx.driver.catalog.DriverSource;
 import org.enclosurefx.persistence.identity.CatalogIdentityResolver;
 import org.enclosurefx.persistence.identity.DriverModelNormalizer;
 import org.enclosurefx.persistence.identity.ManufacturerNormalizer;

@@ -7,6 +7,10 @@
   <artifactId>enclosurefx-persistence-v1</artifactId>
 
   <dependencies>
+    <dependency>
+      <groupId>org.enclosurefx</groupId>
+      <artifactId>enclosurefx-driver-catalog</artifactId>
+    </dependency>
     <dependency><groupId>org.enclosurefx</groupId><artifactId>enclosurefx-persistence-jdbc</artifactId></dependency>
     <dependency>
       <artifactId>enclosurefx-persistence</artifactId>
