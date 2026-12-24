@@ -4,11 +4,51 @@
   "manufacturer": "Fountek",
   "model": "FW168",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://diyaudiocart.com/product/fountek-fw168-6-1-2-aluminum-midwoofer-speaker/",
+        "retrieved": "2026-12-23"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.25"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "16.42",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "4.6",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page. Vas is stated as 0.58 cubic feet."
+    },
     {
       "id": "vituixcad",
       "kind": "database",

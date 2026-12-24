@@ -4,8 +4,11 @@
   "manufacturer": "Dynavox",
   "model": "FR88",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
   "default": "vituixcad",
   "datasets": [
@@ -83,5 +86,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "No source under the Dynavox name was found. The values are those of the Fountek FR88."
 }
