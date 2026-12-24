@@ -2,16 +2,59 @@
   "format": "enclosurefx-driver",
   "version": 1,
   "manufacturer": "Radian",
-  "model": "5210 10in coaxial",
-  "aliases": [],
+  "model": "5210",
+  "aliases": [
+    "5210 10in coaxial"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/coaxial-speaker-radian-5210-8-16-ohm-10-inch.html",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "67",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "9.718"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "16.73",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "4.65",
+          "unit": "mm"
+        }
+      },
+      "note": "Values of the woofer section."
+    },
     {
       "id": "matt",
       "kind": "database",

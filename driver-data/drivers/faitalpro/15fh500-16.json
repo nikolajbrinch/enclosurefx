@@ -10,10 +10,74 @@
     "value": "16",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "03804127",
+      "url": "https://en.toutlehautparleur.com/haut-parleur-faitalpro-15fh500-16-ohm-15-pouce.html?___store=tlhp_en&___from_store=v2",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/haut-parleur-faitalpro-15fh500-16-ohm-15-pouce.html?___store=tlhp_en&___from_store=v2",
+        "retrieved": "2026-12-24"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "12.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "13.2"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "196.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "800",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "95.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -96,5 +160,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Newer listings give Sd 847 cm2 and Vas 217.1 l with otherwise the same values."
 }
