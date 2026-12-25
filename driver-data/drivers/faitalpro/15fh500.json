@@ -13,8 +13,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/15FH500/8/15FH500_datasheet_8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.4"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "199.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "847",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "104.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.2",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -140,6 +194,5 @@
       "note": "Differs from the published values: Vas 180.5 against 199.2, Sd 800 against 847."
     }
   ],
-  "rejected": [],
-  "note": "Only part of the current manufacturer page has been read. What was read agrees with the 2018 data except as noted there, so the complete 2018 data is used."
+  "rejected": []
 }

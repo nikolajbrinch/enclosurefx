@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -55,10 +55,6 @@
           "value": "14.0",
           "unit": "mm"
         },
-        "mms": {
-          "value": "275.0",
-          "unit": "g"
-        },
         "bl": {
           "value": "31.0",
           "unit": "Tm"
@@ -67,7 +63,8 @@
           "value": "2.19",
           "unit": "mH"
         }
-      }
+      },
+      "note": "The source states Mms 275.0 g. The other values on the page give 250 g, so it is left out."
     },
     {
       "id": "vituixcad",
@@ -149,6 +146,5 @@
       "note": "Differs from the published values: Mms 255 against 275."
     }
   ],
-  "rejected": [],
-  "note": "The manufacturer's page says Mms 275 g, but its own Qes and Bl fit 255 g, which its bandpass kit document also states."
+  "rejected": []
 }

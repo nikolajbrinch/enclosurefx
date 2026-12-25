@@ -13,8 +13,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "matt",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/4FE35/8/4FE35_datasheet_8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "100",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.2"
+        },
+        "qes": {
+          "value": "1.04"
+        },
+        "qts": {
+          "value": "0.83"
+        },
+        "vas": {
+          "value": "2.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "51.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.73",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "3.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.9",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

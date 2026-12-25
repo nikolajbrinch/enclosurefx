@@ -13,8 +13,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/W6N8-120/8/W6N8-120_datasheet_8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "100",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.35",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.8"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "3.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "113",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.00",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -133,6 +187,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "Only part of the current manufacturer page has been read. What was read agrees with the 2018 data except as noted there, so the complete 2018 data is used."
+  "rejected": []
 }

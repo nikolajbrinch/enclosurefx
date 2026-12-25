@@ -29,7 +29,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -74,16 +74,9 @@
         "xmax": {
           "value": "3",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "88",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "22.27",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The source states Mms 88 g and Bl 22.27 Tm. The other values on the page give 77.9 g and 20.9 Tm, so they are left out."
     },
     {
       "id": "vituixcad",

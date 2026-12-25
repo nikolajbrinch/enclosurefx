@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "matt",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -55,10 +55,6 @@
           "value": "7.0",
           "unit": "mm"
         },
-        "mms": {
-          "value": "149.0",
-          "unit": "g"
-        },
         "bl": {
           "value": "25.8",
           "unit": "Tm"
@@ -71,7 +67,8 @@
           "value": "600",
           "unit": "W"
         }
-      }
+      },
+      "note": "The source states Mms 149.0 g. The other values on the page give 166 g, so it is left out."
     },
     {
       "id": "matt",

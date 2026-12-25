@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "FaitalPRO",
+  "model": "10PR310",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/10PR310/4/10PR310_datasheet_4.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.45",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.4"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "40.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "348",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.92",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "35.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.5",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

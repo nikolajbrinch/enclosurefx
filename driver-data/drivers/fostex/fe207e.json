@@ -13,7 +13,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "winisd",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -54,16 +54,9 @@
         "xmax": {
           "value": "1.5",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "15.02",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "9.41",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The source states Mms 15.02 g and Bl 9.41 Tm. The other values on the page give 17.7 g and 10.2 Tm, so they are left out."
     },
     {
       "id": "winisd",
@@ -145,6 +138,5 @@
       "note": "Differs from the published values: Mms 17.8 against 15.02, Bl 10.2454 against 9.41."
     }
   ],
-  "rejected": [],
-  "note": "The published moving mass does not fit the published Fs and Vas, so the older set, which agrees on the other values and is consistent, is the default."
+  "rejected": []
 }

@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "FaitalPRO",
+  "model": "12FH500",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/12FH500/4/12FH500_datasheet_4.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.63",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.09"
+        },
+        "qes": {
+          "value": "0.23"
+        },
+        "qts": {
+          "value": "0.22"
+        },
+        "vas": {
+          "value": "80.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "529",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "60.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.5",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

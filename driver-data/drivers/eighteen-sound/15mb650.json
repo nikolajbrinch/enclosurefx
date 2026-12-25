@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -55,10 +55,6 @@
           "value": "4.0",
           "unit": "mm"
         },
-        "mms": {
-          "value": "77.0",
-          "unit": "g"
-        },
         "bl": {
           "value": "20.0",
           "unit": "Tm"
@@ -67,7 +63,8 @@
           "value": "1.36",
           "unit": "mH"
         }
-      }
+      },
+      "note": "The source states Mms 77.0 g. The other values on the page give 86.1 g, so it is left out."
     },
     {
       "id": "vituixcad",

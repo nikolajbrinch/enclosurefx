@@ -15,7 +15,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -60,16 +60,9 @@
         "xmax": {
           "value": "4",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "78",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "22",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The source states Mms 78 g and Bl 22 Tm. The other values on the page give 53.2 g and 19.9 Tm, so they are left out."
     },
     {
       "id": "vituixcad",
@@ -146,6 +139,5 @@
       "note": "Differs from the published values: Mms 52.8 against 78, Bl 19.79 against 22."
     }
   ],
-  "rejected": [],
-  "note": "The manufacturer's Mms 78 g and Cms 0.21 mm/N give Fs 39 Hz, not the stated 48 Hz. Fs, Vas and Sd fit the Mms of 53 g in VituixCAD."
+  "rejected": []
 }

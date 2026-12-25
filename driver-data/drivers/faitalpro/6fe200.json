@@ -13,8 +13,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/6FE200/8/6FE200_datasheet_8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "120",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.2"
+        },
+        "qes": {
+          "value": "0.75"
+        },
+        "qts": {
+          "value": "0.67"
+        },
+        "vas": {
+          "value": "3.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "131",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.67",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.2",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -214,6 +268,5 @@
       "note": "Differs from the published values: Vas 3.1149 against 3.6."
     }
   ],
-  "rejected": [],
-  "note": "Only part of the current manufacturer page has been read. What was read agrees with the 2018 data except as noted there, so the complete 2018 data is used."
+  "rejected": []
 }

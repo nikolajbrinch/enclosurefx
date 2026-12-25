@@ -13,7 +13,7 @@
   "verifiedBy": [
     "archived-datasheet"
   ],
-  "default": "winisd",
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -64,7 +64,11 @@
           "unit": "Tm"
         }
       },
-      "note": "Only the values listed here were read from the page."
+      "note": "Only the values listed here were read from the page.",
+      "voiceCoils": {
+        "count": 2,
+        "wiring": null
+      }
     },
     {
       "id": "winisd",

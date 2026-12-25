@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "FaitalPRO",
+  "model": "15XL1400",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/15XL1400/4/15XL1400_datasheet_4.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.25",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.3"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "vas": {
+          "value": "84.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "841",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.92",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "205.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.7",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

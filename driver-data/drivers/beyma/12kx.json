@@ -13,7 +13,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -58,16 +58,9 @@
         "xmax": {
           "value": "3.5",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "45",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "14.5",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The source states Mms 45 g and Bl 14.5 Tm. The other values on the page give 76.2 g and 17.8 Tm, so they are left out."
     },
     {
       "id": "vituixcad",
@@ -144,6 +137,5 @@
       "note": "Differs from the published values: Xmax 3 against 3.5, Mms 75.7 against 45, Bl 17.76 against 14.5."
     }
   ],
-  "rejected": [],
-  "note": "The moving mass (45 g) and Bl (14.5 Tm) in the dealer data do not fit its own Fs, Vas and Sd, so the VituixCAD values are kept as default."
+  "rejected": []
 }

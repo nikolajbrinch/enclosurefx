@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "matt",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -66,12 +66,9 @@
         "mms": {
           "value": "279.4",
           "unit": "g"
-        },
-        "bl": {
-          "value": "15.4",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The source states Bl 15.4 Tm. The other values on the page give 14 Tm, so it is left out."
     },
     {
       "id": "matt",
@@ -159,6 +156,5 @@
       "note": "Differs from the published values: Bl 14.1 against 15.4."
     }
   ],
-  "rejected": [],
-  "note": "The manufacturer states Bl 15.4 Tm, which does not fit its own Qes 0.59. Bl 14.1 Tm from the other source does, and the remaining values are the same, so that dataset is the default."
+  "rejected": []
 }

@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "FaitalPRO",
+  "model": "10PR300",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/10PR300/16/10PR300_datasheet_16.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "65",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "12.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.85",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.8"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "30.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "348",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.92",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "33.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

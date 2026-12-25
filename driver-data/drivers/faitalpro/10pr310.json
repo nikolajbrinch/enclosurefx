@@ -13,8 +13,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/10PR310/8/10PR310_datasheet_8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "60",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.64",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.7"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "32.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "348",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.92",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "36.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -215,5 +269,5 @@
     }
   ],
   "rejected": [],
-  "note": "Vas on the current page is larger than in the 2018 data, which matches the larger Sd the manufacturer now uses. The complete current set has not been read, so the 2018 data is used."
+  "note": "The 2018 data gives a smaller Sd and Vas for the same driver."
 }

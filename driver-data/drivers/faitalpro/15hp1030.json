@@ -13,8 +13,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/15HP1030/8/15HP1030_datasheet_8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.8"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "95.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "842",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.45",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "165.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "24.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -135,5 +189,5 @@
     }
   ],
   "rejected": [],
-  "note": "Vas on the current page is larger than in the 2018 data, which matches the larger Sd the manufacturer now uses. The complete current set has not been read, so the 2018 data is used."
+  "note": "The 2018 data gives a smaller Sd and Vas for the same driver."
 }

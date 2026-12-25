@@ -23,7 +23,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -72,13 +72,9 @@
         "mms": {
           "value": "28",
           "unit": "g"
-        },
-        "bl": {
-          "value": "7.7",
-          "unit": "Tm"
         }
       },
-      "note": "Visaton states no Xmax. Xmax here is (winding height 12 mm - pole plate 5 mm) / 2."
+      "note": "Visaton states no Xmax. Xmax here is (winding height 12 mm - pole plate 5 mm) / 2. The source states Bl 7.7 Tm. The other values on the page give 6.98 Tm, so it is left out."
     },
     {
       "id": "vituixcad",

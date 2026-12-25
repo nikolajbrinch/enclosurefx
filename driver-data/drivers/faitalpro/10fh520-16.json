@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "FaitalPRO",
+  "model": "10FH520",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/10FH520/16/10FH520_datasheet_16.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "65",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "12.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.7",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "15.3"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "22.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "347",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.00",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "44.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23.5",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

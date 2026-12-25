@@ -13,7 +13,7 @@
   "verifiedBy": [
     "archived-datasheet"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -59,15 +59,12 @@
           "value": "7.87",
           "unit": "mm"
         },
-        "mms": {
-          "value": "85",
-          "unit": "g"
-        },
         "bl": {
           "value": "8.9",
           "unit": "Tm"
         }
-      }
+      },
+      "note": "The source states Mms 85 g. The other values on the page give 58.4 g, so it is left out."
     },
     {
       "id": "vituixcad",
@@ -146,6 +143,5 @@
       "note": "Differs from the published values: Mms 57.26 against 85."
     }
   ],
-  "rejected": [],
-  "note": "JBL lists a moving mass of 85 g, but Fs, Vas and Sd give about 59 g, which also fits Bl and Qes. The VituixCAD set is kept as default."
+  "rejected": []
 }

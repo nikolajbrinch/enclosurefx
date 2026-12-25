@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -62,12 +62,9 @@
         "mms": {
           "value": "10.1",
           "unit": "g"
-        },
-        "bl": {
-          "value": "3.9",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The source states Bl 3.9 Tm. The other values on the page give 4.5 Tm, so it is left out."
     },
     {
       "id": "vituixcad",
@@ -148,6 +145,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "The manufacturer's own values do not fit together: Bl 3.9 Tm gives Qes 0.91, not 0.72. Qes 0.72 needs Bl 4.4 Tm."
+  "rejected": []
 }

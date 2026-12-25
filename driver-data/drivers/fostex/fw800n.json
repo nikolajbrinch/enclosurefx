@@ -13,7 +13,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "winisd",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -54,12 +54,9 @@
         "xmax": {
           "value": "2.3",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "440",
-          "unit": "g"
         }
-      }
+      },
+      "note": "The source states Mms 440 g. The other values on the page give 555 g, so it is left out."
     },
     {
       "id": "winisd",
@@ -142,6 +139,5 @@
       "note": "Differs from the published values: Mms 557.8 against 440."
     }
   ],
-  "rejected": [],
-  "note": "The published moving mass does not fit the published Fs and Vas, so the older set, which agrees on the other values and is consistent, is the default."
+  "rejected": []
 }

@@ -13,8 +13,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/18HP1030/8/18HP1030_datasheet_8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.48",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.6"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "185.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1212",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.45",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "228.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "24.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -138,6 +192,5 @@
       "note": "Differs from the published values: Vas 162.1 against 185.5, Sd 1124 against 1212."
     }
   ],
-  "rejected": [],
-  "note": "Only part of the current manufacturer page has been read. What was read agrees with the 2018 data except as noted there, so the complete 2018 data is used."
+  "rejected": []
 }

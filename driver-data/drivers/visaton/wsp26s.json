@@ -15,7 +15,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -56,13 +56,9 @@
         "xmax": {
           "value": "3.25",
           "unit": "mm"
-        },
-        "mms": {
-          "value": "42",
-          "unit": "g"
         }
       },
-      "note": "Visaton states no Xmax. Xmax here is (winding height 14.5 mm - pole plate 8 mm) / 2."
+      "note": "Visaton states no Xmax. Xmax here is (winding height 14.5 mm - pole plate 8 mm) / 2. The source states Mms 42 g. The other values on the page give 46.8 g, so it is left out."
     },
     {
       "id": "vituixcad",
@@ -139,6 +135,5 @@
       "note": "Differs from the published values: Xmax 3 against 3.25, Mms 46.5 against 42."
     }
   ],
-  "rejected": [],
-  "note": "Visaton states Mms 42 g, but its own Fs, Vas and Sd give 47 g, as in VituixCAD."
+  "rejected": []
 }

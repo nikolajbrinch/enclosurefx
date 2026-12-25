@@ -13,8 +13,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/15FH520/8/15FH520_datasheet_8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.89",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.1"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "186.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "847",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "105",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

@@ -13,7 +13,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -59,12 +59,9 @@
         "mms": {
           "value": "158",
           "unit": "g"
-        },
-        "bl": {
-          "value": "10.5",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The source states Bl 10.5 Tm. The other values on the page give 20.7 Tm, so it is left out."
     },
     {
       "id": "vituixcad",
@@ -141,6 +138,5 @@
       "note": "Differs from the published values: Mms 166 against 158, Bl 20.67 against 10.5."
     }
   ],
-  "rejected": [],
-  "note": "The dealer states Bl 10.5, but its own Fs, Mms, Re and Qes give about 20, as in VituixCAD."
+  "rejected": []
 }

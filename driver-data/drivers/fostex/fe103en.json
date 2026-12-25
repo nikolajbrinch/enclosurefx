@@ -13,7 +13,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -59,15 +59,12 @@
           "value": "0.6",
           "unit": "mm"
         },
-        "mms": {
-          "value": "2.55",
-          "unit": "g"
-        },
         "bl": {
           "value": "4.99",
           "unit": "Tm"
         }
-      }
+      },
+      "note": "The source states Mms 2.55 g. The other values on the page give 2.18 g, so it is left out."
     },
     {
       "id": "dealer-table",
@@ -195,6 +192,5 @@
       "note": "Differs from the published values: Xmax 0.5 against 0.6, Mms 2.2 against 2.55, Bl 4.74 against 4.99."
     }
   ],
-  "rejected": [],
-  "note": "The published moving mass does not fit the published Fs and Vas, so the older set, which agrees on the other values and is consistent, is the default."
+  "rejected": []
 }

@@ -29,7 +29,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -75,16 +75,12 @@
           "value": "1.5",
           "unit": "mm"
         },
-        "mms": {
-          "value": "2.8",
-          "unit": "g"
-        },
         "bl": {
           "value": "2.9",
           "unit": "Tm"
         }
       },
-      "note": "Visaton states no Xmax. Xmax here is (winding height 5 mm - pole plate 2 mm) / 2."
+      "note": "Visaton states no Xmax. Xmax here is (winding height 5 mm - pole plate 2 mm) / 2. The source states Mms 2.8 g. The other values on the page give 3.1 g, so it is left out."
     },
     {
       "id": "vituixcad",
