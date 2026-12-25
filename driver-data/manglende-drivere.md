@@ -6,30 +6,30 @@ Sidst opdateret 2026-12-25.
 
 ## SoundImports
 
-Læst: side 9-36 af omkring 60 på https://www.soundimports.eu/en/audio-components/woofers/
+Læst: side 9-37 af omkring 60 på https://www.soundimports.eu/en/audio-components/woofers/
 
 | Mærke | Mangler |
 |---|---|
 | Accuton | AS190-4-251 |
-| Beyma | 3FR30V2 |
+| Beyma | 3FR30V2, 10CX300/Fe, 18LEX1000Fe |
 | Bliesma | M74B-6 |
 | CSS | W5-06 |
-| Dayton Audio | DML25-4, E150MR-4 (siden åbner ikke), RC180-55, CE32A-4, CE32A-8, slaveenhederne CE70PR-4, DS115-PR, DSA115-PR, E150HE-PR, E180HE-PR og RSS460-PR |
+| Dayton Audio | CE36-8, CE40P-8, DML25-4, E150MR-4 (siden åbner ikke), RC180-55, CE32A-4, CE32A-8, slaveenhederne CE70PR-4, DS115-PR, DSA115-PR, E150HE-PR, E180HE-PR og RSS460-PR |
 | Dynavox | 204204, 204206, 206157, 206158, 206159, 206160 (forhandleren viser ikke værdierne for dem, der er åbnet) |
 | FaitalPRO | 10FE330 |
 | GRS | 4SMP-4, 5SBM-8 (lukket mellemtone), begge uden værdier hos forhandleren, 5AS-4 (prøv docs.soundimports.eu/5AS-4.pdf) |
 | HiVi | D10.8 (forhandleren viser ikke Q-værdierne) |
 | Markaudio | CHN-50P (siden hos SoundImports åbner ikke) |
 | Monacor | SPM-200X/4, MSH-115, SP-310CX |
-| Morel | TiCW954Ft og UW1254 (forhandleren viser ikke værdierne), MW1258, PowerSlim 6 Integra |
+| Morel | TiCW954Ft og UW1254 (forhandleren viser ikke værdierne), MW1258, PowerSlim 6 Integra, PowerSlim 6 Carbon |
 | Peerless | SDF-250F75PR01-06, GBS-135F25AL02-04 |
 | PRV Audio | 6CX380-4 Slim |
 | Radian | 6CRN38LT6 |
-| Redcatt | omkring 10 modeller, CX12F140F |
+| Redcatt | omkring 10 modeller, 152FINDX8, CX12F140F |
 | RS Speakers | W 140.38, slaveenheden Passivo 6,5x10 |
 | SB Acoustics | SB12PFCR-00 (slaveenhed) |
 | SB Audience | ROSSO-6C200D (se `manglende-opslag.md`) |
-| Scan-Speak | 11M/4631G05, 18W/4545-03 (forhandleren bruger værdierne fra 18W/4545-00) |
+| Scan-Speak | 16W/4538G05, 11M/4631G05, 18W/4545-03 (forhandleren bruger værdierne fra 18W/4545-00) |
 | SEAS | C16NX001/F, C16NX001/X, Exotic W8 X2-08, L26ROY3, RW220 (L0022-04S), RM120 (L0021-04S), FL8RCND/S |
 | Sica | 10 C 2 CP |
 | Sure Electronics | AA-SP15116 |
@@ -56,6 +56,9 @@ Fundet ved søgning 2026-12-25, men ikke lagt ind endnu:
 Ikke læst endnu: https://www.audiophonics.fr/en/speakers-c-25.html (492 produkter, også diskanter og excitere). Mærker, der kan give noget nyt:
 Dayton Audio, Monacor, Supravox, Tang Band, Atohm og Fountek.
 
+- Woofere: https://www.audiophonics.fr/en/woofer-c-6368.html (84 produkter på 3 sider, halvdelen af side 1 er læst)
+- Atohm (nyt mærke): LD230TDR04, LD230TDR08, LD230TDR08M, LD180CR04, C150 DCR 04 og C150 DCR 08. Værdierne skal hentes fra producentens datablade.
+
 ## Axiomedia
 
 Italiensk forhandler: https://www.axiomedia.it/en/. Hver driver har sin egen side med Thiele-Small-værdier, så siden kan bruges som kilde.
@@ -63,7 +66,7 @@ Kun første side af hver kategori kan læses automatisk. Side 2 og frem kræver 
 
 - Læst: første side af full range (20 af 116) og Tang Band (20 af 102, mest diskanter).
 - Tang Band: https://www.axiomedia.it/en/brand/4/tb-speaker
-- Resten af kategorierne er ikke læst.
+- Ikke læst endnu: midwoofers (/en/6/midwoofers), woofers (/en/7/woofers), subwoofers (/en/8/subwoofers), midranges (/en/5/midranges), coaxials (/en/10/coaxials) og passive radiators (/en/9/passive-radiators).
 
 ## Electro-Voice
 
@@ -103,3 +106,12 @@ Fundet, men ikke læst endnu:
 - JBL Stadium 1024 og 1224, P1222 og andre JBL-modeller, som mangler i basen: https://www.cieri.net/Documenti/JBL/FullFileList.html
 - CSS SDX10 findes i en nyere version med andre værdier: https://www.css-audio.com/products/css-sdx10-10-xbl-2-subwoofer
 - Infinity og JBL Club WS: se `manglende-opslag.md`.
+
+## Lautsprechershop: værdier der ikke passer indbyrdes
+
+Forhandleren fører dem, men de oplyste værdier modsiger hinanden, så de er ikke lagt ind. De kræver producentens datablad:
+
+- Tang Band: W1-1070SE, W2-1625, W3-1364, W3-594A, W4-655SA, W5-1611SA, W6-1914S
+- Fostex: FE208NS, FW168HS, W300A2
+- Scan-Speak: 18W/8535-05, 21W/8555-02
+- BMS: 5N155, 8S215, 8N515
