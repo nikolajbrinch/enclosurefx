@@ -9,10 +9,67 @@
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.opentip.com/product.php?products_id=2348358",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "75",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.02",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.55"
+        },
+        "qes": {
+          "value": "0.65"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "4.25",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "57",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.51",
+          "unit": "Tm"
+        }
+      },
+      "note": "Vas is converted from 0.15 cubic feet."
+    },
     {
       "id": "dealer",
       "kind": "dealer",

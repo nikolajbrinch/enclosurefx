@@ -9,10 +9,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pdf/eminence/hl-10c.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.70",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.60",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.80"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "19.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "334.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "109",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",

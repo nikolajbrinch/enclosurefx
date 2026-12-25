@@ -9,8 +9,10 @@
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "dealer",
   "datasets": [
     {
@@ -32,8 +34,15 @@
           "value": "7.3",
           "unit": "ohm"
         },
+        "le": {
+          "value": "0.67",
+          "unit": "mH"
+        },
         "qms": {
           "value": "5.0"
+        },
+        "qes": {
+          "value": "0.40"
         },
         "qts": {
           "value": "0.38"
@@ -45,9 +54,21 @@
         "sd": {
           "value": "382",
           "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "92",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.8",
+          "unit": "Tm"
         }
       },
-      "note": "Only the values listed here were read from the page."
+      "note": "The table gives a linear excursion of +/-9 mm. The description gives +/-16 mm, which is not used."
     }
   ],
   "rejected": []

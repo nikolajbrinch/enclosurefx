@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.markaudio.com/online_shop/ch/chn-110-2/",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -31,6 +33,10 @@
         "re": {
           "value": "6.8",
           "unit": "ohm"
+        },
+        "le": {
+          "value": "0.2771",
+          "unit": "mH"
         },
         "qms": {
           "value": "2.86"
@@ -48,6 +54,10 @@
         "sd": {
           "value": "109",
           "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
         },
         "mms": {
           "value": "8.7700",

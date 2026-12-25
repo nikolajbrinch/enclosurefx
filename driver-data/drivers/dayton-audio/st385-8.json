@@ -9,10 +9,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/zy1_dayton_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.09",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.3"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "301",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "850.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "240.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.41",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",

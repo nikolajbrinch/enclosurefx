@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "dealer",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "http://lsv-achenbach.de/listen/precdev.htm",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -31,6 +33,10 @@
         "re": {
           "value": "5.4",
           "unit": "ohm"
+        },
+        "le": {
+          "value": "2.55",
+          "unit": "mH"
         },
         "qms": {
           "value": "6.04"
@@ -49,6 +55,10 @@
           "value": "1150",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "8.25",
+          "unit": "mm"
+        },
         "mms": {
           "value": "216",
           "unit": "g"
@@ -57,8 +67,7 @@
           "value": "31.57",
           "unit": "Tm"
         }
-      },
-      "note": "Only the values listed here were read from the page."
+      }
     }
   ],
   "rejected": []

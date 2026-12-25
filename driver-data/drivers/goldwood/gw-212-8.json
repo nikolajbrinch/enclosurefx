@@ -19,8 +19,10 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "dealer",
   "datasets": [
     {
@@ -31,7 +33,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.opentip.com/Goldwood-GW-212-8-12-OEM-Woofer-8-Ohm-p-1264520.html",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -58,9 +60,25 @@
         "vas": {
           "value": "101.66",
           "unit": "l"
+        },
+        "sd": {
+          "value": "525.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "64.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.47",
+          "unit": "Tm"
         }
       },
-      "note": "Only the values listed here were read from the page. Vas is stated as 3.59 cubic feet."
+      "note": "Vas is stated as 3.59 cubic feet. Vas is converted from 3.59 cubic feet."
     }
   ],
   "rejected": []

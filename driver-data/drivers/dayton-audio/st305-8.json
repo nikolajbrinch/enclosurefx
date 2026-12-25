@@ -9,10 +9,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/zy1_dayton_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.07",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.55"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "128.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "506.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "81.33",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.92",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -47,86 +103,6 @@
         }
       },
       "note": "Only the values listed here were read from the page. Vas is stated as 4.52 cubic feet."
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Dayton Audio ST305-8.wdr",
-        "sidecar": "sources/matt/Dayton Audio ST305-8_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "qms": {
-          "value": "10.55"
-        },
-        "re": {
-          "value": "6",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00307",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "15.92",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.08133",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00036",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.05067",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.008",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "275",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20120123",
-        "DateModified": "20120123",
-        "Znom": "8",
-        "SPL": "91.753737379769",
-        "Vd": "0.00040536",
-        "no": "0.0091185690727117",
-        "Dd": "0.253998125449246",
-        "EBP": "82.6616815624528",
-        "numVC": "1",
-        "SPLmax": "113.147064318072",
-        "SPLmaxLF": "92.7212984056583",
-        "USPL": "93.0079535864184",
-        "gamma": "195.745727283905",
-        "Rme": "42.2410666666667",
-        "Mpow": "6.4993127841847",
-        "Gloss": "0.0358908680025",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
     }
   ],
   "rejected": []

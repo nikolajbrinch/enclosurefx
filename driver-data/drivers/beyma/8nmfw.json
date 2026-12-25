@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -32,6 +34,10 @@
           "value": "5.7",
           "unit": "ohm"
         },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
         "qms": {
           "value": "7.6"
         },
@@ -44,9 +50,24 @@
         "vas": {
           "value": "27",
           "unit": "l"
+        },
+        "sd": {
+          "value": "227",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "48",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.4",
+          "unit": "Tm"
         }
-      },
-      "note": "Only the values listed here were read from the page."
+      }
     }
   ],
   "rejected": []

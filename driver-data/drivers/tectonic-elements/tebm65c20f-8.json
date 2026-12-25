@@ -17,10 +17,66 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "datasheet",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiophonics.fr/en/midrange-midbass-full-range/tectonic-bmr-tebm65c20f-8-speaker-driver-full-range-paper-20w-8-ohm-81db-80hz-20khz-o-89cm-p-13588.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "92",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.41",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.058",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.93"
+        },
+        "qes": {
+          "value": "1.31"
+        },
+        "qts": {
+          "value": "1.07"
+        },
+        "vas": {
+          "value": "1.01",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "37.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "5.77",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.34",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",

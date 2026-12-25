@@ -9,10 +9,67 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.opentip.com/product.php?products_id=2348544",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.68"
+        },
+        "qes": {
+          "value": "1.32"
+        },
+        "qts": {
+          "value": "0.97"
+        },
+        "vas": {
+          "value": "57.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "345.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "45.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8",
+          "unit": "Tm"
+        }
+      },
+      "note": "Vas is converted from 2.02 cubic feet."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -59,86 +116,6 @@
         }
       },
       "note": "Only the values listed here were read from the page. Vas is stated as 2.02 cubic feet."
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/GRS 10PR-8.wdr",
-        "sidecar": "sources/matt/GRS 10PR-8_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "fs": {
-          "value": "37",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.8"
-        },
-        "qes": {
-          "value": "1.5"
-        },
-        "vas": {
-          "value": "0.0608811628018927",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "7.58",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00112",
-          "unit": "H"
-        },
-        "sd": {
-          "value": "0.0343",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.003",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "80",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "qts",
-        "bl",
-        "mms",
-        "cms",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20150209",
-        "DateModified": "20150209",
-        "Znom": "12",
-        "SPL": "85.1633040636822",
-        "Vd": "0.0001029",
-        "no": "0.00199932483457767",
-        "Dd": "0.208978746250465",
-        "EBP": "24.6666666666667",
-        "numVC": "1",
-        "SPLmax": "101.194203933602",
-        "SPLmaxLF": "80.8127880752547",
-        "USPL": "85.4023407178474",
-        "gamma": "152.190094662571",
-        "Rme": "7.86098736137191",
-        "Mpow": "2.80374523831462",
-        "Gloss": "0.0604834055007385",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CEECEENNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      },
-      "note": "Differs from the published values: Fs 37 against 40, Qes 1.5 against 1.32, Qms 4.8 against 3.68, Vas 60.8812 against 57.2."
     }
   ],
   "rejected": [],

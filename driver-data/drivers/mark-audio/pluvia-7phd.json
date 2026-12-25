@@ -14,10 +14,66 @@
       "retrieved": "2026-12-25"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.markaudio.com/online_shop/archive/pluvia-7-phd/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "77.7903",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0274",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.7968"
+        },
+        "qes": {
+          "value": "0.6623"
+        },
+        "qts": {
+          "value": "0.5355"
+        },
+        "vas": {
+          "value": "4.4905",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "50",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "3.2888",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.9146",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",

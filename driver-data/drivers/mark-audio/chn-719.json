@@ -9,10 +9,67 @@
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.markaudio.com/online_shop/ch/chn-719/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "68.4996",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.9476"
+        },
+        "qes": {
+          "value": "0.5981"
+        },
+        "qts": {
+          "value": "0.4972"
+        },
+        "vas": {
+          "value": "4.7247",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "50",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "4.0311",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.9577",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page has a second table with other values, repeated on several product pages. It is not used."
+    },
     {
       "id": "dealer",
       "kind": "dealer",

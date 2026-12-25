@@ -11,10 +11,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "datasheet",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/9063/SDS-160F25PR01-08.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.803",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.75"
+        },
+        "qes": {
+          "value": "0.686"
+        },
+        "qts": {
+          "value": "0.58"
+        },
+        "vas": {
+          "value": "21.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "141",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.05",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "14.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.64",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
