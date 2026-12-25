@@ -17,27 +17,22 @@ De har samme navn og impedans og får som de første en udgave, når programmet 
 | Peerless WF 210 (8 Ω) | 831510 og 832556 |
 | SEAS L26ROY (4 Ω) | D1001-04 og X1001-04 |
 
-## Offentliggjorte kilder, der afviger fra hinanden: 15
+## Gennemgået: 15 drivere, hvor offentliggjorte kilder er uenige
 
-Disse undersøges først, fordi mindst to datablade eller forhandlere er uenige.
+Ingen af dem er en sikker ny udgave, så ingen er delt. Hos Lavoce er det muligt, men der mangler en kilde, som siger, at driveren er lavet om.
 
-| Driver | Afvigelse | Datasæt |
+| Driver | Vurdering | Begrundelse |
 |---|---|---|
-| Audax HD38S100 (8 Ω) | 100 % | datasheet: 15 Hz, 0.12; dealer: 26.5 Hz, 0.24, 348 l; vituixcad: 15 Hz, 0.13, 980 l |
-| Celestion FTX0820 (8 Ω) | 23 % | datasheet: 78.8 Hz, 0.279, 13.13 l; vituixcad: 78.8 Hz, 0.279, 13.13 l; datasheet-old: 63.9 Hz, 0.231, 21.38 l |
-| Ciare HM100 (8 Ω) | 16 % | manufacturer: 160 Hz, 0.7, 1.1 l; dealer: 138 Hz, 0.7, 1.11 l |
-| Lavoce FSF041.00 (8 Ω) | 25 % | manufacturer (rev. 01/2026): 132 Hz, 0.85, 1.57 l; catalogue-2018: 110 Hz, 0.68, 2.1 l |
-| Lavoce FSN030.71 (8 Ω) | 20 % | manufacturer (rev. 01/2026): 134 Hz, 0.67, 1.04 l; catalogue-2018: 130 Hz, 0.56, 1.2 l |
-| Lavoce FSN030.72 (8 Ω) | 28 % | manufacturer (rev. 01/2026): 127 Hz, 0.41, 1.12 l; catalogue-2018: 125 Hz, 0.32, 1.1 l |
-| Lavoce SAF184.03 (8 Ω) | 31 % | product-page: 38 Hz, 0.42, 143.2 l; manufacturer (rev. 01/2026): 30 Hz, 0.33, 223.3 l; catalogue-2018: 30 Hz, 0.32, 245 l |
-| Lavoce SAF184.05 (8 Ω) | 33 % | manufacturer (rev. 01/2026): 40 Hz, 0.44, 134.8 l; catalogue-2018: 30 Hz, 0.34, 221 l |
-| Lavoce WAF102.50A (8 Ω) | 16 % | manufacturer (rev. 01/2026): 73 Hz, 0.36, 21.68 l; catalogue-2018: 71 Hz, 0.31, 23.6 l |
-| Lavoce WAF102.51 (8 Ω) | 24 % | manufacturer (rev. 01/2026): 70 Hz, 0.42, 21.4 l; catalogue-2018: 66 Hz, 0.34, 26 l |
-| Lavoce WAN154.01 (8 Ω) | 25 % | manufacturer (rev. 01/2026): 39 Hz, 0.28, 109.7 l; catalogue-2018: 43 Hz, 0.35, 84 l |
-| PHL 1220 (8 Ω) | 32 % | dealer: 55 Hz, 0.33, 20.32 l; datasheet: 45 Hz, 0.25, 30 l |
-| RCF L18S800 (8 Ω) | 46 % | datasheet: 39 Hz, 0.41, 182 l; dealer: 39 Hz, 0.28, 206 l; vituixcad: 41.1 Hz, 0.41, 182 l |
-| Vifa PL11WG-09-08 (8 Ω) | 33 % | datasheet: 52 Hz, 0.47, 4.25 l; datasheet-2: 69 Hz, 0.47, 4.25 l; vituixcad: 67.6 Hz, 0.48, 4.25 l |
-| Visaton GF 250 (8 Ω) | 96 % | manufacturer: 24 Hz, 0.28, 134 l; manufacturer-parallel: 26 Hz, 0.29, 110 l; manufacturer-one-coil: 26 Hz, 0.55, 110 l; vituixcad: 29 Hz, 0.32, 93 l |
+| Lavoce WAF102.50A, WAF102.51 | Muligvis ny udgave | Den bevægelige masse er steget 11-13 % siden kataloget fra 2018. Bl og Re er næsten ens, så motoren ser uændret ud. |
+| Lavoce FSF041.00, FSN030.71, FSN030.72, SAF184.05, WAN154.01 | Muligvis ny udgave | Ophænget er blevet stivere eller blødere, eller Bl er ændret 5-11 %. Det kan også være en ny måling. |
+| Lavoce SAF184.03 | Ikke en udgave | Kataloget fra 2018 og tabellen fra 2026 er næsten ens. Det er produktsiden, der afviger. |
+| Celestion FTX0820 | Ukendt | Re, Bl og masse er næsten ens, men ophænget er stivere i det nye datablad. Det gamle er uden dato. |
+| PHL 1220 | Ukendt | Samme Re, Bl og masse. Kun ophænget afviger. |
+| Audax HD38S100 | Fejl i en kilde | Forhandlerens tal afviger fra Audax' eget datablad. |
+| Ciare HM100 | Fejl i en kilde | Ciares Fs på 160 Hz passer ikke med Ciares egen masse og eftergivelighed, som giver 138 Hz. |
+| RCF L18S800 | Fejl i en kilde | Databladets Qes passer ikke med dets egne Re, Bl og masse. |
+| Vifa PL11WG-09-08 | Fejl i en kilde | Kataloget har en trykfejl i Fs (52 i stedet for 69 Hz). |
+| Visaton GF 250 | Ikke en udgave | De tre sæt er samme driver med svingspolerne koblet forskelligt. |
 
 ## Gammel samling, der afviger fra den offentliggjorte kilde: 121
 

@@ -79,6 +79,20 @@ automatisk. Et skærmbillede af tabellen "Thiele-Small Parameters" er nok. Tag b
 | https://www.manualslib.com/products/Infinity-Reference-Flex-8s-8794264.html (side 4) | Infinity Reference Flex 8D og resten af 8S |
 | https://manualzz.com/doc/en/4572613/infinity-reference-1200s-owner-s-manual | Infinity Reference 1000S i 2 ohm |
 
+### Alpine RS-W10D4 og RS-W12D4: 2 drivere
+
+**Hvorfor:** driverne mangler i basen. Manualen har værdierne, men tabellen falder fra hinanden, når den læses automatisk. Et skærmbillede af
+tabellen "Thiel-Small Parameters" er nok.
+
+- https://manuals.alpine-usa.com/products/documents/OM_R-Shallow_Subs.pdf
+
+### Infinity Kappa 303S, 503CF, 603CF, 693C og 693M: 5 drivere
+
+**Hvorfor:** manualen har værdierne, men det kan ikke ses, hvilken kolonne der hører til hvilken model. Et skærmbillede af siderne med
+specifikationer er nok. Kappa 303S er lagt ind fra GitHub og mangler en kilde. De andre mangler i basen.
+
+- https://www.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5584f5ad/pdfs/CA_Infinity%20Kappa%20Speakers_Global_OM_online_SOP_V1_EN.pdf
+
 ### McCauley: 8 drivere
 
 **Hvorfor:** 6222, 6224, 6232, 6234, 6254, 6328, 6338 og 6342 mangler i basen. Producentens sider har alle værdier, men kunne ikke hentes

@@ -6,33 +6,33 @@ Sidst opdateret 2026-12-25.
 
 ## SoundImports
 
-Læst: side 9-29 af omkring 60 på https://www.soundimports.eu/en/audio-components/woofers/
+Læst: side 9-30 af omkring 60 på https://www.soundimports.eu/en/audio-components/woofers/
 
 | Mærke | Mangler |
 |---|---|
 | Accuton | AS190-4-251 |
-| Beyma | 3FR30V2, 21LEX1600Nd |
+| Beyma | 3FR30V2 |
 | CSS | W5-06 |
-| Dayton Audio | CE41N-4, CFC100-4, DML25-4, E150MR-4, RC180-55, RS75T-8, RS180P-4, RS180S-8, PA165-8, SS12-22, slaveenhederne CE70PR-4, DMA80-PR, DMA105-PR, DSA175-PR, E150HE-PR, E180HE-PR, ND105-PR og ND140-PR |
-| Dynavox | 206158, 206160 (forhandleren viser ikke værdierne) |
-| FaitalPRO | 2FE24-4, 3FE25-16, 4FE35-4, 5HX220, 21XL3000 |
-| GRS | 4SMP-4 |
-| HiVi | B3S, F8 |
-| Markaudio | CHN-50P (siden hos SoundImports åbner ikke) |
-| Monacor | SPM-200X/4 |
-| Morel | Integra 524 |
+| Dayton Audio | DMA80-4, CFC100-4, DML25-4, E150MR-4 (siden åbner ikke), RC180-55, slaveenhederne CE70PR-4, DMA80-PR, DMA105-PR, E150HE-PR, E180HE-PR, ND105-PR og ND140-PR |
+| Dynavox | 206158, 206160 (forhandleren viser ikke værdierne), 206157 |
+| FaitalPRO | 2FE24-4, 3FE25-16, 4FE35-4, 5HX220 |
+| GRS | 4SMP-4, 5SBM-8, 6AS-4 |
+| HiVi | D10.8 |
+| Markaudio | CHN-50P (siden hos SoundImports åbner ikke), Alpair-7MS Grey, CHN-719, MA200-P Mica |
+| Monacor | SPM-200X/4, SPX-30M |
+| Morel | Integra 524, UW1058 |
 | Peerless | GBS-115N25AL01-04, NE265W-08, PMT-2040N1625AL01-04, SDS-135F25CP02-04 |
 | PRV Audio | 6CX380-4 Slim |
-| Purifi | PTT10.0X08-NAB-01 |
+| Purifi | PTT8.0X08-NAB-01, PTT6.5X08-NFA-06 |
 | Radian | 6CRN38LT6 |
-| Redcatt | omkring 10 modeller |
+| Redcatt | omkring 10 modeller, 101FHWX4 |
 | RS Speakers | W 140.38, slaveenheden Passivo 6,5x10 |
-| SB Acoustics | SB15BAC30-8-COAX, SB20PFC30-4, SB23CACS45-4, SB65WBAC25-4, SW26DBAC76-3-DV |
+| SB Acoustics | SB15BAC30-8-COAX, SB20PFC30-4, SB23CACS45-4, SB65WBAC25-4 |
 | SB Audience | ROSSO-6C200D (se `manglende-opslag.md`) |
-| Scan-Speak | 11M/4631G05, 18W/4545-03 (forhandleren bruger værdierne fra 18W/4545-00), 10M/4614G06 |
+| Scan-Speak | 11M/4631G05, 18W/4545-03 (forhandleren bruger værdierne fra 18W/4545-00) |
 | SEAS | C16NX001/F, C16NX001/X, Exotic W8 X2-08, L26ROY3 |
 | Sure Electronics | AA-SP15116 |
-| Tang Band | T3-2190S, W3-315E, T0-2008S, T1-2121SD |
+| Tang Band | T3-2190S, W3-315E, T0-2008S, T1-2121SD (forhandleren viser ikke værdierne) |
 | Visaton | B 80, B 100, FR 58 (forhandleren viser ikke værdierne), FRS 5 |
 | Volt | CX165, VM527 |
 | Wavecor | FR070WA03 |
@@ -68,13 +68,12 @@ Værdierne på listen fra 1999 bruges kun som kontrol. For flere Electro-Voice-d
 
 ## mwisbest/winisddrivers
 
-https://github.com/mwisbest/winisddrivers er lagt ind som 81 drivere med status `unreviewed`. 53 af dem er siden bekræftet.
-Disse 28 mangler stadig en kilde (2 og 4 ohm er hver sin driver):
+https://github.com/mwisbest/winisddrivers er lagt ind som 81 drivere med status `unreviewed`. 54 af dem er siden bekræftet.
+Disse 27 mangler stadig en kilde (2 og 4 ohm er hver sin driver):
 
 | Mærke | Mangler kilde |
 |---|---|
 | Adire Audio | Brahma 10-D2 M2.5, Brahma 10-D4 M2.5, Brahma 12-D2 M2.5, Brahma 15-D4 M2.5 |
-| Alpine | RS-W12D2 |
 | Audison | APS 10 D |
 | Creative Sound Solutions | SDX10 |
 | Focal | ES 165 K2 |
@@ -87,9 +86,6 @@ Disse 28 mangler stadig en kilde (2 og 4 ohm er hver sin driver):
 
 Fundet, men ikke læst endnu:
 
-- Alpine RS-W12D2 (og RS-W10D4 og RS-W12D4, som mangler i basen): https://manuals.alpine-usa.com/products/documents/OM_R-Shallow_Subs.pdf
-- Infinity Kappa 303S: https://www.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5584f5ad/pdfs/CA_Infinity%20Kappa%20Speakers_Global_OM_online_SOP_V1_EN.pdf
-- Infinity Reference 1070 og 1270, som mangler i basen: https://www.infinity-caraudio.com.au/media/wysiwyg/Manuals/reference-sub/manual-1070-1270.pdf
 - JBL Stadium 1024 og 1224, P1222 og andre JBL-modeller, som mangler i basen: https://www.cieri.net/Documenti/JBL/FullFileList.html
 - CSS SDX10 findes i en nyere version med andre værdier: https://www.css-audio.com/products/css-sdx10-10-xbl-2-subwoofer
 - Infinity og JBL Club WS: se `manglende-opslag.md`.

@@ -118,7 +118,7 @@ that a missing Le is not treated as 0 without the user being told.
   Let the user see them and choose another one than the default.
 - `kind: measurement` is a measurement of one unit. Never present it as the manufacturer's values.
 - `voiceCoils` says how many coils there are and whether the values are for `series` or `parallel`. `wiring: null` is unknown.
-- 51 files have `type: passive-radiator`, see "Passive radiators" in the README. They must not be offered as drivers. Read them,
+- About 50 files have `type: passive-radiator`, see "Passive radiators" in the README. They must not be offered as drivers. Read them,
   keep them in the database with their type, and leave them out of the driver list for now. Do not report their missing Re,
   Qes, Qts, Bl and impedance as missing values, because a passive radiator does not have them.
 - Simulating an enclosure with a passive radiator comes later. It will be an alternative to the port and not a driver, with its own
