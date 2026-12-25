@@ -7,6 +7,13 @@ Sidst opdateret 2026-12-25.
 
 ## Størst udbytte først
 
+### selfmadehifi.de: samlet fil med over 5.000 datasæt
+
+**Hvorfor:** siden dækker især tyske og europæiske mærker og har allerede bekræftet 11 drivere. Filen er sorteret efter mærke og kan
+formentlig bruges til mange af de ubekræftede. Jeg kan ikke hente den herfra. Læg ZIP-filen i chatten, som den er.
+
+- https://www.selfmadehifi.de/download/TSP.ZIP (4 MB, forklaret på https://www.selfmadehifi.de/basscad.htm)
+
 ### Scribd: samlet tabel på 92 sider
 
 **Hvorfor:** tabellen dækker mange mærker, blandt andet Alpine, Airborne og Altec, og er formentlig fra omkring 2009. Den kan måske
@@ -18,11 +25,18 @@ Kilden til tallene er ikke oplyst, så værdierne skal først sammenlignes med d
 
 ### Parts Express-forummet: stor liste over ældre drivere
 
-**Hvorfor:** listen har Fs, Qts, Vas og Xmax for mange udgåede modeller og har allerede bekræftet 41 drivere fra Tang Band, Sica og
-Sinus. Jeg kan kun se brudstykker af den via søgning, og de går op til 8 tommer. Gem den som tekst- eller CSV-fil. Se også efter, om
+**Hvorfor:** listen har Fs, Qts, Vas og Xmax for mange udgåede modeller og har allerede bekræftet 46 drivere fra blandt andet Tang
+Band og Sica. Jeg kan kun se brudstykker af den via søgning, og de går op til 8 tommer. Gem den som tekst- eller CSV-fil. Se også efter, om
 der ligger flere filer til 10-18 tommer i samme tråd.
 
 - https://techtalk.parts-express.com/filedata/fetch?id=1167307&d=1436191210
+
+### Beyma: gamle datablade
+
+**Hvorfor:** Beyma Tyskland har haft et arkiv med udgåede modeller. Filerne kan ikke hentes automatisk.
+
+- http://www.beyma.de/fileadmin/seiten/download/pdf/Oldies/15GT200.pdf
+- https://www.beyma.de/fileadmin/seiten/download/pdf/Oldies/18_GT200.pdf
 
 ### Audiobahn: op til 26 drivere
 
