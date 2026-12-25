@@ -1,0 +1,55 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Accuton",
+  "model": "AS250-6-552",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.nonsolospeakers.com/hifi-speakers-chassis/13145-accuton-as250-6-552-subwoofer-6-ohm-1-piece.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.3",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.0"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "119",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "382",
+          "unit": "cm2"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}
