@@ -104,8 +104,8 @@ Værdierne på listen fra 1999 bruges kun som kontrol. For flere Electro-Voice-d
 
 ## mwisbest/winisddrivers
 
-https://github.com/mwisbest/winisddrivers er lagt ind som 81 drivere med status `unreviewed`. 54 af dem er siden bekræftet.
-Disse 27 mangler stadig en kilde (2 og 4 ohm er hver sin driver):
+https://github.com/mwisbest/winisddrivers er lagt ind som 81 drivere med status `unreviewed`. 64 af dem er siden bekræftet.
+Disse 17 mangler stadig en kilde (2 og 4 ohm er hver sin driver):
 
 | Mærke | Mangler kilde |
 |---|---|
@@ -113,8 +113,8 @@ Disse 27 mangler stadig en kilde (2 og 4 ohm er hver sin driver):
 | Audison | APS 10 D |
 | Creative Sound Solutions | SDX10 |
 | Focal | ES 165 K2 |
-| Infinity | Kappa 100.9w, Kappa 1000W, Kappa 20mx, Kappa 303S, Kappa 800W, Kappa 90csx, Reference 1000S, Reference Flex 8D |
-| JBL | Club WS1000, Club WS1200 |
+| Infinity | Kappa 20mx, Kappa 303S, Kappa 90csx, Reference Flex 8D (2 ohm) |
+| JBL | Club WS1000 |
 | JL Audio | 15W0v3-4 |
 | MISCO | 6.5" XBL2 |
 | OneAudio | WB3.e |
@@ -124,6 +124,8 @@ Fundet, men ikke læst endnu:
 
 - JBL Stadium 1024 og 1224, P1222 og andre JBL-modeller, som mangler i basen: https://www.cieri.net/Documenti/JBL/FullFileList.html
 - CSS SDX10 findes i en nyere version med andre værdier: https://www.css-audio.com/products/css-sdx10-10-xbl-2-subwoofer
+- JBL Club 1024 og 1224 (2 og 4 ohm) mangler i basen. Alle værdier står i manualen:
+  https://dk.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw1b620c66/pdfs/JBL%20Club%20Subwoofer_Owners%20Manual_A_V2_LD.pdf
 - Infinity og JBL Club WS: se `manglende-opslag.md`.
 
 ## Lautsprechershop: værdier der ikke passer indbyrdes

@@ -35,6 +35,18 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873, HDS-P835022 og 
 
 - https://www.digikey.com/en/products/detail/peerless-by-tymphany/HDS-P832873/6557454 (HDS-P832873, de andre findes med søgning)
 
+### Parts Express: 5 drivere
+
+**Hvorfor:** siderne viser kun værdierne i en almindelig browser. Kopiér teksten under "Thiele-Small Parameters", eller tag et skærmbillede.
+
+| Driver | Link |
+|---|---|
+| Adire Audio Brahma 10-D2 M2.5 | https://www.parts-express.com/Adire-Audio-ADBR10D2RA-Brahma-10-XBL-DVC-Subwoofer-294-108 |
+| Adire Audio Brahma 10-D4 M2.5 | https://www.parts-express.com/Adire-Audio-ADBR10D4RA-Brahma-10-XBL-DVC-Subwoofer-294-110 |
+| Adire Audio Brahma 15-D4 M2.5 | https://www.parts-express.com/Adire-Audio-ADBR15D4RA-Brahma-15-XBL-DVC-Subwoofer-294-118 |
+| Dayton Audio TIT400C-4 | https://www.parts-express.com/Dayton-Audio-TIT400C-4-15-Titanic-Mk-III-Subwoofer-4-Ohm-295-420 |
+| B&C 10CL51 | https://bcspeakers.com/en/print/lf-driver/10/8/10CL51 (B&C's egen side) |
+
 ### Enkelte datablade, der kan åbnes, men ikke læses automatisk
 
 **Hvorfor:** hvert link er databladet for netop den driver, men teksten er rodet, eller siden afviser automatisk hentning. Et skærmbillede er nok.
@@ -79,7 +91,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 1.210 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 1.188 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -188,18 +200,15 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 
 - https://www.ln271828.net/CETEC-GAUSS/PREFACE/data-1.jpg
 
-### Infinity og JBL Club WS: op til 13 drivere
+### Infinity og JBL Club WS: 4 drivere
 
-**Hvorfor:** driverne er lagt ind fra GitHub med status `unreviewed`. Manualerne har alle værdier, men er billeder eller må ikke hentes
-automatisk. Et skærmbillede af tabellen "Thiele-Small Parameters" er nok. Tag begge kolonner med (2 og 4 ohm).
+**Hvorfor:** her mangler kun få værdier. Et skærmbillede af tabellen "Thiele-Small Parameters" er nok. Tag begge kolonner med (2 og 4 ohm).
 
-| Manual | Drivere |
-|---|---|
-| https://pdf.crutchfieldonline.com/ImageBank/v20170912124600/Manuals/109/109CL1200.PDF | JBL Club WS1000 og WS1200 |
-| https://www.manualslib.com/manual/1513121/Infinity-Kappa-Series.html | Infinity Kappa 800W og 1000W |
-| https://www.manualslib.com/manual/745113/Infinity-Kappa-Series.html (siderne før side 10) | Infinity Kappa 100.9w |
-| https://www.manualslib.com/products/Infinity-Reference-Flex-8s-8794264.html (side 4) | Infinity Reference Flex 8D og resten af 8S |
-| https://manualzz.com/doc/en/4572613/infinity-reference-1200s-owner-s-manual | Infinity Reference 1000S i 2 ohm |
+| Driver | Mangler | Link |
+|---|---|---|
+| JBL Club WS1000 (2 og 4 ohm) | alt | https://pdf.crutchfieldonline.com/ImageBank/v20170912124600/Manuals/109/109CL1200.PDF |
+| Infinity Reference 1262w | Vas | https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw015c7a61/pdfs/REFERENCE%201262W%5EINF%5Ees%5E%5E%5E%5E.pdf |
+| Infinity Reference Flex 8D (2 ohm) | Qes og Qts, hvis de står der | https://www.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw69482b0d/pdfs/Infinity_Reference_Flex_8D%20&%208S.pdf |
 
 ### Alpine RS-W10D4 og RS-W12D4: 2 drivere
 
@@ -261,6 +270,7 @@ teksten eller gem siderne, så jeg får modelnavne og links. Derefter kan jeg se
 
 ## Fundet, men ikke læst
 
+- SEAS SP18R, SP22R, SP26R og SL26R er passive slaveenheder. SEAS' datablad for SP22R angiver ikke Qms, så her hjælper et opslag næppe.
 - Rockford Fosgate, datablade fra 1992 for PCH 84/88, 104/108, 124/128, 154/158 og 184/188: `rockfordfosgate.com/rftech/library/1992/5_subwoofers/`, filnavn `pch-104_108-ts.pdf` og tilsvarende. Bladet for PCH 154/158 er en scanning uden tekst, så de andre skal formentlig læses med øjnene. PCH 104, 108, 124 og 128 er uverificerede.
 - Vifa-kataloget (`vifacatalog_s.pdf`) er læst igennem for de uverificerede Vifa-modeller. Ingen af dem står i det.
 - Infinity Kappa-serien: `manualslib.com/manual/745113`
@@ -317,7 +327,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | stereo-integrity | 1 | hst-18-d1 |
 | supravox | 1 | 400-gmf-pro |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (279)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (269)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -333,7 +343,6 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | audax | 12 | at100m0, hm130g0, hm170g0, hm210g0, ht080m0, ht100k0, ht130k0, ht170k0, pr170m0, pr240m6, pr240z2, pr380m0 |
 | vifa | 12 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m21wg-09-08, m26wr-19-04, ne149w-08-hs, ne315w-08-hs, p11wh-00-08, pl11mg-09-08, pl11wg-09-04, pl11wh-09-04 |
 | gradient | 11 | mds05, mds06, mds12dvc, mpc125, w115-4, w115-8, w148-4, w176-4, w176-8, w218-4, w218-8 |
-| infinity | 11 | beta-10, beta-12, beta-8, kappa-1200w-2, kappa-1200w-4, kappa-perfect-10-1, reference-1000s-4, reference-1200s-2, reference-1200s-4, reference-1262w, reference-flex-8s |
 | ample-audio | 8 | acwd-1000, acwd-1200, acwd-1500, exonic-1000, exonic-10x, exonic-1200, exonic-12x, exonic-1500 |
 | dynaudio | 7 | 15-w-75-4, 15-w-75-8, 17-w-75-ext, 19-w-38, 20-w-75, 24-w-75, 30-w-54 |
 | selenium | 6 | 10mb1p, 10sw2, wpu1205, wpu1207, wpu1505, wpu1805 |
@@ -342,14 +351,15 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | dayton-audio | 5 | dvc385-88, es180tia-8, st305-8, tit280c-4, tit400c-4 |
 | electro-voice | 5 | dl18w, evm-12l, evm-12s, evm-15b, evm-18b |
 | visaton | 5 | dsm25ffl, dsm50ffl, fr10-4, frs8-4, sc8n |
+| infinity | 4 | beta-10, beta-12, beta-8, reference-1262w |
 | ravemaster | 4 | axx1212, bsw104ii, bsw124ii, vxt104 |
 | adire-audio | 3 | brahma-12-d2-m2-5-rev-a, brahma-12-d4-m2-5-rev-a, tumult-15-d4 |
 | dls | 3 | mw110, mw112, mw12 |
-| eminence | 3 | 3015lf, kappalite-3010lf-4, legend-bp102-8 |
 | aci | 2 | sv10, sv12 |
 | audiofrog | 2 | gb12d2, gs25 |
 | audiomobile | 2 | encore-4412, mass-2012-s24 |
 | crunch | 2 | ds-12e, ds-15e |
+| eminence | 2 | 3015lf, kappalite-3010lf-4 |
 | fostex | 2 | fe208-sigma, fw127 |
 | grs | 2 | 12pf-8, 12pr-8 |
 | image-dynamics | 2 | idq10-d2-v-2, idq15-d4-v-2 |
@@ -362,11 +372,9 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | b-c-speakers | 1 | 10cl51 |
 | beyma | 1 | 12g250-r |
 | blaupunkt | 1 | tsw1200 |
-| celestion | 1 | ntr21-5010jd |
 | cerwin-vega | 1 | stroker-18d |
 | ciare | 1 | cw454 |
 | eton | 1 | 4-300-25-hex |
-| fountek | 1 | fw168 |
 | jbl | 1 | 2245h |
 | jl-audio | 1 | 12w5-d4 |
 | madisound | 1 | sledgehammer-1252dvc |
@@ -379,7 +387,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | sb-acoustics | 1 | sw26dac76-3-dv |
 | tc-sounds | 1 | lms-r |
 
-### Kilden passer ikke (46)
+### Kilden passer ikke (45)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
@@ -388,13 +396,13 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | visaton | 6 | fr10-8, r10s-4, r10s-8, w250, w300, ws33ng |
 | wavecor | 5 | sw182bd01, sw182bd02, wf120bd03-07, wf120bd04-08, wf152bd04 |
 | morel | 4 | caw-938, mw-114-s, mw-143, mw-144 |
-| vifa | 3 | ne123w-04, pl11wg-09-08, tg9fd10-08 |
 | bms | 2 | 18n850, 18s430 |
 | dls | 2 | w510c, w512c |
 | eighteen-sound | 2 | 21lw2500, 8cx401f |
 | fostex | 2 | fe168-sigma, fe83 |
 | monacor | 2 | sp-382pa, sph-250ctc |
 | precision-devices | 2 | pd-121, pd-158 |
+| vifa | 2 | ne123w-04, tg9fd10-08 |
 | alpine | 1 | sws-15d4 |
 | ase | 1 | 18wn225-08 |
 | audax | 1 | hd38s100 |
