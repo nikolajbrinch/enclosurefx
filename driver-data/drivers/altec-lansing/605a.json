@@ -1,0 +1,56 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Altec Lansing",
+  "model": "605A",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
+  "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://alteclansingunofficial.nlenet.net/Thiele-Small.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "9.30",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.01"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "405.8",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "3.81",
+          "unit": "mm"
+        }
+      },
+      "note": "Altec Lansing Technical Letter 267B, republished with corrections by Todd W. White. Vas is converted from 14.33 cubic feet and Xmax from 0.15 inch."
+    }
+  ],
+  "rejected": [],
+  "note": "Values of the woofer in this coaxial driver. The source does not state the nominal impedance."
+}

@@ -1,0 +1,56 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Altec Lansing",
+  "model": "ER-15B",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
+  "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://alteclansingunofficial.nlenet.net/Thiele-Small.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.20",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "12.89"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "vas": {
+          "value": "226.5",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "3.30",
+          "unit": "mm"
+        }
+      },
+      "note": "Altec Lansing Technical Letter 267B, republished with corrections by Todd W. White. Vas is converted from 8.00 cubic feet and Xmax from 0.13 inch. The table gives a reference efficiency of 4.30 percent, but Fs, Vas and Qes lead to 5.6 percent."
+    }
+  ],
+  "rejected": [],
+  "note": "The source does not state the nominal impedance."
+}

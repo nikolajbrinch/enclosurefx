@@ -1,0 +1,58 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Altec Lansing",
+  "model": "920-8A",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
+  "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://alteclansingunofficial.nlenet.net/Thiele-Small.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.00",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.70"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "qts": {
+          "value": "0.50"
+        },
+        "vas": {
+          "value": "141.6",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "1.27",
+          "unit": "mm"
+        }
+      },
+      "note": "Altec Lansing Technical Letter 267B, republished with corrections by Todd W. White. Vas is converted from 5.00 cubic feet and Xmax from 0.05 inch."
+    }
+  ],
+  "rejected": []
+}

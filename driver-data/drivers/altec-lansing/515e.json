@@ -1,0 +1,56 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Altec Lansing",
+  "model": "515E",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
+  "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://alteclansingunofficial.nlenet.net/Thiele-Small.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.90",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "12.00",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.50"
+        },
+        "qes": {
+          "value": "0.19"
+        },
+        "qts": {
+          "value": "0.19"
+        },
+        "vas": {
+          "value": "665.4",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "4.57",
+          "unit": "mm"
+        }
+      },
+      "note": "Altec Lansing Technical Letter 267B, republished with corrections by Todd W. White. Vas is converted from 23.50 cubic feet and Xmax from 0.18 inch."
+    }
+  ],
+  "rejected": [],
+  "note": "The source does not state the nominal impedance."
+}

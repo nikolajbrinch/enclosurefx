@@ -1,0 +1,56 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Altec Lansing",
+  "model": "3182",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
+  "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://alteclansingunofficial.nlenet.net/Thiele-Small.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "18.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.40",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "1.81"
+        },
+        "qes": {
+          "value": "0.51"
+        },
+        "qts": {
+          "value": "0.40"
+        },
+        "vas": {
+          "value": "991.1",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "12.70",
+          "unit": "mm"
+        }
+      },
+      "note": "Altec Lansing Technical Letter 267B, republished with corrections by Todd W. White. Vas is converted from 35.00 cubic feet and Xmax from 0.50 inch."
+    }
+  ],
+  "rejected": [],
+  "note": "The source does not state the nominal impedance."
+}

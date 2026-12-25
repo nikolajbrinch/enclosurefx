@@ -1,0 +1,56 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Altec Lansing",
+  "model": "SW1",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
+  "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://alteclansingunofficial.nlenet.net/Thiele-Small.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.50",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.00",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "8.54"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.40"
+        },
+        "vas": {
+          "value": "57.2",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "3.30",
+          "unit": "mm"
+        }
+      },
+      "note": "Altec Lansing Technical Letter 267B, republished with corrections by Todd W. White. Vas is converted from 2.02 cubic feet and Xmax from 0.13 inch."
+    }
+  ],
+  "rejected": [],
+  "note": "The source does not state the nominal impedance."
+}
