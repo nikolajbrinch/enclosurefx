@@ -9,10 +9,54 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet-2",
   "datasets": [
+    {
+      "id": "datasheet-2",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://manualzz.com/doc/78274132/jl-audio-10w4-mobile-subwoofer-owner-s-manual",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.34",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.604"
+        },
+        "qes": {
+          "value": "0.450"
+        },
+        "qts": {
+          "value": "0.410"
+        },
+        "vas": {
+          "value": "76.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.3",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -39,88 +83,6 @@
         }
       },
       "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/JL Audio 10W4-4.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "25.3",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.604"
-        },
-        "qes": {
-          "value": "0.45"
-        },
-        "qts": {
-          "value": "0.41"
-        },
-        "vas": {
-          "value": "0.0762",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.34",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "10.20075",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0882",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0004487",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "3.04505",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0346",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0103",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "200",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020406",
-        "DateModified": "20020406",
-        "Znom": "4",
-        "SPL": "86.41",
-        "Vd": "0.000356",
-        "no": "0.002667",
-        "Dd": "0.2099",
-        "EBP": "56.22",
-        "numVC": "1",
-        "SPLmax": "106.42",
-        "SPLmaxLF": "91.6",
-        "USPL": "90.21",
-        "gamma": "115.66507",
-        "Rme": "31.15428",
-        "Mpow": "5.5816",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
     }
   ],
   "rejected": []

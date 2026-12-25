@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "SEAS",
+  "model": "W21E002",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/excel_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.24",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.42"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "qts": {
+          "value": "0.51"
+        },
+        "vas": {
+          "value": "69",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "26",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.4",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

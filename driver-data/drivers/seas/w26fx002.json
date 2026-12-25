@@ -11,10 +11,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/excel_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.81",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.55"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "87",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "330",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "42.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.9",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -52,88 +108,6 @@
         }
       },
       "note": "The datasheet states the linear coil travel peak to peak (14 mm). Xmax here is half of that."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Seas",
-          "model": "W26FX002"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "31",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.55"
-        },
-        "qes": {
-          "value": "0.47"
-        },
-        "qts": {
-          "value": "0.39"
-        },
-        "vas": {
-          "value": "87",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.2",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.81",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "10.9",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "42.4",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.6",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.52",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "330",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "7",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "100",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "10",
-        "Z1k [ohm]": "8.4",
-        "Z10k [ohm]": "18.6",
-        "USPL [dB]": "90.5",
-        "BL²/Re": "19.16",
-        "Revision": "Jul 2005-1",
-        "Updated": "2016-02-27/Datasheet Import"
-      },
-      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher."
     }
   ],
   "rejected": []

@@ -9,10 +9,59 @@
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.libble.eu/jl-audio-15w6/online-manual-884713/",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20.0",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "11.04",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "8.740"
+        },
+        "qes": {
+          "value": "0.402"
+        },
+        "qts": {
+          "value": "0.384"
+        },
+        "vas": {
+          "value": "254.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1178",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.7",
+          "unit": "mm"
+        }
+      },
+      "note": "The manual gives Re with the two voice coils in series."
+    },
     {
       "id": "transcription",
       "kind": "transcription",
@@ -41,94 +90,7 @@
         }
       },
       "note": "Bill McFadden's list of low frequency drivers, last changed 12 May 1999, where it is listed as 18W6. Vas is converted from 9.00 cubic feet and Xmax from 0.500 inch."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/JL Audio 18W6.wdr"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": null
-      },
-      "parameters": {
-        "fs": {
-          "value": "20",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "8.74"
-        },
-        "qes": {
-          "value": "0.402"
-        },
-        "qts": {
-          "value": "0.384"
-        },
-        "vas": {
-          "value": "0.2549",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "5.52",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "29.04883",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.489",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0001295",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "7.03126",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.1178",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0127",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "500",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020224",
-        "DateModified": "20020224",
-        "Znom": "8",
-        "SPL": "89.09",
-        "Vd": "0.001496",
-        "no": "0.004933",
-        "Dd": "0.3873",
-        "EBP": "49.75",
-        "numVC": "2",
-        "SPLmax": "113.08",
-        "SPLmaxLF": "104.06",
-        "USPL": "90.71",
-        "gamma": "59.40106",
-        "Rme": "152.8686",
-        "Mpow": "12.364",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
     }
   ],
-  "rejected": [],
-  "note": "The list gives two coils of 6 ohm. Re of the WinISD entry (5.52 ohm) is that of one coil."
+  "rejected": []
 }

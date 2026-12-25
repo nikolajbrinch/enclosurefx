@@ -9,85 +9,66 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
-      "id": "winisd-github",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "wdr",
-        "variant": "parstate",
+        "format": "datasheet-pdf",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Audison%20APS%2010%20D.wdr",
+        "url": "https://static.audison.com/media/2022/10/AUDISON_Prima_APS10D_Tech_Sheet.pdf",
         "retrieved": "2026-12-25"
       },
       "voiceCoils": {
         "count": 2,
-        "wiring": "parallel"
+        "wiring": null
       },
       "parameters": {
         "fs": {
           "value": "27",
           "unit": "Hz"
         },
-        "qes": {
-          "value": "0.582"
-        },
-        "vas": {
-          "value": "0.041",
-          "unit": "m3"
-        },
         "re": {
           "value": "2.2",
           "unit": "ohm"
         },
-        "mms": {
-          "value": "0.17",
-          "unit": "kg"
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
         },
-        "rms": {
-          "value": "6.12237297773977",
-          "unit": "kg/s"
+        "qms": {
+          "value": "4.7"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "qts": {
+          "value": "0.52"
+        },
+        "vas": {
+          "value": "41",
+          "unit": "l"
         },
         "xmax": {
-          "value": "0.011",
-          "unit": "m"
+          "value": "12.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "170",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.4",
+          "unit": "Tm"
         }
       },
-      "calculatedInSource": [
-        "qms",
-        "qts",
-        "bl",
-        "cms",
-        "sd"
-      ],
-      "extra": {
-        "Manufacturer": "Audison",
-        "ProvidedBy": "Audison",
-        "DateAdded": "20190826",
-        "DateModified": "20190826",
-        "Znom": "4",
-        "SPL": "83.4527882096325",
-        "Vd": "0.000413647479860833",
-        "no": "0.00134844581522528",
-        "Dd": "0.218813396826623",
-        "EBP": "46.3917525773196",
-        "numVC": "2",
-        "SPLmaxLF": "92.8970192521516",
-        "USPL": "89.0642901118962",
-        "gamma": "61.4182168784529",
-        "Rme": "49.5529562885813",
-        "Mpow": "7.03938607327239",
-        "Gloss": "0.0309770976919233",
-        "VCCon": "1",
-        "c": "343.684120962282",
-        "roo": "1.20095217680034",
-        "DVol": "0.00112",
-        "ParState": "CENCENNNCEECCEECECCENCCENNNCCNNNCCCCNCNNNNNNNENCC"
-      }
+      "note": "The sheet states two voice coils of 4 ohm, but not how they are connected. It states no Sd."
     }
   ],
   "rejected": []

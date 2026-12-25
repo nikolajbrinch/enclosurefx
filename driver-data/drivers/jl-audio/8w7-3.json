@@ -9,10 +9,54 @@
     "value": "3",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet-2",
   "datasets": [
+    {
+      "id": "datasheet-2",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://manualmachine.com/jlaudio/w7/846511-user-manual/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.78",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "9.50"
+        },
+        "qes": {
+          "value": "0.654"
+        },
+        "qts": {
+          "value": "0.612"
+        },
+        "vas": {
+          "value": "17.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "245",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "19",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -45,89 +89,6 @@
           "value": "245",
           "unit": "cm2"
         }
-      }
-    },
-    {
-      "id": "winisd-github",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/JL%20Audio%208W7-3.wdr",
-        "retrieved": "2026-12-25"
-      },
-      "parameters": {
-        "fs": {
-          "value": "35.2",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "9.5"
-        },
-        "qes": {
-          "value": "0.654"
-        },
-        "qts": {
-          "value": "0.611877092771322"
-        },
-        "vas": {
-          "value": "0.0174",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "2.78",
-          "unit": "ohm"
-        },
-        "sd": {
-          "value": "0.0245161290322581",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.019",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "500",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "bl",
-        "mms",
-        "cms",
-        "rms"
-      ],
-      "extra": {
-        "Manufacturer": "JL Audio",
-        "ProvidedBy": "JL Audio",
-        "DateAdded": "20180505",
-        "DateModified": "20180505",
-        "Znom": "3",
-        "SPL": "82.6792614693479",
-        "Vd": "0.000465806451612903",
-        "no": "0.00112844611494807",
-        "Dd": "0.176677403670364",
-        "EBP": "53.822629969419",
-        "numVC": "1",
-        "SPLmax": "106.668961512708",
-        "SPLmaxLF": "93.9285215878279",
-        "USPL": "87.2745422206529",
-        "gamma": "96.8763401012499",
-        "Rme": "33.876529823352",
-        "Mpow": "5.82035478500684",
-        "Gloss": "0.0105516896948883",
-        "VCCon": "1",
-        "c": "343.684120962152",
-        "roo": "1.20095217714682",
-        "Thick": "0.0378",
-        "Depth": "0.1735",
-        "Magnet": "0.147",
-        "Basket": "0.1763",
-        "Outer": "0.216",
-        "DVol": "0.0017",
-        "ParState": "EEECENNNCENCEECCCECENCCENNCCCNNNCCCCNCEENEEENENCC"
       }
     }
   ],
