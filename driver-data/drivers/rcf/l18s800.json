@@ -14,13 +14,69 @@
       "type": "mpn",
       "value": "11185013",
       "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/rcf/RCFOldWoofers.pdf",
-      "retrieved": "2026-12-23"
+      "retrieved": "2026-12-25"
     }
   ],
-  "status": "conflict",
-  "verifiedBy": [],
-  "default": null,
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "rcf-datasheet",
   "datasets": [
+    {
+      "id": "rcf-datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/rcf/L18S800-8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.7",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.3"
+        },
+        "qes": {
+          "value": "0.30"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "206",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1130",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "148",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "24.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -29,7 +85,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/rcf/RCFOldWoofers.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -83,7 +139,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.lautsprechershop.de/pa/rcf_en.htm",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -207,5 +263,5 @@
     }
   ],
   "rejected": [],
-  "note": "The RCF table states Qes 0.43, but its own Fs, Mms, Re and Bl give 0.30. The dealer page gives Qes 0.29. VituixCAD fits Qes 0.43 only because it has Re 6.8 ohm. A measurement of Re would settle it."
+  "note": "The RCF data sheet gives Qes 0.30, which fits its own Fs, Mms, Re and Bl. The older RCF table (data set datasheet) states 0.43, which does not, and the vituixcad record follows that table."
 }

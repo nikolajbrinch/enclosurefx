@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Ciare",
+  "model": "8.1 CX",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://oem.ciare.com/it/440/374/prodotti.php",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "88.70",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.72",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.49",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.21"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "11.28",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "227",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "20.64",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.23",
+          "unit": "Tm"
+        }
+      },
+      "note": "Coaxial. The values are for the woofer."
+    }
+  ],
+  "rejected": []
+}

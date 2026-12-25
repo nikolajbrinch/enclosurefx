@@ -12,10 +12,48 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "conflict",
-  "verifiedBy": [],
-  "default": null,
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer",
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://pltspeaker.com/en/products/drivers/seas-prestige-l19rnx-t-7-5-woofer",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.5"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "29",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "146",
+          "unit": "cm2"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -24,7 +62,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.seas.no/index.php?option=com_content&view=category&id=44&Itemid=238",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -125,5 +163,5 @@
     }
   ],
   "rejected": [],
-  "note": "SEAS states Fs 32 Hz, Vas 29 l and Qts 0.38. The VituixCAD record says 38.9 Hz, 19.4 l and 0.49 and looks like a measurement of one sample. The full datasheet has not been read."
+  "note": "SEAS and a dealer give the same Fs, Vas and Qts. The vituixcad record says 38.9 Hz, 19.4 l and 0.49 and looks like a measurement of one sample."
 }
