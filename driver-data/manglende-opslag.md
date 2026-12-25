@@ -117,7 +117,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 1.063 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 1.062 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -371,7 +371,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | the-box | 1 | speaker-18-500-8-a |
 | vifa | 1 | ne123w-08 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (284)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (281)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -395,7 +395,6 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | sinus | 6 | 10ws-7-3-bp-8, 16ws-10-3-bp-8, 16ws-7-34-bp-8, 20wba-10-3-bp-8, 30wba-12-5-bp-8, 30wba-15-6-bp-8 |
 | altec-lansing | 5 | 405-8h, 409-8e, 515-8hhp, er-15b, er-15l |
 | audiobahn | 5 | awt10x, awt12x, awt15x, awt18x, awt34x |
-| peavey | 5 | black-widow-1202-4, black-widow-1205-8, black-widow-1501-4dt, black-widow-1504-4dt, black-widow-1505-4dt |
 | selenium | 5 | 10mb1p, 10sw2, wpu1205, wpu1505, wpu1805 |
 | adire-audio | 4 | brahma-12-d2-m2-5-rev-a, brahma-12-d4-m2-5-rev-a, tumult-15-d2, tumult-15-d4 |
 | grs | 4 | 10sfpc-b, 12pf-8, 12pr-8, 12sfpc-b |
@@ -410,6 +409,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | eminence | 2 | 3015lf, kappalite-3010lf-4 |
 | image-dynamics | 2 | idq10-d2-v-2, idq15-d4-v-2 |
 | morel | 2 | integra-524, integra-624 |
+| peavey | 2 | black-widow-1205-8, black-widow-1501-4dt |
 | rockford-fosgate | 2 | rfp2412, rfp2812 |
 | stereo-integrity | 2 | bm-mkv-d2, hs24-d2 |
 | visaton | 2 | dsm25ffl, dsm50ffl |
