@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "FaitalPRO",
+  "model": "15FH500",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/faitalpro-15fh500-4p.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.02",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.5"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "209.5",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "9.45",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "111.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.2",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

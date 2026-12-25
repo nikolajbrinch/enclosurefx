@@ -1,0 +1,126 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "SB Acoustics",
+  "model": "SB23CACS45-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0696277269389",
+      "url": "https://www.soundimports.eu/en/sb-acoustics-sb23cacs45-8.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer",
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/product/8in-sb23cacs45-8/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.60",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.41"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.40"
+        },
+        "vas": {
+          "value": "87",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "216",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "7.9",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/sb-acoustics-sb23cacs45-8.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.60",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.41"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "86.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "216",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "31",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.9",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

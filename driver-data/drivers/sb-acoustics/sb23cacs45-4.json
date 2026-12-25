@@ -11,9 +11,10 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer"
+    "manufacturer",
+    "dealer"
   ],
-  "default": "manufacturer",
+  "default": "dealer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -61,6 +62,60 @@
         }
       },
       "note": "Only the values listed here were read from the page."
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/sb-acoustics-sb23cacs45-4.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.27",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "95",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "216",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "33",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.7",
+          "unit": "Tm"
+        }
+      }
     }
   ],
   "rejected": []

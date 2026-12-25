@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Scan-Speak",
+  "model": "26W/4558T06",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/scan-speak-26w4558t06.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.83",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.56"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "94.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "352",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "105",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "The table gives Xmax as 28 mm, but the text says 25 mm linear and 56 mm peak travel. Xmax is half of the 25 mm."
+    }
+  ],
+  "rejected": []
+}

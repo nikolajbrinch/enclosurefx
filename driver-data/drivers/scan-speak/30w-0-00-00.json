@@ -1,0 +1,58 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "passive-radiator",
+  "manufacturer": "Scan-Speak",
+  "model": "30W/0-00-00",
+  "aliases": [],
+  "nominalImpedance": null,
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0691046950109",
+      "url": "https://www.soundimports.eu/en/scan-speak-30w-0-00-00.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/scan-speak-30w-0-00-00.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "9.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "14"
+        },
+        "vas": {
+          "value": "200",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "466",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "435",
+          "unit": "g"
+        }
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Passive radiator. The page gives Xmax as 28 mm without saying whether it is the linear or the mechanical limit. It is left out."
+}

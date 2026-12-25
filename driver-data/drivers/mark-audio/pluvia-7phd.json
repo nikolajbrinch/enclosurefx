@@ -1,0 +1,62 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Markaudio",
+  "model": "Pluvia 7PHD",
+  "aliases": [],
+  "nominalImpedance": null,
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0691046947734",
+      "url": "https://www.soundimports.eu/en/markaudio-pluvia-7-phd.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/markaudio-pluvia-7-phd.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "77.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0274",
+          "unit": "mH"
+        },
+        "qts": {
+          "value": "0.54"
+        },
+        "sd": {
+          "value": "50",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        }
+      },
+      "note": "The page says 8 ohm, which does not fit Re 3.5 ohm, so the impedance is left open. It gives the moving mass as 32.888 g and Bl as 29.146 Tm, which are both about ten times too high for Fs and the compliance. They are left out."
+    }
+  ],
+  "rejected": []
+}
