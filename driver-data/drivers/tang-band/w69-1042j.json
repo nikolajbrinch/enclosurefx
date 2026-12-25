@@ -68,88 +68,8 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Tang Band",
-          "model": "W69-1042J"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "35",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.05"
-        },
-        "qes": {
-          "value": "0.37"
-        },
-        "qts": {
-          "value": "0.35"
-        },
-        "vas": {
-          "value": "38",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "2.28",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "12.8",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "46",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.53",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.418",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "226",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "7",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "90",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "S",
-        "Status": "Active",
-        "Size [in]": "8",
-        "Leb [mH]": "0.99",
-        "USPL [dB]": "89.3",
-        "BL²/Re": "25.21",
-        "Updated": "2017-06-09/Damian Demendecki"
-      },
-      "note": "Differs from the published values: Qes 0.37 against 0.4, Qms 6.05 against 3.93, Vas 38 against 30.25, Mms 46 against 49.89."
     }
   ],
   "rejected": [],
-  "note": "The VituixCAD set belongs to an older version with other values. Tang Band's current values are the default."
+  "note": "An older version has other values."
 }

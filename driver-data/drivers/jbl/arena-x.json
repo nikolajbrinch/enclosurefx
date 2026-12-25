@@ -10,7 +10,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "winisd-github",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -52,84 +52,6 @@
           "value": "223.241",
           "unit": "g"
         }
-      }
-    },
-    {
-      "id": "winisd-github",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/JBL%20Arena%20X.wdr",
-        "retrieved": "2026-12-25"
-      },
-      "parameters": {
-        "qms": {
-          "value": "8.813"
-        },
-        "qes": {
-          "value": "0.537"
-        },
-        "qts": {
-          "value": "0.506158395721925"
-        },
-        "vas": {
-          "value": "0.05734",
-          "unit": "m3"
-        },
-        "le": {
-          "value": "0.0009",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "10.287",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.22324",
-          "unit": "kg"
-        },
-        "sd": {
-          "value": "0.049087",
-          "unit": "m2"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "re",
-        "cms",
-        "rms",
-        "xmax"
-      ],
-      "extra": {
-        "Manufacturer": "JBL",
-        "ProvidedBy": "JBL",
-        "DateAdded": "20231104",
-        "DateModified": "20231104",
-        "Znom": "2",
-        "SPL": "84.7709234425794",
-        "fLe": "1000",
-        "KLe": "0.0713398913569082",
-        "Vd": "0.000736305",
-        "no": "0.00182661501433377",
-        "Dd": "0.249999019062905",
-        "EBP": "48.4305955152023",
-        "numVC": "1",
-        "Hc": "0.04",
-        "Hg": "0.01",
-        "SPLmaxLF": "97.9055665900291",
-        "USPL": "91.8815942711736",
-        "gamma": "46.0804515319835",
-        "Rme": "67.9315761909523",
-        "Mpow": "8.24206140422117",
-        "Mcost": "169.828940477381",
-        "Gloss": "0.0244839503337397",
-        "VCCon": "1",
-        "c": "343.684120962282",
-        "roo": "1.20095217680035",
-        "ParState": "ECNCCEECECNCEECCEECENCCEEENCCNNNCCCCCCNNNNNNNNNCC"
       }
     }
   ],

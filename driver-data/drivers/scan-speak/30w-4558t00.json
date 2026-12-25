@@ -13,7 +13,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -63,89 +63,6 @@
           "value": "10.5",
           "unit": "Tm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Scan-Speak",
-          "model": "30W/4558T00"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "17",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.01"
-        },
-        "qes": {
-          "value": "0.34"
-        },
-        "qts": {
-          "value": "0.32"
-        },
-        "vas": {
-          "value": "197",
-          "unit": "l"
-        },
-        "re": {
-          "value": "2.6",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.96",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "10.5",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "135",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.65",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.88",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "466",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "12.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "S",
-        "Status": "Active",
-        "Size [in]": "12",
-        "Beta": "0",
-        "Leb [mH]": "0.28",
-        "Ke [sH]": "0.054",
-        "Rss [ohm]": "260",
-        "USPL [dB]": "91.4",
-        "BL²/Re": "42.4",
-        "Revision": "May 18, 2020",
-        "Updated": "2020-11-09/Kimmo Saunisto"
       }
     }
   ],

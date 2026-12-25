@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -59,84 +59,6 @@
           "value": "1000",
           "unit": "W"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "B&C Speakers",
-          "model": "12NW100"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "42",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.6"
-        },
-        "qes": {
-          "value": "0.21"
-        },
-        "qts": {
-          "value": "0.2"
-        },
-        "vas": {
-          "value": "44",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.1",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.9",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "28",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "119",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.111",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "9.48",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "531",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "9",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "1000",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "12",
-        "USPL [dB]": "95.9",
-        "BL²/Re": "153.73",
-        "Updated": "2016-03-01/Datasheet Import"
       }
     }
   ],

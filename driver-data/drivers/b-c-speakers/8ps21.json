@@ -74,85 +74,6 @@
       }
     },
     {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/B&C 8PS21 8in woofer.wdr",
-        "sidecar": "sources/matt/B&C 8PS21 8in woofer_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "qms": {
-          "value": "4.2"
-        },
-        "qes": {
-          "value": "0.36"
-        },
-        "re": {
-          "value": "5.4",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.0005",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "12.6",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.023",
-          "unit": "kg"
-        },
-        "sd": {
-          "value": "0.022",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.005",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "200",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qts",
-        "vas",
-        "cms",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20111113",
-        "DateModified": "20111113",
-        "Znom": "8",
-        "SPL": "93.9037561759758",
-        "Vd": "0.00011",
-        "no": "0.0149598959129927",
-        "Dd": "0.16736567743768",
-        "EBP": "203.441535952249",
-        "numVC": "1",
-        "SPLmax": "113.914056132616",
-        "SPLmaxLF": "81.3923342831705",
-        "USPL": "95.6155472882319",
-        "gamma": "547.826086956522",
-        "Rme": "29.4",
-        "Mpow": "5.42217668469038",
-        "Gloss": "0.00926204061136507",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENCEECCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
-    },
-    {
       "id": "matt-measurement",
       "kind": "measurement",
       "origin": {
@@ -233,18 +154,5 @@
       }
     }
   ],
-  "rejected": [
-    {
-      "origin": {
-        "format": "vituixcad-drivers",
-        "version": "2025-10-31",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "B&C Speakers",
-          "model": "8PS21"
-        }
-      },
-      "reason": "Re 8 is the nominal impedance (the manufacturer states 5.4), and Sd 22 cm² is ten times too small, which also makes Cms wrong."
-    }
-  ]
+  "rejected": []
 }

@@ -10,7 +10,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -56,79 +56,6 @@
           "value": "14",
           "unit": "g"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Beyma",
-          "model": "CM-6"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "138",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.7"
-        },
-        "qes": {
-          "value": "1.2"
-        },
-        "qts": {
-          "value": "0.96"
-        },
-        "vas": {
-          "value": "2.47",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "8.01",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "14.8",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.09",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.727",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "140",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "1",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "80",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "7",
-        "Z10k [ohm]": "15",
-        "USPL [dB]": "90.6",
-        "BL²/Re": "10.69",
-        "Updated": "2017-07-01/Data import"
       }
     }
   ],

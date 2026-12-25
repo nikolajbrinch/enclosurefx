@@ -14,67 +14,8 @@
     "database",
     "transcription"
   ],
-  "default": "database",
+  "default": "matt",
   "datasets": [
-    {
-      "id": "database",
-      "kind": "database",
-      "origin": {
-        "format": "web-page",
-        "variant": null,
-        "version": null,
-        "url": "https://bits.00aud.io/drivers/acoustic-elegance/ib15ht-8-8ohm",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "16",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.8"
-        },
-        "qes": {
-          "value": "0.78"
-        },
-        "qts": {
-          "value": "0.70"
-        },
-        "vas": {
-          "value": "440",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.33",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "12.5",
-          "unit": "Tm"
-        },
-        "sd": {
-          "value": "830",
-          "unit": "cm2"
-        },
-        "mms": {
-          "value": "220",
-          "unit": "g"
-        },
-        "xmax": {
-          "value": "18",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "300",
-          "unit": "W"
-        }
-      },
-      "note": "The same values are quoted at avsforum.com with Cms 0.45 and Bl 12.49."
-    },
     {
       "id": "matt",
       "kind": "datasheet-copy",

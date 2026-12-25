@@ -13,7 +13,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "winisd",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -64,93 +64,8 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Fostex  FE127E.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "70.4",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.33"
-        },
-        "qes": {
-          "value": "0.5"
-        },
-        "qts": {
-          "value": "0.435"
-        },
-        "vas": {
-          "value": "0.0099",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "6.5",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "4.3478",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0033",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0015547",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "0.43667",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0067",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0007",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "15",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "fs-20Khz",
-        "DateAdded": "20040416",
-        "DateModified": "20040416",
-        "Znom": "8",
-        "SPL": "90.43",
-        "no": "0.006719",
-        "Dd": "0.0919481838963678",
-        "EBP": "140.8",
-        "numVC": "1",
-        "SPLmax": "99.19",
-        "SPLmaxLF": "53.61",
-        "USPL": "91.33",
-        "gamma": "1322.59397",
-        "Rme": "2.90821",
-        "Mpow": "1.70535",
-        "Gloss": "0.074807",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.117"
-      },
-      "note": "Differs from the published values: Mms 3.3 against 2.98, Bl 4.3478 against 4.14."
     }
   ],
   "rejected": [],
-  "note": "The published moving mass does not fit the published Fs and Vas, so the older set, which agrees on the other values and is consistent, is the default."
+  "note": "The published moving mass does not fit the published Fs and Vas."
 }

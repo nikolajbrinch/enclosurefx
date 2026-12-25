@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "winisd-github",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -48,69 +48,6 @@
           "value": "24.50",
           "unit": "g"
         }
-      }
-    },
-    {
-      "id": "winisd-github",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Infinity%20Kappa%20Perfect%20900.wdr",
-        "retrieved": "2026-12-25"
-      },
-      "parameters": {
-        "fs": {
-          "value": "45.92",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.67"
-        },
-        "qes": {
-          "value": "0.763"
-        },
-        "vas": {
-          "value": "0.03803",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.57",
-          "unit": "ohm"
-        },
-        "mms": {
-          "value": "0.02454",
-          "unit": "kg"
-        }
-      },
-      "calculatedInSource": [
-        "qts",
-        "bl",
-        "cms",
-        "rms",
-        "sd"
-      ],
-      "extra": {
-        "Manufacturer": "Infinity",
-        "ProvidedBy": "Infinity",
-        "DateAdded": "20190406",
-        "DateModified": "20190406",
-        "Znom": "6",
-        "SPL": "88.8693408216852",
-        "no": "0.00469341288092545",
-        "Dd": "0.172617567425276",
-        "EBP": "60.1834862385321",
-        "numVC": "1",
-        "USPL": "92.378387371049",
-        "gamma": "234.544597444596",
-        "Rme": "9.2796536733441",
-        "Mpow": "3.04625239816797",
-        "VCCon": "1",
-        "c": "343.684120962152",
-        "roo": "1.20095217714682",
-        "ParState": "CENCENNNCNNCEECCECNENCCENNNNCNNNCCCCNNNNNNNNNNNCC"
       }
     }
   ],

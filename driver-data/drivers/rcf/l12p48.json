@@ -13,7 +13,7 @@
   "verifiedBy": [
     "dealer-datasheet"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -63,78 +63,6 @@
           "value": "10.5",
           "unit": "Tm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "RCF",
-          "model": "L12P48"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "19.5",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "10"
-        },
-        "qes": {
-          "value": "0.45"
-        },
-        "qts": {
-          "value": "0.43"
-        },
-        "vas": {
-          "value": "270",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "10.5",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "80.58",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.83",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.99",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "483",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "12",
-        "USPL [dB]": "90.5",
-        "BL²/Re": "22.05"
       }
     }
   ],

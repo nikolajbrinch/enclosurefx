@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -61,86 +61,6 @@
         }
       },
       "note": "Xmax is what Purifi calls linear excursion (Xlin). The mechanical limit is higher. Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Purifi Audio",
-          "model": "PTT6.5X08-NAA-08"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "34",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "7.7"
-        },
-        "qes": {
-          "value": "0.42"
-        },
-        "qts": {
-          "value": "0.4"
-        },
-        "vas": {
-          "value": "20.4",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.9",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.5",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "9",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "27.2",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.82",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.75",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "132.7",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "9.8",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "80",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "6.5",
-        "Beta": "0",
-        "USPL [dB]": "86.1",
-        "BL²/Re": "13.73",
-        "Revision": "(0.9) November 2021",
-        "Updated": "2023-05-06/Kimmo Saunisto"
-      }
     }
   ],
   "rejected": []

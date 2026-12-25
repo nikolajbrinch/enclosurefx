@@ -13,7 +13,7 @@
   "verifiedBy": [
     "dealer-datasheet"
   ],
-  "default": "winisd-github",
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -51,69 +51,6 @@
           "value": "16.89",
           "unit": "g"
         }
-      }
-    },
-    {
-      "id": "winisd-github",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Infinity%20Kappa%20Perfect%20600.wdr",
-        "retrieved": "2026-12-25"
-      },
-      "parameters": {
-        "fs": {
-          "value": "59.43",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.65"
-        },
-        "qes": {
-          "value": "0.82"
-        },
-        "vas": {
-          "value": "0.00987",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.54",
-          "unit": "ohm"
-        },
-        "mms": {
-          "value": "0.01689",
-          "unit": "kg"
-        }
-      },
-      "calculatedInSource": [
-        "qts",
-        "bl",
-        "cms",
-        "rms",
-        "sd"
-      ],
-      "extra": {
-        "Manufacturer": "Infinity",
-        "ProvidedBy": "Infinity",
-        "DateAdded": "20200821",
-        "DateModified": "20200821",
-        "Znom": "6",
-        "SPL": "86.0584714747699",
-        "no": "0.00245698115997302",
-        "Dd": "0.127665454939126",
-        "EBP": "72.4756097560976",
-        "numVC": "1",
-        "USPL": "89.6041675649978",
-        "gamma": "308.938959375618",
-        "Rme": "7.69132912242437",
-        "Mpow": "2.77332456132065",
-        "VCCon": "1",
-        "c": "343.684120962282",
-        "roo": "1.20095217680035",
-        "ParState": "CENCENNNCNNCEECCECNENCCENNNNCNNNCCCCNNNNNNNNNNNCC"
       }
     }
   ],

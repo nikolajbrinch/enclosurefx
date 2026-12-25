@@ -15,7 +15,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -57,79 +57,6 @@
           "value": "3.5",
           "unit": "Tm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "mivoc",
-          "model": "MHE380"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "91",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.6"
-        },
-        "qes": {
-          "value": "0.52"
-        },
-        "qts": {
-          "value": "0.48"
-        },
-        "vas": {
-          "value": "1.1",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.3",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "3.48",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "1.8",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.748",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.152",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "21.2",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "1.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "50",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "7",
-        "Z10k [ohm]": "18",
-        "USPL [dB]": "85.1",
-        "BL²/Re": "1.92",
-        "Updated": "2017-07-01/Data import"
       }
     }
   ],

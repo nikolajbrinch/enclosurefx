@@ -15,7 +15,7 @@
   "verifiedBy": [
     "dealer-datasheet"
   ],
-  "default": "winisd",
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -66,86 +66,6 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Ciare PM 120.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "117",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.69"
-        },
-        "qes": {
-          "value": "2.98"
-        },
-        "qts": {
-          "value": "1.822"
-        },
-        "vas": {
-          "value": "0.004",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "7.6",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "7E-5",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "2.64536",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0037",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0004957",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "0.58506",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.00754193548387097",
-          "unit": "m2"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040419",
-        "DateModified": "20040419",
-        "Znom": "30",
-        "SPL": "85.36",
-        "no": "0.002091",
-        "Dd": "0.0980441960883922",
-        "EBP": "39.26",
-        "numVC": "1",
-        "USPL": "85.58",
-        "gamma": "708.72495",
-        "Rme": "0.92078",
-        "Mpow": "0.95957",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Thick": "0.006",
-        "Depth": "0.043",
-        "Magnet": "0.06",
-        "Outer": "3.04800609601219"
-      },
-      "note": "Differs from the published values: Mms 3.7 against 4.2, Bl 2.6454 against 2.8."
     }
   ],
   "rejected": []

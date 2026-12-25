@@ -13,7 +13,7 @@
   "verifiedBy": [
     "archived-datasheet"
   ],
-  "default": "winisd",
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -61,92 +61,6 @@
         }
       },
       "note": "The manual gives Re with the two voice coils in series."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/JL Audio 12W3-D4.wdr"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "parallel"
-      },
-      "parameters": {
-        "fs": {
-          "value": "26.1",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "8.103"
-        },
-        "qes": {
-          "value": "0.475"
-        },
-        "qts": {
-          "value": "0.449"
-        },
-        "vas": {
-          "value": "0.0928",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "1.808",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "9.90765",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1573",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0002365",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "3.18266",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0526",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0117",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "250",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020406",
-        "DateModified": "20020406",
-        "Znom": "2",
-        "SPL": "87.44",
-        "Vd": "0.000615",
-        "no": "0.003378",
-        "Dd": "0.2588",
-        "EBP": "54.95",
-        "numVC": "2",
-        "SPLmax": "108.42",
-        "SPLmaxLF": "96.35",
-        "USPL": "93.9",
-        "gamma": "63.00202",
-        "Rme": "54.29289",
-        "Mpow": "7.36837",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
     }
   ],
   "rejected": []

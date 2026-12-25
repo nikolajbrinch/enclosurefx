@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -63,84 +63,6 @@
           "value": "12",
           "unit": "Tm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Dayton Audio",
-          "model": "RSS210HO-4"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "29.6",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.33"
-        },
-        "qes": {
-          "value": "0.46"
-        },
-        "qts": {
-          "value": "0.4"
-        },
-        "vas": {
-          "value": "18.7",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.6",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.99",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "12",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "99.3",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.291",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "5.549",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "214",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "11",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "300",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "S",
-        "Status": "Active",
-        "Size [in]": "8",
-        "USPL [dB]": "85.7",
-        "BL²/Re": "40",
-        "Updated": "2017-06-09/Damian Demendecki"
       }
     }
   ],

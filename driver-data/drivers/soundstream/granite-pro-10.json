@@ -13,7 +13,7 @@
   "verifiedBy": [
     "archived-datasheet"
   ],
-  "default": "winisd",
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -57,94 +57,6 @@
         }
       },
       "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Soundstream Granite Pro 10.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "42.52",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.62"
-        },
-        "qes": {
-          "value": "0.637"
-        },
-        "qts": {
-          "value": "0.581"
-        },
-        "vas": {
-          "value": "0.03926",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "4.2",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.0008",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "10.45",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.062",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.000226",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "2.50185",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.035",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0043",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "200",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020330",
-        "DateModified": "20020330",
-        "Znom": "4",
-        "SPL": "88.79",
-        "fLe": "1000",
-        "KLe": "0.063413",
-        "Vd": "0.000149",
-        "no": "0.004608",
-        "Dd": "0.2111",
-        "EBP": "66.74",
-        "numVC": "1",
-        "SPLmax": "108.8",
-        "SPLmaxLF": "84.01",
-        "USPL": "91.59",
-        "gamma": "168.54839",
-        "Rme": "26.0006",
-        "Mpow": "5.09908",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
     }
   ],
   "rejected": []

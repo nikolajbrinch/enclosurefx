@@ -13,7 +13,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -73,79 +73,6 @@
         }
       },
       "note": "Successor 18W8522G01."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "ASE",
-          "model": "XW18 325-8"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "40",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.87"
-        },
-        "qes": {
-          "value": "0.39"
-        },
-        "qts": {
-          "value": "0.37"
-        },
-        "vas": {
-          "value": "35",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.8",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "6.28",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "10.5",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.502",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.451",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "129",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "60",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "8",
-        "Z10k [ohm]": "18",
-        "USPL [dB]": "91",
-        "BL²/Re": "6.8",
-        "Updated": "2017-07-01/Data import"
-      }
     }
   ],
   "rejected": [],

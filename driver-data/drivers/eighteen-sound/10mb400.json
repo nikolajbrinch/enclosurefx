@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -59,84 +59,6 @@
           "value": "21.0",
           "unit": "g"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Eighteen Sound",
-          "model": "10MB400"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "70",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.5"
-        },
-        "qes": {
-          "value": "0.37"
-        },
-        "qts": {
-          "value": "0.33"
-        },
-        "vas": {
-          "value": "41",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.1",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.05",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "12",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "21",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.239",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.72",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "350",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "2.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "250",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "10",
-        "USPL [dB]": "99.8",
-        "BL²/Re": "28.24",
-        "Updated": "2016-02-28/Datasheet Import"
       }
     }
   ],

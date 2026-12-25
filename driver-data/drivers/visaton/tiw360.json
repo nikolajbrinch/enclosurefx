@@ -60,82 +60,8 @@
         }
       },
       "note": "Visaton states no Xmax. Xmax here is (winding height 25 mm - pole plate 10 mm) / 2."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Visaton",
-          "model": "TIW360"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "30",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.1"
-        },
-        "qes": {
-          "value": "0.31"
-        },
-        "qts": {
-          "value": "0.29"
-        },
-        "vas": {
-          "value": "135",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.8",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "14.44",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "59.1",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.476",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.718",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "450",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "24",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "600",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "15.5",
-        "Z10k [ohm]": "64",
-        "USPL [dB]": "94.1",
-        "BL²/Re": "35.95",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Fs 30 against 28, Xmax 24 against 7.5, Mms 59.1 against 70."
     }
   ],
   "rejected": [],
-  "note": "VituixCAD gives Xmax 24 mm. That is the excursion limit from the Visaton page, not the linear travel."
+  "note": "The 24 mm on the Visaton page is the excursion limit, not the linear travel."
 }

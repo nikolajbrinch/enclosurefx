@@ -71,86 +71,8 @@
         }
       },
       "note": "The source states Mms 134 g and Bl 25.8 Tm. The other values on the page give 123 g and 23.3 Tm, so they are left out."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "RCF",
-          "model": "L15P200AK"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "38",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "8.1"
-        },
-        "qes": {
-          "value": "0.35"
-        },
-        "qts": {
-          "value": "0.34"
-        },
-        "vas": {
-          "value": "139",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.5",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "25.8",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "134",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.39",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.4",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "830",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "9.8",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "800",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "15",
-        "USPL [dB]": "96.3",
-        "BL²/Re": "102.41",
-        "Updated": "2016-03-05/Datasheet Import"
-      }
     }
   ],
   "rejected": [],
-  "note": "VituixCAD lists these values under the name of the older L15P200AK, which has Re 5.9 ohm and Bl 21.2 Tm."
+  "note": "The older L15P200AK is another driver, with Re 5.9 ohm and Bl 21.2 Tm."
 }

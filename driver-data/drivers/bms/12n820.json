@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -94,85 +94,6 @@
           "value": "4.5",
           "unit": "mm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "BMS",
-          "model": "12N820"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "37.8",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.3"
-        },
-        "qes": {
-          "value": "0.16"
-        },
-        "qts": {
-          "value": "0.16"
-        },
-        "vas": {
-          "value": "98.7",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.7",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.62",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "24.2",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "72",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.25",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.18",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "531",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "800",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "M",
-        "Status": "Active",
-        "Size [in]": "12",
-        "USPL [dB]": "98.7",
-        "BL²/Re": "102.74",
-        "Revision": "2011-04",
-        "Updated": "2016-03-02/Datasheet Import"
       }
     }
   ],

@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "winisd",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -64,98 +64,6 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Ciare CW321.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "45",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.54"
-        },
-        "qes": {
-          "value": "0.29"
-        },
-        "qts": {
-          "value": "0.26"
-        },
-        "vas": {
-          "value": "0.094",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00049",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "12.4748",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0532",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0002351",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "5.92257",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0530903225806452",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0014",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040419",
-        "DateModified": "20040419",
-        "Znom": "4",
-        "SPL": "96.74",
-        "Vd": "7E-5",
-        "no": "0.028725",
-        "Dd": "0.26009652019304",
-        "EBP": "155.17",
-        "numVC": "1",
-        "SPLmax": "115.5",
-        "SPLmaxLF": "77.67",
-        "USPL": "101",
-        "gamma": "234.46717",
-        "Rme": "51.87355",
-        "Mpow": "7.20233",
-        "Gloss": "0.090866",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Thick": "0.011",
-        "Depth": "0.121",
-        "Magnet": "0.156",
-        "Outer": "0.315"
-      },
-      "note": "Differs from the published values: Mms 53.2 against 50."
     }
   ],
   "rejected": []

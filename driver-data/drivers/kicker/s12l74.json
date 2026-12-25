@@ -13,7 +13,7 @@
   "verifiedBy": [
     "archived-datasheet"
   ],
-  "default": "winisd",
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -69,96 +69,6 @@
         }
       },
       "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Kicker S12L74.wdr"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "parallel"
-      },
-      "parameters": {
-        "fs": {
-          "value": "31.7",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "10.857"
-        },
-        "qes": {
-          "value": "0.709"
-        },
-        "qts": {
-          "value": "0.666"
-        },
-        "vas": {
-          "value": "0.0712",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "1.982",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00325",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "10.784",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.2089",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0001207",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "3.83237",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0645",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0132",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "750",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020324",
-        "DateModified": "20020324",
-        "Znom": "2",
-        "SPL": "87.08",
-        "Vd": "0.000851",
-        "no": "0.003111",
-        "Dd": "0.2866",
-        "EBP": "44.71",
-        "numVC": "2",
-        "SPLmax": "112.83",
-        "SPLmaxLF": "99.17",
-        "USPL": "93.15",
-        "gamma": "51.62279",
-        "Rme": "58.68557",
-        "Mpow": "7.66065",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
     }
   ],
   "rejected": []

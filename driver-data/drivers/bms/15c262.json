@@ -13,7 +13,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -60,84 +60,7 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "BMS",
-          "model": "15C262"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "42.5",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.4"
-        },
-        "qes": {
-          "value": "0.36"
-        },
-        "qts": {
-          "value": "0.34"
-        },
-        "vas": {
-          "value": "138",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.7",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "20.6",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "100",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.14",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "4.95",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "834",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "2.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "400",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "C",
-        "Status": "Active",
-        "Size [in]": "15",
-        "USPL [dB]": "98.2",
-        "BL²/Re": "74.45",
-        "Revision": "2011-05",
-        "Updated": "2017-03-11/Kimmo Saunisto"
-      },
-      "note": "Differs from the published values: Fs 42.5 against 40, Qes 0.36 against 0.33, Qms 5.4 against 4.64, Vas 138 against 155.8, Xmax 2.5 against 3.5."
     }
   ],
-  "rejected": [],
-  "note": "The dealer lists slightly different values without a usable moving mass, so the complete VituixCAD set is default."
+  "rejected": []
 }

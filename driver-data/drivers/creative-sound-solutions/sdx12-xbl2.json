@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -57,87 +57,7 @@
         }
       },
       "note": "Only the values listed here were read from the page. Xmax is half of the stated 56 mm peak to peak."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Creative Sound Solutions",
-          "model": "SDX12 XBL2"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "21.3",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.96"
-        },
-        "qes": {
-          "value": "0.41"
-        },
-        "qts": {
-          "value": "0.37"
-        },
-        "vas": {
-          "value": "67.5",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.7",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.38",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "18.4",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "276",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.2",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "9.434",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "491",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "14",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "500",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "S",
-        "Status": "Active",
-        "Size [in]": "12",
-        "USPL [dB]": "87.4",
-        "BL²/Re": "91.5",
-        "Updated": "2017-06-09/Damian Demendecki"
-      },
-      "note": "Differs from the published values: Xmax 14 against 28."
     }
   ],
-  "rejected": [],
-  "note": "The manufacturer states an Xmax of 28 mm; the VituixCAD entry has 14 mm."
+  "rejected": []
 }

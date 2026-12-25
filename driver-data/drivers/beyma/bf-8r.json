@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -63,86 +63,6 @@
           "value": "5.9",
           "unit": "Tm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Beyma",
-          "model": "BF-8R"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "52",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.56"
-        },
-        "qes": {
-          "value": "1.1"
-        },
-        "qts": {
-          "value": "0.92"
-        },
-        "vas": {
-          "value": "29.6",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.8",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "5.9",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "21",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.436",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.26",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "220",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5.7",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "50",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "8",
-        "Z1k [ohm]": "8",
-        "Z10k [ohm]": "25",
-        "USPL [dB]": "89.4",
-        "BL²/Re": "6.33",
-        "Updated": "2016-02-28/Datasheet Import"
       }
     }
   ],

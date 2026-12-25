@@ -14,7 +14,7 @@
     "manufacturer",
     "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -108,89 +108,7 @@
           "unit": "mm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Purifi Audio",
-          "model": "PTT6.5M08-NFA-01"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "57",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.2"
-        },
-        "qes": {
-          "value": "0.42"
-        },
-        "qts": {
-          "value": "0.38"
-        },
-        "vas": {
-          "value": "11.5",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.38",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "9.7",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "17",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.46",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.44",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "132.7",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "2.9",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "80",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "M",
-        "Status": "Active",
-        "Size [in]": "6.5",
-        "Beta": "0",
-        "USPL [dB]": "90",
-        "BL²/Re": "14.48",
-        "Revision": "(1.02) December 2021",
-        "Updated": "2023-05-06/Kimmo Saunisto"
-      },
-      "note": "Differs from the published values: Fs 57 against 52, Qes 0.42 against 0.37, Qms 4.2 against 4, Vas 11.5 against 13.2."
     }
   ],
-  "rejected": [],
-  "note": "Purifi now states a lower resonance (52 Hz) and a higher Vas (13.2 l). Re was not read from the page, so the VituixCAD values are kept as default."
+  "rejected": []
 }

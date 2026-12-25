@@ -15,7 +15,7 @@
   "verifiedBy": [
     "dealer-datasheet"
   ],
-  "default": "winisd",
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -65,97 +65,6 @@
           "value": "16.88",
           "unit": "Tm"
         }
-      }
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Ciare PM 250.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "66",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "13.84"
-        },
-        "qes": {
-          "value": "0.25"
-        },
-        "qts": {
-          "value": "0.246"
-        },
-        "vas": {
-          "value": "0.034",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "5.41",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00074",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "16.78252",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0314",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0001853",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "0.94042",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0359677419354839",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0014",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "250",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040419",
-        "DateModified": "20040419",
-        "Znom": "8",
-        "SPL": "97.96",
-        "Vd": "5E-5",
-        "no": "0.038025",
-        "Dd": "0.214122428244857",
-        "EBP": "264",
-        "numVC": "1",
-        "SPLmax": "118.94",
-        "SPLmaxLF": "74.29",
-        "USPL": "99.66",
-        "gamma": "534.71688",
-        "Rme": "52.06155",
-        "Mpow": "7.21537",
-        "Gloss": "0.042241",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Thick": "0.012",
-        "Depth": "0.102",
-        "Magnet": "0.156",
-        "Outer": "6.75641351282703"
       }
     }
   ],

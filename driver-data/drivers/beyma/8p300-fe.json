@@ -70,82 +70,8 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Beyma",
-          "model": "8P300Fe"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "61",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "9.5"
-        },
-        "qes": {
-          "value": "0.34"
-        },
-        "qts": {
-          "value": "0.33"
-        },
-        "vas": {
-          "value": "22",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.7",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "12.59",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "21",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.325",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.846",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "220",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "300",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "9",
-        "Z10k [ohm]": "25",
-        "USPL [dB]": "94.4",
-        "BL²/Re": "23.66",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Re 6.7 against 5.2, Xmax 4 against 6, Bl 12.59 against 11."
     }
   ],
   "rejected": [],
-  "note": "The Re of 6.7 ohm in VituixCAD is the minimum impedance on the datasheet. The datasheet gives Re 5.2 ohm."
+  "note": "The minimum impedance on the datasheet is 6.7 ohm. Re is 5.2 ohm."
 }

@@ -15,7 +15,7 @@
   "verifiedBy": [
     "archived-datasheet"
   ],
-  "default": "winisd",
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -58,91 +58,6 @@
           "unit": "g"
         }
       }
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Fostex FE108.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "80",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.21"
-        },
-        "qes": {
-          "value": "0.22"
-        },
-        "qts": {
-          "value": "0.2"
-        },
-        "vas": {
-          "value": "0.00707",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "6.5",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "5.63303",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0021",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0018524",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "0.48596",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.00518709677419355",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0004",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "5",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "fo-108Khz",
-        "DateAdded": "20040415",
-        "DateModified": "20040415",
-        "Znom": "8",
-        "SPL": "94.2",
-        "no": "0.016002",
-        "Dd": "0.0812801625603251",
-        "EBP": "363.64",
-        "numVC": "1",
-        "SPLmax": "98.19",
-        "SPLmaxLF": "45.74",
-        "USPL": "95.1",
-        "gamma": "2636.44523",
-        "Rme": "4.88169",
-        "Mpow": "2.20945",
-        "Gloss": "0.110895",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.128"
-      },
-      "note": "Differs from the published values: Xmax 0.4 against 0.35, Mms 2.1 against 2.7."
     }
   ],
   "rejected": []

@@ -15,7 +15,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -61,80 +61,6 @@
         }
       },
       "note": "Visaton states no Xmax. Xmax here is (winding height 15 mm - pole plate 4 mm) / 2."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Visaton",
-          "model": "WS25E-4"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "32",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.84"
-        },
-        "qes": {
-          "value": "1.78"
-        },
-        "qts": {
-          "value": "1.09"
-        },
-        "vas": {
-          "value": "107",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.3",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "3.8",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "38.8",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.638",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.744",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "346",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "80",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "5",
-        "Z10k [ohm]": "16",
-        "USPL [dB]": "88.8",
-        "BL²/Re": "4.38",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Mms 38.8 against 33."
     }
   ],
   "rejected": []

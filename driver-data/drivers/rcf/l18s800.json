@@ -184,84 +184,8 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "RCF",
-          "model": "L18S800"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "41.1",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "8.3"
-        },
-        "qes": {
-          "value": "0.43"
-        },
-        "qts": {
-          "value": "0.41"
-        },
-        "vas": {
-          "value": "182",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.8",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "2.1",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "24.5",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "148",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.1",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "4.61",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "1134",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "600",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "18",
-        "USPL [dB]": "97.4",
-        "BL²/Re": "88.27"
-      }
     }
   ],
   "rejected": [],
-  "note": "The RCF data sheet gives Qes 0.30, which fits its own Fs, Mms, Re and Bl. The older RCF table (data set datasheet) states 0.43, which does not, and the vituixcad record follows that table."
+  "note": "The RCF data sheet gives Qes 0.30, which fits its own Fs, Mms, Re and Bl. The older RCF table (data set datasheet) states 0.43, which does not."
 }

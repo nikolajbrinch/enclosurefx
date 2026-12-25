@@ -13,7 +13,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -63,84 +63,6 @@
           "value": "6.83",
           "unit": "Tm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Fountek",
-          "model": "FW200"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "35.7",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.26"
-        },
-        "qes": {
-          "value": "0.68"
-        },
-        "qts": {
-          "value": "0.52"
-        },
-        "vas": {
-          "value": "61.6",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.8",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.8",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "6.83",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "20.9",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.959",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.057",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "214",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4.35",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "75",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "8",
-        "USPL [dB]": "88.9",
-        "BL²/Re": "6.86",
-        "Updated": "2017-06-09/Damian Demendecki"
       }
     }
   ],
