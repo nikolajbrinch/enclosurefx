@@ -14,7 +14,7 @@ Læst: side 9-26 af omkring 60 på https://www.soundimports.eu/en/audio-componen
 | Beyma | 3FR30V2, 18QLEX1600Fe |
 | Dayton Audio | CE53N-4, DSA270-8, RC180-55, slaveenhederne CE70PR-4, DMA70-PR, DMA80-PR, DMA105-PR, DS270-PR, DSA135-PR, E150HE-PR, E180HE-PR, ND105-PR og ND140-PR |
 | Dynavox | 206158, 206160 (forhandleren viser ikke værdierne for 206160) |
-| FaitalPRO | 2FE24-4, 3FE25-16, 5HX140-8, 10FE200-4 (forhandleren viser værdierne for 8 ohm) |
+| FaitalPRO | 2FE24-4, 3FE25-16, 5HX140-8, 10RS350-4, 15PR400-4, 10FE200-4 (forhandleren viser værdierne for 8 ohm) |
 | HiVi | L6-4R |
 | Markaudio | Alpair 5 Gold, CHN-40, CHN-50P (siden hos SoundImports åbner ikke), Pluvia-7P Mica |
 | Monacor | SPM-200X/4, SPX-32M |
