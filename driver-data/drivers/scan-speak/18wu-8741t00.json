@@ -11,9 +11,10 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer"
+    "manufacturer",
+    "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -47,6 +48,60 @@
         }
       },
       "note": "The product page does not state Qms, Qes or Xmax."
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/scanspeak_woofer_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.78"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "37.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "154",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "18.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.3",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        }
+      }
     },
     {
       "id": "vituixcad",

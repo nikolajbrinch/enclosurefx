@@ -15,8 +15,63 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/excel/pdfdataheet/e0017_w18ex001_datasheet.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.65",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.8"
+        },
+        "qes": {
+          "value": "0.30"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "30",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "126",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "15.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "SEAS states the linear coil travel peak to peak. Xmax here is half of it."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

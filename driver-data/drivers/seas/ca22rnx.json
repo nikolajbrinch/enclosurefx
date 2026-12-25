@@ -15,8 +15,63 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/prestige/pdfdatasheet/h1288_ca22rnx_datasheet.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.0",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.04"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "97",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "230",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "20.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "SEAS states the linear coil travel peak to peak. Xmax here is half of it."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

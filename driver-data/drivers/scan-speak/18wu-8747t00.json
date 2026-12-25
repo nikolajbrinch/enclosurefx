@@ -13,7 +13,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -62,6 +62,10 @@
         "bl": {
           "value": "7.4",
           "unit": "Tm"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
         }
       },
       "note": "The dealer states a linear excursion of 6 mm where VituixCAD has 9 mm. Not settled, so Xmax is left out here."

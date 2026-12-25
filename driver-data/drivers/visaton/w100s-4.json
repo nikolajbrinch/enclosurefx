@@ -15,7 +15,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -39,6 +39,35 @@
         "xmax": {
           "value": "2",
           "unit": "mm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.04"
+        },
+        "qes": {
+          "value": "0.54"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "4.49",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "53",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "5.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.7",
+          "unit": "Tm"
         }
       },
       "note": "Visaton states no Xmax. Xmax here is (winding height 8 mm - pole plate 4 mm) / 2."
