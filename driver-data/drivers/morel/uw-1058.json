@@ -1,0 +1,103 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Morel",
+  "model": "UW 1058",
+  "aliases": [
+    "UW1058"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer",
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/morel-uw1058.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.33",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.72"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "40.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.5",
+          "unit": "mm"
+        }
+      },
+      "note": "The moving mass (99.3 g) and the compliance (0.24 mm/N) give Fs 33 Hz and not 26 Hz, and Bl is printed as 0.64 Tm. Mass and Bl are left out."
+    },
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.morelhifi.com/product/uw-1058/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.33",
+          "unit": "mH"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "xmax": {
+          "value": "12.5",
+          "unit": "mm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}

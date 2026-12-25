@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Peerless",
+  "model": "GBS-115N25AL01-04",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://vahonen.info/Audio/DIY-Modular/Peerless_GBS-115N25AL01-04.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "88.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.26",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.32",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.96"
+        },
+        "qes": {
+          "value": "0.88"
+        },
+        "qts": {
+          "value": "0.68"
+        },
+        "vas": {
+          "value": "1.65",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "54.8",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "9.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.39",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

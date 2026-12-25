@@ -1,0 +1,55 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "FaitalPRO",
+  "model": "4FE35",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/en/products/LF_Loudspeakers/product_details/index.php?id=401005152",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "100",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "12.3",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.8"
+        },
+        "qes": {
+          "value": "1.67"
+        },
+        "qts": {
+          "value": "1.16"
+        },
+        "vas": {
+          "value": "2.3",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}

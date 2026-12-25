@@ -1,0 +1,63 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Visaton",
+  "model": "FRS 5",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://visaton.de/index.php/en/products/drivers/fullrange-systems/frs-5-8-ohm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "270",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.19"
+        },
+        "qes": {
+          "value": "1.81"
+        },
+        "qts": {
+          "value": "1.15"
+        },
+        "vas": {
+          "value": "0.16",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "12",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "1.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "The moving mass is rounded to 0.5 g, which is too coarse to fit Qes. It is left out."
+    }
+  ],
+  "rejected": []
+}

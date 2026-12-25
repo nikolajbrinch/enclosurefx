@@ -1,0 +1,71 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Fountek",
+  "model": "FR58EX",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/fountek-fr58ex.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "134",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.22",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.6"
+        },
+        "qes": {
+          "value": "0.69"
+        },
+        "qts": {
+          "value": "0.55"
+        },
+        "vas": {
+          "value": "0.283",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "17.35",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "1.91",
+          "unit": "g"
+        }
+      },
+      "note": "The page gives Bl as 3.39 Tm, which does not fit Qes. It is left out."
+    }
+  ],
+  "rejected": []
+}

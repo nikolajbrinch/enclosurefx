@@ -1,0 +1,67 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "SB Acoustics",
+  "model": "SB20PFC30-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/product/8-sb20pfc30-4-paper/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33.7",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.71",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.78"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "sd": {
+          "value": "216",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "22.4",
+          "unit": "g"
+        }
+      },
+      "note": "Only the values listed here were read from the page. The page gives the linear travel as 11.5 mm peak to peak."
+    }
+  ],
+  "rejected": []
+}

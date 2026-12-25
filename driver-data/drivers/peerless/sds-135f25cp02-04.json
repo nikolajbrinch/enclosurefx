@@ -1,0 +1,83 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Peerless",
+  "model": "SDS-135F25CP02-04",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "T04-1B05A6401",
+      "url": "https://en.toutlehautparleur.com/speaker-peerless-sds-135f25cp02-04-4-ohm-5-inch.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/speaker-peerless-sds-135f25cp02-04-4-ohm-5-inch.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "58",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.06",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.68"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "3.94",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "86.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "20.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.2",
+          "unit": "Tm"
+        }
+      },
+      "note": "Another dealer (Blue Aran) gives quite different values for the same model number, such as Re 2.8 ohm, moving mass 16.9 g and Qts 0.54."
+    }
+  ],
+  "rejected": []
+}

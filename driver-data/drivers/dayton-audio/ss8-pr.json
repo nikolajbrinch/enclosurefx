@@ -1,0 +1,54 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "passive-radiator",
+  "manufacturer": "Dayton Audio",
+  "model": "SS8-PR",
+  "aliases": [],
+  "nominalImpedance": null,
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848791011115",
+      "url": "https://www.soundimports.eu/en/dayton-audio-ss8-pr.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/dayton-audio-ss8-pr.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "1.83"
+        },
+        "vas": {
+          "value": "11.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "198.6",
+          "unit": "cm2"
+        }
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Passive radiator. The page gives the moving mass as 14 g, which does not fit Fs and the compliance. It is left out."
+}
