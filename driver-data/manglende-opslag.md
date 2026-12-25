@@ -1,11 +1,15 @@
 # Manglende opslag
 
-Sider, som ikke kan læses automatisk, men som kan åbnes i en browser. Gem filen eller tag et skærmbillede af tabellen, og læg
-det i chatten. Listen udvides løbende. Slet filen, når alt er slået op.
+Midlertidig liste over sider, som ikke kan læses automatisk, men som kan åbnes i en browser. Gem filen eller tag et
+skærmbillede af tabellen, og læg det i chatten. Listen udvides løbende. Slet filen, når alt er slået op.
+
+Sidst opdateret 2026-12-25.
 
 ## Størst udbytte først
 
 ### Audiobahn: op til 26 drivere
+
+**Hvorfor:** driverne er ubekræftede, og manualerne er den eneste kendte kilde.
 
 Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede af **side 8** i hver er nok.
 
@@ -21,20 +25,42 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 | https://www.manualslib.com/manual/211675/Audiobahn-Aw1008t.html | AW1008T, måske AW1208T og AW1508T |
 | https://www.manualslib.com/manual/211715/Audiobahn-Aw100t.html | AW100T, måske AW120T og AW150T |
 
-### Eminence: en del af de 30, der mangler
+### Eminence: en del af de 33, der mangler
+
+**Hvorfor:** de er udgåede modeller, og kataloget fra 2002 er det bedste bud på databladsværdier.
 
 - https://jedistar.com/pdf/eminence_catalog_2002.pdf (hele kataloget)
 
 ### Vifa: omkring 10 drivere
+
+**Hvorfor:** de er udgåede modeller, og siden samler gamle datablade.
 
 - http://nedlab.com/wp/?page_id=38 (find Vifa på siden): C20WJ-19-08, K10MD-19-08, P13WG-10-04, P21WN-29-04, P21WO-12-08,
   PL11MG-09-08, PL11WG-09-04, PL14WJ-09-04, PL18WO-09-04, PL22WR-09-04
 
 ### Image Dynamics: 3 drivere
 
+**Hvorfor:** værdierne findes kun som billeder, og de tre drivere er ubekræftede.
+
 - https://www.diymobileaudio.com/threads/image-dynamics-idq-10-v2-d4-specs.130216/ henviser til en tråd med databladene som
   billeder: IDQ10 D4 V.2, IDQ12 D2 V.2, IDQ12 D4 V.2
 
 ### Selenium: mindst 1 driver
 
+**Hvorfor:** 24 Selenium-drivere mangler en kilde, og her ligger originale datablade.
+
 - http://www.plus-elektronik.de/bilder_selenium/10mb1p.pdf: 10MB1P. Prøv også `12mb1p.pdf` og `15sw1p.pdf` i samme mappe.
+
+## Supplering af drivere, der allerede er bekræftet
+
+### Infinity Reference 860w
+
+**Hvorfor:** Qes, Qts og Xmax mangler, fordi kun en del af databladet kunne læses.
+
+- https://www.rx7club.com/attachments/1st-generation-specific-1979-1985-18/invisible-tiny-subwoofer-1096063/infinity-ref860w-specs-574132d1456668976
+
+### Focal 27 V, 33 V, 38 V og 38 KX SPL
+
+**Hvorfor:** tabellerne er koblet til modellerne via rækkefølge og Qms. Et skærmbillede af siden med tabellerne kan bekræfte det.
+
+- http://narbi.free.fr/manuels/HP%20-%20SUB/Focal/Polyglass%20V2/Ancienne%20ligne%20Polyglass/Sub%20HVK%20-%20315%20ko.pdf
