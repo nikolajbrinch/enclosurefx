@@ -186,3 +186,10 @@ formentlig på numrene omkring. Kopiér teksten fra siderne, eller tag skærmbil
 teksten eller gem siderne, så jeg får modelnavne og links. Derefter kan jeg selv læse de enkelte drivere.
 
 - https://www.axiomedia.it/en/brand/4/tb-speaker?page=2 (og `page=3` til `page=6`)
+
+## Fundet, men ikke læst
+
+- Rockford Fosgate, datablade fra 1992 for PCH 84/88, 104/108, 124/128, 154/158 og 184/188: `rockfordfosgate.com/rftech/library/1992/5_subwoofers/`, filnavn `pch-104_108-ts.pdf` og tilsvarende. Bladet for PCH 154/158 er en scanning uden tekst, så de andre skal formentlig læses med øjnene. PCH 104, 108, 124 og 128 er uverificerede.
+- Vifa-kataloget (`vifacatalog_s.pdf`) er læst igennem for de uverificerede Vifa-modeller. Ingen af dem står i det.
+- Infinity Kappa-serien: `manualslib.com/manual/745113`
+- DLS Sound Handbook: `manualslib.com/manual/559011`

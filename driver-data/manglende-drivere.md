@@ -6,22 +6,23 @@ Sidst opdateret 2026-12-25.
 
 ## SoundImports
 
-Læst: side 9-37 af omkring 60 på https://www.soundimports.eu/en/audio-components/woofers/
+Læst: side 9-38 af omkring 60 på https://www.soundimports.eu/en/audio-components/woofers/
 
 | Mærke | Mangler |
 |---|---|
 | Accuton | AS190-4-251 |
-| Beyma | 3FR30V2, 10CX300/Fe, 18LEX1000Fe |
+| Beyma | 3FR30V2, 10CX300/Fe, 18LEX1000Fe (se også Axiomedia) |
 | Bliesma | M74B-6 |
 | CSS | W5-06 |
 | Dayton Audio | CE36-8, CE40P-8, DML25-4, E150MR-4 (siden åbner ikke), RC180-55, CE32A-4, CE32A-8, slaveenhederne CE70PR-4, DS115-PR, DSA115-PR, E150HE-PR, E180HE-PR og RSS460-PR |
 | Dynavox | 204204, 204206, 206157, 206158, 206159, 206160 (forhandleren viser ikke værdierne for dem, der er åbnet) |
-| FaitalPRO | 10FE330 |
-| GRS | 4SMP-4, 5SBM-8 (lukket mellemtone), begge uden værdier hos forhandleren, 5AS-4 (prøv docs.soundimports.eu/5AS-4.pdf) |
+| ETON | 4-512/C8/25 RP |
+| FaitalPRO | 10FE330, 5FE125-8F |
+| GRS | 4SMP-4, 5SBM-8 (lukket mellemtone), begge uden værdier hos forhandleren, 5AS-4 (prøv docs.soundimports.eu/5AS-4.pdf), A25-10 (forhandleren viser ikke værdierne) |
 | HiVi | D10.8 (forhandleren viser ikke Q-værdierne) |
 | Markaudio | CHN-50P (siden hos SoundImports åbner ikke) |
 | Monacor | SPM-200X/4, MSH-115, SP-310CX |
-| Morel | TiCW954Ft og UW1254 (forhandleren viser ikke værdierne), MW1258, PowerSlim 6 Integra, PowerSlim 6 Carbon |
+| Morel | TiCW954Ft og UW1254 (forhandleren viser ikke værdierne), MW1258, UW1054 (forhandleren mangler Fs), PowerSlim 6 Integra, PowerSlim 6 Carbon |
 | Peerless | SDF-250F75PR01-06, GBS-135F25AL02-04 |
 | PRV Audio | 6CX380-4 Slim |
 | Radian | 6CRN38LT6 |
@@ -29,8 +30,8 @@ Læst: side 9-37 af omkring 60 på https://www.soundimports.eu/en/audio-componen
 | RS Speakers | W 140.38, slaveenheden Passivo 6,5x10 |
 | SB Acoustics | SB12PFCR-00 (slaveenhed) |
 | SB Audience | ROSSO-6C200D (se `manglende-opslag.md`) |
-| Scan-Speak | 16W/4538G05, 11M/4631G05, 18W/4545-03 (forhandleren bruger værdierne fra 18W/4545-00) |
-| SEAS | C16NX001/F, C16NX001/X, Exotic W8 X2-08, L26ROY3, RW220 (L0022-04S), RM120 (L0021-04S), FL8RCND/S |
+| Scan-Speak | 16W/4434G00, 16W/4538G05, 11M/4631G05, 18W/4545-03 (forhandleren bruger værdierne fra 18W/4545-00) |
+| SEAS | M64F001 (dome), C16NX001/F, C16NX001/X, Exotic W8 X2-08, L26ROY3, RW220 (L0022-04S), RM120 (L0021-04S), FL8RCND/S |
 | Sica | 10 C 2 CP |
 | Sure Electronics | AA-SP15116 |
 | Tang Band | T3-2190S, W3-315E, T0-2008S, T1-2121SD (forhandleren viser ikke værdierne), T1-1931S (lukket modul, databladet har kun Fs) |
@@ -56,14 +57,34 @@ Fundet ved søgning 2026-12-25, men ikke lagt ind endnu:
 Ikke læst endnu: https://www.audiophonics.fr/en/speakers-c-25.html (492 produkter, også diskanter og excitere). Mærker, der kan give noget nyt:
 Dayton Audio, Monacor, Supravox, Tang Band, Atohm og Fountek.
 
-- Woofere: https://www.audiophonics.fr/en/woofer-c-6368.html (84 produkter på 3 sider, halvdelen af side 1 er læst)
-- Atohm (nyt mærke): LD230TDR04, LD230TDR08, LD230TDR08M, LD180CR04, C150 DCR 04 og C150 DCR 08. Værdierne skal hentes fra producentens datablade.
+- Woofere: https://www.audiophonics.fr/en/woofer-c-6368.html (84 produkter på 3 sider, alle tre sider er læst)
+- Atohm C150 DCR 04 og C150 DCR 08: ikke fundet i wooferlisten. Kan ligge under mellemtone og full range.
+- Monacor SPH-220HQ: siden viser ingen T/S-værdier.
+- SP-252C: siden er ikke åbnet.
+- Supravox 400-2000 EXC: feltspole med ét sæt værdier for hver spænding (9, 12 og 15 V). Formatet har ikke noget felt til det.
+
+Værdier, der ikke passer indbyrdes, så driveren er ikke lagt ind:
+
+| Driver | Problem | Kilde |
+|---|---|---|
+| Atohm LD230 CR04 | Vas er 24,4 l, men Sd og Cms giver 30 l | https://www.toutlehautparleur.com/media/catalog/product/datasheet/atohm/LD230_CR04-4.pdf |
+| Dayton Audio 12MB400N-8 (Odeum 12N) | Vas er 128,1 l, men Sd og Cms giver 111 l | https://www.daytonaudio.com/images/resources/295-642-dayton-audio-apollo-12n-specifications.pdf |
+| Dayton Audio Odeum 8N | Qes og Vas passer ikke med Mms, BL og Sd | https://www.audiophonics.fr/en/woofer/dayton-audio-odeum-8n-p-22431.html |
+| Monacor SPH-250KE | Vas er 204 l, men Mms og Sd giver 180 l | https://www.audiophonics.fr/en/woofer/monacor-sph-250ke-speaker-driver-woofer-100w-8-ohm-90db-p-854.html |
+| Monacor SPH-300KE | Vas er 250 l, men Mms og Sd giver 279 l | https://www.audiophonics.fr/en/woofer/monacor-sph-300ke-speaker-driver-woofer-kevlar-120w-8-ohm-90db-p-858.html |
+
+Dayton Audio 10MB250N-8 (Odeum 10N) mangler også. Siden hos Parts Express kunne ikke læses.
 
 ## Axiomedia
 
-Italiensk forhandler: https://www.axiomedia.it/en/. Hver driver har sin egen side med Thiele-Small-værdier, så siden kan bruges som kilde.
+Italiensk forhandler: https://www.axiomedia.it/en/. For Tang Band og full range har siden Thiele-Small-værdier. For Beyma og FaitalPRO viser den kun Fs, Qts og Xmax, så resten skal hentes fra databladet.
 Kun første side af hver kategori kan læses automatisk. Side 2 og frem kræver en browser.
 
+- Læst: første side af midwoofers, woofers, subwoofers, coaxials og passive radiators. Side 2 ligger på `?page=2`.
+- Beyma mangler: 12CMV2, 12CMV3, 15LEX1000ND, 15LEX1200ND, 15LEX1600FE, 15LEX1600FE-4, 10CX300FE, 15CXA400FE, 5CX200FE, 5CX200ND/N, 6CX200FE
+- FaitalPRO mangler: 10FE300 (4 og 8 ohm), 10FE330, 10FE400 (4 og 8 ohm), 12FE300 (4 ohm), 12XL1200, 15XL1200, 15XL2400, 10HX230, 10HX240, 12HX230, 12HX240, 12HX500, 15HX500, 8HX150, 8HX200, 8HX210
+- FaitalPRO, impedanser der mangler: 10FH500 (4 og 16), 10FH520 (16), 10PR300 (4 og 16), 10PR310 (4 og 16), 12FH500 (4 og 16), 15HP1030 (4), 15HP1060 (4), 15XL1400 (4), 18FH500 (4)
+- Slaveenheder mangler: Scan-Speak 26W/0-00-00, RS Speakers PR6X10, SB Acoustics SB12PAC-00, SB12PFC-00, SB16PFC-00, SB23MFCL-00 og SB29RNX-00
 - Læst: første side af full range (20 af 116) og Tang Band (20 af 102, mest diskanter).
 - Tang Band: https://www.axiomedia.it/en/brand/4/tb-speaker
 - Ikke læst endnu: midwoofers (/en/6/midwoofers), woofers (/en/7/woofers), subwoofers (/en/8/subwoofers), midranges (/en/5/midranges), coaxials (/en/10/coaxials) og passive radiators (/en/9/passive-radiators).
