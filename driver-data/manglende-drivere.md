@@ -48,7 +48,7 @@ Fundet ved søgning 2026-12-25, men ikke lagt ind endnu:
 | Sica | datablade uden modelnavn i søgningen: Z004950, Z005061, Z006781, Z007931, Z007942 og Z007996 på sica.it, Z008364 hos toutlehautparleur.com. Navnet skal slås op først |
 | Audax | HM100Z10 (næsten ens med HM100Z0, som har modstridende værdier) |
 | Precision Devices | de øvrige udgåede modeller på https://www.precision-devices.com/products/archived-products/ |
-| PHL | 1752NdU og de øvrige datablade på phlaudio.com (`<model>_SpecSheet.pdf`) |
+| PHL | 1343NdU, 1752NdU, 3411NdS, 3860NdSM, 5011MNdU, 7081 og de øvrige datablade på phlaudio.com (`<model>_SpecSheet.pdf`) |
 | Ciare | de øvrige modeller på http://oem.ciare.com/ |
 
 ## Audiophonics
