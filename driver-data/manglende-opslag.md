@@ -262,28 +262,31 @@ tallene i deres PDF'er kan ikke læses automatisk.
 | sica | 1 | lp-208-38-1100-er-8w |
 | stereo-integrity | 1 | hst-18-d1 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (483)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (504)
+
+Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
 | Mappe | Antal | Filer |
 |---|---|---|
-| eminence | 40 | 3015lf, beta-10cbmra, beta-12lta, beta-15cx, definimax-4012ho, definimax-4012ulf-8, definimax-4015lf, definimax-4015ulf-8, delta-15, delta-15lf, delta-pro-10mr-8, delta-pro-12-450-4, delta-pro-8a, deltalite-2510, deltalite-2512, deltalite-ii-2510, eminator-2512, eminator-2515, impero-15c, kappa-15, kappa-pro-18lf-8, kappalite-3010lf-4, kappalite-3012lf-4, kilomax-18, la6-mb, lab-12c, lab-15, legend-102, legend-1058, legend-b15, legend-bp102-8, legend-m12, legend-v12, magnum-15ho, magnum-15lf, magnum-18ho, magnum-18lf, omega-pro-12, omega-pro-15, omega-pro-18 |
+| eminence | 43 | 3015lf, alphalite-6a, beta-10cbmra, beta-12lta, beta-15cx, cx2008, definimax-4012ho, definimax-4012ulf-8, definimax-4015lf, definimax-4015ulf-8, delta-15, delta-15lf, delta-pro-10mr-8, delta-pro-12-450-4, delta-pro-8a, deltalite-2510, deltalite-2512, deltalite-ii-2510, eminator-2512, eminator-2515, impero-15c, kappa-15, kappa-pro-18lf-8, kappalite-3010lf-4, kappalite-3012lf-4, kappalite-3015lf-4, kilomax-18, la6-mb, lab-12c, lab-15, legend-102, legend-1058, legend-b15, legend-bp102-8, legend-m12, legend-v12, magnum-15ho, magnum-15lf, magnum-18ho, magnum-18lf, omega-pro-12, omega-pro-15, omega-pro-18 |
 | jl-audio | 36 | 10w1-4, 10w1-8, 10w3-d2, 10w3-d4, 10w3-d6, 10w4-4, 10w4-d4, 10w5-d4, 10w5-d8, 10w6, 10w7-3, 12w1-4, 12w1-8, 12w4-4, 12w4-d4, 12w5-d4, 12w5-d8, 12w6, 12w6v2-d4, 12w7-3, 13w7-d1-5, 15w1-4, 15w1-8, 15w3-d2, 15w5, 15w6, 18w6, 6w0-12, 6w0-4, 6w0-8, 8w0-12, 8w0-4, 8w0-8, 8w2, 8w6, 8w7-3 |
-| peerless | 33 | 140-wr-26-72-sadn-can-8-6ohm, 180-wr-832732, 220-wr-831709, 220-wr, 260-swr-831727, 260-swr, 830237-100-wr-26-72-cd-4ohm, 830500-12-xls, 831735, 831759, 831858, 850122, csc-165-c, csx-176-h-wr-33-102-sd-al-8-ohm-850122, csx-217-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, oc16sc04-04, resolution-15-p822009, sls-p830945, wf-165, wr-180, xls-12-308-swr-51-147-nx-alp-4l-xls-8-5-ohm-830500, xls-12-830500, xls-12-car-308-swr-51-147-nx-alp-4l-4-ohm-830515, xls-p830500, xls-p835028, xxls-p830845 |
-| seas | 30 | 25f-wb, 25f-wbx, c16n001-f, cb17rcy, exotic-f8-4, exotic-f8, l12re-xfc, l22roy2, m15ch002, mt14-h696, p11rcy, p14rc-tv, p14rcy, p17re-tv, p21rfx-p, t17re, w12cy001, w12cy003, w15ch001, w15cy001, w15ly001, w16nx001, w17e-001, w18e001, w18nx001, w22ny001, w26fx001, w26fx002, wa211d, wp171 |
+| seas | 34 | 25f-wb, 25f-wbx, c16n001-f, cb17rcy, exotic-f8, exotic-f8-4, l12re-xfc, l22roy2, m15ch002, mt14-h696, p11rcy, p14rc-tv, p14rcy, p17re-tv, p21rfx-p, sl26r, sp18r, sp22r, sp26r, t17re, w12cy001, w12cy003, w15ch001, w15cy001, w15ly001, w16nx001, w17e-001, w18e001, w18nx001, w22ny001, w26fx001, w26fx002, wa211d, wp171 |
+| peerless | 33 | 140-wr-26-72-sadn-can-8-6ohm, 180-wr-832732, 220-wr, 220-wr-831709, 260-swr, 260-swr-831727, 830237-100-wr-26-72-cd-4ohm, 830500-12-xls, 831735, 831759, 831858, 850122, csc-165-c, csx-176-h-wr-33-102-sd-al-8-ohm-850122, csx-217-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, oc16sc04-04, resolution-15-p822009, sls-p830945, wf-165, wr-180, xls-12-308-swr-51-147-nx-alp-4l-xls-8-5-ohm-830500, xls-12-830500, xls-12-car-308-swr-51-147-nx-alp-4l-4-ohm-830515, xls-p830500, xls-p835028, xxls-p830845 |
 | fane | 26 | colossus-15-bass, colossus-18-bass, crescendo-10m, crescendo-10mb, crescendo-12mb, crescendo-8m, kc10-150c, kc12-300c, kc18-300c, kp10-100, kp12-100, kp12-100ct, kp12-150c, kp12-200c, kp12-300c, kp12-85, kp15-150c, kp15-200c, kp15-300c, kp8-50, studio-10m, studio-12b, studio-12l, studio-15b, studio-15l, studio-5m |
 | sica | 24 | 12-s-2-5-cs, lp-101-25-160-f-cx-4w, lp-101-25-270-mr-4w, lp-102-20-160-er-8w, lp-102-25-245-cx-4w, lp-102-25-270-wg-4w, lp-129-25-160-er-8w, lp-129-25-245-wg-4w, lp-129-25-270-cx-4w, lp-129-25-280-w-6w, lp-129-25-280-w-car-4-w, lp-129-25-380-wp-8w, lp-129-32-426-wg-fv-4w, lp-165-25-380-swg-4w, lp-165-25-380-wp-8w, lp-165-32-426-mr-8w, lp-165-32-426-w-8w, lp-165-32-426-wg-4w, lp-165-32-426x2-wg-4w, lp-208-25-380-w-8w, lp-209-38-640-hd202-4w, lp-209-50-640-wt-8w, lp-209-50-810-t-8w, lp-9x15-25-160-cx-4w |
+| dayton-audio | 22 | dc130b-4, ds135-8, ds215-8, dsa175-8, dsa215-8, dsa315-8, dvc385-88, es180tia-8, nd105-8, nd140-8, pa310-8, rs150-4, rs180-8, rss210-pr, rss210ho-8, rss265hf-4, rss265hf-8, rss315-pr, rss315ho-44, st305-8, tit280c-4, tit400c-4 |
 | focal | 19 | 10v01, 12v726, 4-v-211, 4k211, 5k013l, 5n313, 5n411l, 5n412dbl, 5nv4211db, 6k4411, 6v415, 7k011dbl, 7k4411, 7k4412, 7n515, 7v313, 7w4411, 8k415s, 8v416j |
-| dayton-audio | 18 | dc130b-4, ds135-8, dsa175-8, dsa215-8, dsa315-8, dvc385-88, es180tia-8, nd105-8, nd140-8, rs150-4, rs180-8, rss210ho-8, rss265hf-4, rss265hf-8, rss315ho-44, st305-8, tit280c-4, tit400c-4 |
-| infinity | 18 | beta-10, beta-12, beta-12x, beta-15x, beta-8, kappa-120-9w-2, kappa-120-9w-4, kappa-1200w-2, kappa-1200w-4, kappa-perfect-10-1, kappa-perfect-12-1, kappa-perfect-12-1d, reference-1000s-4, reference-1200s-2, reference-1200s-4, reference-1220w, reference-1260w, reference-flex-8s |
+| infinity | 19 | beta-10, beta-12, beta-12x, beta-15x, beta-8, kappa-120-9w-2, kappa-120-9w-4, kappa-1200w-2, kappa-1200w-4, kappa-perfect-10-1, kappa-perfect-12-1, kappa-perfect-12-1d, reference-1000s-4, reference-1200s-2, reference-1200s-4, reference-1220w, reference-1260w, reference-1262w, reference-flex-8s |
 | gold-sound | 17 | 1240-dvc, 405, 410, 505, 512-4, 512-8, 612-4, 612-8, 620-4, 620-8, 6x9w, 820-4, 820-8, 840-4, 840-8, 8ac-4, 8ac-8 |
 | tang-band | 16 | w3-926s, w4-639sa, w4-792sc, w4-992s, w5-610s, w5-704, w5-753sa, w6-1139sa, w6-623, w6-658a, w6-789, w7-337s, w8-750a, w8-754sb, w8-933, w8-997 |
-| vifa | 16 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m21wg-09-08, m26wr-19-04, ne149w-04, ne149w-08-hs, ne180w-04, ne225w-08-hs, ne315w-08-hs, ne315w-08, p11wh-00-08, pl11mg-09-08, pl11wg-09-04, pl11wh-09-04 |
+| vifa | 16 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m21wg-09-08, m26wr-19-04, ne149w-04, ne149w-08-hs, ne180w-04, ne225w-08-hs, ne315w-08, ne315w-08-hs, p11wh-00-08, pl11mg-09-08, pl11wg-09-04, pl11wh-09-04 |
 | audax | 15 | at100m0, hm130g0, hm130z0, hm170g0, hm170z0, hm210g0, ht080m0, ht100k0, ht130k0, ht170k0, ht240m0, pr170m0, pr240m6, pr240z2, pr380m0 |
-| jbl | 13 | 2245h, 800gti, gt100, gt120, gt150, gt150d, p1020, p1220, p1220d, w10gti, w12gti, w15gti-mkii, w15gti |
+| jbl | 14 | 2245h, 800gti, cs1214, gt100, gt120, gt150, gt150d, p1020, p1220, p1220d, w10gti, w12gti, w15gti, w15gti-mkii |
 | visaton | 13 | al130m, al170, dsm25ffl, dsm50ffl, fr10-4, frs7s, frs7w, frs8-4, frs8m, gf200-2, gf200-4, gf200-8, sc8n |
 | gradient | 12 | mds05, mds06, mds08, mds12dvc, mpc125, w115-4, w115-8, w148-4, w176-4, w176-8, w218-4, w218-8 |
+| purifi-audio | 11 | ptt4-0m04-nac-04, ptt4-0m04-nlc-02, ptt4-0m08-nac-03, ptt4-0m08-nlc-02, ptt4-0pr-nl2-01, ptt4-0x04-nac-04, ptt4-0x04-nlc-02, ptt4-0x08-nac-04, ptt4-0x08-nlc-02, ptt6-5m04-nla-02, ptt8-0x04-nab-02 |
 | dls | 10 | mw110, mw112, mw12, sp12, sp15, ur10, ur12, ur15, w310b, w710 |
-| purifi-audio | 10 | ptt4-0m04-nac-04, ptt4-0m04-nlc-02, ptt4-0m08-nac-03, ptt4-0m08-nlc-02, ptt4-0x04-nac-04, ptt4-0x04-nlc-02, ptt4-0x08-nac-04, ptt4-0x08-nlc-02, ptt6-5m04-nla-02, ptt8-0x04-nab-02 |
+| phl | 9 | 1280, 2460, 2520, 2600, 3420, 3840, 4050, 5010, 7010 |
 | ample-audio | 8 | acwd-1000, acwd-1200, acwd-1500, exonic-1000, exonic-10x, exonic-1200, exonic-12x, exonic-1500 |
 | precision-devices | 8 | pd-107, pd-121, pd-153er, pd-156, pd-158, pd-188, pd-2150, pd-808 |
 | dynaudio | 7 | 15-w-75-4, 15-w-75-8, 17-w-75-ext, 19-w-38, 20-w-75, 24-w-75, 30-w-54 |
@@ -293,7 +296,6 @@ tallene i deres PDF'er kan ikke læses automatisk.
 | audiobahn | 5 | awt10x, awt12x, awt15x, awt18x, awt34x |
 | electro-voice | 5 | dl18w, evm-12l, evm-12s, evm-15b, evm-18b |
 | beyma | 4 | 12-gu, 12g125, 12g250-r, 18p1000fe |
-| phl | 4 | 3840, 4050, 5010, 7010 |
 | ravemaster | 4 | axx1212, bsw104ii, bsw124ii, vxt104 |
 | adire-audio | 3 | brahma-12-d2-m2-5-rev-a, brahma-12-d4-m2-5-rev-a, tumult-15-d4 |
 | audiotechnology | 3 | 12-b-77-25-10, 5-h-52-15-06-sd, 8-i-52-20-08-sd |
@@ -325,6 +327,8 @@ tallene i deres PDF'er kan ikke læses automatisk.
 | phy-hp | 1 | h30lb15sag |
 | pioneer | 1 | ts-d12d4 |
 | powersoft | 1 | m-force-301p02 |
+| radian | 1 | 5210 |
 | sb-acoustics | 1 | sw26dac76-3-dv |
 | soundstream | 1 | spl-170 |
 | tc-sounds | 1 | lms-r |
+| wavecor | 1 | pr263wa01 |

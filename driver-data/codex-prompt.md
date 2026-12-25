@@ -121,7 +121,8 @@ that a missing Le is not treated as 0 without the user being told.
 ## Step 5: what the user sees
 
 - `verified`, `unverified` and `unreviewed` must look different, with a short explanation of each. `unverified` means that no
-  source was found, not that the values are wrong.
+  source was found, or that the source only has some of the values. It does not mean that the values are wrong. When an `unverified`
+  driver has a dataset that is not of the kind `database`, show which values that source confirms.
 - `conflict` drivers have `default: null` and are left out by `catalog-rules.json`.
 - Show the nominal impedance next to the name. Several drivers have the same `model` and differ only in impedance or edition. 318 drivers
   in the catalogue have no stated impedance. Show that as unknown, do not guess it from Re.

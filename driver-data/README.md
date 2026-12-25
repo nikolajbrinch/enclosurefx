@@ -35,12 +35,14 @@ together with the import code. Until then, `sources/...` paths in the JSON files
 `status` is one of:
 
 - `unreviewed`: not started. The file only holds the values of the original records, and the driver still has to be checked.
-- `verified`: agrees with a published source.
-- `unverified`: reviewed, but the values could not be confirmed, because no usable source was found.
+- `verified`: agrees with a published source, which states or gives all the Thiele/Small values that the default dataset is used for
+  (Fs, Re, Qms, Qes, Vas and Sd, or Fs, Qms, Mms, Vas and Sd for a passive radiator). A missing Le or Xmax does not change the status.
+- `unverified`: reviewed, but the values could not be confirmed, because no usable source was found, or because the source only
+  has some of them and the rest come from a collected record. What the source does state is kept as its own dataset.
 - `conflict`: the sources or the values contradict each other and it cannot be resolved.
 
 `unreviewed` and `unverified` are not the same. An `unreviewed` driver may still be confirmed, nobody has looked yet.
-An `unverified` driver has been looked up without result. Both are in the catalogue, and the application must show
+An `unverified` driver has been looked up, but not fully confirmed. Both are in the catalogue, and the application must show
 them as two different states, so that neither is mistaken for a `verified` driver.
 
 ### Passive radiators
