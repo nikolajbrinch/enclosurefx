@@ -118,7 +118,7 @@ from the old source files, and do not require that every old record is found in 
 value. It must be shown with its own source, and a dataset with other values for the driver is not a safe donor. Also check
 that a missing Le is not treated as 0 without the user being told.
 
-About 130 `unverified` drivers have all their Thiele/Small values from a source of their own, but Xmax only in a collected record
+About 50 `unverified` drivers have all their Thiele/Small values from a source of their own, but Xmax only in a collected record
 (`kind` `database`). Nobody has confirmed that value. Leave Xmax empty by default. If the user chooses to use it, show it as
 unconfirmed with its source. A `verified` driver never has a collected record, so a file that breaks this must stop the import.
 

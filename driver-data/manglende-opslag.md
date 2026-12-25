@@ -216,7 +216,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (130)
+### Xmax mangler (49)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -224,51 +224,42 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 
 | Mappe | Antal | Filer |
 |---|---|---|
-| scan-speak | 18 | 12m-4631g00, 15m-4531k00, 15m-8631g00, 15w-8530k00, 15w-8530k01, 15w-8531k00, 15w-8534t00, 18m-4631t00, 18m-8631t00, 18w-4531g01, 18w-8542-10, 18w-8545-01, 18we-8542t00, 21w-8555-10, 28w-4878t01, 28w-8878t01, 32w-4878t01, 32w-8878t01 |
-| peerless | 15 | 130-wr-832592, 165-wr-33-102-ppb-8-ohm, 210-wf-832556, 217-wr-33-102-sd-4l-al-8ohm, 250-wf-33-102-ppb-8-ohm, 315-swr-39-134-ppx-al-4l-8-ohm, 831510, 850108, 850122, 850146, bc18wk05-08, csx-176-h-wr-33-102-sd-al-8-ohm-850122, hds-164-850439, hds-p835026, xxls-10-830843 |
-| sb-acoustics | 12 | satori-mr13tx-4, satori-wo24tx-4, sb12pacr-00, sb12pfcr-00, sb15nrxc30-8, sb15sfcr-00, sb16pfcr-00, sb29nrx-00, sb29nrx2-00, sb34nrx-00, sb34nrx2-00, sw26dbac-00 |
-| eminence | 9 | definimax-4015lf, kappa-15c, kappalite-3015lf, legend-1058, legend-1258, legend-875, legend-gb12, magnum-18ho, sigma-pro-18-4 |
-| monacor | 8 | sp-10a-302pa, sp-12a-302pa, sp-15a-402pa, sp-6-100pa, sp-8-150pa, sp-8-150pro, sph-225c, sph-380tc |
-| visaton | 7 | fr10hm-4, sc13, tiw200xs, w170, w250s-4, ws13e, ws17e-4 |
-| vifa | 6 | bc11wg59-04, bc18wk05-08, m25wo-09-08, ne225w-04, ne265w-08-hs, pl11wg-09-08 |
-| purifi-audio | 5 | ptt4-0m04-nac-03, ptt4-0m04-nfc-01, ptt4-0x04-nac-03, ptt5-25x04-nfa-01, ptt6-5m08-nla-02 |
+| gradient | 5 | ax-05, ax-06, ax-08, axt-08, tpc80nv-4 |
 | ciare | 4 | cz140, cz180, pm200, pw391 |
-| wavecor | 4 | pr178wa01, pr182bd01, pr223bd02, pr270wa01 |
-| bms | 3 | 12n804, 15s320, 18n862 |
-| b-c-speakers | 2 | 21ds115-4, 6ndl44 |
-| dayton-audio | 2 | rs150-4, rss265ho-4 |
-| dls | 2 | oa10, oa12 |
+| peerless | 4 | 165-wr-33-102-ppb-8-ohm, 205-wr-33-102-sd-4l-al-8-ohm, 250-wf-33-102-ppb-8-ohm, xxls-10-830843 |
+| selenium | 4 | 10pw3, 12pw3ce, 8pw3, wpu1507 |
+| visaton | 3 | bgs40, dsm38ffl, ws32aw |
 | dynaudio | 2 | 21-w-54, 24-w-100 |
-| eighteen-sound | 2 | 12ntlw3500-4, 12ntlw3500-8 |
-| faitalpro | 2 | 6fe100, w10n8-700 |
-| focal | 2 | 6w4311b, 7k4211db |
-| gradient | 2 | ax-06, tpc80nv-4 |
+| eminence | 2 | legend-1058, sigma-pro-18-4 |
+| hivi | 2 | b4n, m6n |
 | jbl | 2 | gt120d, gt152 |
 | kicker | 2 | s8l72, s8l74 |
-| seas | 2 | ca25fey, p18rnx-p |
-| selenium | 2 | 10pw3, 12pw3ce |
-| supravox | 2 | 400-gmf-pro, 400-gmf |
 | audax | 1 | hm210k0 |
 | audiotechnology | 1 | 4-h-52-06-13 |
 | aurum-cantus | 1 | ac300-75c2c |
-| beyma | 1 | 15g450-n |
+| b-c-speakers | 1 | 6ndl44 |
 | eton | 1 | 5-880-25-hex |
-| hivi | 1 | b4n |
+| focal | 1 | 7k4211db |
+| grs | 1 | 10pr-8 |
 | kef | 1 | b110-a |
 | mach5audio | 1 | ixl-18-4 |
 | mckenzie | 1 | studio-mk-c15-200bs |
+| monacor | 1 | sph-380tc |
 | omnes-audio | 1 | bb3-01 |
 | precision-devices | 1 | pd-186 |
+| purifi-audio | 1 | ptt6-5m08-nla-02 |
+| scan-speak | 1 | 15m-4531k00 |
+| seas | 1 | p18rnx-p |
 | sica | 1 | lp-208-38-1100-er-8w |
 | stereo-integrity | 1 | hst-18-d1 |
+| supravox | 1 | 400-gmf-pro |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (459)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (419)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
 | Mappe | Antal | Filer |
 |---|---|---|
-| eminence | 35 | 3015lf, alphalite-6a, beta-12lta, beta-15cx, cx2008, definimax-4012ulf-8, definimax-4015ulf-8, delta-15, delta-15lf, delta-pro-10mr-8, delta-pro-12-450-4, delta-pro-8a, deltalite-2510, deltalite-2512, deltalite-ii-2510, eminator-2512, eminator-2515, impero-15c, kappa-15, kappalite-3010lf-4, kappalite-3012lf-4, kappalite-3015lf-4, kilomax-18, la6-mb, legend-102, legend-b15, legend-bp102-8, legend-m12, legend-v12, magnum-15ho, magnum-15lf, magnum-18lf, omega-pro-12, omega-pro-15, omega-pro-18 |
 | peerless | 30 | 140-wr-26-72-sadn-can-8-6ohm, 180-wr-832732, 220-wr-831709, 220-wr, 260-swr-831727, 260-swr, 830237-100-wr-26-72-cd-4ohm, 830500-12-xls, 831735, 831759, 831858, csc-165-c, csx-217-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, oc16sc04-04, resolution-15-p822009, sls-p830945, wf-165, wr-180, xls-12-308-swr-51-147-nx-alp-4l-xls-8-5-ohm-830500, xls-12-830500, xls-12-car-308-swr-51-147-nx-alp-4l-4-ohm-830515, xls-p830500, xls-p835028 |
 | fane | 26 | colossus-15-bass, colossus-18-bass, crescendo-10m, crescendo-10mb, crescendo-12mb, crescendo-8m, kc10-150c, kc12-300c, kc18-300c, kp10-100, kp12-100, kp12-100ct, kp12-150c, kp12-200c, kp12-300c, kp12-85, kp15-150c, kp15-200c, kp15-300c, kp8-50, studio-10m, studio-12b, studio-12l, studio-15b, studio-15l, studio-5m |
 | sica | 24 | 12-s-2-5-cs, lp-101-25-160-f-cx-4w, lp-101-25-270-mr-4w, lp-102-20-160-er-8w, lp-102-25-245-cx-4w, lp-102-25-270-wg-4w, lp-129-25-160-er-8w, lp-129-25-245-wg-4w, lp-129-25-270-cx-4w, lp-129-25-280-w-6w, lp-129-25-280-w-car-4-w, lp-129-25-380-wp-8w, lp-129-32-426-wg-fv-4w, lp-165-25-380-swg-4w, lp-165-25-380-wp-8w, lp-165-32-426-mr-8w, lp-165-32-426-w-8w, lp-165-32-426-wg-4w, lp-165-32-426x2-wg-4w, lp-208-25-380-w-8w, lp-209-38-640-hd202-4w, lp-209-50-640-wt-8w, lp-209-50-810-t-8w, lp-9x15-25-160-cx-4w |
@@ -282,7 +273,6 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | vifa | 16 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m21wg-09-08, m26wr-19-04, ne149w-04, ne149w-08-hs, ne180w-04, ne225w-08-hs, ne315w-08-hs, ne315w-08, p11wh-00-08, pl11mg-09-08, pl11wg-09-04, pl11wh-09-04 |
 | audax | 15 | at100m0, hm130g0, hm130z0, hm170g0, hm170z0, hm210g0, ht080m0, ht100k0, ht130k0, ht170k0, ht240m0, pr170m0, pr240m6, pr240z2, pr380m0 |
 | jbl | 14 | 2245h, 800gti, cs1214, gt100, gt120, gt150, gt150d, p1020, p1220, p1220d, w10gti, w12gti, w15gti-mkii, w15gti |
-| visaton | 13 | al130m, al170, dsm25ffl, dsm50ffl, fr10-4, frs7s, frs7w, frs8-4, frs8m, gf200-2, gf200-4, gf200-8, sc8n |
 | gradient | 12 | mds05, mds06, mds08, mds12dvc, mpc125, w115-4, w115-8, w148-4, w176-4, w176-8, w218-4, w218-8 |
 | purifi-audio | 11 | ptt4-0m04-nac-04, ptt4-0m04-nlc-02, ptt4-0m08-nac-03, ptt4-0m08-nlc-02, ptt4-0pr-nl2-01, ptt4-0x04-nac-04, ptt4-0x04-nlc-02, ptt4-0x08-nac-04, ptt4-0x08-nlc-02, ptt6-5m04-nla-02, ptt8-0x04-nab-02 |
 | dls | 10 | mw110, mw112, mw12, sp12, sp15, ur10, ur12, ur15, w310b, w710 |
@@ -291,13 +281,15 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | precision-devices | 8 | pd-107, pd-121, pd-153er, pd-156, pd-158, pd-188, pd-2150, pd-808 |
 | dynaudio | 7 | 15-w-75-4, 15-w-75-8, 17-w-75-ext, 19-w-38, 20-w-75, 24-w-75, 30-w-54 |
 | ciare | 6 | cw454, cx102, cx131, cx171, cz170, pw330 |
-| scan-speak | 6 | 12mu-4731t00, 15m-4624g00, 18w-8546-00, 21w-8551, 21w-8553, 25w-8561 |
 | selenium | 6 | 10mb1p, 10sw2, wpu1205, wpu1207, wpu1505, wpu1805 |
 | sinus | 6 | 10ws-7-3-bp-8, 16ws-10-3-bp-8, 16ws-7-34-bp-8, 20wba-10-3-bp-8, 30wba-12-5-bp-8, 30wba-15-6-bp-8 |
 | audiobahn | 5 | awt10x, awt12x, awt15x, awt18x, awt34x |
 | electro-voice | 5 | dl18w, evm-12l, evm-12s, evm-15b, evm-18b |
+| eminence | 5 | 3015lf, eminator-2512, eminator-2515, kappalite-3010lf-4, legend-bp102-8 |
+| visaton | 5 | dsm25ffl, dsm50ffl, fr10-4, frs8-4, sc8n |
 | beyma | 4 | 12-gu, 12g125, 12g250-r, 18p1000fe |
 | ravemaster | 4 | axx1212, bsw104ii, bsw124ii, vxt104 |
+| scan-speak | 4 | 18w-8546-00, 21w-8551, 21w-8553, 25w-8561 |
 | adire-audio | 3 | brahma-12-d2-m2-5-rev-a, brahma-12-d4-m2-5-rev-a, tumult-15-d4 |
 | audiotechnology | 3 | 12-b-77-25-10, 5-h-52-15-06-sd, 8-i-52-20-08-sd |
 | celestion | 3 | ntr21-5010jd, tf0512he, tf1830 |
@@ -334,41 +326,36 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | tc-sounds | 1 | lms-r |
 | wavecor | 1 | pr263wa01 |
 
-### Kilden passer ikke (54)
+### Kilden passer ikke (42)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
 | Mappe | Antal | Filer |
 |---|---|---|
-| visaton | 11 | bgs40, dsm38ffl, fr10-8, r10s-4, r10s-8, w250, w300, ws20e-4, ws20e-8, ws32aw, ws33ng |
+| visaton | 6 | fr10-8, r10s-4, r10s-8, w250, w300, ws33ng |
 | wavecor | 5 | sw182bd01, sw182bd02, wf120bd03-07, wf120bd04-08, wf152bd04 |
 | morel | 4 | caw-938, mw-114-s, mw-143, mw-144 |
-| gradient | 3 | ax-05, ax-08, axt-08 |
+| vifa | 3 | ne123w-04, pl11wg-09-08, tg9fd10-08 |
 | bms | 2 | 18n850, 18s430 |
 | dls | 2 | w510c, w512c |
 | eighteen-sound | 2 | 21lw2500, 8cx401f |
 | fostex | 2 | fe168-sigma, fe83 |
 | monacor | 2 | sp-382pa, sph-250ctc |
-| selenium | 2 | 8pw3, wpu1507 |
-| vifa | 2 | ne123w-04, tg9fd10-08 |
 | alpine | 1 | sws-15d4 |
 | ase | 1 | 18wn225-08 |
 | audax | 1 | hd38s100 |
 | audiomobile | 1 | mass-2012-s4 |
 | dynaudio | 1 | 17-w-75-xl |
 | eton | 1 | 7-372-32-hex |
-| grs | 1 | 10pr-8 |
-| hivi | 1 | m6n |
 | jbl | 1 | 2214h |
 | kicker | 1 | s15l72 |
 | mivoc | 1 | awm104 |
-| peerless | 1 | 205-wr-33-102-sd-4l-al-8-ohm |
 | phl | 1 | 1240 |
 | rcf | 1 | l12p300 |
-| scan-speak | 1 | 12w-8524g00 |
+| scan-speak | 1 | 15w-8531k00 |
 | soundstream | 1 | spl-12 |
 | supravox | 1 | 285-gmf |
 
-### Kun bekræftet af en anden database (13)
+### Kun bekræftet af en anden database (14)
 
-ae-speakers/td15x-8, audax/at080m0, aurum-cantus/ac200-50c2c, b-c-speakers/15pl100, b-c-speakers/18rbx100-4, b-c-speakers/21sw150, bms/15s430v2, bms/18n850v2, eighteen-sound/10nda520, eighteen-sound/10nmb500, eighteen-sound/15w1301, vifa/pl11mh-09-08, jbl/2242hpl
+ae-speakers/td15x-8, audax/at080m0, aurum-cantus/ac200-50c2c, b-c-speakers/15pl100, b-c-speakers/18rbx100-4, b-c-speakers/21sw150, bms/15s430v2, bms/18n850v2, eighteen-sound/10nda520, eighteen-sound/10nmb500, eighteen-sound/15w1301, jbl/2242hpl, kef/b139-b, vifa/pl11mh-09-08

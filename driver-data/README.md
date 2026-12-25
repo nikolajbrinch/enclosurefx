@@ -128,8 +128,9 @@ and versions with different impedance are separate drivers.
 - An older datasheet edition is not wrong. It is kept as its own dataset.
 - When the published source is incomplete, `default` may point to a complete dataset that agrees with it.
 - The collected VituixCAD and WinISD records (`kind` `database`) are temporary. When a driver has a source of its own with the
-  values a simulation needs, the collected records are removed from the file. They only remain where the source lacks something.
-  A collected record in a `verified` driver is never the default. Its values are unconfirmed.
+  values a simulation needs, the collected records are removed from the file. They only remain in drivers that are not
+  `verified`. A `verified` driver never holds one.
+- A passive radiator needs no Xmax to be `verified`. What the collections call Xmax for one is its mechanical limit.
 - A value that contradicts the other values of its own source is left out, and the dataset's `note` says which.
 - `kind` tells what sort of source it is, see "Fixed values".
 - Numbers are stored as text in the unit of the source. Other source fields are kept in `extra`.
