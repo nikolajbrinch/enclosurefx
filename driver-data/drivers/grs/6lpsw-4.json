@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "GRS",
+  "model": "6LPSW-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/292-461--grs-6lpsw-4-spec-sheet.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.0",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.26"
+        },
+        "qes": {
+          "value": "1.35"
+        },
+        "qts": {
+          "value": "1.07"
+        },
+        "sd": {
+          "value": "103.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "35.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.39",
+          "unit": "Tm"
+        }
+      },
+      "note": "The published Vas (7.6 l) does not fit the published Fs, Mms and Sd, which give about 4.7 l. It is left out."
+    }
+  ],
+  "rejected": []
+}

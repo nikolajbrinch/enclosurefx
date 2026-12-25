@@ -1,0 +1,79 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "GRS",
+  "model": "RSRMO-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0844632083310",
+      "url": "https://www.soundimports.eu/en/grs-rsrmo-8.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/GRS-RSRMO-8-Replacement-Woofer-for-15-Realistic-Mach-One-8-Ohm-290-184",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.34"
+        },
+        "qes": {
+          "value": "0.83"
+        },
+        "qts": {
+          "value": "0.72"
+        },
+        "vas": {
+          "value": "266.2",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "2.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "106.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.65",
+          "unit": "Tm"
+        }
+      },
+      "note": "Vas is converted from 9.4 cubic feet."
+    }
+  ],
+  "rejected": [],
+  "note": "SoundImports lists other values: Fs 22 Hz, Qts 0.56 and Vas 12.09 cubic feet."
+}
