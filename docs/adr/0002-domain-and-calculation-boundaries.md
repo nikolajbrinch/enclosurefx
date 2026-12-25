@@ -84,13 +84,15 @@ Matching existing catalogue entries retain their database UUID when synchronizin
 the strategy for persistent identity across independent installations and
 curated masterdata revisions remains a separate decision.
 
-The pre-release driver database format 1.1 retains the physical driver row
+The first driver database format 1.0 retains the physical driver row
 and adds relational catalogue metadata, datasets and product codes. Dataset
 and product-code positions preserve source order; source-specific structures
 are stored as JSON without converting source measurements to simulation units.
 Catalogue writes and synchronization update both the physical row and the
-metadata in the same transaction. The database refuses unsupported versions;
-there is no automatic migration or deletion yet. Export and retain USER
+metadata in the same transaction. The database refuses unsupported versions
+and older pre-release schemas that lack the required tables, even if they
+carry version 1.0. There is no automatic
+migration or deletion yet. Export and retain USER
 entries before explicitly recreating a pre-release database. A future USER
 bundle import/restore must preserve their UUIDs and handle collisions.
 

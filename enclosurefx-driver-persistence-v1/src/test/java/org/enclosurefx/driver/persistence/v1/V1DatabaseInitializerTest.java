@@ -19,7 +19,7 @@ class V1DatabaseInitializerTest {
       var initializer = new V1DatabaseInitializer();
       initializer.initializeOrValidate(connection);
       initializer.initializeOrValidate(connection);
-      assertEquals("1.1",
+      assertEquals("1.0",
           new DatabaseVersionReader().read(connection));
       for (var table : List.of("MANUFACTURERS", "DRIVERS", "DRIVER_CATALOG_METADATA",
           "DRIVER_DATASETS", "DRIVER_PRODUCT_CODES")) {
@@ -49,22 +49,37 @@ class V1DatabaseInitializerTest {
   }
 
   @Test
-  void rejectsOldDatabaseWithoutChangingItsData() throws Exception {
+  void rejectsObsoletePreReleaseSchemaEvenWithTheSameVersion() throws Exception {
     var name = "jdbc:hsqldb:mem:drivers_" + UUID.randomUUID().toString().replace("-", "");
     try (var connection = DriverManager.getConnection(name, "SA", "");
          var statement = connection.createStatement()) {
       statement.execute("CREATE TABLE DATABASE_VERSION (VERSION LONGVARCHAR NOT NULL)");
       statement.execute("INSERT INTO DATABASE_VERSION VALUES ('1.0')");
+      statement.execute("CREATE TABLE MANUFACTURERS (NAME LONGVARCHAR NOT NULL)");
       statement.execute("CREATE TABLE DRIVERS (MODEL LONGVARCHAR NOT NULL)");
       statement.execute("INSERT INTO DRIVERS VALUES ('existing user driver')");
       var failure = assertThrows(SQLException.class,
           () -> new V1DatabaseInitializer().initializeOrValidate(connection));
-      assertTrue(failure.getMessage().contains("expected 1.1"));
+      assertTrue(failure.getMessage().contains("missing DRIVER_CATALOG_METADATA"));
       assertEquals("1.0", new DatabaseVersionReader().read(connection));
       try (var rows = statement.executeQuery("SELECT MODEL FROM DRIVERS")) {
         assertTrue(rows.next());
         assertEquals("existing user driver", rows.getString(1));
       }
+    }
+  }
+
+  @Test
+  void rejectsUnsupportedFormatVersionWithoutChangingIt() throws Exception {
+    var name = "jdbc:hsqldb:mem:drivers_" + UUID.randomUUID().toString().replace("-", "");
+    try (var connection = DriverManager.getConnection(name, "SA", "");
+         var statement = connection.createStatement()) {
+      statement.execute("CREATE TABLE DATABASE_VERSION (VERSION LONGVARCHAR NOT NULL)");
+      statement.execute("INSERT INTO DATABASE_VERSION VALUES ('1.1')");
+      var failure = assertThrows(SQLException.class,
+          () -> new V1DatabaseInitializer().initializeOrValidate(connection));
+      assertTrue(failure.getMessage().contains("expected 1.0"));
+      assertEquals("1.1", new DatabaseVersionReader().read(connection));
     }
   }
 }
