@@ -76,6 +76,21 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873, HDS-P835022 og 
 
 - https://daytonaudio.com/product/1415/es180tia-8-7-esoteric-series-woofer-8-ohm (ES180TiA-8)
 
+### Selenium hos Lautsprechershop: 14 datablade
+
+**Hvorfor:** jeg mangler kun Xmax. Siden svarer ikke længere på mine hentninger, men linkene står på dealerens egen side. Hent PDF'erne, eller
+notér "Xmax" (ikke "Xlim") for hver. Adressen er `https://www.lautsprechershop.de/pdf/selenium/` plus filnavnet.
+
+selenium_15pw3.pdf, selenium_wpu1805_x.pdf, selenium_12mb1200a.pdf, selenium_15sw3a.pdf, selenium_wpu1509_4.pdf, selenium_18sw3a.pdf,
+selenium_6mb11a.pdf, selenium_10sw11a.pdf, selenium_12sw11a.pdf, selenium_12pw5a.pdf, selenium_15pw5a.pdf, selenium_4tr4a.pdf,
+selenium_6tr4a.pdf og selenium_69qd4ta.pdf
+
+### Mark Audio: 7 drivere hos producenten
+
+**Hvorfor:** siderne kræver en godkendelse, som jeg ikke kunne få. Jeg mangler kun Xmax, helst med ordet for, om det er lineært eller mekanisk.
+
+- https://www.markaudio.com/online_shop/ch/chn-110-2/ (og CHN-40P Mica, MAOP 5, MAOP 7, MAOP 10, MAOP 11 og MAOP 11ms i samme butik)
+
 ### Fane: stort katalog
 
 **Hvorfor:** 23 Fane-drivere mangler Re, Qms, Qes, Sd og Xmax. Kataloget er på omkring 10 MB, og jeg kan ikke hente det. Jeg ved ikke, hvilke
@@ -97,7 +112,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 1072 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 1.071 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -304,7 +319,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (208)
+### Xmax mangler (125)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -312,30 +327,25 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 
 | Mappe | Antal | Filer |
 |---|---|---|
-| selenium | 39 | 10cv4, 10mb3p, 10sw11a, 12cv4, 12g1, 12mb1200a, 12mb3p, 12mg1400, 12pw5a, 12sw11a, 12w10p-nd, 12w12p-nd, 12ws600, 15cv4, 15pw3, 15pw5, 15pw5a, 15sw3a, 15sws1000, 15sws1100, 15sws800, 15w10p-nd, 15w12p-nd, 15ws600, 18sw3a, 18sw3p, 18sws1000, 18sws1100, 18sws800, 18ws600, 69qd4ta, 6mb11a, 6tr4a, 8mb4p, 8w4p, wpu1505-x, wpu1509-4, wpu1805-x, wpu1807 |
-| peerless | 19 | 250-wf-33-102-ppb-8-ohm, 269-swr, 315-swr, csx-145-h-wr-26-90-sd-al-8-ohm-850108, csx-145-h, csx-165-c, csx-217-h, csx-257-h-swr-39-115-sdx-4l-al-8-ohm-850146, gbs-115n25al01-04, pls-p830970, sds-160f25pr01-08, sls-213-swr-39-115-thsx-al-sls-8-ohm-830667, wf-210-8, wf-210, wr-130-8, wr-130, wr-165, xls-10-269-swr-51-147-nx-alp-4l-xls-8-5-ohm-830452, xls-10-car-269-swr-51-147-nx-4l-alp-4-ohm-830514 |
-| redcatt | 19 | 101npm, 121find-4, 121find-8, 12npm, 12xr, 15find, 181xr, 18xr, 21npw, 31nfr, 35fr-1, 41fr, 5fr, 61xr, 6fhm, 8fhm, cx10f140f, twiggy10, twiggy12 |
-| scan-speak | 10 | 15m-4531k00, 15m-4831g00, 15w-4831g00, 15w-8531k01, 15w-8831g00, 15w-8831g01, 18w-16831g00, 18w-4831g00, 18w-8831g00, 38we-8582t00 |
+| selenium | 15 | 10sw11a, 12g1, 12mb1200a, 12pw5a, 12sw11a, 15pw3, 15pw5a, 15sw3a, 15sws1100, 18sw3a, 69qd4ta, 6mb11a, 6tr4a, wpu1509-4, wpu1805-x |
 | mckenzie | 9 | 10-60-gp, 12-100-gp, 12-50-gp, 12-70-gp, 12-85-gp, c12-100-bass, c12-100-gp, c12-85-bass, studio-mk-c15-200bs |
-| fostex | 8 | fe103nv, fe108ns, fe126nv, fe166nv, fe206nv, fe83nv, fw108hs, fw208hs |
 | infinity | 8 | kappa-463xf, kappa-53xf, kappa-63xf, kappa-683xf, kappa-perfect-300m, kappa-perfect-600, kappa-perfect-900, reference-860w |
 | mark-audio | 7 | chn-110, chn-40p-mica, maop-10, maop-11, maop-11ms, maop-5, maop-7 |
-| precision-devices | 7 | pd-122, pd-155n01, pd-1850, pd-2450, pdn-10mh25, pdn-1852, pdn-2151 |
-| tang-band | 7 | w2-803, w3-1285, w3-871s, w4-1757, w6-623c, wq-1814, wt-1427 |
+| fostex | 6 | fe103nv, fe108ns, fe126nv, fe166nv, fe206nv, fe83nv |
+| tang-band | 6 | w2-803, w3-1285, w3-871s, w4-1757, wq-1814, wt-1427 |
 | dayton-audio | 5 | 15mb500n-8, ce48-4, ce81pf-8, nd105-4, pc68-8 |
 | phl | 5 | 1343, 1362, 4071-1, 4071nds-19, 5550mnds |
-| purifi-audio | 5 | ptt10-0x08-nab-01, ptt5-25x04-naa-05, ptt6-5m04-naa-08, ptt6-5w04-naa-08, ptt8-0x04-nab-01 |
 | ampere-audio | 4 | aa-2-5-rve-15-d2, aa-2-5-rve-15-d4, aa-2-5-rve-6-5-d2, aa-2-5-rve-6-5-d4 |
 | eminence | 4 | hl-10c, legend-1058, legend-ca154, sigma-pro-18-4 |
 | gradient | 4 | ax-05, ax-06, ax-08, tpc80nv-4 |
-| visaton | 4 | bgs40, dsm38ffl, frs5, ws32aw |
-| accuton | 3 | as250-6-552, c168-6-990, c173-6-191e |
+| scan-speak | 4 | 15m-4531k00, 15m-4831g00, 18w-16831g00, 38we-8582t00 |
+| peerless | 3 | 250-wf-33-102-ppb-8-ohm, pls-p830970, sds-160f25pr01-08 |
 | stereo-integrity | 3 | hst-15, hst-18-d1, ht-18-d2 |
+| visaton | 3 | bgs40, dsm38ffl, ws32aw |
 | wavecor | 3 | wf120bd01, wf120bd02, wf165tu01 |
+| accuton | 2 | as250-6-552, c168-6-990 |
 | audiocontrol | 2 | spk-12s2, spk-12s4 |
 | ciare | 2 | pm200, pw391 |
-| eton | 2 | 5-200-a8-25-hex, 5-300-a8-25-hex |
-| faitalpro | 2 | 10fe400, 6fe200-4 |
 | grs | 2 | 10pr-8, 6as-4 |
 | jbl | 2 | gt152, gto960c |
 | peavey | 2 | 1508-8-alcp-pro-rider, 1508-8-cucp-pro-rider |
@@ -345,26 +355,28 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | audax | 1 | hm210k0 |
 | crunch | 1 | cmx10 |
 | davis | 1 | 17klv6a |
-| fane | 1 | colossus-15b-800 |
+| faitalpro | 1 | 10fe400 |
 | gorlich | 1 | tt-130-g |
 | hivi | 1 | b4n |
 | kef | 1 | b110-a |
 | mach5audio | 1 | ixl-18-4 |
 | monacor | 1 | sph-380tc |
 | omnes-audio | 1 | bb3-01 |
+| precision-devices | 1 | pd-1850 |
+| purifi-audio | 1 | ptt10-0x08-nab-01 |
+| redcatt | 1 | cx10f140f |
 | sb-acoustics | 1 | sb13pfc25-4-coax |
 | supravox | 1 | 400-gmf-pro |
 | tectonic-elements | 1 | tebm28c10-4a |
 | the-box | 1 | speaker-18-500-8-a |
 | vifa | 1 | ne123w-08 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (358)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (299)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
 | Mappe | Antal | Filer |
 |---|---|---|
-| altec-lansing | 64 | 309-8a, 3124, 3127, 3154, 3156, 3182, 3184, 405-8b, 405-8h, 409-8d, 409-8e, 411a, 414-8c, 414-8e, 416-8b, 416-8c, 417-16lf, 418-8h, 418-8lf, 420a, 421-16lf, 421-8h-ii, 421-8h, 421-8lf, 425-8h-ii, 515-16g, 515-8g, 515-8ghp, 515-8hhp, 515-8lfe, 515b, 515c, 515e, 5382a, 5383a, 5384a, 5385a, 604-8g, 604-8h, 604-8k, 604e, 605a, 617-8a, 619-8a, 6x9-4a, 6x9-4b, 6x9-4c, 904-8a, 917-8a, 918-8a, 920-8a, 920-8b, 921-8a, 927-8a, 950-8a, er-10, er-12, er-12l, er-12s, er-15, er-15b, er-15l, sk-1, sw1 |
 | fane | 23 | colossus-15-bass, colossus-18-bass, crescendo-10mb, kc10-150c, kc12-300c, kc18-300c, kp10-100, kp12-100, kp12-100ct, kp12-150c, kp12-200c, kp12-300c, kp12-85, kp15-150c, kp15-200c, kp15-300c, kp8-50, studio-10m, studio-12b, studio-12l, studio-15b, studio-15l, studio-5m |
 | sica | 23 | lp-101-25-160-f-cx-4w, lp-101-25-270-mr-4w, lp-102-20-160-er-8w, lp-102-25-245-cx-4w, lp-102-25-270-wg-4w, lp-129-25-160-er-8w, lp-129-25-245-wg-4w, lp-129-25-270-cx-4w, lp-129-25-280-w-6w, lp-129-25-280-w-car-4-w, lp-129-25-380-wp-8w, lp-129-32-426-wg-fv-4w, lp-165-25-380-swg-4w, lp-165-25-380-wp-8w, lp-165-32-426-mr-8w, lp-165-32-426-w-8w, lp-165-32-426-wg-4w, lp-165-32-426x2-wg-4w, lp-208-25-380-w-8w, lp-209-38-640-hd202-4w, lp-209-50-640-wt-8w, lp-209-50-810-t-8w, lp-9x15-25-160-cx-4w |
 | peerless | 19 | 140-wr-26-72-sadn-can-8-6ohm, 180-wr-832732, 830237-100-wr-26-72-cd-4ohm, 831735, 831759, 831858, csc-165-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, oc16sc04-04, resolution-15-p822009, wf-165, wr-180, xls-p835028 |
@@ -383,6 +395,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | electro-voice | 6 | 10bx, dl18w, evm-12l, evm-12s, evm-15b, evm-18b |
 | selenium | 6 | 10mb1p, 10sw2, wpu1205, wpu1207, wpu1505, wpu1805 |
 | sinus | 6 | 10ws-7-3-bp-8, 16ws-10-3-bp-8, 16ws-7-34-bp-8, 20wba-10-3-bp-8, 30wba-12-5-bp-8, 30wba-15-6-bp-8 |
+| altec-lansing | 5 | 405-8h, 409-8e, 515-8hhp, er-15b, er-15l |
 | audiobahn | 5 | awt10x, awt12x, awt15x, awt18x, awt34x |
 | mark-audio | 5 | chn-40, chn-719, ma200-m, pluvia-7p-mica, pluvia-7phd |
 | peavey | 5 | black-widow-1202-4, black-widow-1205-8, black-widow-1501-4dt, black-widow-1504-4dt, black-widow-1505-4dt |

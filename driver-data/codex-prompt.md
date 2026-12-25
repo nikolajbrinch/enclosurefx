@@ -27,7 +27,7 @@ and database schema 1.1. Continue from there. Check the code before you rely on 
 `driver-data/` is on the branch `data/driver-data` and is not in `feature/driver-data-integration`. Agree with the owner how
 the generator gets it. Until then, use `--master-data` with a checkout of that branch.
 
-The data has 4,808 files: 3,458 `verified`, 1,326 `unverified`, 15 `unreviewed` and 9 `conflict`. Numbers in this document are
+The data has 4,808 files: 3,600 `verified`, 1,184 `unverified`, 15 `unreviewed` and 9 `conflict`. Numbers in this document are
 from 2026-12-25, and the data still grows. Do not hard-code them.
 
 ## Step 1: strict reading
@@ -119,7 +119,7 @@ from the old source files, and do not require that every old record is found in 
 value. It must be shown with its own source, and a dataset with other values for the driver is not a safe donor. Also check
 that a missing Le is not treated as 0 without the user being told.
 
-About 200 `unverified` drivers have all their Thiele/Small values from a source of their own, but no Xmax from it. For some of
+About 100 `unverified` drivers have all their Thiele/Small values from a source of their own, but no Xmax from it. For some of
 them Xmax is found in a collected record (`kind` `database`). Nobody has confirmed that value. Leave Xmax empty by default. If the user chooses to use it, show it as
 unconfirmed with its source. A `verified` driver never has a collected record, so a file that breaks this must stop the import.
 
