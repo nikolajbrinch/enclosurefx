@@ -5,13 +5,48 @@
   "model": "15W6",
   "aliases": [],
   "nominalImpedance": {
-    "value": "6",
+    "value": "3",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.rdrop.com/users/billmc/speakers.txt",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "16",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.312"
+        },
+        "vas": {
+          "value": "308.1",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "10.67",
+          "unit": "mm"
+        }
+      },
+      "note": "Bill McFadden's list of low frequency drivers, last changed 12 May 1999, where it is listed as 15W6. Vas is converted from 10.88 cubic feet and Xmax from 0.420 inch."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -21,6 +56,10 @@
         "version": null,
         "encoding": "ascii",
         "file": "sources/winisd/JL Audio 15W6.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {
@@ -96,5 +135,5 @@
     }
   ],
   "rejected": [],
-  "note": "JL Audio published a specification sheet for the W6 series, but its values could not be read."
+  "note": "The list gives two coils of 6 ohm. Re of the WinISD entry is that of both coils in parallel."
 }

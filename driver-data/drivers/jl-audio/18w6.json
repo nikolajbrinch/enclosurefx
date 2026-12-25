@@ -5,13 +5,44 @@
   "model": "18W6",
   "aliases": [],
   "nominalImpedance": {
-    "value": "8",
+    "value": "6",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.rdrop.com/users/billmc/speakers.txt",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.384"
+        },
+        "vas": {
+          "value": "254.9",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "12.70",
+          "unit": "mm"
+        }
+      },
+      "note": "Bill McFadden's list of low frequency drivers, last changed 12 May 1999, where it is listed as 18W6. Vas is converted from 9.00 cubic feet and Xmax from 0.500 inch."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -100,5 +131,5 @@
     }
   ],
   "rejected": [],
-  "note": "JL Audio published a specification sheet for the W6 series, but its values could not be read."
+  "note": "The list gives two coils of 6 ohm. Re of the WinISD entry (5.52 ohm) is that of one coil."
 }
