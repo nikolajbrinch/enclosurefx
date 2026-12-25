@@ -8,10 +8,74 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "Z004700",
+      "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/sica/Z004700C.pdf",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/sica/Z004700C.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "52.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.24",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.12",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.27"
+        },
+        "qes": {
+          "value": "1.02"
+        },
+        "qts": {
+          "value": "0.77"
+        },
+        "vas": {
+          "value": "24.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "213.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "24.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.03",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -102,9 +166,10 @@
         "Magnet": "0.102",
         "Basket": "0.183",
         "Outer": "0.208"
-      }
+      },
+      "note": "Differs from the published values: Qes 0.8 against 1.02, Qms 2.39 against 3.27, Vas 31 against 24.5, Mms 21.1 against 24.5."
     }
   ],
   "rejected": [],
-  "note": "The model name is from an older Sica range that is not in the 2023 catalogue. No data sheet was found."
+  "note": "The current data sheet has other values than the older WinISD entry (Qts 0.77 against 0.60)."
 }

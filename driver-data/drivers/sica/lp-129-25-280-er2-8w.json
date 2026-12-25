@@ -3,15 +3,82 @@
   "version": 1,
   "manufacturer": "Sica",
   "model": "LP 129.25/280 ER2 8W",
-  "aliases": [],
+  "aliases": [
+    "5 D 1 CS 8 Ohm"
+  ],
   "nominalImpedance": {
-    "value": "4",
+    "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "Z002400",
+      "url": "https://www.spectrumaudio.de/breit/sica/sicaLP129.25.280.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.spectrumaudio.de/breit/sica/sicaLP129.25.280.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "79",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.33",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.95"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "qts": {
+          "value": "0.52"
+        },
+        "vas": {
+          "value": "5.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "78.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.73",
+          "unit": "Tm"
+        }
+      },
+      "note": "Dealer page that quotes the manufacturer data. It gives Xmax as \"3 (1,5) mm\". The lower value is used here."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -102,9 +169,10 @@
         "MagDepth": "0.027",
         "Magnet": "0.086",
         "Outer": "0.129"
-      }
+      },
+      "note": "Differs from the published values: Re 6.34 against 6, Qms 9.4 against 4.95, Vas 5 against 5.5, Mms 6.9 against 6.4, Bl 6.2633 against 5.73."
     }
   ],
   "rejected": [],
-  "note": "The model name is from an older Sica range that is not in the 2023 catalogue. No data sheet was found."
+  "note": "Sica also sold this driver as 5 D 1 CS 8 Ohm."
 }

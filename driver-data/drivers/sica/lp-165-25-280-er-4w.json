@@ -8,10 +8,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.spectrumaudio.de/breit/sica/sicaLP165.25.280.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "84",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.20",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.32",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.33"
+        },
+        "qes": {
+          "value": "0.83"
+        },
+        "qts": {
+          "value": "0.76"
+        },
+        "vas": {
+          "value": "8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "123",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "9.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.29",
+          "unit": "Tm"
+        }
+      },
+      "note": "Dealer page that quotes the manufacturer data."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -105,6 +162,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "The model name is from an older Sica range that is not in the 2023 catalogue. No data sheet was found."
+  "rejected": []
 }
