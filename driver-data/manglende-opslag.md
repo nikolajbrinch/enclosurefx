@@ -193,3 +193,6 @@ teksten eller gem siderne, så jeg får modelnavne og links. Derefter kan jeg se
 - Vifa-kataloget (`vifacatalog_s.pdf`) er læst igennem for de uverificerede Vifa-modeller. Ingen af dem står i det.
 - Infinity Kappa-serien: `manualslib.com/manual/745113`
 - DLS Sound Handbook: `manualslib.com/manual/559011`
+- Celestions samlede katalog for 2024 (`Pro_Speaker_Catalogue_2024.pdf`) er læst. Det dækker næsten alle aktuelle modeller. TF0512HE og TF1830 står ikke i det.
+- Eminence, retro- og PA-serien fra 2020 (`soundhouse.co.jp`) er læst. Guitarmodellerne RetroGT og RetroSE er ikke lagt ind, fordi 8 og 16 ohm står med samme Bl.
+- Eminences datablade ligger hos toutlehautparleur.com og lautsprechershop.de under `eminence_<model>.pdf`.

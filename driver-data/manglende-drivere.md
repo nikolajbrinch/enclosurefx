@@ -11,13 +11,13 @@ Læst: side 9-38 af omkring 60 på https://www.soundimports.eu/en/audio-componen
 | Mærke | Mangler |
 |---|---|
 | Accuton | AS190-4-251 |
-| Beyma | 3FR30V2, 10CX300/Fe, 18LEX1000Fe (se også Axiomedia) |
+| Beyma | 3FR30V2, 18LEX1000Fe (se også Axiomedia) |
 | Bliesma | M74B-6 |
 | CSS | W5-06 |
 | Dayton Audio | CE36-8, CE40P-8, DML25-4, E150MR-4 (siden åbner ikke), RC180-55, CE32A-4, CE32A-8, slaveenhederne CE70PR-4, DS115-PR, DSA115-PR, E150HE-PR, E180HE-PR og RSS460-PR |
 | Dynavox | 204204, 204206, 206157, 206158, 206159, 206160 (forhandleren viser ikke værdierne for dem, der er åbnet) |
 | ETON | 4-512/C8/25 RP |
-| FaitalPRO | 10FE330, 5FE125-8F |
+| FaitalPRO | 5FE125-8F |
 | GRS | 4SMP-4, 5SBM-8 (lukket mellemtone), begge uden værdier hos forhandleren, 5AS-4 (prøv docs.soundimports.eu/5AS-4.pdf), A25-10 (forhandleren viser ikke værdierne) |
 | HiVi | D10.8 (forhandleren viser ikke Q-værdierne) |
 | Markaudio | CHN-50P (siden hos SoundImports åbner ikke) |
@@ -81,9 +81,9 @@ Italiensk forhandler: https://www.axiomedia.it/en/. For Tang Band og full range 
 Kun første side af hver kategori kan læses automatisk. Side 2 og frem kræver en browser.
 
 - Læst: første side af midwoofers, woofers, subwoofers, coaxials og passive radiators. Side 2 ligger på `?page=2`.
-- Beyma mangler: 12CMV2, 12CMV3, 15LEX1000ND, 15LEX1200ND, 15LEX1600FE, 15LEX1600FE-4, 10CX300FE, 15CXA400FE, 5CX200FE, 5CX200ND/N, 6CX200FE
-- FaitalPRO mangler: 10FE300 (4 og 8 ohm), 10FE330, 10FE400 (4 og 8 ohm), 12FE300 (4 ohm), 12XL1200, 15XL1200, 15XL2400, 10HX230, 10HX240, 12HX230, 12HX240, 12HX500, 15HX500, 8HX150, 8HX200, 8HX210
-- FaitalPRO, impedanser der mangler: 10FH500 (4 og 16), 10FH520 (16), 10PR300 (4 og 16), 10PR310 (4 og 16), 12FH500 (4 og 16), 15HP1030 (4), 15HP1060 (4), 15XL1400 (4), 18FH500 (4)
+- Beyma mangler: 12CMV3, 15LEX1200ND, 15LEX1600FE-4, 5CX200ND/N
+- FaitalPRO mangler: 10FE400 (4 ohm), 12FE300 (4 ohm), 12HX240, 12HX500, 15HX500, 8HX200. For de fire HX-modeller findes producentens datablad, men tabellen kan ikke læses automatisk.
+- FaitalPRO, impedanser der mangler: 10FH500 (4), 10FH520 (16), 10PR300 (4 og 16), 10PR310 (4 og 16), 12FH500 (4), 15HP1030 (4), 15HP1060 (4), 15XL1400 (4), 18FH500 (4). Databladene ligger på `faitalpro.com/products/files/<model>/<impedans>/<model>_datasheet_<impedans>.pdf`
 - Slaveenheder mangler: Scan-Speak 26W/0-00-00, RS Speakers PR6X10, SB Acoustics SB12PAC-00, SB12PFC-00, SB16PFC-00, SB23MFCL-00 og SB29RNX-00
 - Læst: første side af full range (20 af 116) og Tang Band (20 af 102, mest diskanter).
 - Tang Band: https://www.axiomedia.it/en/brand/4/tb-speaker
