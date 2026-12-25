@@ -65,6 +65,15 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 
 - https://www.ln271828.net/CETEC-GAUSS/PREFACE/data-1.jpg
 
+### McCauley: 8 drivere
+
+**Hvorfor:** 6222, 6224, 6232, 6234, 6254, 6328, 6338 og 6342 mangler i basen. Producentens sider har alle værdier, men kunne ikke hentes
+automatisk. Hver driver har sit eget nummer i adressen, hvor 120 er 6242, 121 er 6244, 125 er 6256 og 126 er 6174. De øvrige ligger
+formentlig på numrene omkring. Kopiér teksten fra siderne, eller tag skærmbilleder.
+
+- http://www.mccauleysound.com/product_specifications.cfm?ID=124 (prøv også 110-119, 122, 123 og 127-135)
+- 6242 (ID=120) er i basen uden Bl, Le og bevægelig masse. Tag den med, hvis siden åbner.
+
 ### Electro-Voice Force 10, Force 12 og Force 15: 3 drivere
 
 **Hvorfor:** driverne mangler i basen. Databladet ligger hos Electro-Voice, men kunne ikke læses automatisk.
