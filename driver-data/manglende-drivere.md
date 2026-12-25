@@ -29,7 +29,7 @@ Læst: side 9-28 af omkring 60 på https://www.soundimports.eu/en/audio-componen
 | SB Acoustics | SB15BAC30-8-COAX, SB20PFC30-4, SB23CACS45-4, SB65WBAC25-4 |
 | SB Audience | ROSSO-6C200D (se `manglende-opslag.md`) |
 | Scan-Speak | 11M/4631G05, 18W/4545-03 (forhandleren bruger værdierne fra 18W/4545-00) |
-| SEAS | C16NX001/F, C16NX001/X, Exotic W8 X2-08, L22ROY2, L26ROY3 |
+| SEAS | C16NX001/F, C16NX001/X, Exotic W8 X2-08, L26ROY3 |
 | Sure Electronics | AA-SP15116 |
 | Tang Band | T3-2190S, W3-315E |
 | Visaton | B 80, B 100, FR 58 (forhandleren viser ikke værdierne) |
@@ -67,5 +67,32 @@ Værdierne på listen fra 1999 bruges kun som kontrol. For flere Electro-Voice-d
 
 ## mwisbest/winisddrivers
 
-https://github.com/mwisbest/winisddrivers er lagt ind som 81 drivere med status `unreviewed`. De skal have en kilde, før de kan bekræftes.
-Hver fil angiver i `extra.ProvidedBy`, hvem tallene kommer fra.
+https://github.com/mwisbest/winisddrivers er lagt ind som 81 drivere med status `unreviewed`. 28 af dem er siden bekræftet.
+Disse 53 mangler stadig en kilde (2 og 4 ohm er hver sin driver):
+
+| Mærke | Mangler kilde |
+|---|---|
+| Adire Audio | Brahma 10-D2 M2.5, Brahma 10-D4 M2.5, Brahma 12-D2 M2.5, Brahma 15-D4 M2.5 |
+| Alpine | RS-W10D2, RS-W12D2 |
+| Ampere Audio | AA-2.5 RVE 15 D2 |
+| AudioControl | SPK-12S2, SPK-12S4 |
+| Audison | APS 10 D |
+| Cerwin-Vega | VPRO122D |
+| Creative Sound Solutions | SDX10 |
+| Focal | ES 165 K2 |
+| Infinity | Kappa 100.9w, Kappa 1000W, Kappa 120.9w, Kappa 20mx, Kappa 303S, Kappa 800W, Kappa 90csx, Kappa Perfect 300M, Kappa Perfect 600, Kappa Perfect 900, Reference 1000S, Reference Flex 8D, Reference Flex 8S |
+| JBL | 670GTi, Club WS1000, Club WS1200, GTO960C, S2-1024, S2-1224, S3-1024, S3-1224, Stage 1210, Stage 810 |
+| JL Audio | 12W6v2-D4, 15W0v3-4 |
+| MISCO | 6.5" XBL2 |
+| OneAudio | WB3.e |
+| Pioneer | TS-D12D4 |
+| Purifi Audio | PTT6.5W04-01A |
+
+Manualer, der er fundet, men ikke læst endnu:
+
+- JBL S2: https://global.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwfe114280/pdfs/SERIESII_OM_EN.pdf
+- JBL S3: https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwb9ef7aa6/pdfs/SERIESIII_OM_EN.pdf
+- JBL Stage: https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf28fb674/pdfs/JBL_Stage_Subwoofer_810_OM%20(Multilingual).pdf
+- JBL Club WS: https://pdf.crutchfieldonline.com/ImageBank/v20170912124600/Manuals/109/109CL1200.PDF
+- Infinity Kappa 100.9w og 120.9w: https://www.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa0c2850f/pdfs/Kappa100-9_120-9_OM_EN.pdf
+- Oversigt over JBL-manualer: https://www.cieri.net/Documenti/JBL/FullFileList.html
