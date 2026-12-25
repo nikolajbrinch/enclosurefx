@@ -8,10 +8,44 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.crutchfield.com/S-WALbWahmpoL/p_108KAPPA2M/Infinity-Kappa-1200W.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "re": {
+          "value": "3.762",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.85",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.0"
+        },
+        "qes": {
+          "value": "0.566"
+        },
+        "vas": {
+          "value": "64.47",
+          "unit": "l"
+        }
+      },
+      "note": "The impedance is selected with a switch."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

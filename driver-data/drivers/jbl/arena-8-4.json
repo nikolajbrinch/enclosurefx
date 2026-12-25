@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "Arena 8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwceac6401/pdfs/CA_JBL_Arena%20Subwoofer_QSG_CR_V13.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.52",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.213",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.019"
+        },
+        "qes": {
+          "value": "0.716"
+        },
+        "qts": {
+          "value": "0.608"
+        },
+        "vas": {
+          "value": "8.123",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "211.24",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "92.094",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.467",
+          "unit": "Tm"
+        }
+      },
+      "note": "The impedance is selected with a switch."
+    }
+  ],
+  "rejected": []
+}

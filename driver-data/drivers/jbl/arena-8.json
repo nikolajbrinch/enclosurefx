@@ -8,10 +8,67 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwceac6401/pdfs/CA_JBL_Arena%20Subwoofer_QSG_CR_V13.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.81",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.666",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "13.157"
+        },
+        "qes": {
+          "value": "0.635"
+        },
+        "qts": {
+          "value": "0.601"
+        },
+        "vas": {
+          "value": "7.612",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "211.24",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "97.625",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.036",
+          "unit": "Tm"
+        }
+      },
+      "note": "The impedance is selected with a switch."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

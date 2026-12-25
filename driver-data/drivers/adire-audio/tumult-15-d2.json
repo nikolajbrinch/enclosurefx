@@ -1,0 +1,55 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Adire Audio",
+  "model": "Tumult 15 D2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://adireaudio.com/product/tumult-15/",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.85",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.16"
+        },
+        "qes": {
+          "value": "0.40"
+        },
+        "vas": {
+          "value": "133.93",
+          "unit": "l"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}

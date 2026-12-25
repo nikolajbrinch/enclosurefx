@@ -8,10 +8,46 @@
     "value": "3",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.customsounds.com/uploads/docs/0496c2844cab516f9b47b0936fb4825592c657f6.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.2",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "9.50"
+        },
+        "qes": {
+          "value": "0.654"
+        },
+        "qts": {
+          "value": "0.612"
+        },
+        "vas": {
+          "value": "17.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "245",
+          "unit": "cm2"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",

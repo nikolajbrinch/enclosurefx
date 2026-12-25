@@ -8,10 +8,58 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://nbaudio.com.au/products/purifi-10-woofer-ptt10-0x04-nab-01",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.62",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.5"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "82",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "14.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "98",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",

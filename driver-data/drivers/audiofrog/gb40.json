@@ -8,10 +8,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://soundgarageqld.com.au/product/audiofrog-gb40/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "90",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.06",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5"
+        },
+        "qes": {
+          "value": "0.62"
+        },
+        "qts": {
+          "value": "0.55"
+        },
+        "vas": {
+          "value": "2.89",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "59.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "5.45",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.9",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",

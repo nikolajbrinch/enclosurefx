@@ -4,11 +4,68 @@
   "manufacturer": "Audiofrog",
   "model": "GS690",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://fossaudiotint.com/GS690-SPEAKERS-COMPONENT-Audio-Frog/11326",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "58.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.31",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.18",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.66"
+        },
+        "qts": {
+          "value": "0.64"
+        },
+        "vas": {
+          "value": "21.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "221",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "24.46",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.43",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives Qes as .069, which is a misprint. It is left out."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

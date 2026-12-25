@@ -8,10 +8,40 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.crutchfield.com/S-4yS1IoCJw5l/p_109STAGE10/JBL-Stage-1010.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37.1",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "41.5",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "6.15",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",

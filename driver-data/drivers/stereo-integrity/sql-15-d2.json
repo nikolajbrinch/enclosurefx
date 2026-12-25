@@ -8,10 +8,71 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.apexautomotivecustoms.co.uk/product/stereo-integrity-sql-series-2-15-dual-2-ohm-4-ohms-subwoofer/",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.25",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.83"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "115",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "839.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "28.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "388.55",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.417",
+          "unit": "Tm"
+        }
+      },
+      "note": "Sd is converted from 130.17 square inches. The page covers the 2 and the 4 ohm version. Re fits two 2 ohm coils in series."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

@@ -8,10 +8,47 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.crutchfield.com/p_108REF120S/Infinity-REF1200S.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.80",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.24"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "xmax": {
+          "value": "7.65",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "177.46",
+          "unit": "g"
+        }
+      },
+      "note": "The impedance is selected with a switch."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

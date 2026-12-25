@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "Arena 10",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwceac6401/pdfs/CA_JBL_Arena%20Subwoofer_QSG_CR_V13.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.23",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.586",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.175"
+        },
+        "qes": {
+          "value": "1.3"
+        },
+        "qts": {
+          "value": "1.039"
+        },
+        "vas": {
+          "value": "17.436",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "330.06",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "191.29",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.574",
+          "unit": "Tm"
+        }
+      },
+      "note": "The impedance is selected with a switch."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,66 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JL Audio",
+  "model": "10TW3-D8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.customsounds.com/uploads/docs/a4a1ad1aceaed0b8a1b675f12a950444743db984.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39.262",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "15.008",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "9.840"
+        },
+        "qes": {
+          "value": "0.825"
+        },
+        "qts": {
+          "value": "0.761"
+        },
+        "vas": {
+          "value": "14.44",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "365",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "15.2",
+          "unit": "mm"
+        }
+      },
+      "note": "Re is given for the coils in series."
+    }
+  ],
+  "rejected": []
+}

@@ -10,10 +10,36 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://pltspeaker.com/en/products/drivers/seas-exotic-l26roy-woofer",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.42"
+        }
+      },
+      "note": "Only the values listed here were read from the page. SEAS lists the L26ROY with the number XM001-04 at Fs 26 Hz, Vas 50 l and Qts 0.42."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

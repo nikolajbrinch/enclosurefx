@@ -8,10 +8,36 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://audiointensity.com/pages/sealed-box-calculator",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.52"
+        },
+        "vas": {
+          "value": "30.1",
+          "unit": "l"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",

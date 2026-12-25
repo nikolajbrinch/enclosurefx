@@ -3,15 +3,57 @@
   "version": 1,
   "manufacturer": "SEAS",
   "model": "L22ROY2",
-  "aliases": [],
+  "aliases": [
+    "XM011-08"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.falconacoustics.co.uk/drive-units-1/seas-drive-units/seas-w22ex001-e0022-subwoofer/seas-xm011-08-l22r0y2.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.20",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.11"
+        },
+        "qes": {
+          "value": "0.49"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "27",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "11.5",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",

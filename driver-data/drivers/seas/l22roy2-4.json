@@ -1,0 +1,45 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "L22ROY2",
+  "aliases": [
+    "XM011-04"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://seas.no/index.php?Itemid=603&id=97&option=com_content&view=category",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "28",
+          "unit": "l"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

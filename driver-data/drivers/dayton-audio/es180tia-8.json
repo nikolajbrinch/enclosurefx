@@ -8,10 +8,37 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.wes.com.au/mediapub/ebook/DaytonAudio/60/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33.7",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.40"
+        },
+        "vas": {
+          "value": "20.7",
+          "unit": "l"
+        }
+      },
+      "note": "Vas is converted from 0.73 cubic feet."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

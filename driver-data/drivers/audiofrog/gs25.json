@@ -5,10 +5,46 @@
   "model": "GS25",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://soundgarageqld.com.au/product/audiofrog-gs25-2-5-65mm-premium-grade-full-range-automotive-loudspeaker/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "re": {
+          "value": "2.29",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.06",
+          "unit": "mH"
+        },
+        "vas": {
+          "value": "0.181",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "23",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "3.21",
+          "unit": "g"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

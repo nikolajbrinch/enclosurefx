@@ -5,10 +5,54 @@
   "model": "Arena X",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://global.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw490b6184/pdfs/CA_JBL_Arena%C2%A0X%C2%A0Subwoofer_OM_Global_SOP_V3%20(1).pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.56",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "8.813"
+        },
+        "qes": {
+          "value": "0.537"
+        },
+        "qts": {
+          "value": "0.507"
+        },
+        "vas": {
+          "value": "57.345",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "15",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "223.241",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",
