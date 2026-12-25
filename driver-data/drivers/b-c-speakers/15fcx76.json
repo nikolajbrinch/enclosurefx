@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "B&C Speakers",
+  "model": "15FCX76",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://bcspeakers.com/uploads/partials/DocumentsComponent/653fbfde641de029f07135cf/B&C_2023Catalogue.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.3"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "187",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "87",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "Coaxial. The values are for the woofer."
+    }
+  ],
+  "rejected": []
+}

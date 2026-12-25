@@ -13,8 +13,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://bcspeakers.com/uploads/partials/DocumentsComponent/653fbfde641de029f07135cf/B&C_2023Catalogue.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.8"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "297",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1134",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "170",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "26",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

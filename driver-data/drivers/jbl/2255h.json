@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "JBL",
+  "model": "2255H",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://harman.helpjuice.com/general-jbl-inquiries/thiele-small-low-frequency-driver-parameters-and-definitions",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.68"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "170",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "0.088",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "109",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.1",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "B&C Speakers",
+  "model": "10CLA76",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://bcspeakers.com/uploads/partials/DocumentsComponent/653fbfde641de029f07135cf/B&C_2023Catalogue.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "71",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.14",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.72"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "16.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "320",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "44.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.5",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

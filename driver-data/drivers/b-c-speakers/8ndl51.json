@@ -11,10 +11,65 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "dealer"
+    "dealer",
+    "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://bcspeakers.com/uploads/partials/DocumentsComponent/653fbfde641de029f07135cf/B&C_2023Catalogue.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "66",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.6"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "14",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "28",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -224,6 +279,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "Not yet compared with the manufacturer. The two copies agree."
+  "rejected": []
 }

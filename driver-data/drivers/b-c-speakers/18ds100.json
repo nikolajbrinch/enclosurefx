@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "B&C Speakers",
+  "model": "18DS100",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://bcspeakers.com/uploads/partials/DocumentsComponent/653fbfde641de029f07135cf/B&C_2023Catalogue.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.5"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "155",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1210",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "278",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "30",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

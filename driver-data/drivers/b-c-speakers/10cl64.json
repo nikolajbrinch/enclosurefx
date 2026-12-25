@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "B&C Speakers",
+  "model": "10CL64",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://bcspeakers.com/uploads/partials/DocumentsComponent/653fbfde641de029f07135cf/B&C_2023Catalogue.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "63",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.17",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.1"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "22.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "320",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "41.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.3",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

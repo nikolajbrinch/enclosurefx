@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "JBL",
+  "model": "2044E",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "1",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://harman.helpjuice.com/general-jbl-inquiries/thiele-small-low-frequency-driver-parameters-and-definitions",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.28",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.05"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "vas": {
+          "value": "308",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "0.127",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "144",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.5",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

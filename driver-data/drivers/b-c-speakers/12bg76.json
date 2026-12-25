@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "B&C Speakers",
+  "model": "12BG76",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://bcspeakers.com/uploads/partials/DocumentsComponent/653fbfde641de029f07135cf/B&C_2023Catalogue.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.9"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "32.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "522.0",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "148.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.7",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

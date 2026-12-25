@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "B&C Speakers",
+  "model": "14CXN88",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://bcspeakers.com/uploads/partials/DocumentsComponent/653fbfde641de029f07135cf/B&C_2023Catalogue.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.95",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "13.0"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "100",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "707",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "83",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "Coaxial. The values are for the woofer."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "JBL",
+  "model": "2268F",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://harman.helpjuice.com/general-jbl-inquiries/thiele-small-low-frequency-driver-parameters-and-definitions",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.45",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.6"
+        },
+        "qes": {
+          "value": "0.51"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "225",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "0.1295",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "180",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.4",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

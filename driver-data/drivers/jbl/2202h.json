@@ -11,10 +11,65 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "archived-datasheet"
+    "archived-datasheet",
+    "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://harman.helpjuice.com/general-jbl-inquiries/thiele-small-low-frequency-driver-parameters-and-definitions",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.5"
+        },
+        "qes": {
+          "value": "0.18"
+        },
+        "qts": {
+          "value": "0.16"
+        },
+        "vas": {
+          "value": "87.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "0.053",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "3.56",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "50",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
