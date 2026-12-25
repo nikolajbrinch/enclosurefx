@@ -1,0 +1,71 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "SLS-85S25CP04-04",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://electrocarts.in/product/peerless-by-tymphany-sls-85s25cp04-04/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "72.57",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.18",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.16",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.38"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "1.39",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "30.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "4.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.31",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page also gives Qes 0.45. It does not fit Qts, Re, Mms and Bl, which give about 0.37, so it is left out."
+    }
+  ],
+  "rejected": []
+}
