@@ -1,0 +1,76 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "CHP-90 MICA",
+  "aliases": [
+    "CHP-90"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://markaudio.com/online_shop/ch/chp-90",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48.53",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.2642",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.2008"
+        },
+        "qes": {
+          "value": "0.4354"
+        },
+        "qts": {
+          "value": "0.3635"
+        },
+        "vas": {
+          "value": "20.05",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "85",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "5.5051",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.8444",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page also has a second table with the values of another, larger driver. It is not used."
+    }
+  ],
+  "rejected": []
+}

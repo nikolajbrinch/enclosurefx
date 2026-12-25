@@ -1,0 +1,68 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "CHN-40P MICA",
+  "aliases": [
+    "CHN40P MICA",
+    "CHN-40P"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.markaudio.com/online_shop/ch/chn40p-mica/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "106.691",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.8544"
+        },
+        "qes": {
+          "value": "0.6781"
+        },
+        "qts": {
+          "value": "0.548"
+        },
+        "vas": {
+          "value": "1.1688",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "23",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "1.3944",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.0616",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "CHP-70 Gen. 2",
+  "aliases": [
+    "CHP-70"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.markaudio.com/online_shop/ch/chp-70-generation-2/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "72.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.03061",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.3"
+        },
+        "qes": {
+          "value": "0.67"
+        },
+        "qts": {
+          "value": "0.52"
+        },
+        "vas": {
+          "value": "4.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "50.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "3.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.24",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
