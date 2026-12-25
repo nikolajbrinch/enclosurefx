@@ -7,6 +7,14 @@ Sidst opdateret 2026-12-25.
 
 ## Størst udbytte først
 
+### Scribd: samlet tabel på 92 sider
+
+**Hvorfor:** tabellen dækker mange mærker, blandt andet Alpine, Airborne og Altec, og er formentlig fra omkring 2009. Den kan måske
+bekræfte udgåede drivere, som ikke har andre kilder. Kun forsiden kan læses uden browser. Hent den helst som tekstfil (TXT), ellers PDF.
+Kilden til tallene er ikke oplyst, så værdierne skal først sammenlignes med de gamle WinISD-sæt.
+
+- https://www.scribd.com/doc/20580589/speaker-driver-specs-parameters
+
 ### Audiobahn: op til 26 drivere
 
 **Hvorfor:** driverne er ubekræftede, og manualerne er den eneste kendte kilde.
