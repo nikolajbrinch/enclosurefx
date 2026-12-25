@@ -9,7 +9,7 @@ Sidst opdateret 2026-12-25.
 
 ### selfmadehifi.de: samlet fil med over 5.000 datasæt
 
-**Hvorfor:** siden dækker især tyske og europæiske mærker og har allerede bekræftet 11 drivere. Filen er sorteret efter mærke og kan
+**Hvorfor:** siden dækker især tyske og europæiske mærker og har allerede bekræftet 14 drivere. Filen er sorteret efter mærke og kan
 formentlig bruges til mange af de ubekræftede. Jeg kan ikke hente den herfra. Læg ZIP-filen i chatten, som den er.
 
 - https://www.selfmadehifi.de/download/TSP.ZIP (4 MB, forklaret på https://www.selfmadehifi.de/basscad.htm)
