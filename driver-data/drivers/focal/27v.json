@@ -5,13 +5,74 @@
   "model": "27 V",
   "aliases": [],
   "nominalImpedance": {
-    "value": "4",
+    "value": "3",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://narbi.free.fr/manuels/HP%20-%20SUB/Focal/Polyglass%20V2/Ancienne%20ligne%20Polyglass/Sub%20HVK%20-%20315%20ko.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.55",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "14.13"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "50.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "330.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "108.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "Copy of the Focal manual for the H, V and K subwoofers. The parameter tables stand in the same order as the list of models, and were matched to the model by that order and by Qms."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -21,6 +82,10 @@
         "version": null,
         "encoding": "ascii",
         "file": "sources/winisd/Focal 27 V.wdr"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
       },
       "parameters": {
         "fs": {
@@ -104,5 +169,5 @@
     }
   ],
   "rejected": [],
-  "note": "Only data sheets for the later 27 V1 and P 27 V2 were found, and their values differ (Fs 39.0 and 38.5 Hz)."
+  "note": "The later V1 and V2 versions have other values."
 }

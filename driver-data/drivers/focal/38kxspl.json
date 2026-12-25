@@ -8,10 +8,67 @@
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://narbi.free.fr/manuels/HP%20-%20SUB/Focal/Polyglass%20V2/Ancienne%20ligne%20Polyglass/Sub%20HVK%20-%20315%20ko.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "15.3"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "qts": {
+          "value": "0.55"
+        },
+        "vas": {
+          "value": "116.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "829.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "100.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14",
+          "unit": "Tm"
+        }
+      },
+      "note": "Copy of the Focal manual for the H, V and K subwoofers. The parameter tables stand in the same order as the list of models, and were matched to the model by that order and by Qms."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -102,6 +159,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "No data sheet that could be read was found."
+  "rejected": []
 }
