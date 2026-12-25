@@ -6,33 +6,36 @@ Sidst opdateret 2026-12-25.
 
 ## SoundImports
 
-Læst: side 9-34 af omkring 60 på https://www.soundimports.eu/en/audio-components/woofers/
+Læst: side 9-36 af omkring 60 på https://www.soundimports.eu/en/audio-components/woofers/
 
 | Mærke | Mangler |
 |---|---|
 | Accuton | AS190-4-251 |
-| Beyma | 3FR30V2, 15LEX1000Fe |
+| Beyma | 3FR30V2, 8NMFW |
 | Bliesma | M74B-6 |
 | CSS | W5-06 |
-| Dayton Audio | DML25-4, E150MR-4 (siden åbner ikke), RC180-55, slaveenhederne CE70PR-4, E150HE-PR, E180HE-PR, DS135-PR og SS15-PR, samt driverne CE4895-8, DC130AS-8 og DC130BS-4 |
-| Dynavox | 206157, 206158, 206160 (forhandleren viser ikke værdierne), 204204 |
-| GRS | 4SMP-4, 5SBM-8 (lukket mellemtone), 69AS-4 (forhandleren viser ikke værdierne for nogen af dem, men linker til et datablad for 69AS-4: docs.soundimports.eu/69AS-4.pdf), 12SFPC-B |
+| Dayton Audio | DML25-4, E150MR-4 (siden åbner ikke), RC180-55, CE32A-4, CE32A-8, slaveenhederne CE70PR-4, DS115-PR, DSA115-PR, E150HE-PR, E180HE-PR og RSS460-PR |
+| Dynavox | 204204, 204206, 206157, 206158, 206159, 206160 (forhandleren viser ikke værdierne for dem, der er åbnet) |
+| FaitalPRO | 10FE330 |
+| GRS | 4SMP-4, 5SBM-8 (lukket mellemtone), begge uden værdier hos forhandleren, 5AS-4 (prøv docs.soundimports.eu/5AS-4.pdf) |
 | HiVi | D10.8 (forhandleren viser ikke Q-værdierne) |
 | Markaudio | CHN-50P (siden hos SoundImports åbner ikke) |
-| Monacor | SPM-200X/4, SP-252E |
-| Morel | TiCW954Ft (forhandleren viser ikke værdierne), UW1254, TiCW 1058Ft |
+| Monacor | SPM-200X/4, MSH-115, SP-310CX |
+| Morel | TiCW954Ft og UW1254 (forhandleren viser ikke værdierne), MW1258, PowerSlim 6 Integra |
+| Peerless | SDF-250F75PR01-06, GBS-135F25AL02-04 |
 | PRV Audio | 6CX380-4 Slim |
 | Radian | 6CRN38LT6 |
-| Redcatt | omkring 10 modeller |
+| Redcatt | omkring 10 modeller, CX12F140F |
 | RS Speakers | W 140.38, slaveenheden Passivo 6,5x10 |
-| SB Acoustics | SB20PFCS30-7 |
+| SB Acoustics | SB12PFCR-00 (slaveenhed) |
 | SB Audience | ROSSO-6C200D (se `manglende-opslag.md`) |
 | Scan-Speak | 11M/4631G05, 18W/4545-03 (forhandleren bruger værdierne fra 18W/4545-00) |
-| SEAS | C16NX001/F, C16NX001/X, Exotic W8 X2-08, L26ROY3 |
+| SEAS | C16NX001/F, C16NX001/X, Exotic W8 X2-08, L26ROY3, RW220 (L0022-04S), RM120 (L0021-04S), FL8RCND/S |
+| Sica | 10 C 2 CP |
 | Sure Electronics | AA-SP15116 |
-| Tang Band | T3-2190S, W3-315E, T0-2008S, T1-2121SD (forhandleren viser ikke værdierne), T1-1931S |
-| Visaton | W 100 X (dobbelt svingspole, forhandlerens tal er tvetydige), FR 8 WP, FR 131.30 |
-| Volt | CX165, VM527, VM753E |
+| Tang Band | T3-2190S, W3-315E, T0-2008S, T1-2121SD (forhandleren viser ikke værdierne), T1-1931S (lukket modul, databladet har kun Fs) |
+| Visaton | W 100 X (dobbelt svingspole, forhandlerens tal er tvetydige), FR 8 WP og FR 131.30 (producenten oplyser ikke T/S-værdier), FR 8, FR 13 (fundet på visaton.de) |
+| Volt | CX165, VM527 |
 | Wavecor | FR070WA03 |
 
 ## Audiophonics
