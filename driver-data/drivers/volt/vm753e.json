@@ -1,0 +1,67 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Volt Loudspeakers",
+  "model": "VM753E",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/volt-loudspeakers-vm753e.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "450",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "10.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.24",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.99"
+        },
+        "qes": {
+          "value": "1.41"
+        },
+        "qts": {
+          "value": "1.10"
+        },
+        "vas": {
+          "value": "0.16",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "57",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        }
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Midrange dome."
+}

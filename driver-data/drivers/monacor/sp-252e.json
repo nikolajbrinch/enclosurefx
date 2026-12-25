@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Monacor",
+  "model": "SP-252E",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "4007754153521",
+      "url": "https://www.soundimports.eu/en/monacor-sp-252e.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/monacor-sp-252e.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.75",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.13"
+        },
+        "qes": {
+          "value": "0.60"
+        },
+        "qts": {
+          "value": "0.50"
+        },
+        "vas": {
+          "value": "57",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "353",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "43",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.50",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

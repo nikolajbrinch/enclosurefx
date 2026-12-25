@@ -1,0 +1,71 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "GRS",
+  "model": "12SFPC-B",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0844632077418",
+      "url": "https://www.soundimports.eu/en/grs-12sfpc-b.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/grs-12sfpc-b.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.28",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.29"
+        },
+        "qes": {
+          "value": "0.87"
+        },
+        "qts": {
+          "value": "0.69"
+        },
+        "vas": {
+          "value": "166.2",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "4.25",
+          "unit": "mm"
+        }
+      },
+      "note": "Vas is converted from 5.87 cubic feet."
+    }
+  ],
+  "rejected": []
+}
