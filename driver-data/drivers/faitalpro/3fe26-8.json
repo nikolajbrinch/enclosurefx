@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "FaitalPRO",
+  "model": "3FE26-8",
+  "aliases": [
+    "3FE26-8F"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/en/products/LF_Loudspeakers/product_details/index.php?id=401000160",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "150",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.12",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.8"
+        },
+        "qes": {
+          "value": "1.10"
+        },
+        "qts": {
+          "value": "0.79"
+        },
+        "vas": {
+          "value": "0.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "33",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.00",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "1.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.3",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "FaitalPRO",
+  "model": "2FE24-8",
+  "aliases": [
+    "2FE24-8F"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/en/products/LF_Loudspeakers/product_details/index.php?id=40900010",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "170",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.11",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.1"
+        },
+        "qes": {
+          "value": "1.22"
+        },
+        "qts": {
+          "value": "0.94"
+        },
+        "vas": {
+          "value": "0.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "20.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "1.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.5",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
