@@ -9,65 +9,47 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Peerless",
-          "model": "315 SWR 39 134 THSX 4L AL SLS 8 Ohm"
-        }
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.samodelka.ru/pictures/data/peerless/peerless_sls315_830669.pdf",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
-          "value": "25.7",
+          "value": "28",
           "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.52"
-        },
-        "qes": {
-          "value": "0.47"
-        },
-        "qts": {
-          "value": "0.43"
-        },
-        "vas": {
-          "value": "208.2",
-          "unit": "l"
         },
         "re": {
           "value": "5.7",
           "unit": "ohm"
         },
         "le": {
-          "value": "2.4",
+          "value": "3.1",
           "unit": "mH"
         },
-        "bl": {
-          "value": "11.95",
-          "unit": "Tm"
+        "qms": {
+          "value": "6.7"
         },
-        "mms": {
-          "value": "75.2",
-          "unit": "g"
+        "qes": {
+          "value": "0.51"
         },
-        "cms": {
-          "value": "0.51",
-          "unit": "mm/N"
+        "qts": {
+          "value": "0.47"
         },
-        "rms": {
-          "value": "2.2",
-          "unit": "kg/s"
+        "vas": {
+          "value": "172.4",
+          "unit": "l"
         },
         "sd": {
           "value": "540",
@@ -77,20 +59,17 @@
           "value": "8",
           "unit": "mm"
         },
-        "pe": {
-          "value": "220",
-          "unit": "W"
+        "mms": {
+          "value": "75.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.2",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "S",
-        "Size [in]": "12",
-        "Ke [sH]": "0.3",
-        "USPL [dB]": "92.2",
-        "BL²/Re": "25.05"
-      }
+      "note": "The sheet uses the order number 830669. The maker's web data sheet gives the long name for the same number and values."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found. The sheet for this type (830669) gives Fs 28 Hz, Qts 0.47 and Vas 172.4 l."
+  "rejected": []
 }

@@ -6,23 +6,21 @@
   "model": "SB13PFCR-00",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "SB Acoustics",
-          "model": "SB13PFCR-00"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/product/5-sb13pfcr-00-paper/",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -36,6 +34,10 @@
           "value": "14.2",
           "unit": "l"
         },
+        "sd": {
+          "value": "87",
+          "unit": "cm2"
+        },
         "mms": {
           "value": "36",
           "unit": "g"
@@ -47,24 +49,11 @@
         "rms": {
           "value": "0.88",
           "unit": "kg/s"
-        },
-        "sd": {
-          "value": "87",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "10",
-          "unit": "mm"
         }
       },
-      "extra": {
-        "Type": "PR",
-        "Status": "Active",
-        "Size [in]": "5",
-        "Updated": "2024-07-25/Kimmo Saunisto"
-      }
+      "note": "The manufacturer only states the maximum mechanical excursion, so Xmax is left out."
     }
   ],
   "rejected": [],
-  "note": "No usable source for the values was found. Passive radiator."
+  "note": "Passive radiator."
 }

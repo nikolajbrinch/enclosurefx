@@ -9,10 +9,67 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://manuals.plus/pioneer-ts-d12d4/ts-d12d4-car-use-component-subwoofer-manual.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.65",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.14",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.75"
+        },
+        "qes": {
+          "value": "0.74"
+        },
+        "qts": {
+          "value": "0.69"
+        },
+        "vas": {
+          "value": "47.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "514.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "183",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "Values for both coils in parallel. The DC resistance is half of the stated 3.3 ohm per coil. The piston area is calculated from the stated diameter of 256 mm."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -39,85 +96,6 @@
           "value": "13",
           "unit": "mm"
         }
-      }
-    },
-    {
-      "id": "winisd-github",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Pioneer%20TS-D12D4.wdr",
-        "retrieved": "2026-12-25"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "parallel"
-      },
-      "parameters": {
-        "fs": {
-          "value": "34",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "9.75"
-        },
-        "vas": {
-          "value": "0.0479",
-          "unit": "m3"
-        },
-        "le": {
-          "value": "0.00114",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "9.5",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.183",
-          "unit": "kg"
-        },
-        "rms": {
-          "value": "4.00963886987399",
-          "unit": "kg/s"
-        },
-        "xmax": {
-          "value": "0.013",
-          "unit": "m"
-        }
-      },
-      "calculatedInSource": [
-        "qes",
-        "qts",
-        "re",
-        "cms",
-        "sd"
-      ],
-      "extra": {
-        "Manufacturer": "Pioneer",
-        "ProvidedBy": "Pioneer",
-        "DateAdded": "20230729",
-        "DateModified": "20230729",
-        "Znom": "2",
-        "SPL": "86.0737341219879",
-        "Vd": "0.000690356018386415",
-        "no": "0.00246563105300653",
-        "Dd": "0.260027895331295",
-        "EBP": "45.7881828316611",
-        "numVC": "2",
-        "SPLmaxLF": "97.345873903259",
-        "USPL": "92.768834390415",
-        "gamma": "51.9125683060109",
-        "Rme": "52.6483016826932",
-        "Mpow": "7.25591494456028",
-        "Gloss": "0.0165295013569026",
-        "VCCon": "1",
-        "c": "343.684120962282",
-        "roo": "1.20095217680035",
-        "ParState": "CENCCENNEENCECECECCENCCENNNCCNNNCCCCNCNNNNNNNNNCC"
       }
     }
   ],

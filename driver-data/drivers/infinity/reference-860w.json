@@ -11,10 +11,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "datasheet",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet-2",
   "datasets": [
+    {
+      "id": "datasheet-2",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://www.cieri.net/Documenti/Infinity/Car%20Speakers/Infinity%20REFERENCE%20860w%20-%20Thiele-Small%20Parameters%20&%20Technical%20Specs%20(Dimensions,%20frequency%20response,%20optimal%20box%20etc.).pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.60",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.30",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.31",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.10"
+        },
+        "qes": {
+          "value": "0.483"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "15.23",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "214.00",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.00",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "124.20",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.56",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",

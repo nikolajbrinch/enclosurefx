@@ -9,92 +9,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "datasheet-pdf",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Kicker  S18X1.wdr"
+        "url": "https://www.kicker.com/app/manuals/subwoofers/soloX/SoloX_Subwoofer_Tech_Manual_Version_1.pdf",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "21.4",
           "unit": "Hz"
         },
-        "qms": {
-          "value": "8.838"
-        },
-        "qes": {
-          "value": "0.24"
-        },
-        "qts": {
-          "value": "0.234"
-        },
-        "vas": {
-          "value": "0.1856",
-          "unit": "m3"
-        },
         "re": {
           "value": "2.05",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.00325",
-          "unit": "H"
+          "value": "3.247",
+          "unit": "mH"
         },
-        "bl": {
-          "value": "31.41774",
-          "unit": "Tm"
+        "qms": {
+          "value": "8.838"
         },
-        "mms": {
-          "value": "0.8594",
-          "unit": "kg"
+        "qes": {
+          "value": "0.240"
         },
-        "cms": {
-          "value": "6.44E-5",
-          "unit": "m/N"
+        "qts": {
+          "value": "0.233"
         },
-        "rms": {
-          "value": "13.07535",
-          "unit": "kg/s"
+        "vas": {
+          "value": "185.64",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.1426",
-          "unit": "m2"
+          "value": "1426",
+          "unit": "cm2"
         },
-        "pe": {
-          "value": "5000",
-          "unit": "W"
+        "xmax": {
+          "value": "24.48",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "859.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "31.45",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Manufacturer": "Stillwater Designs",
-        "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040403",
-        "DateModified": "20040403",
-        "Znom": "4",
-        "SPL": "90.83",
-        "no": "0.007372",
-        "Dd": "0.426212852425705",
-        "EBP": "89.17",
-        "numVC": "1",
-        "SPLmax": "124.82",
-        "USPL": "96.75",
-        "gamma": "36.55622",
-        "Rme": "481.49974",
-        "Mpow": "21.9431",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
+      "note": "Dual 1 ohm coils, stated in series. Xmax is the stated EXmax, the maximum one-way linear excursion."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

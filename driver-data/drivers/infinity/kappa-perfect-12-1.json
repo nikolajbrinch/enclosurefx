@@ -11,9 +11,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -47,10 +49,6 @@
         "qts": {
           "value": "0.44"
         },
-        "vas": {
-          "value": "99.97",
-          "unit": "l"
-        },
         "sd": {
           "value": "531",
           "unit": "cm2"
@@ -66,190 +64,13 @@
         "bl": {
           "value": "16.90",
           "unit": "Tm"
-        }
-      }
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Infinity Kappa Perfect 12.1.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "23.32",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "10.28"
-        },
-        "qes": {
-          "value": "0.46"
-        },
-        "qts": {
-          "value": "0.44"
-        },
-        "vas": {
-          "value": "0.08323",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "4",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00305",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "16.9",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.224",
-          "unit": "kg"
         },
         "cms": {
-          "value": "0.000208",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "3.1918",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0531",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0141",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "350",
-          "unit": "W"
+          "value": "208.00",
+          "unit": "um/N"
         }
       },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020324",
-        "DateModified": "20020324",
-        "Znom": "6",
-        "SPL": "85.64",
-        "fLe": "1000",
-        "KLe": "0.241763",
-        "Vd": "0.000751",
-        "no": "0.002232",
-        "Dd": "0.26",
-        "EBP": "50.73",
-        "numVC": "1",
-        "Hc": "0.0381",
-        "Hg": "0.0098",
-        "SPLmax": "108.08",
-        "SPLmaxLF": "98.08",
-        "USPL": "88.66",
-        "gamma": "75.44643",
-        "Rme": "71.4025",
-        "Mpow": "8.45",
-        "Mcost": "174.49897",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
-    },
-    {
-      "id": "winisd-2",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Infinity Kappa Perfect 12.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "23.32",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "10.28"
-        },
-        "qes": {
-          "value": "0.46"
-        },
-        "qts": {
-          "value": "0.44"
-        },
-        "vas": {
-          "value": "0.08323",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "4",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00305",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "16.9",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.224",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.000208",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "3.1918",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0531",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0141",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "350",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020324",
-        "DateModified": "20020324",
-        "Znom": "4",
-        "SPL": "85.64",
-        "fLe": "1000",
-        "KLe": "0.241763",
-        "Vd": "0.000751",
-        "no": "0.002232",
-        "Dd": "0.26",
-        "EBP": "50.73",
-        "numVC": "1",
-        "Hc": "0.0381",
-        "Hg": "0.0098",
-        "SPLmax": "108.08",
-        "SPLmaxLF": "98.08",
-        "USPL": "88.66",
-        "gamma": "75.44643",
-        "Rme": "71.4025",
-        "Mpow": "8.45",
-        "Mcost": "174.49897",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
+      "note": "The sheet states Vas 99.97 l, which does not fit its own Cms, Fs, moving mass and piston area (83 l). It is left out here."
     }
   ],
   "rejected": []

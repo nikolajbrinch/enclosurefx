@@ -9,25 +9,34 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "winisd-github",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "wdr",
-        "variant": "parstate",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/CSS%20SDX10.wdr",
+        "url": "https://www.soundimports.eu/en/css-sdx10.html",
         "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "30",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.42",
+          "unit": "mH"
         },
         "qms": {
           "value": "3.69"
@@ -36,60 +45,31 @@
           "value": "0.63"
         },
         "qts": {
-          "value": "0.538125"
+          "value": "0.54"
         },
-        "le": {
-          "value": "0.00142",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "10.55",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.112",
-          "unit": "kg"
+        "vas": {
+          "value": "33.98",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.033",
-          "unit": "m2"
+          "value": "292.4",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.0184",
-          "unit": "m"
+          "value": "18.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "100.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.26",
+          "unit": "Tm"
         }
-      },
-      "calculatedInSource": [
-        "vas",
-        "re",
-        "cms",
-        "rms"
-      ],
-      "extra": {
-        "Manufacturer": "CSS",
-        "ProvidedBy": "CSS",
-        "DateAdded": "20190607",
-        "DateModified": "20190607",
-        "Znom": "4",
-        "SPL": "84.2440213026947",
-        "Vd": "0.0006072",
-        "no": "0.00161791912607527",
-        "Dd": "0.204980255088778",
-        "EBP": "47.6190476190476",
-        "numVC": "1",
-        "SPLmaxLF": "96.2310468575894",
-        "USPL": "88.0664867834501",
-        "gamma": "94.1964285714286",
-        "Rme": "33.5103216382911",
-        "Mpow": "5.78881003646614",
-        "Gloss": "0.0150003228497303",
-        "VCCon": "1",
-        "c": "343.684120962152",
-        "roo": "1.20095217714682",
-        "ParState": "EENCCENNEENCEECCEECCNCCENNNCCNNNCCCCNCNNNNNNNNNCC"
       }
     }
   ],
   "rejected": [],
-  "note": "The SDX10 has been made in several versions. See also SDX10 XBL2."
+  "note": "The SDX10 has been made in several versions. These are the values of the current one. See also SDX10 XBL2."
 }

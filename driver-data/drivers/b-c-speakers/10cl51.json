@@ -17,10 +17,66 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://bcspeakers.com/en/products/lf-driver/archive/10/8/10CL51",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "58",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.5"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "36",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "320",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "30.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.6",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -55,166 +111,7 @@
         }
       },
       "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "B&C Speakers",
-          "model": "10CL51"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "60",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.8"
-        },
-        "qes": {
-          "value": "0.44"
-        },
-        "qts": {
-          "value": "0.39"
-        },
-        "vas": {
-          "value": "31",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.2",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.8",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "12",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "32",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.216",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.23",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "320",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "6",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "10",
-        "USPL [dB]": "95.7",
-        "BL²/Re": "27.69",
-        "Updated": "2016-03-01/Datasheet Import"
-      }
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/B&C 10CL51.wdr",
-        "sidecar": "sources/matt/B&C 10CL51_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "fs": {
-          "value": "60",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.8"
-        },
-        "re": {
-          "value": "5.2",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.0008",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "12",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0315",
-          "unit": "kg"
-        },
-        "sd": {
-          "value": "0.032",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.006",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "qes",
-        "qts",
-        "vas",
-        "cms",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20120805",
-        "DateModified": "20120805",
-        "Znom": "8",
-        "SPL": "94.1667659509726",
-        "Vd": "0.000192",
-        "no": "0.0158938660783308",
-        "Dd": "0.201850601761613",
-        "EBP": "139.916433487381",
-        "numVC": "1",
-        "SPLmax": "112.927678541529",
-        "SPLmaxLF": "86.230505154077",
-        "USPL": "96.0424612251104",
-        "gamma": "380.952380952381",
-        "Rme": "27.6923076923077",
-        "Mpow": "5.26234811584218",
-        "Gloss": "0.0115002475181265",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CEECEENNEENCECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
     }
   ],
-  "rejected": [],
-  "note": "Not yet compared with the manufacturer. The two copies agree."
+  "rejected": []
 }

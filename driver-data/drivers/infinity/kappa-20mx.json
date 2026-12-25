@@ -5,11 +5,60 @@
   "manufacturer": "Infinity",
   "model": "Kappa 20mx",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "2.5",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
-  "default": "winisd-github",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://www.cieri.net/Documenti/Infinity/Car%20Speakers/Infinity%20KAPPA%2020mx%20-%20Thiele-Small%20Parameters%20&%20Technical%20Specs%20(Dimensions,%20frequency%20response,%20optimal%20box%20etc.).pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "635.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.30",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.50"
+        },
+        "qes": {
+          "value": "0.72"
+        },
+        "qts": {
+          "value": "0.64"
+        },
+        "vas": {
+          "value": "0.02",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "19.63",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "1.50",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.52",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",
@@ -76,5 +125,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The manufacturer states no Xmax."
 }

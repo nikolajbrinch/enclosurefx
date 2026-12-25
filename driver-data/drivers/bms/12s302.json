@@ -9,28 +9,34 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "BMS",
-          "model": "12S302"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://bmsspeakers.com/product/12-ultra-low-distortion-low-midrange-driver-12s302/",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "45",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
         },
         "qms": {
           "value": "5"
@@ -45,30 +51,6 @@
           "value": "65",
           "unit": "l"
         },
-        "re": {
-          "value": "3",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.5",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "15.65",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "77",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.16",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "4.421",
-          "unit": "kg/s"
-        },
         "sd": {
           "value": "531",
           "unit": "cm2"
@@ -77,22 +59,17 @@
           "value": "4.5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "500",
-          "unit": "W"
+        "mms": {
+          "value": "77",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.65",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "WM",
-        "Status": "Active",
-        "Size [in]": "12",
-        "Beta": "0",
-        "USPL [dB]": "99.7",
-        "BL²/Re": "81.64",
-        "Updated": "2024-08-06/Kimmo Saunisto"
-      }
+      "note": "The page states a nominal impedance of 8 ohm, but the DC resistance of 3 ohm and the force factor belong to a 4 ohm version."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found. The BMS data sheet is an image without readable text."
+  "rejected": []
 }

@@ -6,86 +6,55 @@
   "model": "W1038R",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Eclipse",
-          "model": "W1038R"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.yumpu.com/en/document/view/34801174/w1038r-pdf-madisound",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
-          "value": "22.6",
+          "value": "18.36",
           "unit": "Hz"
         },
-        "qms": {
-          "value": "2.39"
-        },
-        "qes": {
-          "value": "0.37"
-        },
-        "qts": {
-          "value": "0.32"
-        },
-        "vas": {
-          "value": "144.4",
-          "unit": "l"
-        },
         "re": {
-          "value": "5.5",
+          "value": "4.7",
           "unit": "ohm"
         },
-        "le": {
-          "value": "2.9",
-          "unit": "mH"
+        "qms": {
+          "value": "4.694"
         },
-        "bl": {
-          "value": "10.47",
-          "unit": "Tm"
+        "qes": {
+          "value": "0.341"
         },
-        "mms": {
-          "value": "52.36",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.95",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.12",
-          "unit": "kg/s"
+        "vas": {
+          "value": "214.9",
+          "unit": "l"
         },
         "sd": {
-          "value": "330",
+          "value": "354",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "4.5",
+          "value": "8",
           "unit": "mm"
         },
-        "pe": {
-          "value": "200",
-          "unit": "W"
+        "mms": {
+          "value": "62.26",
+          "unit": "g"
         }
-      },
-      "extra": {
-        "Size [in]": "10",
-        "USPL [dB]": "90.2",
-        "BL²/Re": "19.93"
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

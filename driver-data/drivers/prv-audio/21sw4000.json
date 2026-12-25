@@ -9,86 +9,63 @@
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
     {
-      "id": "matt",
-      "kind": "database",
+      "id": "transcription",
+      "kind": "transcription",
       "origin": {
-        "format": "wdr",
-        "variant": "parstate",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/PRV Audio 21SW4000.wdr",
-        "sidecar": "sources/matt/PRV Audio 21SW4000_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
+        "url": "https://forum.speakerplans.com/21-prv-audio-driver_topic72767.html",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
-          "value": "32.3",
+          "value": "33",
           "unit": "Hz"
         },
-        "qms": {
-          "value": "13.918"
-        },
-        "qes": {
-          "value": "0.279"
-        },
-        "vas": {
-          "value": "0.2076",
-          "unit": "m3"
-        },
         "re": {
-          "value": "4.4",
+          "value": "5.2",
           "unit": "ohm"
         },
+        "qms": {
+          "value": "8.7"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "286",
+          "unit": "l"
+        },
         "sd": {
-          "value": "0.1661",
-          "unit": "m2"
+          "value": "1661",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.014",
-          "unit": "m"
+          "value": "14",
+          "unit": "mm"
         },
-        "pe": {
-          "value": "2000",
-          "unit": "W"
+        "mms": {
+          "value": "315",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "27",
+          "unit": "Tm"
         }
       },
-      "calculatedInSource": [
-        "qts",
-        "bl",
-        "mms",
-        "cms",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20130904",
-        "DateModified": "20130904",
-        "Znom": "6",
-        "SPL": "96.0256426745471",
-        "Vd": "0.0023254",
-        "no": "0.0243846890380253",
-        "Dd": "0.459875079103565",
-        "EBP": "115.770609318996",
-        "numVC": "1",
-        "SPLmax": "126.035942631187",
-        "SPLmaxLF": "107.894433942599",
-        "USPL": "98.626844620171",
-        "gamma": "83.6218055868382",
-        "Rme": "332.943062409289",
-        "Mpow": "18.2467274438264",
-        "Gloss": "0.0170070057490886",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CEECENNNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      "note": "Copied from the manufacturer's web page in a forum post."
     }
   ],
-  "rejected": [],
-  "note": "PRV only publishes data for the 21SW4000-NDY-2, which has other values. No source for this version was found."
+  "rejected": []
 }

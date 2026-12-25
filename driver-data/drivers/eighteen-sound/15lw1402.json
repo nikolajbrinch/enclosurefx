@@ -6,28 +6,34 @@
   "model": "15LW1402",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Eighteen Sound",
-          "model": "15LW1402"
-        }
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/daten/18sound/15LW1402.pdf",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "42",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.66",
+          "unit": "mH"
         },
         "qms": {
           "value": "8.1"
@@ -42,30 +48,6 @@
           "value": "126",
           "unit": "l"
         },
-        "re": {
-          "value": "5.9",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "2.66",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "26.3",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "130",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.111",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "4.21",
-          "unit": "kg/s"
-        },
         "sd": {
           "value": "900",
           "unit": "cm2"
@@ -74,21 +56,16 @@
           "value": "7",
           "unit": "mm"
         },
-        "pe": {
-          "value": "1000",
-          "unit": "W"
+        "mms": {
+          "value": "130",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "26.3",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "15",
-        "USPL [dB]": "98.4",
-        "BL²/Re": "117.24",
-        "Updated": "2016-02-28/Datasheet Import"
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

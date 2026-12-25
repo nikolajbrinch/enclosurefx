@@ -11,91 +11,66 @@
     "value": "16",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
-      "id": "matt",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "wdr",
-        "variant": "parstate",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/eighteensound 6ND430-1.wdr",
-        "sidecar": "sources/matt/eighteensound 6ND430-1_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
+        "url": "https://www.eighteensound.it/en/products/lf-driver/6-5/16/6nd430%20-%2016%20ohm",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
-          "value": "63",
+          "value": "66",
           "unit": "Hz"
         },
-        "qms": {
-          "value": "6.3"
-        },
-        "vas": {
-          "value": "0.0133089053566928",
-          "unit": "m3"
-        },
         "re": {
-          "value": "11",
+          "value": "10.6",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.00147",
-          "unit": "H"
+          "value": "0.42",
+          "unit": "mH"
         },
-        "bl": {
-          "value": "11.4",
-          "unit": "Tm"
+        "qms": {
+          "value": "6.32"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "12.6",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.0133",
-          "unit": "m2"
+          "value": "133.0",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.005",
-          "unit": "m"
+          "value": "5.0",
+          "unit": "mm"
         },
-        "pe": {
-          "value": "130",
-          "unit": "W"
+        "mms": {
+          "value": "10.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.0",
+          "unit": "Tm"
         }
-      },
-      "calculatedInSource": [
-        "qes",
-        "qts",
-        "mms",
-        "cms",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20120726",
-        "DateModified": "20120726",
-        "Znom": "16",
-        "SPL": "91.200293815885",
-        "Vd": "6.65E-5",
-        "no": "0.00802753736706693",
-        "Dd": "0.130131033750515",
-        "EBP": "156.268841110952",
-        "numVC": "1",
-        "SPLmax": "109.339727338953",
-        "SPLmaxLF": "77.0209134860681",
-        "USPL": "89.8220956747885",
-        "gamma": "947.414644808902",
-        "Rme": "11.8145454545455",
-        "Mpow": "3.43722932818651",
-        "Gloss": "0.0125172762102057",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CEECEENNEENCECCCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found. The 2012 catalogue values are for a version with a DC resistance of 5.5 ohm."
+  "rejected": []
 }

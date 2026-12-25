@@ -9,102 +9,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "datasheet-pdf",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Infinity Beta 10X.wdr"
+        "url": "http://www.cieri.net/Documenti/Infinity/Car%20Speakers/Infinity%20BETA%20TEN%20X%20-%20Thiele-Small%20Parameters%20&%20Technical%20Specs%20(Dimensions,%20frequency%20response,%20optimal%20box%20etc.).pdf",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
-          "value": "38.62",
+          "value": "38.60",
           "unit": "Hz"
-        },
-        "qms": {
-          "value": "7.4"
-        },
-        "qes": {
-          "value": "0.367"
-        },
-        "qts": {
-          "value": "0.35"
-        },
-        "vas": {
-          "value": "0.04978",
-          "unit": "m3"
         },
         "re": {
           "value": "2.89",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.00224",
-          "unit": "H"
+          "value": "2.24",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.40"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "49.86",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "351.00",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "59.65",
+          "unit": "g"
         },
         "bl": {
           "value": "10.67",
           "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0596",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.000285",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.9542",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0351",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0101",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "250",
-          "unit": "W"
         }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020324",
-        "DateModified": "20020324",
-        "Znom": "4",
-        "SPL": "90.96",
-        "fLe": "1000",
-        "KLe": "0.177557",
-        "Vd": "0.000353",
-        "no": "0.007599",
-        "Dd": "0.2114",
-        "EBP": "105.2",
-        "numVC": "1",
-        "Hc": "0.0281",
-        "Hg": "0.008",
-        "SPLmax": "111.94",
-        "SPLmaxLF": "91.51",
-        "USPL": "95.39",
-        "gamma": "179.02685",
-        "Rme": "39.39408",
-        "Mpow": "6.27647",
-        "Mcost": "88.88289",
-        "c": "343.68",
-        "roo": "1.20095"
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

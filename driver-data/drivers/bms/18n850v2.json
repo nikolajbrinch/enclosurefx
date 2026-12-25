@@ -17,53 +17,34 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
-      "id": "database",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
         "format": "web-page",
         "variant": null,
         "version": null,
-        "url": "https://bits.00aud.io/drivers/manufacturers/bms",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "30",
-          "unit": "Hz"
-        },
-        "qts": {
-          "value": "0.33"
-        },
-        "xmax": {
-          "value": "12.0",
-          "unit": "mm"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "BMS",
-          "model": "18N850V2"
-        }
+        "url": "https://bmsspeakers.com/product/18-neodymium-ultra-low-distortion-woofer/",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "29.8",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.85",
+          "unit": "mH"
         },
         "qms": {
           "value": "7"
@@ -78,30 +59,6 @@
           "value": "243",
           "unit": "l"
         },
-        "re": {
-          "value": "5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.85",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "25.4",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "240",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.12",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "6.36",
-          "unit": "kg/s"
-        },
         "sd": {
           "value": "1213",
           "unit": "cm2"
@@ -110,19 +67,14 @@
           "value": "12",
           "unit": "mm"
         },
-        "pe": {
-          "value": "1200",
-          "unit": "W"
+        "mms": {
+          "value": "240",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.4",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "18",
-        "USPL [dB]": "96.7",
-        "BL²/Re": "129.03",
-        "Revision": "2011-04",
-        "Updated": "2016-03-02/Datasheet Import"
       }
     }
   ],

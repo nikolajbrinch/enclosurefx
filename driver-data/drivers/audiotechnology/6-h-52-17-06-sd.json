@@ -11,28 +11,34 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Audio Technology",
-          "model": "Flexunits 6 H 52 17 06 SD"
-        }
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://audio-hi.fi/download/pdf/AudioTechnology_Flexunits_6H52-17-06-SD.pdf",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "32",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.13",
+          "unit": "mH"
         },
         "qms": {
           "value": "1.76"
@@ -47,51 +53,24 @@
           "value": "65",
           "unit": "l"
         },
-        "re": {
-          "value": "5.5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.13",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "7.35",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "16.13",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.5",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.84",
-          "unit": "kg/s"
-        },
         "sd": {
           "value": "174",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "3.25",
+          "value": "6.5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "160",
-          "unit": "W"
+        "mms": {
+          "value": "16.13",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.35",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "6",
-        "USPL [dB]": "91.7",
-        "BL²/Re": "9.82"
       }
     }
   ],
-  "rejected": [],
-  "note": "No published source found."
+  "rejected": []
 }

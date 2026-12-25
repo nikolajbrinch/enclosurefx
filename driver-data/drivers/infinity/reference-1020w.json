@@ -9,24 +9,34 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "datasheet-pdf",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Infinity Reference 1020w.wdr"
+        "url": "http://www.cieri.net/Documenti/Infinity/Car%20Speakers/Infinity%20REFERENCE%201020w%20-%20Thiele-Small%20Parameters%20&%20Technical%20Specs%20(Dimensions,%20frequency%20response,%20optimal%20box%20etc.).pdf",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "29.24",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.44",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.18",
+          "unit": "mH"
         },
         "qms": {
           "value": "8.87"
@@ -35,76 +45,30 @@
           "value": "0.58"
         },
         "qts": {
-          "value": "0.544"
+          "value": "0.54"
         },
         "vas": {
-          "value": "0.05139",
-          "unit": "m3"
+          "value": "52.90",
+          "unit": "l"
         },
-        "re": {
-          "value": "3.44",
-          "unit": "ohm"
+        "sd": {
+          "value": "350.00",
+          "unit": "cm2"
         },
-        "le": {
-          "value": "0.00118",
-          "unit": "H"
+        "xmax": {
+          "value": "11.91",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "100.20",
+          "unit": "g"
         },
         "bl": {
           "value": "10.45",
           "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1002",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0002956",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "2.0757",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.035",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0119",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "250",
-          "unit": "W"
         }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020324",
-        "DateModified": "20020324",
-        "Znom": "4",
-        "SPL": "85.49",
-        "fLe": "1000",
-        "KLe": "0.093535",
-        "Vd": "0.000418",
-        "no": "0.002154",
-        "Dd": "0.2111",
-        "EBP": "50.42",
-        "numVC": "1",
-        "Hc": "0.0318",
-        "Hg": "0.0079",
-        "SPLmax": "106.47",
-        "SPLmaxLF": "92.99",
-        "USPL": "89.16",
-        "gamma": "104.29142",
-        "Rme": "31.74491",
-        "Mpow": "5.63426",
-        "Mcost": "79.60277",
-        "c": "343.68",
-        "roo": "1.20095"
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found. The owner's manual gives no Thiele-Small values and refers to a separate data sheet."
+  "rejected": []
 }
