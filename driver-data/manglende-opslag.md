@@ -76,20 +76,25 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873, HDS-P835022 og 
 
 - https://daytonaudio.com/product/1415/es180tia-8-7-esoteric-series-woofer-8-ohm (ES180TiA-8)
 
-### Selenium hos Lautsprechershop: 14 datablade
+### Selenium hos Lautsprechershop: 7 datablade
 
-**Hvorfor:** jeg mangler kun Xmax. Siden svarer ikke længere på mine hentninger, men linkene står på dealerens egen side. Hent PDF'erne, eller
-notér "Xmax" (ikke "Xlim") for hver. Adressen er `https://www.lautsprechershop.de/pdf/selenium/` plus filnavnet.
+**Hvorfor:** jeg mangler kun Xmax. Siden svarer ikke på mine hentninger eller afviser dem, men linkene står på dealerens egen side. Hent
+PDF'erne, eller notér "Xmax" (ikke "Xlim") for hver. Adressen er `https://www.lautsprechershop.de/pdf/selenium/` plus filnavnet.
 
-selenium_15pw3.pdf, selenium_wpu1805_x.pdf, selenium_12mb1200a.pdf, selenium_15sw3a.pdf, selenium_wpu1509_4.pdf, selenium_18sw3a.pdf,
-selenium_6mb11a.pdf, selenium_10sw11a.pdf, selenium_12sw11a.pdf, selenium_12pw5a.pdf, selenium_15pw5a.pdf, selenium_4tr4a.pdf,
-selenium_6tr4a.pdf og selenium_69qd4ta.pdf
+selenium_wpu1805_x.pdf, selenium_15sw3a.pdf, selenium_wpu1509_4.pdf, selenium_12g1.pdf, selenium_4tr5a.pdf, selenium_5tr5a.pdf og
+selenium_6tr5a.pdf
 
-### Mark Audio: 7 drivere hos producenten
+### Tang Band: 6 drivere hos producenten
 
-**Hvorfor:** siderne kræver en godkendelse, som jeg ikke kunne få. Jeg mangler kun Xmax, helst med ordet for, om det er lineært eller mekanisk.
+**Hvorfor:** producentens side svarede ikke på mine hentninger. Jeg mangler Xmax for de første fem og Sd og Q-værdier for W5-704. Søg på modellen
+på https://www.tb-speaker.com, og notér værdierne eller hent databladet.
 
-- https://www.markaudio.com/online_shop/ch/chn-110-2/ (og CHN-40P Mica, MAOP 5, MAOP 7, MAOP 10, MAOP 11 og MAOP 11ms i samme butik)
+W2-803SM, W3-871S, W3-1285SG, WQ-1814SB, WT-1427 og W5-704
+
+### Mark Audio: Xmax for 4 drivere
+
+**Hvorfor:** producentens sider for MAOP 5, MAOP 7, MAOP 10 og MAOP 11 har alle værdier undtagen Xmax. Et datablad eller et svar fra
+producenten kan lukke dem.
 
 ### Fane: stort katalog
 
@@ -112,7 +117,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 1.071 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 1.063 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -319,7 +324,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (125)
+### Xmax mangler (96)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -327,51 +332,46 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 
 | Mappe | Antal | Filer |
 |---|---|---|
-| selenium | 15 | 10sw11a, 12g1, 12mb1200a, 12pw5a, 12sw11a, 15pw3, 15pw5a, 15sw3a, 15sws1100, 18sw3a, 69qd4ta, 6mb11a, 6tr4a, wpu1509-4, wpu1805-x |
 | mckenzie | 9 | 10-60-gp, 12-100-gp, 12-50-gp, 12-70-gp, 12-85-gp, c12-100-bass, c12-100-gp, c12-85-bass, studio-mk-c15-200bs |
 | infinity | 8 | kappa-463xf, kappa-53xf, kappa-63xf, kappa-683xf, kappa-perfect-300m, kappa-perfect-600, kappa-perfect-900, reference-860w |
-| mark-audio | 7 | chn-110, chn-40p-mica, maop-10, maop-11, maop-11ms, maop-5, maop-7 |
 | fostex | 6 | fe103nv, fe108ns, fe126nv, fe166nv, fe206nv, fe83nv |
-| tang-band | 6 | w2-803, w3-1285, w3-871s, w4-1757, wq-1814, wt-1427 |
-| dayton-audio | 5 | 15mb500n-8, ce48-4, ce81pf-8, nd105-4, pc68-8 |
+| selenium | 6 | 12g1, 15sw3a, 15sws1100, 69qd4ta, wpu1509-4, wpu1805-x |
 | phl | 5 | 1343, 1362, 4071-1, 4071nds-19, 5550mnds |
+| tang-band | 5 | w2-803, w3-1285, w3-871s, wq-1814, wt-1427 |
 | ampere-audio | 4 | aa-2-5-rve-15-d2, aa-2-5-rve-15-d4, aa-2-5-rve-6-5-d2, aa-2-5-rve-6-5-d4 |
-| eminence | 4 | hl-10c, legend-1058, legend-ca154, sigma-pro-18-4 |
 | gradient | 4 | ax-05, ax-06, ax-08, tpc80nv-4 |
+| mark-audio | 4 | maop-10, maop-11, maop-5, maop-7 |
 | scan-speak | 4 | 15m-4531k00, 15m-4831g00, 18w-16831g00, 38we-8582t00 |
-| peerless | 3 | 250-wf-33-102-ppb-8-ohm, pls-p830970, sds-160f25pr01-08 |
-| stereo-integrity | 3 | hst-15, hst-18-d1, ht-18-d2 |
+| eminence | 3 | legend-1058, legend-ca154, sigma-pro-18-4 |
 | visaton | 3 | bgs40, dsm38ffl, ws32aw |
 | wavecor | 3 | wf120bd01, wf120bd02, wf165tu01 |
-| accuton | 2 | as250-6-552, c168-6-990 |
-| audiocontrol | 2 | spk-12s2, spk-12s4 |
 | ciare | 2 | pm200, pw391 |
-| grs | 2 | 10pr-8, 6as-4 |
 | jbl | 2 | gt152, gto960c |
 | peavey | 2 | 1508-8-alcp-pro-rider, 1508-8-cucp-pro-rider |
 | seas | 2 | p18rnx-p, w22ny003 |
 | sica | 2 | lp-208-38-1100-er-8w, lp-266-25-280-er-8w |
 | sound-splinter | 2 | rl-s12, rl-s15 |
+| stereo-integrity | 2 | hst-18-d1, ht-18-d2 |
 | audax | 1 | hm210k0 |
 | crunch | 1 | cmx10 |
 | davis | 1 | 17klv6a |
+| dayton-audio | 1 | pc68-8 |
 | faitalpro | 1 | 10fe400 |
 | gorlich | 1 | tt-130-g |
-| hivi | 1 | b4n |
+| grs | 1 | 6as-4 |
 | kef | 1 | b110-a |
 | mach5audio | 1 | ixl-18-4 |
 | monacor | 1 | sph-380tc |
 | omnes-audio | 1 | bb3-01 |
-| precision-devices | 1 | pd-1850 |
+| peerless | 1 | 250-wf-33-102-ppb-8-ohm |
 | purifi-audio | 1 | ptt10-0x08-nab-01 |
 | redcatt | 1 | cx10f140f |
-| sb-acoustics | 1 | sb13pfc25-4-coax |
 | supravox | 1 | 400-gmf-pro |
 | tectonic-elements | 1 | tebm28c10-4a |
 | the-box | 1 | speaker-18-500-8-a |
 | vifa | 1 | ne123w-08 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (299)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (284)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -384,21 +384,19 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | gold-sound | 17 | 1240-dvc, 405, 410, 505, 512-4, 512-8, 612-4, 612-8, 620-4, 620-8, 6x9w, 820-4, 820-8, 840-4, 840-8, 8ac-4, 8ac-8 |
 | tang-band | 16 | w3-926s, w4-639sa, w4-792sc, w4-992s, w5-610s, w5-704, w5-753sa, w6-1139sa, w6-623, w6-658a, w6-789, w7-337s, w8-750a, w8-754sb, w8-933, w8-997 |
 | seas | 15 | 25f-wb, 25f-wbx, exotic-f8-4, exotic-f8, l19rnx-t, l22roy2-4, l22roy2, mt14-h696, p14rc-tv, sl26r, sp18r, sp22r, sp26r, wa211d, wp171 |
-| audax | 12 | at100m0, hm130g0, hm170g0, hm210g0, ht080m0, ht100k0, ht130k0, ht170k0, pr170m0, pr240m6, pr240z2, pr380m0 |
+| audax | 11 | at100m0, hm130g0, hm170g0, hm210g0, ht080m0, ht100k0, ht130k0, ht170k0, pr240m6, pr240z2, pr380m0 |
 | gradient | 11 | mds05, mds06, mds12dvc, mpc125, w115-4, w115-8, w148-4, w176-4, w176-8, w218-4, w218-8 |
 | vifa | 10 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m21wg-09-08, m26wr-19-04, ne149w-08-hs, ne315w-08-hs, p11wh-00-08, pl11mg-09-08 |
 | ample-audio | 8 | acwd-1000, acwd-1200, acwd-1500, exonic-1000, exonic-10x, exonic-1200, exonic-12x, exonic-1500 |
-| dayton-audio | 8 | dc300-8, dvc385-88, es180tia-8, st305-8, st385-8, tit280c-4, tit320c-4, tit400c-4 |
 | phl | 7 | 1362ndu, 2560-3, 2600, 2720, 3411ndu, 3481-14, 4031 |
 | ampere-audio | 6 | aa-2-5-rve-10-d2, aa-2-5-rve-10-d4, aa-2-5-rve-12-d2, aa-2-5-rve-12-d4, aa-2-5-rve-8-d2, aa-2-5-rve-8-d4 |
 | dynaudio | 6 | 15-w-75-4, 15-w-75-8, 17-w-75-ext, 19-w-38, 20-w-75, 30-w-54 |
 | electro-voice | 6 | 10bx, dl18w, evm-12l, evm-12s, evm-15b, evm-18b |
-| selenium | 6 | 10mb1p, 10sw2, wpu1205, wpu1207, wpu1505, wpu1805 |
 | sinus | 6 | 10ws-7-3-bp-8, 16ws-10-3-bp-8, 16ws-7-34-bp-8, 20wba-10-3-bp-8, 30wba-12-5-bp-8, 30wba-15-6-bp-8 |
 | altec-lansing | 5 | 405-8h, 409-8e, 515-8hhp, er-15b, er-15l |
 | audiobahn | 5 | awt10x, awt12x, awt15x, awt18x, awt34x |
-| mark-audio | 5 | chn-40, chn-719, ma200-m, pluvia-7p-mica, pluvia-7phd |
 | peavey | 5 | black-widow-1202-4, black-widow-1205-8, black-widow-1501-4dt, black-widow-1504-4dt, black-widow-1505-4dt |
+| selenium | 5 | 10mb1p, 10sw2, wpu1205, wpu1505, wpu1805 |
 | adire-audio | 4 | brahma-12-d2-m2-5-rev-a, brahma-12-d4-m2-5-rev-a, tumult-15-d2, tumult-15-d4 |
 | grs | 4 | 10sfpc-b, 12pf-8, 12pr-8, 12sfpc-b |
 | infinity | 4 | beta-10, beta-12, beta-8, reference-1262w |
@@ -406,26 +404,27 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | dls | 3 | mw110, mw112, mw12 |
 | jl-audio | 3 | 10w6v2-d4, 12w5-d4, 13w6v2-d4 |
 | aci | 2 | sv10, sv12 |
-| audiofrog | 2 | gb12d2, gs25 |
 | audiomobile | 2 | encore-4412, mass-2012-s24 |
-| beyma | 2 | 12g250-r, 8nmfw |
 | crunch | 2 | ds-12e, ds-15e |
+| dayton-audio | 2 | dvc385-88, es180tia-8 |
 | eminence | 2 | 3015lf, kappalite-3010lf-4 |
 | image-dynamics | 2 | idq10-d2-v-2, idq15-d4-v-2 |
 | morel | 2 | integra-524, integra-624 |
 | rockford-fosgate | 2 | rfp2412, rfp2812 |
 | stereo-integrity | 2 | bm-mkv-d2, hs24-d2 |
 | visaton | 2 | dsm25ffl, dsm50ffl |
+| audiofrog | 1 | gb12d2 |
 | audiotechnology | 1 | 12-b-77-25-10 |
 | aurasound | 1 | nsf8-495-8b |
 | b-c-speakers | 1 | 10cl51 |
+| beyma | 1 | 12g250-r |
 | blaupunkt | 1 | tsw1200 |
 | cerwin-vega | 1 | stroker-18d |
 | ciare | 1 | cw454 |
 | eton | 1 | 4-300-25-hex |
-| goldwood | 1 | gw-212-8 |
 | hivi | 1 | m8n-1 |
 | madisound | 1 | sledgehammer-1252dvc |
+| mark-audio | 1 | pluvia-7p-mica |
 | mcm | 1 | 55-1853 |
 | p-audio | 1 | tm-12 |
 | peerless-india | 1 | w5-ka538a-sh |
@@ -435,7 +434,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | silver-flute | 1 | w17rc38-04 |
 | tc-sounds | 1 | lms-r |
 
-### Kilden passer ikke (50)
+### Kilden passer ikke (49)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
@@ -448,7 +447,6 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | dls | 2 | w510c, w512c |
 | monacor | 2 | sp-382pa, sph-250ctc |
 | precision-devices | 2 | pd-121, pd-158 |
-| tectonic-elements | 2 | tebm46c20n-4b, tebm65c20f-8 |
 | accuton | 1 | c90-6-724 |
 | ae-speakers | 1 | ib15ht-8 |
 | alpine | 1 | sws-15d4 |
@@ -471,6 +469,7 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | redcatt | 1 | 8fr |
 | stereo-integrity | 1 | ib-24 |
 | supravox | 1 | 285-gmf |
+| tectonic-elements | 1 | tebm46c20n-4b |
 | vifa | 1 | tg9fd10-08 |
 
 ### Kun bekræftet af en anden database (14)
