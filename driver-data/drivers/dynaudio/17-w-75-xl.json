@@ -11,11 +11,9 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "verified",
-  "verifiedBy": [
-    "transcription"
-  ],
-  "default": "vituixcad",
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "hifi-wiki",
   "datasets": [
     {
       "id": "hifi-wiki",
@@ -62,7 +60,7 @@
           "unit": "Tm"
         }
       },
-      "note": "Reference wiki that names no source. Its values are rounded differently from VituixCAD."
+      "note": "Reference wiki that names no source."
     },
     {
       "id": "vituixcad",
@@ -141,5 +139,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The stated Qts does not fit its own Qes and Qms."
 }

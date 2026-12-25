@@ -14,9 +14,11 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -26,7 +28,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.daytonaudio.com/product/1426/rss315-pr-12-aluminum-cone-passive-radiator",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "vas": {
@@ -36,34 +38,13 @@
         "xmax": {
           "value": "26",
           "unit": "mm"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Dayton Audio",
-          "model": "RSS315-PR"
-        }
-      },
-      "parameters": {
+        },
         "fs": {
           "value": "21",
           "unit": "Hz"
         },
         "qms": {
           "value": "4.79"
-        },
-        "vas": {
-          "value": "78.9",
-          "unit": "l"
         },
         "mms": {
           "value": "300",
@@ -73,24 +54,14 @@
           "value": "0.22",
           "unit": "mm/N"
         },
-        "rms": {
-          "value": "7.192",
-          "unit": "kg/s"
-        },
         "sd": {
           "value": "506.7",
           "unit": "cm2"
         },
-        "xmax": {
-          "value": "26",
-          "unit": "mm"
+        "rms": {
+          "value": "7.77",
+          "unit": "kg/s"
         }
-      },
-      "extra": {
-        "Type": "PR",
-        "Status": "Active",
-        "Size [in]": "12",
-        "Updated": "2024-05-27/Kimmo Saunisto"
       }
     }
   ],

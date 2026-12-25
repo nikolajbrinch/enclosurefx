@@ -12,10 +12,67 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/haut-parleur-eminence-kappa-pro-18lf-2-8-ohm-18-pouce.html?___store=tlhp_en&___from_store=v2",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.39",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.21",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.66"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "391.61",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1159",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "119",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.39",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax is half of the 16 mm on the page, which is peak to peak."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -56,164 +113,6 @@
           "value": "8.0",
           "unit": "mm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Eminence",
-          "model": "KAPPA_PRO_18LF_8"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "32",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "10.66"
-        },
-        "qes": {
-          "value": "0.34"
-        },
-        "qts": {
-          "value": "0.33"
-        },
-        "vas": {
-          "value": "391.61",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.39",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.21",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "19.39",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "119",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.21",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.22",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "1159",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "8",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "800",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "18",
-        "USPL [dB]": "99.5",
-        "BL²/Re": "69.75",
-        "Updated": "2016-02-28/Datasheet Import"
-      }
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Eminence Kappa Pro 18LF-8.wdr",
-        "sidecar": "sources/matt/Eminence Kappa Pro 18LF-8_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "qms": {
-          "value": "10.66"
-        },
-        "re": {
-          "value": "5.39",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00121",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "19.39",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.119",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00021",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.1159",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.008",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "800",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20160527",
-        "DateModified": "20160527",
-        "Znom": "8",
-        "SPL": "97.81278399689",
-        "Vd": "0.0009272",
-        "no": "0.0367986048837311",
-        "Dd": "0.384146408592877",
-        "EBP": "93.2910590412379",
-        "numVC": "1",
-        "SPLmax": "123.843683866809",
-        "SPLmaxLF": "99.9079490391168",
-        "USPL": "99.5326250555084",
-        "gamma": "162.941176470588",
-        "Rme": "69.7536363636364",
-        "Mpow": "8.35186424480405",
-        "Gloss": "0.0306335229375",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
       }
     }
   ],

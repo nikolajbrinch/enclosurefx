@@ -9,10 +9,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/haut-parleur-peerless-xxls-p830845-8-ohm-307-9-mm.html?___store=tlhp_en&___from_store=v2",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27.04",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.66",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.79",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.55"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.52"
+        },
+        "vas": {
+          "value": "119.47",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "490.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "98.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.06",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -41,85 +97,6 @@
         }
       },
       "note": "Only the values listed here were read from the page. Other editions of the data sheet have other values (Fs 21.5 Hz in an older one, Fs 29 Hz in the current one)."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Peerless",
-          "model": "XXLS-P830845"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "27.04",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "8.55"
-        },
-        "qes": {
-          "value": "0.55"
-        },
-        "qts": {
-          "value": "0.52"
-        },
-        "vas": {
-          "value": "119.47",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.66",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.79",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "13.06",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "98.1",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.353",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.95",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "490.9",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "12.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "175",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "S",
-        "Status": "Active",
-        "Size [in]": "12",
-        "USPL [dB]": "89.8",
-        "BL²/Re": "30.13",
-        "Revision": "1.0",
-        "Updated": "2016-03-03/Datasheet Import"
-      }
     }
   ],
   "rejected": []

@@ -9,9 +9,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.daytonaudio.com/product/97/rs150-4-6-reference-woofer-4-ohm",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -41,6 +43,21 @@
         "vas": {
           "value": "16.4",
           "unit": "l"
+        },
+        "le": {
+          "value": "0.34",
+          "unit": "mH"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "mms": {
+          "value": "7.7",
+          "unit": "g"
+        },
+        "sd": {
+          "value": "85",
+          "unit": "cm2"
         }
       }
     },

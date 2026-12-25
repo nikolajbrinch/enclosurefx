@@ -13,7 +13,7 @@
   "verifiedBy": [
     "transcription"
   ],
-  "default": "winisd",
+  "default": "transcription",
   "datasets": [
     {
       "id": "transcription",
@@ -65,101 +65,6 @@
         }
       },
       "note": "The table also gives a Vas about 20 percent higher than its own Cms and Sd lead to. That value is left out. The table does not state how the two coils are connected."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Infinity Beta 12X DVC.wdr"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": null
-      },
-      "parameters": {
-        "fs": {
-          "value": "21.8",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "7.48"
-        },
-        "qes": {
-          "value": "0.306"
-        },
-        "qts": {
-          "value": "0.294"
-        },
-        "vas": {
-          "value": "0.20213",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "2",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00223",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "9.72",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1055",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0005053",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.93158",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0531",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0101",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "275",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020324",
-        "DateModified": "20020324",
-        "Znom": "4",
-        "SPL": "90.39",
-        "fLe": "1000",
-        "KLe": "0.176764",
-        "Vd": "0.000534",
-        "no": "0.006655",
-        "Dd": "0.26",
-        "EBP": "71.26",
-        "numVC": "2",
-        "Hc": "0.0281",
-        "Hg": "0.008",
-        "SPLmax": "111.78",
-        "SPLmaxLF": "95.11",
-        "USPL": "96.41",
-        "gamma": "92.1327",
-        "Rme": "47.2392",
-        "Mpow": "6.87308",
-        "Mcost": "106.58344",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
     }
   ],
   "rejected": []

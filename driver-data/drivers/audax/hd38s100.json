@@ -9,11 +9,9 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "verified",
-  "verifiedBy": [
-    "archived-datasheet"
-  ],
-  "default": "vituixcad",
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -184,5 +182,5 @@
     }
   ],
   "rejected": [],
-  "note": "The Audax sheet confirms the VituixCAD values. The dealer values (Fs 26.5 Hz, Vas 348 l) differ from the sheet and are not used."
+  "note": "The dealer values (Fs 26.5 Hz, Vas 348 l) differ from the sheet and are not used. The stated Bl does not fit its own Qes, Mms and Re."
 }

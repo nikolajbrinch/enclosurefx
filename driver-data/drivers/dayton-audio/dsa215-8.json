@@ -9,10 +9,64 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/Dayton-Audio-DSA215-8-8-Designer-Series-Aluminum-Cone-Woofer-295-530",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.87"
+        },
+        "qes": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "37.38",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "211.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "34.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "Vas is converted from 1.32 cubic feet."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -45,84 +99,6 @@
           "value": "211.2",
           "unit": "cm2"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Dayton Audio",
-          "model": "DSA215-8"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "35",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.87"
-        },
-        "qes": {
-          "value": "0.4"
-        },
-        "qts": {
-          "value": "0.33"
-        },
-        "vas": {
-          "value": "37.4",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.9",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "10.6",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "34.52",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.599",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "4.06",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "211",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "80",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "8",
-        "USPL [dB]": "89.4",
-        "BL²/Re": "19.04",
-        "Updated": "2017-06-09/Damian Demendecki"
       }
     }
   ],

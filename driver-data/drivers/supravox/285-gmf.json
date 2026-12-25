@@ -9,11 +9,9 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "verified",
-  "verifiedBy": [
-    "dealer-datasheet"
-  ],
-  "default": "vituixcad",
+  "status": "unverified",
+  "verifiedBy": [],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -61,75 +59,8 @@
         }
       },
       "note": "The sheet states a linear excursion of 8 mm."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Supravox",
-          "model": "285 GMF"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "47",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "8"
-        },
-        "qes": {
-          "value": "0.39"
-        },
-        "qts": {
-          "value": "0.38"
-        },
-        "vas": {
-          "value": "150",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.5",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "10.7",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "20",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.6",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.74",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "471",
-          "unit": "cm2"
-        },
-        "pe": {
-          "value": "70",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Size [in]": "12",
-        "USPL [dB]": "98.9",
-        "BL²/Re": "17.61"
-      }
     }
   ],
   "rejected": [],
-  "note": "The current version has Fs 47.8 Hz, Qts 0.33 and Vas 157 l."
+  "note": "The current version has Fs 47.8 Hz, Qts 0.33 and Vas 157 l. The stated Qes and Vas do not fit its own Mms and Bl."
 }

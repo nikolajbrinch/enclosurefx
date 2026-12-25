@@ -11,10 +11,54 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.canalsoundlight.com/product/eminence-legend-1058/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "97",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.49",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.56",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "17.78"
+        },
+        "qes": {
+          "value": "1.21"
+        },
+        "qts": {
+          "value": "1.13"
+        },
+        "vas": {
+          "value": "26.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "344.9",
+          "unit": "cm2"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
