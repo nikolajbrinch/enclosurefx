@@ -59,6 +59,18 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 
 - http://www.plus-elektronik.de/bilder_selenium/10mb1p.pdf: 10MB1P. Prøv også `12mb1p.pdf` og `15sw1p.pdf` i samme mappe.
 
+### Gauss: 12 drivere
+
+**Hvorfor:** Gauss findes ikke mere, og ingen af driverne er i basen. Tabellen er et billede fra producentens eget materiale.
+
+- https://www.ln271828.net/CETEC-GAUSS/PREFACE/data-1.jpg
+
+### Electro-Voice Force 10, Force 12 og Force 15: 3 drivere
+
+**Hvorfor:** driverne mangler i basen. Databladet ligger hos Electro-Voice, men kunne ikke læses automatisk.
+
+- https://products.electrovoice.com/binary/Force_10_12_15_Engineering_Data_Sheet.PDF
+
 ## Supplering af drivere, der allerede er bekræftet
 
 ### Infinity Reference 860w
