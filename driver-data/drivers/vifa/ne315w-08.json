@@ -19,10 +19,66 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/media/catalog/product/datasheet/peerless/NE315W-08.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20.09",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.34",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.54",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.72"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "161.47",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "506.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "140.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.68",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -63,165 +119,6 @@
           "value": "17.68",
           "unit": "Tm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Vifa",
-          "model": "NE315W-08"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "20.09",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "11.72"
-        },
-        "qes": {
-          "value": "0.36"
-        },
-        "qts": {
-          "value": "0.35"
-        },
-        "vas": {
-          "value": "161.47",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.34",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.54",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "17.68",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "140.1",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.4478",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.51",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "506.7",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "9.4",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "190",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "S",
-        "Status": "Active",
-        "Size [in]": "12",
-        "USPL [dB]": "88.6",
-        "BL²/Re": "49.3",
-        "Revision": "1",
-        "Updated": "2016-03-03/Datasheet Import"
-      }
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Vifa NE316W-8.wdr",
-        "sidecar": "sources/matt/Vifa NE316W-8_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "qms": {
-          "value": "11.72"
-        },
-        "re": {
-          "value": "6.3",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00054",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "17.68",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1401",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.000448",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.05067",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.00935",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "190",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20130313",
-        "DateModified": "20130313",
-        "Znom": "10",
-        "SPL": "87.7288810748652",
-        "Vd": "0.0004737645",
-        "no": "0.00360945026268031",
-        "Dd": "0.253998125449246",
-        "EBP": "56.3645401623875",
-        "numVC": "1",
-        "SPLmax": "107.516417084393",
-        "SPLmaxLF": "94.0757308832698",
-        "USPL": "88.7712042908152",
-        "gamma": "126.195574589579",
-        "Rme": "49.616253968254",
-        "Mpow": "7.04388060434403",
-        "Gloss": "0.0658302059807487",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
       }
     }
   ],

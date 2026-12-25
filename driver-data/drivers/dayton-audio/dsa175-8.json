@@ -9,10 +9,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/dayton-audio-dsa175-8.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.85",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.66"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "18.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "128.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "24.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.75",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -42,84 +98,6 @@
           "value": "128.7",
           "unit": "cm2"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Dayton Audio",
-          "model": "DSA175-8"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "38.4",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.66"
-        },
-        "qes": {
-          "value": "0.35"
-        },
-        "qts": {
-          "value": "0.29"
-        },
-        "vas": {
-          "value": "18.7",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.8",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.85",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "9.75",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "21.45",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.801",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.117",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "129",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5.3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "70",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "6.5",
-        "USPL [dB]": "88.2",
-        "BL²/Re": "16.39",
-        "Updated": "2017-06-09/Damian Demendecki"
       }
     }
   ],

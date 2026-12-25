@@ -9,8 +9,10 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://site.diy-loudspeakers.com/images/datasheets/loudspeakers/focal/recent_focal_drivers/FOCAL_WOOFER_7K4211DB.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "voiceCoils": {
         "count": 2,
@@ -53,6 +55,10 @@
           "value": "162.9",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
         "mms": {
           "value": "16.0",
           "unit": "g"
@@ -61,87 +67,8 @@
           "value": "6.8",
           "unit": "Tm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Focal",
-          "model": "7 K 4211 DB"
-        }
       },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "parallel"
-      },
-      "parameters": {
-        "fs": {
-          "value": "36.6",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.7"
-        },
-        "qes": {
-          "value": "0.33"
-        },
-        "qts": {
-          "value": "0.3"
-        },
-        "vas": {
-          "value": "43.9",
-          "unit": "l"
-        },
-        "re": {
-          "value": "4.1",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.73",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "6.8",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "16",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.2",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.99",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "162.9",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "75",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "7",
-        "USPL [dB]": "93",
-        "BL²/Re": "11.28"
-      }
+      "note": "The source states no Xmax. Xmax here is (winding height 15 mm - gap height 6 mm) / 2."
     }
   ],
   "rejected": [],

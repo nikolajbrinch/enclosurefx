@@ -11,10 +11,58 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/hivi-m6n.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.69"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "21.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "133",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "13.6",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -57,85 +105,7 @@
         }
       },
       "note": "Only the values listed here were read from the page. Vas is stated as 0.77 cubic feet."
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/HiVi M6N 6in woofer.wdr",
-        "sidecar": "sources/matt/HiVi M6N 6in woofer_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "qms": {
-          "value": "5.56"
-        },
-        "re": {
-          "value": "6.5",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "8.1",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0166",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.000716",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.0133",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0035",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "45",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20120501",
-        "DateModified": "20120501",
-        "Znom": "10",
-        "SPL": "87.721823845447",
-        "Vd": "4.655E-5",
-        "no": "0.00360358971541947",
-        "Dd": "0.130131033750515",
-        "EBP": "96.7762355538392",
-        "numVC": "1",
-        "SPLmax": "101.2539489832",
-        "SPLmaxLF": "73.9228742863532",
-        "USPL": "88.6284189895043",
-        "gamma": "487.951807228916",
-        "Rme": "10.0938461538462",
-        "Mpow": "3.17708138923858",
-        "Gloss": "0.03330226264",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECENNNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      },
-      "note": "Differs from the published values: Qms 5.56 against 4.69, Mms 16.6 against 13.6."
     }
   ],
-  "rejected": [],
-  "note": "The dealer gives Mms 13.6 g and Bl 7.8 Tm, so the stored values are not confirmed."
+  "rejected": []
 }

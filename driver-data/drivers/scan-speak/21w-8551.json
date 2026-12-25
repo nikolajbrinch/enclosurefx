@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.scan-speak.dk/datasheet/archive/21w-8551.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -45,72 +47,9 @@
         "qts": {
           "value": "0.26"
         },
-        "xmax": {
-          "value": "5.5",
-          "unit": "mm"
-        },
-        "bl": {
-          "value": "8.95",
-          "unit": "Tm"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Scan-Speak",
-          "model": "21W/8551"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "30.3",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.86"
-        },
-        "qes": {
-          "value": "0.32"
-        },
-        "qts": {
-          "value": "0.29"
-        },
         "vas": {
           "value": "70",
           "unit": "l"
-        },
-        "re": {
-          "value": "5.5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.12",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "8.5",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "22",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.3",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.47",
-          "unit": "kg/s"
         },
         "sd": {
           "value": "200",
@@ -120,21 +59,16 @@
           "value": "5.5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "90",
-          "unit": "W"
+        "mms": {
+          "value": "22",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.95",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Vintage",
-        "Size [in]": "8",
-        "USPL [dB]": "91.5",
-        "BL²/Re": "13.14"
-      },
-      "note": "Differs from the published values: Qes 0.32 against 0.29, Bl 8.5 against 8.95."
+      }
     }
   ],
-  "rejected": [],
-  "note": "The Scan-Speak sheet states a lower Qes (0.29) and a higher Bl (8.95 Tm) than VituixCAD. Vas and Sd could not be read, so the VituixCAD values are kept as default."
+  "rejected": []
 }

@@ -9,10 +9,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "manufacturer",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.boomaudio.de/media/pdf/3d/51/1f/15w-8531k00.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.29",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.9"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.38"
+        },
+        "vas": {
+          "value": "16.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "95",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "12.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.6",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -102,90 +158,8 @@
           "value": "6.5",
           "unit": "mm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Scan-Speak",
-          "model": "15W/8531K00"
-        }
       },
-      "parameters": {
-        "fs": {
-          "value": "39",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.9"
-        },
-        "qes": {
-          "value": "0.42"
-        },
-        "qts": {
-          "value": "0.38"
-        },
-        "vas": {
-          "value": "16.7",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.8",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.852",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "6.6",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "12.8",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.3",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.64",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "95",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "6.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "60",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "5.25",
-        "Beta": "0",
-        "Leb [mH]": "0.127",
-        "Ke [sH]": "0.025",
-        "Rss [ohm]": "1633",
-        "USPL [dB]": "87.1",
-        "BL²/Re": "7.51",
-        "Revision": "May 18, 2020",
-        "Updated": "2020-11-09/Kimmo Saunisto"
-      }
+      "note": "Differs from the current Scan-Speak sheet, which states Fs 39 Hz, Qts 0.38 and Vas 16.7 l."
     }
   ],
   "rejected": []

@@ -9,10 +9,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet-2",
   "datasets": [
+    {
+      "id": "datasheet-2",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.wagneronline.com.au/attachments/Audio-Speakers-PA/vifa/NE149W-04.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "70.24",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.39",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.06",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.34"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "4.57",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "85",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.18",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -40,87 +96,6 @@
           "value": "11.4",
           "unit": "g"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Vifa",
-          "model": "NE149W-04"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "70.24",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.34"
-        },
-        "qes": {
-          "value": "0.45"
-        },
-        "qts": {
-          "value": "0.42"
-        },
-        "vas": {
-          "value": "4.57",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.39",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.06",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "6.18",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "11.4",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.4511",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.79",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "85",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "60",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "5.25",
-        "Z1k [ohm]": "4.5",
-        "Z10k [ohm]": "7",
-        "USPL [dB]": "91.2",
-        "BL²/Re": "11.27",
-        "Revision": "3",
-        "Updated": "2016-03-03/Datasheet Import"
       }
     }
   ],
