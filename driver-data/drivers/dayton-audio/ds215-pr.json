@@ -1,0 +1,61 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "DS215-PR",
+  "aliases": [],
+  "nominalImpedance": null,
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0844632000393",
+      "url": "https://www.soundimports.eu/en/dayton-audio-ds215-pr.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/dayton-audio-ds215-pr.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.34"
+        },
+        "vas": {
+          "value": "43.04",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "211.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "68.8",
+          "unit": "g"
+        }
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Passive radiator. The page gives two sets of values. The table gives Fs 21 Hz and Qms 2, which do not fit the mass and Vas, so the values from the description are used."
+}

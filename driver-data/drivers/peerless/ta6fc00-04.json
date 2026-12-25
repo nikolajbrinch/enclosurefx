@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "TA6FC00-04",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/peerless-by-tymphany-ta6fc00-04.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "177",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.38",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.03",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.63"
+        },
+        "qes": {
+          "value": "1.14"
+        },
+        "qts": {
+          "value": "0.79"
+        },
+        "sd": {
+          "value": "15.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "1.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.12",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives Vas as 0.283 l, which does not fit the compliance and Sd. It is left out."
+    }
+  ],
+  "rejected": []
+}

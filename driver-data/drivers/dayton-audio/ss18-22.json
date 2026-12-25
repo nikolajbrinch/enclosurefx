@@ -1,0 +1,85 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "SS18-22",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848791011184",
+      "url": "https://www.soundimports.eu/en/dayton-audio-ss18-22.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/dayton-audio-ss18-22.html",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.10",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.4"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "224",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1188",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "26",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "497",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "29.2",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,66 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "Alpair 5 Gen. 3",
+  "aliases": [
+    "Alpair 5 Grey"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/markaudio-alpair-5-grey.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "94.54",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.39",
+          "unit": "mH"
+        },
+        "qts": {
+          "value": "0.4986"
+        },
+        "sd": {
+          "value": "28.27",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "1.93",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.49",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives Vas as 17.845 l, which does not fit the compliance and Sd. It is left out."
+    }
+  ],
+  "rejected": []
+}
