@@ -11,10 +11,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://audioclub.ro/cs-content/cs-docs/6719-1580378050.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.9",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.88"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "34",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "133",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "13",
+          "unit": "g"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 18 mm - pole plate 6 mm) / 2. The stated Bl of 6.9 Tm does not fit its own Qes, Re, Fs and Mms and is left out."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -47,87 +100,6 @@
           "value": "34",
           "unit": "l"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Visaton",
-          "model": "AL170"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "38",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.88"
-        },
-        "qes": {
-          "value": "0.43"
-        },
-        "qts": {
-          "value": "0.39"
-        },
-        "vas": {
-          "value": "34",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.6",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.9",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "6.9",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "13",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.37",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.79",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "133",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "6",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "70",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "6.5",
-        "Z1k [ohm]": "8",
-        "Z10k [ohm]": "20",
-        "USPL [dB]": "89.9",
-        "BL²/Re": "8.5",
-        "Revision": "01.10.2015",
-        "Updated": "2016-03-04/Datasheet Import"
       }
     }
   ],

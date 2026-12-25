@@ -25,10 +25,63 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.bax-shop.co.uk/8-inch-speakers/visaton-ws-20-e-8-ohm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "47",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.0",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.36"
+        },
+        "qes": {
+          "value": "1.59"
+        },
+        "qts": {
+          "value": "1.23"
+        },
+        "vas": {
+          "value": "44",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "240",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "21",
+          "unit": "g"
+        }
+      },
+      "note": "The source states no Xmax. Xmax here is (winding height 11 mm - pole plate 5 mm) / 2. The stated Bl of 5.5 Tm does not fit its own Qes, Re, Fs and Mms and is left out."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -70,80 +123,6 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Visaton",
-          "model": "WS20E-8"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "47",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.36"
-        },
-        "qes": {
-          "value": "1.59"
-        },
-        "qts": {
-          "value": "1.23"
-        },
-        "vas": {
-          "value": "44",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.8",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "5.15",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "21",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.545",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.158",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "240",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "80",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "9.5",
-        "Z10k [ohm]": "29",
-        "USPL [dB]": "87.3",
-        "BL²/Re": "3.9",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Bl 5.15 against 5.5."
     }
   ],
   "rejected": []

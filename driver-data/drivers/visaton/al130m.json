@@ -11,10 +11,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.ickey.cn/static-pf/datasheet/75/ed/47e6/75/29dd372530a2568e5de089dd36fb8390.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "57",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.39"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "9.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "79",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "7.4",
+          "unit": "g"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 12 mm - pole plate 6 mm) / 2. The stated Bl of 5.6 Tm does not fit its own Qes, Re, Fs and Mms and is left out."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -47,79 +100,6 @@
           "value": "9.1",
           "unit": "l"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Visaton",
-          "model": "AL130M"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "57",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.4"
-        },
-        "qes": {
-          "value": "0.52"
-        },
-        "qts": {
-          "value": "0.47"
-        },
-        "vas": {
-          "value": "9.1",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.4",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "5.24",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "7.4",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.054",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.602",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "78.5",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "90",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "7",
-        "Z10k [ohm]": "10",
-        "USPL [dB]": "88.8",
-        "BL²/Re": "5.08",
-        "Updated": "2017-07-01/Data import"
       }
     }
   ],
