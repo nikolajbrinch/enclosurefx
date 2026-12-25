@@ -9,10 +9,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://pispeakers.com/Components/Omega12.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.24",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.39",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.08"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "vas": {
+          "value": "88.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "532.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "75",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -45,95 +101,6 @@
           "value": "88.4",
           "unit": "l"
         }
-      }
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Eminence  Omega PRO 12.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "39",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "8.08"
-        },
-        "qes": {
-          "value": "0.32"
-        },
-        "qts": {
-          "value": "0.308"
-        },
-        "vas": {
-          "value": "0.0884",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "5.24",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00139",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "17.434",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0757",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0002199",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "2.29721",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.05324",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0048",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "700",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Manufacturer": "Eminence Speakers",
-        "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040407",
-        "DateModified": "20040407",
-        "Znom": "8",
-        "SPL": "94.18",
-        "Vd": "0.00026",
-        "no": "0.015937",
-        "Dd": "0.260350520701041",
-        "EBP": "121.88",
-        "numVC": "1",
-        "SPLmax": "119.63",
-        "SPLmaxLF": "88.71",
-        "USPL": "96.02",
-        "gamma": "230.15941",
-        "Rme": "58.00465",
-        "Mpow": "7.61608",
-        "Gloss": "0.034024",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.3048"
       }
     }
   ],

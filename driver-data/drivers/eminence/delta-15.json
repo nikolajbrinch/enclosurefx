@@ -9,10 +9,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://pispeakers.com/Components/Delta15A.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.86",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.56"
+        },
+        "qes": {
+          "value": "0.54"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "vas": {
+          "value": "293",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "856.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "55",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.6",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -41,96 +97,6 @@
         }
       },
       "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Eminence  Delta 15.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "40",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.56"
-        },
-        "qes": {
-          "value": "0.54"
-        },
-        "qts": {
-          "value": "0.499"
-        },
-        "vas": {
-          "value": "0.293",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "6.9",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00086",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "13.43435",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0562",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0002817",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "2.15315",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.08563",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0027",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "400",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Manufacturer": "Eminence Speakers",
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "40Hz - 4kHz",
-        "DateAdded": "20040406",
-        "DateModified": "20040406",
-        "Znom": "8",
-        "SPL": "97.44",
-        "Vd": "0.00023",
-        "no": "0.033772",
-        "Dd": "0.330200660401321",
-        "EBP": "74.07",
-        "numVC": "1",
-        "SPLmax": "120.46",
-        "SPLmaxLF": "87.84",
-        "USPL": "98.09",
-        "gamma": "239.04441",
-        "Rme": "26.15677",
-        "Mpow": "5.11437",
-        "Gloss": "0.057501",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.3848"
-      }
     }
   ],
   "rejected": [],

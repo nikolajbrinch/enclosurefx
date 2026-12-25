@@ -11,10 +11,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.farnell.com/datasheets/2366885.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "160",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.08"
+        },
+        "qes": {
+          "value": "0.91"
+        },
+        "qts": {
+          "value": "0.63"
+        },
+        "vas": {
+          "value": "0.78",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "22",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "0.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "Visaton states no Xmax. Xmax here is (winding height 4.5 mm - pole plate 2.5 mm) / 2."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -40,79 +93,6 @@
         }
       },
       "note": "Visaton states no Xmax. Xmax here is (winding height 4.5 mm - pole plate 2.5 mm) / 2."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Visaton",
-          "model": "FRS7W"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "160",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.08"
-        },
-        "qes": {
-          "value": "0.91"
-        },
-        "qts": {
-          "value": "0.63"
-        },
-        "vas": {
-          "value": "0.78",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.6",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "2.5",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.9",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.151",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.416",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "22",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "1",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "8",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "8",
-        "Z10k [ohm]": "13",
-        "USPL [dB]": "88.3",
-        "BL²/Re": "0.95",
-        "Updated": "2017-07-01/Data import"
-      }
     }
   ],
   "rejected": []

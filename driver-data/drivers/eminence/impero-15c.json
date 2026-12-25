@@ -11,10 +11,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.adamhall.com/shop/en/speaker-chassis/impero-15-c-eimp15c",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40.27",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.11",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.08",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.96"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "122.15",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "856.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.41",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "131.03",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -48,84 +104,6 @@
         }
       },
       "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Eminence",
-          "model": "IMPERO 15C"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "40",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "10.96"
-        },
-        "qes": {
-          "value": "0.34"
-        },
-        "qts": {
-          "value": "0.33"
-        },
-        "vas": {
-          "value": "122.15",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.11",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.08",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "17.4",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "131",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.12",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.03",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "856.3",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "7.41",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "1200",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "15",
-        "USPL [dB]": "99.7",
-        "BL²/Re": "97.35",
-        "Updated": "2016-02-28/Datasheet Import"
-      }
     }
   ],
   "rejected": []

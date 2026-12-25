@@ -11,10 +11,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "datasheet-2",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet-3",
   "datasets": [
+    {
+      "id": "datasheet-3",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pdf/eminence/eminence_definimax_4015lf.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.04",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.49",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.73"
+        },
+        "qes": {
+          "value": "0.54"
+        },
+        "qts": {
+          "value": "0.5"
+        },
+        "vas": {
+          "value": "115.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "872.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "139",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "datasheet-2",
       "kind": "datasheet-copy",
@@ -85,84 +141,6 @@
         }
       },
       "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Eminence",
-          "model": "DEFINIMAX 4015LF"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "40",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "11.94"
-        },
-        "qes": {
-          "value": "0.54"
-        },
-        "qts": {
-          "value": "0.52"
-        },
-        "vas": {
-          "value": "111.97",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.18",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.48",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "18.14",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "137",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.11",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.03",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "856.3",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "9",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "1200",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "15",
-        "USPL [dB]": "95.1",
-        "BL²/Re": "63.53",
-        "Updated": "2016-02-28/Datasheet Import"
-      }
     }
   ],
   "rejected": []

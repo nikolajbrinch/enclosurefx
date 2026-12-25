@@ -12,10 +12,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet-2",
   "datasets": [
+    {
+      "id": "datasheet-2",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/eminence/ALPHAL-6A-8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "126",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.53",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.30"
+        },
+        "qes": {
+          "value": "0.61"
+        },
+        "qts": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "4.92",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "129.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "7.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -44,85 +100,6 @@
         }
       },
       "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Eminence Alphalite-6A.wdr",
-        "sidecar": "sources/matt/Eminence Alphalite-6A_meta.yml"
-      },
-      "parameters": {
-        "qms": {
-          "value": "6.51"
-        },
-        "re": {
-          "value": "7.3",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00053",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "8.45",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.008",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00021",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.01299",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0035",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "100",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20150505",
-        "DateModified": "20150505",
-        "Znom": "10",
-        "SPL": "93.720674835173",
-        "Vd": "4.5465E-5",
-        "no": "0.014342354004517",
-        "Dd": "0.128605527432182",
-        "EBP": "194.590082604778",
-        "numVC": "1",
-        "SPLmax": "110.720674835173",
-        "SPLmaxLF": "73.7180244884721",
-        "USPL": "94.1231749444542",
-        "gamma": "1056.25",
-        "Rme": "9.78116438356164",
-        "Mpow": "3.12748531308488",
-        "Gloss": "0.004707192",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEEEEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
     },
     {
       "id": "matt-measurement",

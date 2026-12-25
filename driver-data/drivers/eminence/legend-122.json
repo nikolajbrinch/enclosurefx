@@ -9,101 +9,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "datasheet-pdf",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Eminence Legend 122.wdr"
+        "url": "https://pispeakers.com/Components/Legend122-8.pdf",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
-          "value": "67",
+          "value": "74",
           "unit": "Hz"
         },
-        "qms": {
-          "value": "20.97"
-        },
-        "qes": {
-          "value": "1.46"
-        },
-        "qts": {
-          "value": "1.365"
-        },
-        "vas": {
-          "value": "0.10493",
-          "unit": "m3"
-        },
         "re": {
-          "value": "5.66",
+          "value": "5.86",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.00056",
-          "unit": "H"
+          "value": "0.58",
+          "unit": "mH"
         },
-        "bl": {
-          "value": "5.65356",
-          "unit": "Tm"
+        "qms": {
+          "value": "23.94"
         },
-        "mms": {
-          "value": "0.0196",
-          "unit": "kg"
+        "qes": {
+          "value": "1.86"
         },
-        "cms": {
-          "value": "0.0002881",
-          "unit": "m/N"
+        "qts": {
+          "value": "1.72"
         },
-        "rms": {
-          "value": "0.39317",
-          "unit": "kg/s"
+        "vas": {
+          "value": "71.55",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.05067",
-          "unit": "m2"
+          "value": "506.71",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.002",
-          "unit": "m"
+          "value": "2.0",
+          "unit": "mm"
         },
-        "pe": {
-          "value": "35",
-          "unit": "W"
+        "mms": {
+          "value": "23.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.85",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Manufacturer": "Eminence Speakers",
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "80Hz - 5.5kHz",
-        "DateAdded": "20040408",
-        "DateModified": "20040408",
-        "Znom": "8",
-        "SPL": "95.38",
-        "Vd": "0.0001",
-        "no": "0.021022",
-        "Dd": "0.254000508001016",
-        "EBP": "45.89",
-        "numVC": "1",
-        "SPLmax": "107.82",
-        "SPLmaxLF": "80.68",
-        "USPL": "96.89",
-        "gamma": "288.66625",
-        "Rme": "5.64713",
-        "Mpow": "2.37637",
-        "Gloss": "0.027668",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.3061"
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }
