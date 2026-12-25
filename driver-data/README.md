@@ -29,7 +29,7 @@ together with the import code. Until then, `sources/...` paths in the JSON files
 | `productCodes` | Optional. EAN and the manufacturer's part number, see below. |
 | `verifiedBy` | What confirms the values, see below. |
 | `default` | The dataset to use. `null` when none can be chosen. |
-| `datasets` | Every known set of values, each from one source. |
+| `datasets` | The known sets of values, each from one source. Collected records are removed when they are no longer needed. |
 | `rejected` | Source records that are demonstrably wrong, with the reason. |
 
 `status` is one of:
@@ -125,6 +125,9 @@ and versions with different impedance are separate drivers.
 - Existing values are never corrected in place. A better source is added as a new dataset, and `default` points to it.
 - An older datasheet edition is not wrong. It is kept as its own dataset.
 - When the published source is incomplete, `default` may point to a complete dataset that agrees with it.
+- The collected VituixCAD and WinISD records (`kind` `database`) are temporary. When a driver has a source of its own with the
+  values a simulation needs, the collected records are removed from the file. They only remain where the source lacks something.
+- A value that contradicts the other values of its own source is left out, and the dataset's `note` says which.
 - `kind` tells what sort of source it is, see "Fixed values".
 - Numbers are stored as text in the unit of the source. Other source fields are kept in `extra`.
 - `voiceCoils` gives the number of coils and whether Re, Le and Bl are for `series` or `parallel` connection.

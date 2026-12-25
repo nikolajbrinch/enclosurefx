@@ -103,6 +103,17 @@ drivers, Fs, Vas and Qts can be calculated if these relations are added. All are
   of the rules cannot change the result.
 - About 30 drivers still lack a value the simulation needs, mostly Re. Show them, but say what is missing instead of simulating.
 
+Some sources state a moving mass or a Bl that contradicts their own other values. These are left out of the data, so they must be
+calculated from Fs, Vas and Sd, and from Qes, Re and Mms. Some drivers also lack Sd or Re, which follow from:
+
+| Missing | From | Relation |
+|---|---|---|
+| Sd | Vas, Cms | `√(Vas / (ρ c² · Cms))` |
+| Re | Fs, Mms, Bl, Qes | `Qes · Bl² / (2π Fs · Mms)` |
+
+The collected VituixCAD and WinISD records have been removed from drivers that have a source of their own. Do not add them again
+from the old source files, and do not require that every old record is found in `driver-data/`.
+
 `le` is missing in the default dataset of many drivers, but 234 of them have it in another dataset. Propose how to offer that
 value. It must be shown with its own source, and a dataset with other values for the driver is not a safe donor. Also check
 that a missing Le is not treated as 0 without the user being told.
