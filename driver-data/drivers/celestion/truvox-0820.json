@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Celestion",
+  "model": "Truvox 0820",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/brochures/Celestion_Truvox_brochure.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "74.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.06",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.543",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.304"
+        },
+        "qes": {
+          "value": "0.417"
+        },
+        "qts": {
+          "value": "0.390"
+        },
+        "vas": {
+          "value": "17.25",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "226.98",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "19.49",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.51",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
