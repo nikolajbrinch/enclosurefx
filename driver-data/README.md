@@ -35,10 +35,11 @@ together with the import code. Until then, `sources/...` paths in the JSON files
 `status` is one of:
 
 - `unreviewed`: not started. The file only holds the values of the original records, and the driver still has to be checked.
-- `verified`: every value comes from a published source. A value that the source does not give is left out, and the file holds no
-  collected VituixCAD or WinISD record.
+- `verified`: one published source gives everything a simulation needs: Fs, Re, the Q values, Vas, Sd and Xmax. A value may follow
+  from others in the same dataset, for example Sd from Vas, Fs and Mms. Other missing values are left out, and the file holds no
+  record from the VituixCAD or WinISD files.
 - `unverified`: reviewed, but the values could not be confirmed, because no usable source was found, or because the source only
-  has some of them and the rest, for example Xmax, are only known from a collected record. What the source does state is kept as its own dataset.
+  has some of them. The rest, for example Xmax, is then missing or only known from a collected record. What the source does state is kept as its own dataset.
 - `conflict`: the sources or the values contradict each other and it cannot be resolved.
 
 `unreviewed` and `unverified` are not the same. An `unreviewed` driver may still be confirmed, nobody has looked yet.

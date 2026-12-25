@@ -27,7 +27,7 @@ and database schema 1.1. Continue from there. Check the code before you rely on 
 `driver-data/` is on the branch `data/driver-data` and is not in `feature/driver-data-integration`. Agree with the owner how
 the generator gets it. Until then, use `--master-data` with a checkout of that branch.
 
-The data has 4,808 files: 3,758 `verified`, 1,026 `unverified`, 15 `unreviewed` and 9 `conflict`. Numbers in this document are
+The data has 4,808 files: 3,458 `verified`, 1,326 `unverified`, 15 `unreviewed` and 9 `conflict`. Numbers in this document are
 from 2026-12-25, and the data still grows. Do not hard-code them.
 
 ## Step 1: strict reading
@@ -101,7 +101,8 @@ drivers, Fs, Vas and Qts can be calculated if these relations are added. All are
 - Only fill missing values. Never replace a stated value, also when it does not fit the others.
 - Mark the results as calculated, as the resolver does now. Repeat until nothing more can be filled, and make sure the order
   of the rules cannot change the result.
-- About 30 drivers still lack a value the simulation needs, mostly Re. Show them, but say what is missing instead of simulating.
+- A `verified` driver has every value the simulation needs. Many of the others lack one, mostly Xmax, Sd or Re. Show them, but say
+  what is missing instead of simulating.
 
 Some sources state a moving mass or a Bl that contradicts their own other values. These are left out of the data, so they must be
 calculated from Fs, Vas and Sd, and from Qes, Re and Mms. Some drivers also lack Sd or Re, which follow from:
@@ -118,8 +119,8 @@ from the old source files, and do not require that every old record is found in 
 value. It must be shown with its own source, and a dataset with other values for the driver is not a safe donor. Also check
 that a missing Le is not treated as 0 without the user being told.
 
-About 30 `unverified` drivers have all their Thiele/Small values from a source of their own, but Xmax only in a collected record
-(`kind` `database`). Nobody has confirmed that value. Leave Xmax empty by default. If the user chooses to use it, show it as
+About 200 `unverified` drivers have all their Thiele/Small values from a source of their own, but no Xmax from it. For some of
+them Xmax is found in a collected record (`kind` `database`). Nobody has confirmed that value. Leave Xmax empty by default. If the user chooses to use it, show it as
 unconfirmed with its source. A `verified` driver never has a collected record, so a file that breaks this must stop the import.
 
 ## Step 5: what the user sees
