@@ -9,95 +9,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
-      "id": "winisd-github",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "wdr",
-        "variant": "parstate",
+        "format": "datasheet-pdf",
+        "variant": null,
         "version": null,
-        "encoding": "utf-8",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Infinity%20Kappa%20100.9w%20%284o%29.wdr",
+        "url": "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa8e268a3/pdfs/KAPPA%20100.9W%5EINF%5Ees%5E%5E%5E%5E.pdf",
         "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
-          "value": "33.79",
+          "value": "33.80",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "4.20",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.17",
+          "unit": "mH"
         },
         "qms": {
           "value": "2.43"
         },
         "qes": {
-          "value": "0.532"
+          "value": "0.53"
         },
         "qts": {
-          "value": "0.436448345712357"
+          "value": "0.44"
         },
-        "re": {
-          "value": "4.2",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00117",
-          "unit": "H"
-        },
-        "mms": {
-          "value": "0.188",
-          "unit": "kg"
+        "vas": {
+          "value": "18.05",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.033",
-          "unit": "m2"
+          "value": "330",
+          "unit": "cm2"
         },
-        "pe": {
-          "value": "350",
-          "unit": "W"
+        "xmax": {
+          "value": "17.50",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "188",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.72",
+          "unit": "Tm"
         }
       },
-      "calculatedInSource": [
-        "vas",
-        "bl",
-        "cms",
-        "rms",
-        "xmax"
-      ],
-      "extra": {
-        "Manufacturer": "Infinity",
-        "ProvidedBy": "Infinity",
-        "DateAdded": "20180405",
-        "DateModified": "20180405",
-        "Znom": "4",
-        "SPL": "83.2455815788974",
-        "fLe": "1000",
-        "KLe": "0.0927418587639807",
-        "Vd": "0.000495",
-        "no": "0.00128562064128975",
-        "Dd": "0.204980255088778",
-        "EBP": "63.515037593985",
-        "numVC": "1",
-        "Hc": "0.04",
-        "Hg": "0.01",
-        "SPLmax": "105.6862620224",
-        "SPLmaxLF": "94.4565155785123",
-        "USPL": "86.0488173854042",
-        "gamma": "94.4221607311185",
-        "Rme": "75.0264291871513",
-        "Mpow": "8.66177979327293",
-        "Mcost": "187.566072967878",
-        "Gloss": "0.0145041838555812",
-        "VCCon": "1",
-        "c": "343.684120962152",
-        "roo": "1.20095217714682",
-        "Basket": "0.234",
-        "Outer": "0.273",
-        "Vcd": "0.051",
-        "ParState": "EEECEEECCCNCEECCEECCNCCEEECCCNNNCCCCCCNNNNEEENNCC"
-      }
+      "note": "The impedance is selected with a switch."
     }
   ],
   "rejected": []

@@ -9,25 +9,34 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "winisd-github",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "wdr",
-        "variant": "parstate",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "utf-8",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/JBL%20Club%20WS1200%20%284o%29.wdr",
+        "url": "https://www.soundoftristate.com/jbl-club-ws1200",
         "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "22.82",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "4.16",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.71",
+          "unit": "mH"
         },
         "qms": {
           "value": "3.57"
@@ -36,70 +45,30 @@
           "value": "0.64"
         },
         "qts": {
-          "value": "0.54270783847981"
+          "value": "0.54"
         },
-        "re": {
-          "value": "4.16",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00071",
-          "unit": "H"
-        },
-        "mms": {
-          "value": "0.17702",
-          "unit": "kg"
+        "vas": {
+          "value": "97.56",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.050273",
-          "unit": "m2"
+          "value": "502.73",
+          "unit": "cm2"
         },
-        "pe": {
-          "value": "250",
-          "unit": "W"
+        "xmax": {
+          "value": "7.65",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "177.02",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.87",
+          "unit": "Tm"
         }
       },
-      "calculatedInSource": [
-        "vas",
-        "bl",
-        "cms",
-        "rms",
-        "xmax"
-      ],
-      "extra": {
-        "Manufacturer": "JBL",
-        "ProvidedBy": "JBL",
-        "DateAdded": "20180405",
-        "DateModified": "20180405",
-        "Znom": "4",
-        "SPL": "84.6559450193978",
-        "fLe": "1000",
-        "KLe": "0.0562792476260053",
-        "Vd": "0.00038458845",
-        "no": "0.00177889035608773",
-        "Dd": "0.253001129705918",
-        "EBP": "35.65625",
-        "numVC": "1",
-        "Hc": "0.0233",
-        "Hg": "0.008",
-        "SPLmax": "105.635345106118",
-        "SPLmaxLF": "92.2643363462735",
-        "USPL": "87.5007404236162",
-        "gamma": "72.5593300773833",
-        "Rme": "39.6586449178368",
-        "Mpow": "6.2975110097432",
-        "Mcost": "77.5822241205182",
-        "Gloss": "0.062354560651097",
-        "VCCon": "1",
-        "c": "343.684120962152",
-        "roo": "1.20095217714682",
-        "Thick": "0.0158",
-        "Depth": "0.0831",
-        "Basket": "0.2818",
-        "Outer": "0.31",
-        "Vcd": "0.051",
-        "ParState": "EEECEEECCCNCEECCEECCNCCEEECCCNNNCCCCCCEENNEEENNCC"
-      }
+      "note": "The impedance is selected with a switch."
     }
   ],
   "rejected": []

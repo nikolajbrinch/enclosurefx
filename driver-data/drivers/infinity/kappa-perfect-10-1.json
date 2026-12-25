@@ -11,10 +11,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw87f95241/pdfs/KAPPA%20PERFECT%2010.1%5EINF%5Ees%5E%5E%5E%5E.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.11",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.96",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.83"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "32.13",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14.15",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "166.71",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.64",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet states Vas as 32.13 litres and as 1.36 cubic feet, which is 38.5 litres. Only 32.13 litres fits Cms and Sd."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -40,188 +97,6 @@
         }
       },
       "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Infinity Kappa Perfect 10.1.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "28.35",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "8.83"
-        },
-        "qes": {
-          "value": "0.441"
-        },
-        "qts": {
-          "value": "0.42"
-        },
-        "vas": {
-          "value": "0.0321",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "4.11",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00296",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "16.64",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1667",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0001891",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "3.36213",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0346",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0141",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "350",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020305",
-        "DateModified": "20020305",
-        "Znom": "6",
-        "SPL": "84.23",
-        "fLe": "1000",
-        "KLe": "0.234629",
-        "Vd": "0.00049",
-        "no": "0.001614",
-        "Dd": "0.2099",
-        "EBP": "64.32",
-        "numVC": "1",
-        "Hc": "0.0381",
-        "Hg": "0.0098",
-        "SPLmax": "106.67",
-        "SPLmaxLF": "94.36",
-        "USPL": "87.13",
-        "gamma": "99.81405",
-        "Rme": "67.36973",
-        "Mpow": "8.20791",
-        "Mcost": "164.64337",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
-    },
-    {
-      "id": "winisd-2",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Infinity Kappa Perfect 10.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "28.35",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "8.83"
-        },
-        "qes": {
-          "value": "0.441"
-        },
-        "qts": {
-          "value": "0.42"
-        },
-        "vas": {
-          "value": "0.03212",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "4.11",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00296",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "16.64",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1667",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.000189",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "3.36391",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0346",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0141",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "350",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020328",
-        "DateModified": "20020328",
-        "Znom": "6",
-        "SPL": "84.23",
-        "fLe": "1000",
-        "KLe": "0.234629",
-        "Vd": "0.00049",
-        "no": "0.001614",
-        "Dd": "0.2099",
-        "EBP": "64.32",
-        "numVC": "1",
-        "Hc": "0.0381",
-        "Hg": "0.0098",
-        "SPLmax": "106.67",
-        "SPLmaxLF": "94.36",
-        "USPL": "87.13",
-        "gamma": "99.82004",
-        "Rme": "67.36973",
-        "Mpow": "8.20791",
-        "Mcost": "164.64337",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
     }
   ],
   "rejected": []

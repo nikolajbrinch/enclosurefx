@@ -9,10 +9,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://manuals.online/infinity/car-stereo-system/kappa-series/user-manual/1tckd",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.762",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.85",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.00"
+        },
+        "qes": {
+          "value": "0.566"
+        },
+        "qts": {
+          "value": "0.496"
+        },
+        "vas": {
+          "value": "64.47",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "224",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.74",
+          "unit": "Tm"
+        }
+      },
+      "note": "The impedance is selected with a switch. The manual states Sd, Vas, Mms, Fs, Qms and Xmax only once, for both settings."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -44,94 +101,6 @@
         }
       },
       "note": "The impedance is selected with a switch."
-    },
-    {
-      "id": "winisd-github",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "utf-8",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Infinity%20Kappa%201200W%20%284o%29.wdr",
-        "retrieved": "2026-12-25"
-      },
-      "parameters": {
-        "fs": {
-          "value": "26.48",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4"
-        },
-        "qes": {
-          "value": "0.566"
-        },
-        "qts": {
-          "value": "0.495838808585195"
-        },
-        "vas": {
-          "value": "0.06447",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.762",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00085",
-          "unit": "H"
-        },
-        "sd": {
-          "value": "0.05309",
-          "unit": "m2"
-        },
-        "pe": {
-          "value": "500",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "bl",
-        "mms",
-        "cms",
-        "rms",
-        "xmax"
-      ],
-      "extra": {
-        "Manufacturer": "Infinity",
-        "ProvidedBy": "Infinity",
-        "DateAdded": "20180405",
-        "DateModified": "20180405",
-        "Znom": "4",
-        "SPL": "85.2862183786788",
-        "fLe": "1000",
-        "KLe": "0.0673765640593022",
-        "Vd": "0.0006768975",
-        "no": "0.00205672637126248",
-        "Dd": "0.25999286034426",
-        "EBP": "46.7844522968198",
-        "numVC": "1",
-        "Hc": "0.0355",
-        "Hg": "0.01",
-        "SPLmax": "109.275918422039",
-        "SPLmaxLF": "97.1748698020635",
-        "USPL": "88.567759177021",
-        "gamma": "70.257345887739",
-        "Rme": "65.8564245152971",
-        "Mpow": "8.11519713348339",
-        "Mcost": "149.823365772301",
-        "Gloss": "0.0277852809536505",
-        "VCCon": "1",
-        "c": "343.684120962152",
-        "roo": "1.20095217714682",
-        "Thick": "0.0153",
-        "Depth": "0.178",
-        "Basket": "0.288",
-        "Outer": "0.328",
-        "Vcd": "0.051",
-        "ParState": "EEECEEECCCNCEECCCECENCCEEECCCNNNCCCCCCEENNEEENNCC"
-      }
     }
   ],
   "rejected": []

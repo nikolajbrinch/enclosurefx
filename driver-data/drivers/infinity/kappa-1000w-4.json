@@ -9,96 +9,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "winisd-github",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "wdr",
-        "variant": "parstate",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "utf-8",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Infinity%20Kappa%201000W%20%284o%29.wdr",
+        "url": "https://manuals.online/infinity/car-stereo-system/kappa-series/user-manual/1tckd",
         "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
-          "value": "30.48",
+          "value": "30.5",
           "unit": "Hz"
-        },
-        "qms": {
-          "value": "4"
-        },
-        "qes": {
-          "value": "0.408"
-        },
-        "qts": {
-          "value": "0.370235934664247"
-        },
-        "vas": {
-          "value": "0.02706",
-          "unit": "m3"
         },
         "re": {
           "value": "3.858",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.00085",
-          "unit": "H"
+          "value": "0.85",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.00"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "27.06",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.033",
-          "unit": "m2"
+          "value": "330",
+          "unit": "cm2"
         },
-        "pe": {
-          "value": "450",
-          "unit": "W"
+        "xmax": {
+          "value": "10.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "155.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.8",
+          "unit": "Tm"
         }
       },
-      "calculatedInSource": [
-        "bl",
-        "mms",
-        "cms",
-        "rms",
-        "xmax"
-      ],
-      "extra": {
-        "Manufacturer": "Infinity",
-        "ProvidedBy": "Infinity",
-        "DateAdded": "20180315",
-        "DateModified": "20180315",
-        "Znom": "4",
-        "SPL": "84.7703917371648",
-        "fLe": "1000",
-        "KLe": "0.0673765640593022",
-        "Vd": "0.00033825",
-        "no": "0.00182639139557536",
-        "Dd": "0.204980255088778",
-        "EBP": "74.7058823529412",
-        "numVC": "1",
-        "Hc": "0.0285",
-        "Hg": "0.008",
-        "SPLmax": "108.302516874918",
-        "SPLmaxLF": "91.1491677052341",
-        "USPL": "87.9424982145719",
-        "gamma": "107.862606015414",
-        "Rme": "73.0616946689258",
-        "Mpow": "8.54761339023507",
-        "Mcost": "166.671990963487",
-        "Gloss": "0.0260859794691728",
-        "VCCon": "1",
-        "c": "343.684120962152",
-        "roo": "1.20095217714682",
-        "Depth": "0.159",
-        "Basket": "0.231",
-        "Outer": "0.27",
-        "Vcd": "0.051",
-        "ParState": "EEECEEECCCNCEECCCECENCCEEECCCNNNCCCCCCNENNEEENNCC"
-      }
+      "note": "The impedance is selected with a switch. The manual states Sd, Vas, Mms, Fs, Qms and Xmax only once, for both settings."
     }
   ],
   "rejected": []

@@ -9,29 +9,34 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
-      "id": "winisd-github",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "wdr",
-        "variant": "parstate",
+        "format": "datasheet-pdf",
+        "variant": null,
         "version": null,
-        "encoding": "utf-8",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Infinity%20Reference%20Flex%208D%20%284o%29.wdr",
+        "url": "https://www.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw69482b0d/pdfs/Infinity_Reference_Flex_8D%20&%208S.pdf",
         "retrieved": "2026-12-25"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "series"
       },
       "parameters": {
         "fs": {
-          "value": "40.12",
+          "value": "40.1",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.67",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.62",
+          "unit": "mH"
         },
         "qms": {
           "value": "7.17"
@@ -40,69 +45,28 @@
           "value": "0.846"
         },
         "qts": {
-          "value": "0.756714071856287"
+          "value": "0.757"
         },
         "vas": {
-          "value": "0.01261",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.67",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00162",
-          "unit": "H"
+          "value": "12.571",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.020106",
-          "unit": "m2"
+          "value": "201.06",
+          "unit": "cm2"
         },
-        "pe": {
-          "value": "150",
-          "unit": "W"
+        "xmax": {
+          "value": "3.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "71.557",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.846",
+          "unit": "Tm"
         }
-      },
-      "calculatedInSource": [
-        "bl",
-        "mms",
-        "cms",
-        "rms",
-        "xmax"
-      ],
-      "extra": {
-        "Manufacturer": "Infinity",
-        "ProvidedBy": "Infinity",
-        "DateAdded": "20180414",
-        "DateModified": "20180414",
-        "Znom": "2",
-        "SPL": "81.8675415312126",
-        "fLe": "1000",
-        "KLe": "0.128411804442435",
-        "Vd": "0.0000623286",
-        "no": "0.000936071088572588",
-        "Dd": "0.159999232143299",
-        "EBP": "47.4231678486998",
-        "numVC": "2",
-        "Hc": "0.0147",
-        "Hg": "0.0085",
-        "SPLmax": "100.628454121769",
-        "SPLmaxLF": "76.4581590409046",
-        "USPL": "85.2566095991775",
-        "gamma": "123.614262086138",
-        "Rme": "21.3240534388113",
-        "Mpow": "4.61779746619655",
-        "Mcost": "29.1010611635542",
-        "Gloss": "0.0497825795423392",
-        "VCCon": "2",
-        "c": "343.684120962152",
-        "roo": "1.20095217714682",
-        "Thick": "0.0215",
-        "Depth": "0.0633",
-        "Basket": "0.192",
-        "Outer": "0.26",
-        "Vcd": "0.0389",
-        "ParState": "EEECEEECCCNCEECCCECENCCEEECCCNNNCCCCCCEENNEEENNCC"
       }
     }
   ],

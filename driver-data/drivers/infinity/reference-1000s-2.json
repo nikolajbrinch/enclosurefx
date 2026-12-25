@@ -9,97 +9,66 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "winisd-github",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "wdr",
-        "variant": "parstate",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "utf-8",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Infinity%20Reference%201000S%20%282o%29.wdr",
+        "url": "https://www.woofersetc.com/ref1000s-infinity-10-200w-rms-shallow-mount-svc-reference-series-subwoofer.html",
         "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
-          "value": "30",
+          "value": "29.97",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "1.80",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.65",
+          "unit": "mH"
         },
         "qms": {
           "value": "8.64"
         },
         "qes": {
-          "value": "0.619"
+          "value": "0.62"
         },
         "qts": {
-          "value": "0.577617453288692"
+          "value": "0.57"
         },
-        "re": {
-          "value": "1.8",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00065",
-          "unit": "H"
-        },
-        "mms": {
-          "value": "0.14501",
-          "unit": "kg"
+        "vas": {
+          "value": "34.03",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.0353",
-          "unit": "m2"
+          "value": "353",
+          "unit": "cm2"
         },
-        "pe": {
-          "value": "200",
-          "unit": "W"
+        "xmax": {
+          "value": "7.65",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "145.01",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.05",
+          "unit": "Tm"
         }
       },
-      "calculatedInSource": [
-        "vas",
-        "bl",
-        "cms",
-        "rms",
-        "xmax"
-      ],
-      "extra": {
-        "Manufacturer": "Infinity",
-        "ProvidedBy": "Infinity",
-        "DateAdded": "20180405",
-        "DateModified": "20180405",
-        "Znom": "2",
-        "SPL": "83.7839363184719",
-        "fLe": "1000",
-        "KLe": "0.0515232548688781",
-        "Vd": "0.000270045",
-        "no": "0.00145528586320802",
-        "Dd": "0.212003197921992",
-        "EBP": "48.4652665589661",
-        "numVC": "1",
-        "Hc": "0.0233",
-        "Hg": "0.008",
-        "SPLmax": "103.794236275112",
-        "SPLmaxLF": "89.1931344106697",
-        "USPL": "90.2669399779247",
-        "gamma": "61.4812251657494",
-        "Rme": "44.157901521524",
-        "Mpow": "6.64514119650772",
-        "Mcost": "86.3838948514813",
-        "Gloss": "0.0360792079000048",
-        "VCCon": "1",
-        "c": "343.684120962152",
-        "roo": "1.20095217714682",
-        "Thick": "0.0158",
-        "Depth": "0.0831",
-        "Basket": "0.2398",
-        "Outer": "0.268",
-        "Vcd": "0.051",
-        "ParState": "EEECEEECCCNCEECCEECCNCCEEECCCNNNCCCCCCEENNEEENNCC"
-      }
+      "note": "The impedance is selected with a switch. The source states no Xmax. Xmax here is (winding height 23.3 mm - gap height 8 mm) / 2."
     }
   ],
   "rejected": []
