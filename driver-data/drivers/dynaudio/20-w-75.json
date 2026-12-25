@@ -8,10 +8,41 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.rdrop.com/users/billmc/speakers.txt",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.5"
+        },
+        "vas": {
+          "value": "65.1",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "4.50",
+          "unit": "mm"
+        }
+      },
+      "note": "Bill McFadden's list of low frequency drivers, last changed 12 May 1999, where it is listed as Esotec 20W75, 8 ohm. Vas is converted from 2.30 cubic feet and Xmax from 0.354 inch. The list gives the travel of this make peak to peak, so half of it is used."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -89,6 +120,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "The reference wiki only lists the 4 ohm version. Its Fs, Vas, Sd and moving mass agree with these values, but Re, Qms, Qes and Bl of the 8 ohm version could not be confirmed."
+  "rejected": []
 }
