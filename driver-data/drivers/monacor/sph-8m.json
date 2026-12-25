@@ -1,0 +1,78 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Monacor",
+  "model": "SPH-8M",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "4007754221299",
+      "url": "https://www.soundimports.eu/en/monacor-sph-8m.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/monacor-sph-8m.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.78",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.26"
+        },
+        "qes": {
+          "value": "0.50"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "44",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "27",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.01",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives Sd as 240 cm2, which does not fit Vas and the compliance. It is left out."
+    }
+  ],
+  "rejected": []
+}
