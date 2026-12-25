@@ -262,21 +262,21 @@ tallene i deres PDF'er kan ikke læses automatisk.
 | sica | 1 | lp-208-38-1100-er-8w |
 | stereo-integrity | 1 | hst-18-d1 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (504)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (471)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
 | Mappe | Antal | Filer |
 |---|---|---|
 | eminence | 43 | 3015lf, alphalite-6a, beta-10cbmra, beta-12lta, beta-15cx, cx2008, definimax-4012ho, definimax-4012ulf-8, definimax-4015lf, definimax-4015ulf-8, delta-15, delta-15lf, delta-pro-10mr-8, delta-pro-12-450-4, delta-pro-8a, deltalite-2510, deltalite-2512, deltalite-ii-2510, eminator-2512, eminator-2515, impero-15c, kappa-15, kappa-pro-18lf-8, kappalite-3010lf-4, kappalite-3012lf-4, kappalite-3015lf-4, kilomax-18, la6-mb, lab-12c, lab-15, legend-102, legend-1058, legend-b15, legend-bp102-8, legend-m12, legend-v12, magnum-15ho, magnum-15lf, magnum-18ho, magnum-18lf, omega-pro-12, omega-pro-15, omega-pro-18 |
-| jl-audio | 36 | 10w1-4, 10w1-8, 10w3-d2, 10w3-d4, 10w3-d6, 10w4-4, 10w4-d4, 10w5-d4, 10w5-d8, 10w6, 10w7-3, 12w1-4, 12w1-8, 12w4-4, 12w4-d4, 12w5-d4, 12w5-d8, 12w6, 12w6v2-d4, 12w7-3, 13w7-d1-5, 15w1-4, 15w1-8, 15w3-d2, 15w5, 15w6, 18w6, 6w0-12, 6w0-4, 6w0-8, 8w0-12, 8w0-4, 8w0-8, 8w2, 8w6, 8w7-3 |
-| seas | 34 | 25f-wb, 25f-wbx, c16n001-f, cb17rcy, exotic-f8, exotic-f8-4, l12re-xfc, l22roy2, m15ch002, mt14-h696, p11rcy, p14rc-tv, p14rcy, p17re-tv, p21rfx-p, sl26r, sp18r, sp22r, sp26r, t17re, w12cy001, w12cy003, w15ch001, w15cy001, w15ly001, w16nx001, w17e-001, w18e001, w18nx001, w22ny001, w26fx001, w26fx002, wa211d, wp171 |
 | peerless | 33 | 140-wr-26-72-sadn-can-8-6ohm, 180-wr-832732, 220-wr, 220-wr-831709, 260-swr, 260-swr-831727, 830237-100-wr-26-72-cd-4ohm, 830500-12-xls, 831735, 831759, 831858, 850122, csc-165-c, csx-176-h-wr-33-102-sd-al-8-ohm-850122, csx-217-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, oc16sc04-04, resolution-15-p822009, sls-p830945, wf-165, wr-180, xls-12-308-swr-51-147-nx-alp-4l-xls-8-5-ohm-830500, xls-12-830500, xls-12-car-308-swr-51-147-nx-alp-4l-4-ohm-830515, xls-p830500, xls-p835028, xxls-p830845 |
 | fane | 26 | colossus-15-bass, colossus-18-bass, crescendo-10m, crescendo-10mb, crescendo-12mb, crescendo-8m, kc10-150c, kc12-300c, kc18-300c, kp10-100, kp12-100, kp12-100ct, kp12-150c, kp12-200c, kp12-300c, kp12-85, kp15-150c, kp15-200c, kp15-300c, kp8-50, studio-10m, studio-12b, studio-12l, studio-15b, studio-15l, studio-5m |
 | sica | 24 | 12-s-2-5-cs, lp-101-25-160-f-cx-4w, lp-101-25-270-mr-4w, lp-102-20-160-er-8w, lp-102-25-245-cx-4w, lp-102-25-270-wg-4w, lp-129-25-160-er-8w, lp-129-25-245-wg-4w, lp-129-25-270-cx-4w, lp-129-25-280-w-6w, lp-129-25-280-w-car-4-w, lp-129-25-380-wp-8w, lp-129-32-426-wg-fv-4w, lp-165-25-380-swg-4w, lp-165-25-380-wp-8w, lp-165-32-426-mr-8w, lp-165-32-426-w-8w, lp-165-32-426-wg-4w, lp-165-32-426x2-wg-4w, lp-208-25-380-w-8w, lp-209-38-640-hd202-4w, lp-209-50-640-wt-8w, lp-209-50-810-t-8w, lp-9x15-25-160-cx-4w |
 | dayton-audio | 22 | dc130b-4, ds135-8, ds215-8, dsa175-8, dsa215-8, dsa315-8, dvc385-88, es180tia-8, nd105-8, nd140-8, pa310-8, rs150-4, rs180-8, rss210-pr, rss210ho-8, rss265hf-4, rss265hf-8, rss315-pr, rss315ho-44, st305-8, tit280c-4, tit400c-4 |
 | focal | 19 | 10v01, 12v726, 4-v-211, 4k211, 5k013l, 5n313, 5n411l, 5n412dbl, 5nv4211db, 6k4411, 6v415, 7k011dbl, 7k4411, 7k4412, 7n515, 7v313, 7w4411, 8k415s, 8v416j |
 | infinity | 19 | beta-10, beta-12, beta-12x, beta-15x, beta-8, kappa-120-9w-2, kappa-120-9w-4, kappa-1200w-2, kappa-1200w-4, kappa-perfect-10-1, kappa-perfect-12-1, kappa-perfect-12-1d, reference-1000s-4, reference-1200s-2, reference-1200s-4, reference-1220w, reference-1260w, reference-1262w, reference-flex-8s |
+| seas | 19 | 25f-wb, 25f-wbx, cb17rcy, exotic-f8, exotic-f8-4, l12re-xfc, l22roy2, mt14-h696, p11rcy, p14rc-tv, p14rcy, p21rfx-p, sl26r, sp18r, sp22r, sp26r, w17e-001, wa211d, wp171 |
+| jl-audio | 18 | 10w1-4, 10w1-8, 10w3-d2, 10w3-d4, 10w3-d6, 10w5-d4, 10w5-d8, 12w5-d4, 12w5-d8, 15w3-d2, 15w5, 6w0-12, 6w0-4, 6w0-8, 8w0-12, 8w0-4, 8w0-8, 8w2 |
 | gold-sound | 17 | 1240-dvc, 405, 410, 505, 512-4, 512-8, 612-4, 612-8, 620-4, 620-8, 6x9w, 820-4, 820-8, 840-4, 840-8, 8ac-4, 8ac-8 |
 | tang-band | 16 | w3-926s, w4-639sa, w4-792sc, w4-992s, w5-610s, w5-704, w5-753sa, w6-1139sa, w6-623, w6-658a, w6-789, w7-337s, w8-750a, w8-754sb, w8-933, w8-997 |
 | vifa | 16 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m21wg-09-08, m26wr-19-04, ne149w-04, ne149w-08-hs, ne180w-04, ne225w-08-hs, ne315w-08, ne315w-08-hs, p11wh-00-08, pl11mg-09-08, pl11wg-09-04, pl11wh-09-04 |
@@ -339,6 +339,6 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra samlingen. D
 
 bms/18n850, bms/18s430, dls/w510c, dls/w512c, eighteen-sound/21lw2500, eighteen-sound/8cx401f, fostex/fe168-sigma, fostex/fe83, gradient/ax-05, gradient/ax-08, gradient/axt-08, kicker/s15l72, monacor/sp-382pa, morel/caw-938, morel/mw-114-s, morel/mw-143, morel/mw-144, peerless/205-wr-33-102-sd-4l-al-8-ohm, rcf/l12p300, scan-speak/12w-8524g00, selenium/8pw3, selenium/wpu1507, soundstream/spl-12, vifa/ne123w-04, visaton/bgs40, visaton/dsm38ffl, visaton/fr10-8, visaton/r10s-4, visaton/r10s-8, visaton/w250, visaton/w300, visaton/ws20e-4, visaton/ws20e-8, visaton/ws32aw, wavecor/sw182bd01, wavecor/sw182bd02, wavecor/wf120bd03-07, wavecor/wf120bd04-08, wavecor/wf152bd04
 
-### Kun bekræftet af en anden database (14)
+### Kun bekræftet af en anden database (13)
 
-ae-speakers/td15x-8, audax/at080m0, aurum-cantus/ac200-50c2c, b-c-speakers/15pl100, b-c-speakers/18rbx100-4, b-c-speakers/21sw150, bms/15s430v2, bms/18n850v2, eighteen-sound/10nda520, eighteen-sound/10nmb500, eighteen-sound/15w1301, vifa/pl11mh-09-08, jbl/2242hpl, seas/w22ex001
+ae-speakers/td15x-8, audax/at080m0, aurum-cantus/ac200-50c2c, b-c-speakers/15pl100, b-c-speakers/18rbx100-4, b-c-speakers/21sw150, bms/15s430v2, bms/18n850v2, eighteen-sound/10nda520, eighteen-sound/10nmb500, eighteen-sound/15w1301, vifa/pl11mh-09-08, jbl/2242hpl
