@@ -9,10 +9,64 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://harman.helpjuice.com/en_US/thiele-small-low-frequency-driver-parameters-and-definitions",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.2"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "821.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1300",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.65",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "185",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21",
+          "unit": "Tm"
+        }
+      },
+      "note": "The table states Sd as 0.13 m2. It gives Qts as 0.27, the same as Qes, which does not fit Qms. Qts is left out."
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -55,82 +109,6 @@
         }
       },
       "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "JBL",
-          "model": "2245H"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "20",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.2"
-        },
-        "qes": {
-          "value": "0.27"
-        },
-        "qts": {
-          "value": "0.24"
-        },
-        "vas": {
-          "value": "821",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.8",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.4",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "22.14",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "181.65",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.35",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "10.38",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "1297",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "9.6",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "300",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "S",
-        "Size [in]": "18",
-        "USPL [dB]": "97.3",
-        "BL²/Re": "84.51"
-      }
     }
   ],
   "rejected": []

@@ -9,10 +9,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www2.audiokit.it/ITAENG/Altoparlanti/VIFA/PL11WG09-04.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "79.9",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.29",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.57"
+        },
+        "qes": {
+          "value": "0.62"
+        },
+        "qts": {
+          "value": "0.5"
+        },
+        "vas": {
+          "value": "3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "58",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.9",
+          "unit": "Tm"
+        }
+      },
+      "note": "The source states no Xmax. Xmax here is (winding height 10 mm - gap height 4 mm) / 2."
+    },
     {
       "id": "transcription",
       "kind": "transcription",
@@ -37,82 +94,6 @@
         }
       },
       "note": "From a list of drivers shared on the Parts Express forum. The list gives only these values."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Vifa",
-          "model": "PL11WG-09-04"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "67",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.15"
-        },
-        "qes": {
-          "value": "0.53"
-        },
-        "qts": {
-          "value": "0.43"
-        },
-        "vas": {
-          "value": "4.25",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.36",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "3.9",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "6.25",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.9",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.22",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "58",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "35",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "4.5",
-        "USPL [dB]": "90.1",
-        "BL²/Re": "5.07"
-      }
     }
   ],
   "rejected": []

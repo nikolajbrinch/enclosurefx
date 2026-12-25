@@ -11,10 +11,55 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet-2",
   "datasets": [
+    {
+      "id": "datasheet-2",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://manualmachine.com/fostex/fe208/966860-user-manual",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.7",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.03"
+        },
+        "qes": {
+          "value": "0.23"
+        },
+        "qts": {
+          "value": "0.21"
+        },
+        "vas": {
+          "value": "36.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "206",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.75",
+          "unit": "mm"
+        }
+      },
+      "note": "Sd is calculated from the equivalent diaphragm radius of 81 mm. The sheet gives the equivalent mass as 12 g, which does not fit Fs, Vas and Sd. It is left out."
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -53,91 +98,6 @@
         }
       },
       "note": "The sheet gives the equivalent mass as 12 g, but Fs, Vas and the effective radius give about 20 g. It is left out."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Fostex  FE208-Sigma.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "45",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.03"
-        },
-        "qes": {
-          "value": "0.23"
-        },
-        "qts": {
-          "value": "0.218"
-        },
-        "vas": {
-          "value": "0.0369",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "6.7",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "12.97645",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0204",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0006118",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.43437",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0206193548387097",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0008",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "34",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "fo-20Khz",
-        "DateAdded": "20040416",
-        "DateModified": "20040416",
-        "Znom": "8",
-        "SPL": "93.68",
-        "Vd": "2.83168199078571E-5",
-        "no": "0.014218",
-        "Dd": "0.162052324104648",
-        "EBP": "195.65",
-        "numVC": "1",
-        "SPLmax": "105.99",
-        "SPLmaxLF": "64.35",
-        "USPL": "94.46",
-        "gamma": "634.72184",
-        "Rme": "25.13258",
-        "Mpow": "5.01324",
-        "Gloss": "0.163559",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.23"
-      }
     }
   ],
   "rejected": []

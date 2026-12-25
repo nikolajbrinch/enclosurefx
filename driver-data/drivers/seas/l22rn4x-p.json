@@ -16,7 +16,7 @@
   "verifiedBy": [
     "dealer-datasheet"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -26,64 +26,12 @@
         "variant": null,
         "version": null,
         "url": "https://www.Lautsprechershop.de/pdf/seas/speaker/h1208_l22rn4x_p_datasheet.pdf",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "sd": {
-          "value": "220",
-          "unit": "cm2"
-        },
-        "vas": {
-          "value": "93",
-          "unit": "l"
-        },
-        "qms": {
-          "value": "3.13"
-        },
-        "qes": {
-          "value": "0.29"
-        },
-        "qts": {
-          "value": "0.27"
-        },
-        "xmax": {
-          "value": "7",
-          "unit": "mm"
-        }
-      },
-      "note": "The datasheet states linear coil travel 14 mm p-p, i.e. ±7 mm. Only the fields that were read are included."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "datasheet-copy",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Seas",
-          "model": "L22RN4X/P"
-        }
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "21",
           "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.13"
-        },
-        "qes": {
-          "value": "0.29"
-        },
-        "qts": {
-          "value": "0.27"
-        },
-        "vas": {
-          "value": "93",
-          "unit": "l"
         },
         "re": {
           "value": "6.1",
@@ -93,21 +41,18 @@
           "value": "3.76",
           "unit": "mH"
         },
-        "bl": {
-          "value": "10.7",
-          "unit": "Tm"
+        "qms": {
+          "value": "3.13"
         },
-        "mms": {
-          "value": "40",
-          "unit": "g"
+        "qes": {
+          "value": "0.29"
         },
-        "cms": {
-          "value": "1.4",
-          "unit": "mm/N"
+        "qts": {
+          "value": "0.27"
         },
-        "rms": {
-          "value": "1.76",
-          "unit": "kg/s"
+        "vas": {
+          "value": "93",
+          "unit": "l"
         },
         "sd": {
           "value": "220",
@@ -117,22 +62,16 @@
           "value": "7",
           "unit": "mm"
         },
-        "pe": {
-          "value": "125",
-          "unit": "W"
+        "mms": {
+          "value": "40.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.7",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "8",
-        "Z1k [ohm]": "20.1",
-        "Z10k [ohm]": "98",
-        "USPL [dB]": "87.9",
-        "BL²/Re": "18.77",
-        "Revision": "Jul 2007-1",
-        "Updated": "2016-02-27/Datasheet Import"
-      }
+      "note": "The sheet states the linear coil travel peak to peak (14 mm). Xmax here is half of that."
     }
   ],
   "rejected": []

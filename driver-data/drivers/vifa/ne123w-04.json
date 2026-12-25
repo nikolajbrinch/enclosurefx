@@ -9,9 +9,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "dealer",
@@ -101,81 +103,8 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Vifa",
-          "model": "NE123W-04"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "66",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.7"
-        },
-        "qes": {
-          "value": "0.44"
-        },
-        "qts": {
-          "value": "0.41"
-        },
-        "vas": {
-          "value": "3.81",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.3",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "4.44",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "6.3",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.916",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.393",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "54.5",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "50",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "4",
-        "Z10k [ohm]": "6",
-        "USPL [dB]": "89.8",
-        "BL²/Re": "5.97",
-        "Updated": "2017-07-01/Data import"
-      }
     }
   ],
   "rejected": [],
-  "note": "The manufacturer has published several sets of values for the same model number. A dealer gives 66 Hz under the Vifa name, like the vituixcad record. Later sheets give 156 Hz, 92 Hz and 78 Hz. The values to use depend on when the driver was made."
+  "note": "The manufacturer has published several sets of values for the same model number. A dealer gives Fs 66 Hz under the Vifa name. Later sheets give 156 Hz, 92 Hz and 78 Hz. The values to use depend on when the driver was made."
 }

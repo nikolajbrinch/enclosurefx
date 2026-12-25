@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -62,85 +64,8 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "BMS",
-          "model": "18S430"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "32.9",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.8"
-        },
-        "qes": {
-          "value": "0.34"
-        },
-        "qts": {
-          "value": "0.33"
-        },
-        "vas": {
-          "value": "247",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.82",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "24.26",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "195",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.12",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "5.93",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "1213",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "7.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "1200",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "18",
-        "USPL [dB]": "98.2",
-        "BL²/Re": "117.71"
-      },
-      "note": "Differs from the published values: Fs 32.9 against 25.5, Re 5 against 5.5, Qes 0.34 against 0.41, Qms 6.8 against 5.8, Vas 247 against 288, Xmax 7.5 against 8, Mms 195 against 279."
     }
   ],
   "rejected": [],
-  "note": "The dealer data belong to another version of this model."
+  "note": "The driver was made in more than one version. The values belong to the version the dealer lists."
 }

@@ -23,10 +23,63 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://luxpro.ua/files/_prod/sph-300tc.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.0",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.03"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "290",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "495",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "10.30",
+          "unit": "Tm"
+        }
+      },
+      "note": "The values are for the two 8 ohm coils in parallel. The sheet states Mms 68 g, which does not fit Fs, Vas and Sd. It is left out."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -59,84 +112,6 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Monacor",
-          "model": "SPH-300TC"
-        }
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "parallel"
-      },
-      "parameters": {
-        "fs": {
-          "value": "23",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.3"
-        },
-        "qes": {
-          "value": "0.26"
-        },
-        "qts": {
-          "value": "0.24"
-        },
-        "vas": {
-          "value": "290",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.2",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "10.14",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "57.8",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.828",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.532",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "500",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "200",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "10",
-        "Z10k [ohm]": "30",
-        "USPL [dB]": "97.3",
-        "BL²/Re": "32.13",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Mms 57.8 against 68."
     }
   ],
   "rejected": []

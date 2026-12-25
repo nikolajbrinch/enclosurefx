@@ -11,10 +11,59 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://static.rapidonline.com/pdf/35-2908_v2.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "90",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.29"
+        },
+        "qes": {
+          "value": "0.7"
+        },
+        "qts": {
+          "value": "0.54"
+        },
+        "vas": {
+          "value": "2.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "50",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
+        }
+      },
+      "note": "The source states no Xmax. Xmax here is (winding height 6 mm - gap height 3 mm) / 2. The sheet prints Mms 5.7 g and Bl 4.6 Tm, the values of the 8 ohm version. They do not fit the other values and are left out."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -54,80 +103,6 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Visaton",
-          "model": "FR10-4"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "92",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.3"
-        },
-        "qes": {
-          "value": "0.7"
-        },
-        "qts": {
-          "value": "0.54"
-        },
-        "vas": {
-          "value": "2.3",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.2",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "3.47",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "4.6",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.657",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.145",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "50",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "1.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "30",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "4",
-        "Z10k [ohm]": "9",
-        "USPL [dB]": "90.1",
-        "BL²/Re": "3.76",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Mms 4.6 against 5.7, Bl 3.47 against 4.6."
     }
   ],
   "rejected": [],

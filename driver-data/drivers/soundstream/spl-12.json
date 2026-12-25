@@ -9,9 +9,11 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -61,101 +63,7 @@
           "value": "9.26",
           "unit": "Tm"
         }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Soundstream SPL 12.wdr"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": null
-      },
-      "parameters": {
-        "fs": {
-          "value": "30",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.77"
-        },
-        "qes": {
-          "value": "0.391"
-        },
-        "qts": {
-          "value": "0.361"
-        },
-        "vas": {
-          "value": "0.08123",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "1.53",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.0012",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "9.3293",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.118",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0002385",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "4.66329",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.049",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0066",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "300",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020324",
-        "DateModified": "20020324",
-        "Znom": "2",
-        "SPL": "89.52",
-        "fLe": "1000",
-        "KLe": "0.09512",
-        "Vd": "0.000323",
-        "no": "0.005455",
-        "Dd": "0.2498",
-        "EBP": "76.73",
-        "numVC": "2",
-        "SPLmax": "111.29",
-        "SPLmaxLF": "90.76",
-        "USPL": "96.71",
-        "gamma": "79.06184",
-        "Rme": "56.88613",
-        "Mpow": "7.54229",
-        "c": "343.68",
-        "roo": "1.20095"
-      },
-      "note": "Differs from the published values: Vas 81.23 against 91."
+      }
     }
   ],
   "rejected": []

@@ -11,10 +11,63 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://static.rapidonline.com/pdf/35-2937_v2.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "120",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.61"
+        },
+        "qes": {
+          "value": "0.85"
+        },
+        "qts": {
+          "value": "0.69"
+        },
+        "vas": {
+          "value": "1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "31",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.5",
+          "unit": "g"
+        }
+      },
+      "note": "The source states no Xmax. Xmax here is (winding height 4.5 mm - gap height 4 mm) / 2. The sheet prints Bl 2.2 Tm, which does not fit the other values. It is left out."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -39,79 +92,6 @@
         }
       },
       "note": "Visaton states no Xmax. Xmax here is (winding height 4.5 mm - pole plate 4 mm) / 2."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Visaton",
-          "model": "FRS8-4"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "115",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.61"
-        },
-        "qes": {
-          "value": "0.85"
-        },
-        "qts": {
-          "value": "0.69"
-        },
-        "vas": {
-          "value": "1",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.5",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "2.77",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "2.6",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.743",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.516",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "31",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "0.25",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "30",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "4",
-        "Z10k [ohm]": "9",
-        "USPL [dB]": "88.1",
-        "BL²/Re": "2.19",
-        "Updated": "2017-07-01/Data import"
-      }
     }
   ],
   "rejected": []

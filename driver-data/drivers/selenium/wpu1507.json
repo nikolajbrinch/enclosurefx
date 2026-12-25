@@ -9,10 +9,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pdf/selenium/selenium_wpu1507.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.986",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "27.07"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "170",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "814",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "113.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.1",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -55,102 +111,7 @@
         }
       },
       "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Selenium WPU1507.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "36",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "13.94"
-        },
-        "qes": {
-          "value": "0.45"
-        },
-        "qts": {
-          "value": "0.436"
-        },
-        "vas": {
-          "value": "0.151",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "6.6",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00202",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "20.08987",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1217",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0001607",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.97406",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0814",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0043",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "500",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040421",
-        "DateModified": "20040421",
-        "Znom": "8",
-        "SPL": "93.98",
-        "Vd": "0.00035",
-        "no": "0.015225",
-        "Dd": "0.321818643637287",
-        "EBP": "80",
-        "numVC": "1",
-        "SPLmax": "100.01",
-        "SPLmaxLF": "91.45",
-        "USPL": "94.82",
-        "gamma": "165.13404",
-        "Rme": "61.15197",
-        "Mpow": "7.81997",
-        "Gloss": "0.044575",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Thick": "0.014",
-        "Depth": "0.169",
-        "MagDepth": "0.049",
-        "Magnet": "0.23",
-        "Basket": "0.354",
-        "Outer": "0.388"
-      },
-      "note": "Differs from the published values: Qes 0.45 against 0.33, Qms 13.94 against 27.07, Vas 151 against 170."
     }
   ],
-  "rejected": [],
-  "note": "The dealer lists a later version with a lower Qes (0.33). The complete WinISD set is kept as default."
+  "rejected": []
 }

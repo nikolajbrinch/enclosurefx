@@ -16,7 +16,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "klang-ton",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -65,88 +65,10 @@
         "mms": {
           "value": "127.5",
           "unit": "g"
-        },
-        "bl": {
-          "value": "28.8",
-          "unit": "Tm"
-        }
-      }
-    },
-    {
-      "id": "klang-ton",
-      "kind": "measurement",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "PHL",
-          "model": "B38-5011M-K&T 110l"
         }
       },
-      "parameters": {
-        "fs": {
-          "value": "36",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "8.06"
-        },
-        "qes": {
-          "value": "0.29"
-        },
-        "qts": {
-          "value": "0.28"
-        },
-        "vas": {
-          "value": "175",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.21",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "22.77",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "127.5",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.153",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.579",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "903",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "7",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "500",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "11.5",
-        "Z10k [ohm]": "42.4",
-        "USPL [dB]": "98.4",
-        "BL²/Re": "99.51",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "The name in the source marks this as \"110l\", most likely a measurement from the magazine Klang & Ton, not a separate model."
+      "note": "The dealer states Bl 28.8 Tm, which does not fit Qes, Re, Fs and Mms. They need about 22.8 Tm. It is left out."
     }
   ],
-  "rejected": [],
-  "note": "The dealer and the measurement state the same Fs, Re, Vas and Sd, so they probably share one origin. The dealer prints Bl 28.8 Tm, but its own Qes, Fs, Mms and Re give 22.8 Tm, as in the measurement, so the measurement is the default."
+  "rejected": []
 }
