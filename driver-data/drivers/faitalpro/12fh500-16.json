@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "FaitalPRO",
+  "model": "12FH500",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://humblehomemadehifi.com/sale/Faital-Pro_12FH500-16.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "12.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "77.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "529",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "55.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23.8",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

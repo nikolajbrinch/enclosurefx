@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Celestion",
+  "model": "TSQ1535",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/wp-content/uploads/2024/01/Pro_Speaker_Catalogue_2024.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.884",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.921"
+        },
+        "qes": {
+          "value": "0.432"
+        },
+        "qts": {
+          "value": "0.397"
+        },
+        "vas": {
+          "value": "94.02",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "111.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.65",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -15,8 +15,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://im.static-thomann.de/pics//atg/atgdata/document/specs/136429_delta_15a.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.64",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.05"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "vas": {
+          "value": "270.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "864.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "62",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.2",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

@@ -13,8 +13,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/wp-content/uploads/2024/01/Pro_Speaker_Catalogue_2024.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "153.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.33",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.04",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.281"
+        },
+        "qes": {
+          "value": "0.998"
+        },
+        "qts": {
+          "value": "0.839"
+        },
+        "vas": {
+          "value": "1.51",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "12.56",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "1.49",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.71",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -113,5 +167,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The published Vas 1.51 l contradicts the published Fs, Mms and Sd, which give 0.16 l. Use Mms, not Vas."
 }

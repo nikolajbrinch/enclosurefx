@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "FaitalPRO",
+  "model": "12HX230",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/12HX230/8/12HX230_datasheet_8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.62",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.4"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "67.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "539",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.37",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "50.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.1",
+          "unit": "Tm"
+        }
+      },
+      "note": "Coaxial. The values are for the woofer."
+    }
+  ],
+  "rejected": []
+}

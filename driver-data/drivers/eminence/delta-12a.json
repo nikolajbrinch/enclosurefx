@@ -17,8 +17,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/media/catalog/product/datasheet/eminence/DELTA-12A-8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.74",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.27"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "81.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "519.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "39",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.5",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

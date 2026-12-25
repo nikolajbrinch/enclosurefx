@@ -13,8 +13,63 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/brochures/Extended_Excursion_Drivers_Datasheet_V2.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.84",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.713",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.451"
+        },
+        "qes": {
+          "value": "0.417"
+        },
+        "qts": {
+          "value": "0.381"
+        },
+        "vas": {
+          "value": "60.68",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530.93",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "88.41",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.38",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet prints Sd as 3530.93 cm2 and 82.3 in2. The figure in square inches gives 530.93 cm2."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

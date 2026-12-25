@@ -13,8 +13,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/productpdf.php?id=8970",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "95",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.34",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.184"
+        },
+        "qes": {
+          "value": "0.665"
+        },
+        "qts": {
+          "value": "0.589"
+        },
+        "vas": {
+          "value": "2.18",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "56.75",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "5.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

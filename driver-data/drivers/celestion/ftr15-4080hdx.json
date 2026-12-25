@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Celestion",
+  "model": "FTR15-4080HDX",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/wp-content/uploads/2024/01/Pro_Speaker_Catalogue_2024.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.12",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.73",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.089"
+        },
+        "qes": {
+          "value": "0.357"
+        },
+        "qts": {
+          "value": "0.320"
+        },
+        "vas": {
+          "value": "111.20",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "855.30",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "147.45",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23.07",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -16,6 +16,60 @@
   "default": "vituixcad",
   "datasets": [
     {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/brochures/Celestion_Truvox_brochure.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "89.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.59",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.369",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.535"
+        },
+        "qes": {
+          "value": "0.516"
+        },
+        "qts": {
+          "value": "0.472"
+        },
+        "vas": {
+          "value": "7.44",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "154.54",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "10.584",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.032",
+          "unit": "Tm"
+        }
+      }
+    },
+    {
       "id": "manufacturer",
       "kind": "datasheet",
       "origin": {

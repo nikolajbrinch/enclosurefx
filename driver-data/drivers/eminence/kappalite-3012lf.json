@@ -16,8 +16,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://im.static-thomann.de/pics//atg/atgdata/document/specs/kappalite_3012lf.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37.02",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.98",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.94"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "106.65",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "545.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "72.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

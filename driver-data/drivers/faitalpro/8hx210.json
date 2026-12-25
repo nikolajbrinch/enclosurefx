@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "FaitalPRO",
+  "model": "8HX210",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/products/files/8HX210/8/8HX210_datasheet_8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "83",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.6"
+        },
+        "qes": {
+          "value": "0.5"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "10.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "217",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.53",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "24.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.86",
+          "unit": "Tm"
+        }
+      },
+      "note": "Coaxial. The values are for the woofer."
+    }
+  ],
+  "rejected": []
+}

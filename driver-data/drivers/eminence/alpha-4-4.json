@@ -15,8 +15,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "matt",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://cdn.shopify.com/s/files/1/0270/8665/1462/files/Alpha_4_4.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "120",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.42",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.18",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.41"
+        },
+        "qes": {
+          "value": "0.7"
+        },
+        "qts": {
+          "value": "0.63"
+        },
+        "vas": {
+          "value": "1.76",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "57.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.12",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

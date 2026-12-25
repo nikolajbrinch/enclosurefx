@@ -13,8 +13,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/wp-content/uploads/2024/01/Pro_Speaker_Catalogue_2024.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "56.80",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.17",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.89",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.635"
+        },
+        "qes": {
+          "value": "0.437"
+        },
+        "qts": {
+          "value": "0.390"
+        },
+        "vas": {
+          "value": "53.76",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530.93",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "58.32",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.68",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

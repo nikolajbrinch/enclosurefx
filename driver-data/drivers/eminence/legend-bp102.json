@@ -13,8 +13,58 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "winisd",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/media/catalog/product/datasheet/eminence/LEGEND_BP102-8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.27",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.59",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.36"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "91.23",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "334.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "38",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
