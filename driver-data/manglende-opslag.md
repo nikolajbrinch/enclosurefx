@@ -218,14 +218,15 @@ Fundet, men ikke til at læse automatisk:
 
 Samlingen er fjernet fra alle andre drivere med egen kilde. Den bliver kun stående her, fordi kilden mangler noget.
 
-### Kun Xmax mangler (123)
+### Kun Xmax mangler (121)
 
-Alt andet, en simulering bruger, findes i kilden. Find Xmax, så kan samlingen fjernes.
+Alt andet, en simulering bruger, findes i kilden. Find Xmax, så kan samlingen fjernes. Scan-Speaks egne sider viser ikke Xmax, og
+tallene i deres PDF'er kan ikke læses automatisk.
 
 | Mappe | Antal | Filer |
 |---|---|---|
 | scan-speak | 18 | 12m-4631g00, 15m-4531k00, 15m-8631g00, 15w-8530k00, 15w-8530k01, 15w-8531k00, 15w-8534t00, 18m-4631t00, 18m-8631t00, 18w-4531g01, 18w-8542-10, 18w-8545-01, 18we-8542t00, 21w-8555-10, 28w-4878t01, 28w-8878t01, 32w-4878t01, 32w-8878t01 |
-| peerless | 16 | 130-wr-832592, 165-wr-33-102-ppb-8-ohm, 205-wr-33-102-sd-4l-al-8-ohm, 210-wf-832556, 217-wr-33-102-sd-4l-al-8ohm, 250-wf-33-102-ppb-8-ohm, 315-swr-39-134-ppx-al-4l-8-ohm, 831510, 850108, 850146, bc18wk05-08, hds-164-850439, hds-p835026, xxls-10-830843, xxls-10-830846, xxls-12-830847 |
+| peerless | 14 | 130-wr-832592, 165-wr-33-102-ppb-8-ohm, 205-wr-33-102-sd-4l-al-8-ohm, 210-wf-832556, 217-wr-33-102-sd-4l-al-8ohm, 250-wf-33-102-ppb-8-ohm, 315-swr-39-134-ppx-al-4l-8-ohm, 831510, 850108, 850146, bc18wk05-08, hds-164-850439, hds-p835026, xxls-10-830843 |
 | visaton | 12 | bgs40, dsm38ffl, fr10hm-4, sc13, tiw200xs, w170, w250s-4, ws13e, ws17e-4, ws20e-4, ws20e-8, ws32aw |
 | monacor | 8 | sp-10a-302pa, sp-12a-302pa, sp-15a-402pa, sp-6-100pa, sp-8-150pa, sp-8-150pro, sph-225c, sph-380tc |
 | eminence | 6 | kappa-15c, kappalite-3015lf, legend-1258, legend-875, legend-gb12, sigma-pro-18-4 |
@@ -261,11 +262,11 @@ Alt andet, en simulering bruger, findes i kilden. Find Xmax, så kan samlingen f
 | sica | 1 | lp-208-38-1100-er-8w |
 | stereo-integrity | 1 | hst-18-d1 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (493)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (483)
 
 | Mappe | Antal | Filer |
 |---|---|---|
-| eminence | 50 | 3015lf, beta-10cbmra, beta-12lta, beta-15cx, definimax-4012ho, definimax-4012ulf-8, definimax-4015lf, definimax-4015ulf-8, delta-15, delta-15lf, delta-pro-10mr-8, delta-pro-12-450-4, delta-pro-8a, deltalite-2510, deltalite-2512, deltalite-ii-2510, deltalite-ii-2512, eminator-2512, eminator-2515, impero-12a, impero-15a, impero-15c, impero-18c, kappa-15, kappa-pro-18lf-8, kappalite-3010lf-4, kappalite-3010lf, kappalite-3010mb, kappalite-3012ho, kappalite-3012lf-4, kilomax-18, kilomax-pro-18a, la6-mb, lab-12, lab-12c, lab-15, legend-102, legend-1058, legend-b15, legend-bp102-8, legend-m12, legend-v12, magnum-15ho, magnum-15lf, magnum-18ho, magnum-18lf, omega-pro-12, omega-pro-15, omega-pro-15a, omega-pro-18 |
+| eminence | 40 | 3015lf, beta-10cbmra, beta-12lta, beta-15cx, definimax-4012ho, definimax-4012ulf-8, definimax-4015lf, definimax-4015ulf-8, delta-15, delta-15lf, delta-pro-10mr-8, delta-pro-12-450-4, delta-pro-8a, deltalite-2510, deltalite-2512, deltalite-ii-2510, eminator-2512, eminator-2515, impero-15c, kappa-15, kappa-pro-18lf-8, kappalite-3010lf-4, kappalite-3012lf-4, kilomax-18, la6-mb, lab-12c, lab-15, legend-102, legend-1058, legend-b15, legend-bp102-8, legend-m12, legend-v12, magnum-15ho, magnum-15lf, magnum-18ho, magnum-18lf, omega-pro-12, omega-pro-15, omega-pro-18 |
 | jl-audio | 36 | 10w1-4, 10w1-8, 10w3-d2, 10w3-d4, 10w3-d6, 10w4-4, 10w4-d4, 10w5-d4, 10w5-d8, 10w6, 10w7-3, 12w1-4, 12w1-8, 12w4-4, 12w4-d4, 12w5-d4, 12w5-d8, 12w6, 12w6v2-d4, 12w7-3, 13w7-d1-5, 15w1-4, 15w1-8, 15w3-d2, 15w5, 15w6, 18w6, 6w0-12, 6w0-4, 6w0-8, 8w0-12, 8w0-4, 8w0-8, 8w2, 8w6, 8w7-3 |
 | peerless | 33 | 140-wr-26-72-sadn-can-8-6ohm, 180-wr-832732, 220-wr-831709, 220-wr, 260-swr-831727, 260-swr, 830237-100-wr-26-72-cd-4ohm, 830500-12-xls, 831735, 831759, 831858, 850122, csc-165-c, csx-176-h-wr-33-102-sd-al-8-ohm-850122, csx-217-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, oc16sc04-04, resolution-15-p822009, sls-p830945, wf-165, wr-180, xls-12-308-swr-51-147-nx-alp-4l-xls-8-5-ohm-830500, xls-12-830500, xls-12-car-308-swr-51-147-nx-alp-4l-4-ohm-830515, xls-p830500, xls-p835028, xxls-p830845 |
 | seas | 30 | 25f-wb, 25f-wbx, c16n001-f, cb17rcy, exotic-f8-4, exotic-f8, l12re-xfc, l22roy2, m15ch002, mt14-h696, p11rcy, p14rc-tv, p14rcy, p17re-tv, p21rfx-p, t17re, w12cy001, w12cy003, w15ch001, w15cy001, w15ly001, w16nx001, w17e-001, w18e001, w18nx001, w22ny001, w26fx001, w26fx002, wa211d, wp171 |
