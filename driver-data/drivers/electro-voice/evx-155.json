@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Electro-Voice",
+  "model": "EVX-155",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://products.electrovoice.com/binary/EVX-155.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.56"
+        },
+        "qes": {
+          "value": "0.216"
+        },
+        "qts": {
+          "value": "0.208"
+        },
+        "vas": {
+          "value": "220",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "790",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.4",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "20.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "Values after break-in. The printed moving mass (69 g) is lower than the other values require, probably because it excludes the air load, and is left out. Compliance and mechanical resistance are printed with the same values as for the EVX-180B and do not fit, so they are left out."
+    }
+  ],
+  "rejected": []
+}

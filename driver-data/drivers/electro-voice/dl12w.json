@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Electro-Voice",
+  "model": "DL12W",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://products.electrovoice.com/binary/DL12W%20Engineering%20Data%20Sheet.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.40"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "98",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "500",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.6",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "18.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "Values after break-in. The printed moving mass (64 g) is lower than the other values require, probably because it excludes the air load, and is left out."
+    }
+  ],
+  "rejected": []
+}
