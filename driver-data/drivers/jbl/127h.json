@@ -1,0 +1,63 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "127H",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.solaris.no/electronics/speaker/jbl/thiele.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.7",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.5"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "237.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "320",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.83",
+          "unit": "mm"
+        }
+      },
+      "note": "Values from the JBL Professional list of Thiele-Small parameters. Qes is printed as 46 and is left out. Bl (7.5 Tm) and the moving mass (33 g) do not fit the published Fs, Vas and Sd and are left out."
+    }
+  ],
+  "rejected": []
+}

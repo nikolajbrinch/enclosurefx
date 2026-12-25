@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "D208",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.solaris.no/electronics/speaker/jbl/thiele.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "60",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.5"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "34.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "210",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.54",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11",
+          "unit": "g"
+        }
+      },
+      "note": "Values from the JBL Professional list of Thiele-Small parameters. Bl (6.8 Tm) does not fit the published Qes and is left out."
+    }
+  ],
+  "rejected": []
+}

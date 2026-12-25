@@ -1,0 +1,66 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "2152H",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.solaris.no/electronics/speaker/jbl/thiele.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "85",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.3"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "36.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.54",
+          "unit": "mm"
+        }
+      },
+      "note": "Values from the JBL Professional list of Thiele-Small parameters."
+    }
+  ],
+  "rejected": []
+}

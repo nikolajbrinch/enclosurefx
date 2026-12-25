@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "2123J",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.solaris.no/electronics/speaker/jbl/thiele.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "85",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "8.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.5"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "19.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "320",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.54",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "25",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "Values from the JBL Professional list of Thiele-Small parameters."
+    }
+  ],
+  "rejected": []
+}

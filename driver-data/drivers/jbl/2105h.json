@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "2105H",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.solaris.no/electronics/speaker/jbl/thiele.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "200",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3"
+        },
+        "qes": {
+          "value": "0.65"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "vas": {
+          "value": "1.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "60",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.52",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "3.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "Values from the JBL Professional list of Thiele-Small parameters."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,71 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "2240G",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.solaris.no/electronics/speaker/jbl/thiele.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.7",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.5"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "481.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1300",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.59",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "164",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.1",
+          "unit": "Tm"
+        }
+      },
+      "note": "Values from the JBL Professional list of Thiele-Small parameters. Qts is given as 0.25, but Qms and Qes give 0.23. It is left out."
+    }
+  ],
+  "rejected": []
+}
