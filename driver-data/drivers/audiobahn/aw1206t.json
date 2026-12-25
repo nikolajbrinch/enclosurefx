@@ -9,24 +9,34 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Audiobahn AW1206T.wdr"
+        "url": "https://manualzz.com/doc/2177869/audiobahn-aw1006t--aw1206t--aw1506t-subwoofers-operating-...",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "31.5",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.50",
+          "unit": "mH"
         },
         "qms": {
           "value": "2.53"
@@ -35,74 +45,22 @@
           "value": "0.4"
         },
         "qts": {
-          "value": "0.345"
+          "value": "0.35"
         },
         "vas": {
-          "value": "0.033",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.0015",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "17.75816",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.2124",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0001202",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "16.61935",
-          "unit": "kg/s"
+          "value": "33",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.044",
-          "unit": "m2"
+          "value": "440",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.018",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "1100",
-          "unit": "W"
+          "value": "18",
+          "unit": "mm"
         }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "20-500Hz",
-        "DateAdded": "20040416",
-        "DateModified": "20040416",
-        "Znom": "4",
-        "SPL": "86.15",
-        "Vd": "0.000792870957419998",
-        "no": "0.002508",
-        "Dd": "0.236728473456947",
-        "EBP": "78.75",
-        "numVC": "1",
-        "SPLmax": "113.56",
-        "SPLmaxLF": "98.54",
-        "USPL": "90.41",
-        "gamma": "83.58991",
-        "Rme": "105.11736",
-        "Mpow": "10.25268",
-        "Gloss": "0.013908",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.312674625349251"
       }
     }
   ],
-  "rejected": [],
-  "note": "No published values found for this model. The values equal those the manufacturer gives for the AW1206Q."
+  "rejected": []
 }

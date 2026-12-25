@@ -9,24 +9,34 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "transcription",
+      "kind": "transcription",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Audiobahn AWC12T.wdr"
+        "url": "https://www.the12volt.com/installbay/forum_posts.asp?tid=93790",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "31.4",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
         },
         "qms": {
           "value": "3.57"
@@ -35,67 +45,23 @@
           "value": "0.71"
         },
         "qts": {
-          "value": "0.592"
+          "value": "0.59"
         },
         "vas": {
-          "value": "0.069",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.3",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.0015",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "11.22368",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1374",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.000187",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "7.59184",
-          "unit": "kg/s"
+          "value": "69",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.051",
-          "unit": "m2"
+          "value": "510",
+          "unit": "cm2"
         },
-        "pe": {
-          "value": "500",
-          "unit": "W"
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
         }
       },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "25-800Hz",
-        "DateAdded": "20040415",
-        "DateModified": "20040415",
-        "Znom": "4",
-        "SPL": "86.82",
-        "no": "0.002926",
-        "Dd": "0.254762509525019",
-        "EBP": "44.23",
-        "numVC": "1",
-        "SPLmax": "110.81",
-        "USPL": "90.67",
-        "gamma": "81.70144",
-        "Rme": "38.17305",
-        "Mpow": "6.17843",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.31750063500127"
-      }
+      "note": "Copied from the manufacturer's web page in a forum post."
     }
   ],
-  "rejected": [],
-  "note": "No published values found for this model. The values equal those the manufacturer gives for the AWC12Q."
+  "rejected": []
 }

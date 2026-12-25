@@ -1,0 +1,68 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Audiobahn",
+  "model": "AW1571T",
+  "aliases": [
+    "SW1571T"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualsdir.com/manuals/723230/audiobahn-natural-sound-subwoofer-aw1571t-natural-sound-subwoofer-aw1251t-natural-sound-subwoofer-aw1051t-natural-sound-subwoofer-aw831t.html?page=8",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.00",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.65"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "vas": {
+          "value": "132",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "780",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11",
+          "unit": "mm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

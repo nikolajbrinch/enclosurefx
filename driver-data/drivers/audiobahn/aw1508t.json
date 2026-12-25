@@ -9,24 +9,34 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "transcription",
+      "kind": "transcription",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Audiobahn AW1508T.wdr"
+        "url": "https://www.stevemeadedesigns.com/board/topic/46008-audiobahn-flame-series-1508tany-one-used-em-before/",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "28.4",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "1.90",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.45",
+          "unit": "mH"
         },
         "qms": {
           "value": "2.95"
@@ -35,69 +45,23 @@
           "value": "0.36"
         },
         "qts": {
-          "value": "0.321"
+          "value": "0.32"
         },
         "vas": {
-          "value": "0.088",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "1.9",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00245",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "16.3762",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.2848",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0001103",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "17.22476",
-          "unit": "kg/s"
+          "value": "88",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.075",
-          "unit": "m2"
+          "value": "750",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.02",
-          "unit": "m"
+          "value": "20",
+          "unit": "mm"
         }
       },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "18-500Hz",
-        "DateAdded": "20040416",
-        "DateModified": "20040416",
-        "Znom": "2",
-        "SPL": "89.51",
-        "Vd": "0.00150079145511642",
-        "no": "0.005445",
-        "Dd": "0.309118618237237",
-        "EBP": "78.89",
-        "numVC": "1",
-        "SPLmaxLF": "104.09",
-        "USPL": "95.76",
-        "gamma": "57.50905",
-        "Rme": "141.14731",
-        "Mpow": "11.88054",
-        "Gloss": "0.015399",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.0155"
-      }
+      "note": "Copied from the owner's manual in a forum post."
     }
   ],
-  "rejected": [],
-  "note": "No published values found for this model. The values equal those the manufacturer gives for the AW1508Q."
+  "rejected": []
 }

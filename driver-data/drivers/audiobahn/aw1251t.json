@@ -9,24 +9,34 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Audiobahn AW1251T.wdr"
+        "url": "https://www.manualsdir.com/manuals/723230/audiobahn-natural-sound-subwoofer-aw1571t-natural-sound-subwoofer-aw1251t-natural-sound-subwoofer-aw1051t-natural-sound-subwoofer-aw831t.html?page=8",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "37.4",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.50",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.40",
+          "unit": "mH"
         },
         "qms": {
           "value": "5.28"
@@ -35,74 +45,22 @@
           "value": "0.88"
         },
         "qts": {
-          "value": "0.754"
+          "value": "0.76"
         },
         "vas": {
-          "value": "0.069",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.0014",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "9.69979",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1007",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0001799",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "4.48029",
-          "unit": "kg/s"
+          "value": "69",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.052",
-          "unit": "m2"
+          "value": "520",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.007",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "500",
-          "unit": "W"
+          "value": "7",
+          "unit": "mm"
         }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "24-1Khz",
-        "DateAdded": "20040415",
-        "DateModified": "20040415",
-        "Znom": "4",
-        "SPL": "88.16",
-        "Vd": "0.000368118658802142",
-        "no": "0.003989",
-        "Dd": "0.257302514605029",
-        "EBP": "42.5",
-        "numVC": "1",
-        "SPLmax": "112.15",
-        "SPLmaxLF": "91.79",
-        "USPL": "91.76",
-        "gamma": "96.35503",
-        "Rme": "26.88171",
-        "Mpow": "5.18476",
-        "Gloss": "0.02537",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.31750063500127"
       }
     }
   ],
-  "rejected": [],
-  "note": "No published values found for this model. The values equal those the manufacturer gives for the AW1251Q."
+  "rejected": []
 }

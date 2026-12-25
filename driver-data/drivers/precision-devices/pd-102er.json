@@ -11,24 +11,30 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Precision Devices PD.102.ER.wdr"
+        "url": "https://lsv-achenbach.de/listen/precdev.htm",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
-          "value": "81",
+          "value": "82",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
         },
         "qms": {
           "value": "6.37"
@@ -37,69 +43,31 @@
           "value": "0.569"
         },
         "qts": {
-          "value": "0.522"
+          "value": "0.523"
         },
         "vas": {
-          "value": "0.026",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "6.2",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "11.82533",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0252",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0001531",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "2.01469",
-          "unit": "kg/s"
+          "value": "26",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.0346",
-          "unit": "m2"
+          "value": "346",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.0013",
-          "unit": "m"
+          "value": "1.25",
+          "unit": "mm"
         },
-        "pe": {
-          "value": "100",
-          "unit": "W"
+        "mms": {
+          "value": "24",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.76",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "Designed primarily as a mid frequency driver, the response of this speaker extends smoothly to 6.5 kHz. It is the ideal choice for mid range when supporting our 15, 18 and 21 inch bass drivers in near and medium field sound reinforcement.",
-        "DateAdded": "20040417",
-        "DateModified": "20040417",
-        "Znom": "8",
-        "SPL": "95.89",
-        "Vd": "4E-5",
-        "no": "0.023616",
-        "Dd": "0.209804419608839",
-        "EBP": "142.36",
-        "numVC": "1",
-        "SPLmax": "112.89",
-        "SPLmaxLF": "73.62",
-        "USPL": "97",
-        "gamma": "468.9547",
-        "Rme": "22.5546",
-        "Mpow": "4.74917",
-        "Gloss": "0.029124",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
+      "note": "The page gives Sd as 0.346 in a table that uses square centimetres. It is read as 0.0346 square metres."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }
