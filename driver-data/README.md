@@ -112,9 +112,67 @@ and versions with different impedance are separate drivers.
 - Existing values are never corrected in place. A better source is added as a new dataset, and `default` points to it.
 - An older datasheet edition is not wrong. It is kept as its own dataset.
 - When the published source is incomplete, `default` may point to a complete dataset that agrees with it.
-- `kind`: `datasheet`, `datasheet-copy`, `measurement`, `database`, `dealer`, `transcription`.
+- `kind` tells what sort of source it is, see "Fixed values".
 - Numbers are stored as text in the unit of the source. Other source fields are kept in `extra`.
 - `voiceCoils` gives the number of coils and whether Re, Le and Bl are for `series` or `parallel` connection.
+
+## Fixed values
+
+These fields only have the values listed here. They are written exactly as shown, in lower case unless the table says otherwise.
+Any other value is an error in the file. A new value is added here before it is used.
+
+| Field | Values | May be `null` or left out |
+|---|---|---|
+| `format` | `enclosurefx-driver` | no |
+| `version` | `1` | no |
+| `status` | `unreviewed`, `verified`, `unverified`, `conflict` | no |
+| `verifiedBy` (list) | `manufacturer`, `dealer-datasheet`, `archived-datasheet`, `database`, `dealer`, `transcription` | empty list unless `verified` |
+| `productCodes.type` | `ean`, `mpn` | no |
+| `datasets.kind` | `datasheet`, `datasheet-copy`, `dealer`, `transcription`, `database`, `measurement` | no |
+| `origin.format` | `wdr`, `vituixcad-drivers`, `datasheet-pdf`, `web-page`, `datasheet-database`, `comparison-table` | no |
+| `origin.variant` | `plain`, `parstate`, `legacy-main` for `wdr`; `columns-29` for `vituixcad-drivers`; `low-frequency`, `coaxial` for `comparison-table` | `null` for the other formats |
+| `origin.encoding` | `ascii`, `utf-8`, `cp1252` | left out for data from the web |
+| `voiceCoils.wiring` | `series`, `parallel` | `null` when the source does not state it |
+| Names in `parameters` and `calculatedInSource` | `fs`, `re`, `le`, `qms`, `qes`, `qts`, `vas`, `sd`, `xmax`, `mms`, `cms`, `rms`, `bl`, `pe` | left out when unknown |
+
+| `kind` | Meaning |
+|---|---|
+| `datasheet` | The manufacturer's own page, data sheet or manual. |
+| `datasheet-copy` | The manufacturer's document, hosted by a dealer or an archive. |
+| `dealer` | Values written on a dealer's page. |
+| `transcription` | The manufacturer's values, copied by someone else into a list, an article or a post. |
+| `database` | A record from a collection, for example VituixCAD or WinISD. |
+| `measurement` | Measured on a real unit by someone other than the manufacturer. |
+
+Each parameter has a fixed set of units:
+
+| Parameter | Units |
+|---|---|
+| `fs` | `Hz` |
+| `re` | `ohm` |
+| `le` | `mH`, `H` |
+| `qms`, `qes`, `qts` | no unit |
+| `vas` | `l`, `m3` |
+| `sd` | `cm2`, `m2` |
+| `xmax` | `mm`, `m` |
+| `mms` | `g`, `kg` |
+| `cms` | `mm/N`, `um/N`, `m/N` |
+| `rms` | `kg/s` |
+| `bl` | `Tm` |
+| `pe` | `W` |
+
+`nominalImpedance` always has the unit `ohm`. Its value is a number and not a fixed value, because manufacturers also state
+impedances such as 2.5 and 7.2 ohm.
+
+These rules hold between the fields:
+
+- `verifiedBy` has at least one value when `status` is `verified`, and is empty otherwise.
+- `default` is `null` when `status` is `conflict`, and otherwise the `id` of a dataset in the file.
+- Every parameter value is a number greater than 0.
+- `manufacturer` is text and not a fixed value, but it has only one spelling, and all its files are in one folder.
+
+`model`, `aliases`, `edition`, `note`, `reason`, `extra`, `datasets.id` and `origin.version` are free text. Nothing may be
+derived from their wording.
 
 ## Origin
 

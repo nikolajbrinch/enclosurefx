@@ -27,8 +27,8 @@ and database schema 1.1. Continue from there. Check the code before you rely on 
 `driver-data/` is on the branch `data/driver-data` and is not in `feature/driver-data-integration`. Agree with the owner how
 the generator gets it. Until then, use `--master-data` with a checkout of that branch.
 
-The data has 4,020 files: 3,170 `verified`, 836 `unverified`, 14 `conflict` and no `unreviewed`. Numbers in this document are
-from 2026-12-24, and the data still grows. Do not hard-code them.
+The data has 4,451 files: 3,600 `verified`, 809 `unverified`, 28 `unreviewed` and 14 `conflict`. Numbers in this document are
+from 2026-12-25, and the data still grows. Do not hard-code them.
 
 ## Step 1: strict reading
 
@@ -36,9 +36,26 @@ from 2026-12-24, and the data still grows. Do not hard-code them.
 This has happened in the data once.
 
 - An unknown parameter name in any dataset must stop the import with the file, the dataset and the name.
-- Known names: `fs`, `re`, `le`, `qms`, `qes`, `qts`, `vas`, `sd`, `xmax`, `mms`, `cms`, `rms`, `bl`, `pe`.
 - Check units and values in all datasets, not only in the default one.
-- Add a test that reads the whole `driver-data/`.
+
+Many fields have fixed values. "Fixed values" in the README is the complete list, with the meaning of each value, the units of
+each parameter and the rules between fields. Read them as enums, so that the rest of the program never compares text:
+
+- Make one enum per field: status, verification source, product code type, dataset kind, origin format, origin variant,
+  encoding, coil wiring, parameter and unit. `verifiedBy` and `kind` share some words but are different fields, so do not merge them.
+- Give each enum constant the exact text from the file, and look it up by that text. Do not derive it from the constant's Java
+  name, and do not accept other letter cases or spellings.
+- An unknown value must stop the import with the file, the field and the value. Never replace it with a default or "other".
+- `null` is not a value in the enum. A `voiceCoils.wiring` that is `null` means that the source does not state it, and a
+  `nominalImpedance` that is `null` means unknown. Keep both visible as unknown all the way to the user.
+- Let each parameter enum know its allowed units, and convert to SI in one place. `vas` in `cm2` must be an error.
+- Check the rules between fields, for example that a `verified` driver has a `verifiedBy`.
+- Keep the enum all the way into the bundle, the database and the application. Store the same text as in the files, not the
+  position of the constant, so that a new value cannot change the meaning of old data. Texts for the user belong in the interface.
+- `manufacturer`, `model`, `aliases`, `edition` and notes are text. Do not make enums of them and do not derive anything from
+  their wording. Impedance is a number, not an enum.
+
+Add a test that reads the whole `driver-data/`.
 
 ## Step 2: same driver in several files
 
@@ -95,18 +112,19 @@ that a missing Le is not treated as 0 without the user being told.
 - `verified`, `unverified` and `unreviewed` must look different, with a short explanation of each. `unverified` means that no
   source was found, not that the values are wrong.
 - `conflict` drivers have `default: null` and are left out by `catalog-rules.json`.
-- Show the nominal impedance next to the name. Several drivers have the same `model` and differ only in impedance or edition. 267 drivers
+- Show the nominal impedance next to the name. Several drivers have the same `model` and differ only in impedance or edition. 318 drivers
   in the catalogue have no stated impedance. Show that as unknown, do not guess it from Re.
 - Show the source of the values: `kind`, the address or file, and the note. More than half of the drivers have several datasets.
   Let the user see them and choose another one than the default.
 - `kind: measurement` is a measurement of one unit. Never present it as the manufacturer's values.
 - `voiceCoils` says how many coils there are and whether the values are for `series` or `parallel`. `wiring: null` is unknown.
-- 38 files are passive radiators. Their `note` begins with "Passive radiator", and they have no Re or impedance. They must not
-  be offered as active drivers. If a field for this is better than a note, propose it, and the data will be changed.
+- 48 files are passive radiators. Today only the text "Passive radiator" in a `note` tells them apart, and they have no Re or
+  impedance. They must not be offered as active drivers. This should be a field with fixed values and not a text. Propose it
+  together with step 1, and the data will be changed.
 
 ## Step 6: price lookup
 
-`productCodes` holds EAN and the manufacturer's part number (`mpn`) for 352 files so far.
+`productCodes` holds EAN and the manufacturer's part number (`mpn`) for 436 files so far.
 
 - Look prices up by code, never by model name alone, and only when the user asks for it.
 - Never store prices in `driver-data/`, the bundle or a project.
