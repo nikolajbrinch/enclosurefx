@@ -7,9 +7,64 @@ Sidst opdateret 2026-12-25.
 
 ## Størst udbytte først
 
+### Audax hos TLHP: 13 datablade (nemmest, start her)
+
+**Hvorfor:** databladene er scannede billeder uden tekst, så jeg kan ikke læse dem. Links er prøvet, og filerne findes. Jeg mangler typisk kun
+Qms, Qes, Re og Sd. Hent PDF'erne, eller tag et skærmbillede af tabellen med Thiele-Small-værdier.
+
+| Driver | Datablad |
+|---|---|
+| AT100M0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/AT100M0-8.pdf |
+| HM130G0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/HM130G0-8.pdf |
+| HM170G0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/HM170G0-8.pdf |
+| HM210G0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/HM210G0-8.pdf |
+| HM210X0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/HM210X0-8.pdf |
+| HT080M0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/HT080M0-8.pdf |
+| HT100K0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/HT100K0-8.pdf |
+| HT130F0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/HT130F0-8.pdf |
+| HT130K0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/HT130K0-8.pdf |
+| HT170K0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/HT170K0-8.pdf |
+| PR170M0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/PR170M0-8.pdf |
+| PR240M6 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/PR240M6-8.pdf |
+| PR380M0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/PR380M0-8.pdf |
+
+### Enkelte datablade, der kan åbnes, men ikke læses automatisk
+
+**Hvorfor:** hvert link er databladet for netop den driver, men teksten er rodet, eller siden afviser automatisk hentning. Et skærmbillede er nok.
+
+| Driver | Mangler | Link |
+|---|---|---|
+| Scan-Speak 15M/4531K00 | Qms, Qes, Xmax | https://www.scan-speak.dk/datasheet/pdf/15m-4531k00.pdf |
+| SEAS P14RCY | Fs, Sd | https://www.seas.no/images/stories/vintage/pdfdataheet/h0393_p14rcy.pdf |
+| SEAS P14RC/TV | Sd, Xmax | https://www.seas.no/images/stories/vintage/pdfdataheet/h0626_p14rctv.pdf |
+| SEAS CB17RCY | Sd | https://www.seas.no/images/stories/vintage/pdfdataheet/h0404_cb17rcy.pdf |
+| SEAS P21RFX/P | Fs | https://www.seas.no/images/stories/vintage/pdfdataheet/h0512_p21rfxp.pdf |
+| SEAS 25F-WBX | Qms, Qes, Vas | https://www.seas.no/images/stories/vintage/pdfdataheet/h157_and_h166_25f-wbx_and_dd_.pdf |
+| PHL 3840 | Vas, Sd | https://phlaudio.com/fileadmin/user_upload/phl_audio/3840_SpecSheet.pdf |
+| Monacor SPH-100AL | Fs, Sd, Xmax | https://www.monacor.com/media/FLE/K184CO-EN@C244.pdf |
+| Monacor SPH-380TC | Sd, Xmax | https://www.monacor.com/media/FLE/SPH-380TC@G0103260AT-EN.pdf |
+| Focal 7K4412 | Qms, Qes | http://nedlab.com/wp/wp-content/uploads/2014/06/Focal-7K4412-woofer.pdf |
+| Focal 5NV4211DB | alt undtagen Xmax | http://nedlab.com/wp/wp-content/uploads/2014/06/Focal-5NV4211DB.pdf |
+| Peerless 832732 (WR 180) | Vas, Sd, Xmax | https://spicaspeakers.com/drivers/peerless-832732.pdf |
+| Fane Crescendo 10MB | Qms, Qes, Vas, Sd, Xmax | https://www.subaudio.org/download/fane/Fane_hp_crescendo_10MB.pdf |
+| JL Audio 12W5-D4 | Re | https://www.libble.eu/jl-audio-12w5/online-manual-884708/ |
+| Gradient AXT-08 | Xmax, eller spole- og spaltehøjde | https://datasheet.octopart.com/55-5600-Gradient-Acoustics-datasheet-86777923.pdf |
+
+### Fane: stort katalog
+
+**Hvorfor:** 23 Fane-drivere mangler Re, Qms, Qes, Sd og Xmax. Kataloget er på omkring 10 MB, og jeg kan ikke hente det. Jeg ved ikke, hvilke
+modeller det dækker.
+
+- https://sites.google.com/view/servicemanuals/fane-cat-final-indd (linket "Fane Cat FINAL.indd")
+
+### Supravox 285 GMF og 400 GMF Pro: er Xmax halvt eller helt udsving?
+
+**Hvorfor:** databladene skriver "excursion linéaire" 8 og 10 mm, men ikke om det er én vej eller fra top til bund. 400 GMF er bekræftet med
+10 mm og en note om usikkerheden. Et svar fra Supravox eller et datablad med spole- og spaltehøjde afgør det.
+
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 3.423 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 1.221 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -108,7 +163,7 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 
 **Hvorfor:** 24 Selenium-drivere mangler en kilde, og her ligger originale datablade.
 
-- http://www.plus-elektronik.de/bilder_selenium/10mb1p.pdf: 10MB1P. Prøv også `12mb1p.pdf` og `15sw1p.pdf` i samme mappe.
+- http://www.plus-elektronik.de/bilder_selenium/10mb1p.pdf: 10MB1P (mangler Qms, Qes, Re, Sd og Xmax). Prøv også `12mb1p.pdf` og `15sw1p.pdf` i samme mappe.
 
 ### Gauss: 12 drivere
 
@@ -216,7 +271,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (44)
+### Xmax mangler (41)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -231,15 +286,13 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | ciare | 2 | pm200, pw391 |
 | dynaudio | 2 | 21-w-54, 24-w-100 |
 | eminence | 2 | legend-1058, sigma-pro-18-4 |
-| hivi | 2 | b4n, m6n |
 | jbl | 2 | gt120d, gt152 |
 | kicker | 2 | s8l72, s8l74 |
 | audax | 1 | hm210k0 |
 | aurum-cantus | 1 | ac300-75c2c |
 | b-c-speakers | 1 | 6ndl44 |
-| eton | 1 | 5-880-25-hex |
-| focal | 1 | 7k4211db |
 | grs | 1 | 10pr-8 |
+| hivi | 1 | b4n |
 | kef | 1 | b110-a |
 | mach5audio | 1 | ixl-18-4 |
 | mckenzie | 1 | studio-mk-c15-200bs |
@@ -252,7 +305,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | stereo-integrity | 1 | hst-18-d1 |
 | supravox | 1 | 400-gmf-pro |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (290)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (280)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -265,24 +318,22 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | focal | 16 | 10v01, 12v726, 4-v-211, 4k211, 5k013l, 5n313, 5n411l, 5n412dbl, 5nv4211db, 6v415, 7k011dbl, 7k4412, 7n515, 7v313, 8k415s, 8v416j |
 | seas | 16 | 25f-wb, 25f-wbx, cb17rcy, exotic-f8-4, exotic-f8, l22roy2, mt14-h696, p14rc-tv, p14rcy, p21rfx-p, sl26r, sp18r, sp22r, sp26r, wa211d, wp171 |
 | tang-band | 16 | w3-926s, w4-639sa, w4-792sc, w4-992s, w5-610s, w5-704, w5-753sa, w6-1139sa, w6-623, w6-658a, w6-789, w7-337s, w8-750a, w8-754sb, w8-933, w8-997 |
-| audax | 14 | at100m0, hm130g0, hm130z0, hm170g0, hm170z0, hm210g0, ht080m0, ht100k0, ht130k0, ht170k0, pr170m0, pr240m6, pr240z2, pr380m0 |
-| vifa | 14 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m21wg-09-08, m26wr-19-04, ne149w-04, ne149w-08-hs, ne315w-08-hs, ne315w-08, p11wh-00-08, pl11mg-09-08, pl11wg-09-04, pl11wh-09-04 |
+| audax | 12 | at100m0, hm130g0, hm170g0, hm210g0, ht080m0, ht100k0, ht130k0, ht170k0, pr170m0, pr240m6, pr240z2, pr380m0 |
+| vifa | 12 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m21wg-09-08, m26wr-19-04, ne149w-08-hs, ne315w-08-hs, p11wh-00-08, pl11mg-09-08, pl11wg-09-04, pl11wh-09-04 |
 | gradient | 11 | mds05, mds06, mds12dvc, mpc125, w115-4, w115-8, w148-4, w176-4, w176-8, w218-4, w218-8 |
 | infinity | 11 | beta-10, beta-12, beta-8, kappa-1200w-2, kappa-1200w-4, kappa-perfect-10-1, reference-1000s-4, reference-1200s-2, reference-1200s-4, reference-1262w, reference-flex-8s |
 | ample-audio | 8 | acwd-1000, acwd-1200, acwd-1500, exonic-1000, exonic-10x, exonic-1200, exonic-12x, exonic-1500 |
 | dynaudio | 7 | 15-w-75-4, 15-w-75-8, 17-w-75-ext, 19-w-38, 20-w-75, 24-w-75, 30-w-54 |
-| dayton-audio | 6 | dsa175-8, dvc385-88, es180tia-8, st305-8, tit280c-4, tit400c-4 |
 | selenium | 6 | 10mb1p, 10sw2, wpu1205, wpu1207, wpu1505, wpu1805 |
 | sinus | 6 | 10ws-7-3-bp-8, 16ws-10-3-bp-8, 16ws-7-34-bp-8, 20wba-10-3-bp-8, 30wba-12-5-bp-8, 30wba-15-6-bp-8 |
 | audiobahn | 5 | awt10x, awt12x, awt15x, awt18x, awt34x |
+| dayton-audio | 5 | dvc385-88, es180tia-8, st305-8, tit280c-4, tit400c-4 |
 | electro-voice | 5 | dl18w, evm-12l, evm-12s, evm-15b, evm-18b |
 | visaton | 5 | dsm25ffl, dsm50ffl, fr10-4, frs8-4, sc8n |
 | ravemaster | 4 | axx1212, bsw104ii, bsw124ii, vxt104 |
-| scan-speak | 4 | 18w-8546-00, 21w-8551, 21w-8553, 25w-8561 |
 | adire-audio | 3 | brahma-12-d2-m2-5-rev-a, brahma-12-d4-m2-5-rev-a, tumult-15-d4 |
 | dls | 3 | mw110, mw112, mw12 |
 | eminence | 3 | 3015lf, kappalite-3010lf-4, legend-bp102-8 |
-| phl | 3 | 2460, 2600, 3840 |
 | aci | 2 | sv10, sv12 |
 | audiofrog | 2 | gb12d2, gs25 |
 | audiomobile | 2 | encore-4412, mass-2012-s24 |
@@ -292,6 +343,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | image-dynamics | 2 | idq10-d2-v-2, idq15-d4-v-2 |
 | jbl | 2 | 2245h, gt120 |
 | monacor | 2 | sph-100al, sph-300tc |
+| phl | 2 | 2600, 3840 |
 | rockford-fosgate | 2 | rfp2412, rfp2812 |
 | stereo-integrity | 2 | bm-mkv-d2, hs24-d2 |
 | audiotechnology | 1 | 12-b-77-25-10 |
@@ -315,7 +367,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | sb-acoustics | 1 | sw26dac76-3-dv |
 | tc-sounds | 1 | lms-r |
 
-### Kilden passer ikke (47)
+### Kilden passer ikke (46)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
@@ -344,7 +396,6 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | mivoc | 1 | awm104 |
 | phl | 1 | 1240 |
 | rcf | 1 | l12p300 |
-| scan-speak | 1 | 15w-8531k00 |
 | soundstream | 1 | spl-12 |
 | stereo-integrity | 1 | ib-24 |
 | supravox | 1 | 285-gmf |
