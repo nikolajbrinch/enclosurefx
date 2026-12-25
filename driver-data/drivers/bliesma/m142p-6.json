@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "BlieSMa",
+  "model": "M142P-6",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/bliesma-m142p-6.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "63",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.03",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.3"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "24.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "180.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.85",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.8",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
