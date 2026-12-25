@@ -53,7 +53,23 @@ read it yet. Join the groups when the data is read, as one separate stage betwee
 - Do not find duplicates automatically. Different models can have equal values, for example JBL 2226G, 2226H and 2226J.
   The quality-based duplicate selection for the old sources must not run on this data.
 
-## Step 3: missing values
+## Step 3: editions and recognising drivers
+
+Some manufacturers have changed a driver without changing its name. The optional field `edition` tells such versions apart, see
+"Editions" in the README. No file uses it yet. It will be added to the data when the application can read it.
+
+- Read, store and show `edition`. A driver is identified by `manufacturer`, `model`, `nominalImpedance` and `edition` together.
+  Two files with the same combination must stop the import.
+- Two pairs share the first three today and will get an edition first: `peerless/wf-210` and `peerless/wf-210-8`, and
+  `seas/l26roy` and `seas/l26roy-x1001-04`. They must not stop the import before that. Propose how to handle them until then.
+- `edition` is not a part of the name. Show it next to the name, like the impedance.
+- Recognise a driver, for example in an imported file, by manufacturer and `model` or `aliases`. This can give several drivers.
+  Use impedance, product code and edition to narrow them down when the file states them.
+- If more than one driver is left, show them all with their values and let the user choose. Never choose one silently. Values
+  may be used to sort the list, but not to decide.
+- Projects that are already saved must keep the driver they refer to, also when it later gets an edition.
+
+## Step 4: missing values
 
 Some default datasets lack values that follow from the others. `ThieleSmallResolver` fills some of them today. For 99 more
 drivers, Fs, Vas and Qts can be calculated if these relations are added. All are standard Thiele/Small relations in SI units:
@@ -74,12 +90,12 @@ drivers, Fs, Vas and Qts can be calculated if these relations are added. All are
 value. It must be shown with its own source, and a dataset with other values for the driver is not a safe donor. Also check
 that a missing Le is not treated as 0 without the user being told.
 
-## Step 4: what the user sees
+## Step 5: what the user sees
 
 - `verified`, `unverified` and `unreviewed` must look different, with a short explanation of each. `unverified` means that no
   source was found, not that the values are wrong.
 - `conflict` drivers have `default: null` and are left out by `catalog-rules.json`.
-- Show the nominal impedance next to the name. Several drivers have the same `model` and differ only in impedance. 267 drivers
+- Show the nominal impedance next to the name. Several drivers have the same `model` and differ only in impedance or edition. 267 drivers
   in the catalogue have no stated impedance. Show that as unknown, do not guess it from Re.
 - Show the source of the values: `kind`, the address or file, and the note. More than half of the drivers have several datasets.
   Let the user see them and choose another one than the default.
@@ -88,7 +104,7 @@ that a missing Le is not treated as 0 without the user being told.
 - 38 files are passive radiators. Their `note` begins with "Passive radiator", and they have no Re or impedance. They must not
   be offered as active drivers. If a field for this is better than a note, propose it, and the data will be changed.
 
-## Step 5: price lookup
+## Step 6: price lookup
 
 `productCodes` holds EAN and the manufacturer's part number (`mpn`) for 352 files so far.
 

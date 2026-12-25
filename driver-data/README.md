@@ -23,6 +23,7 @@ together with the import code. Until then, `sources/...` paths in the JSON files
 | Field | Meaning |
 |---|---|
 | `status` | Assessment of the data. It does not decide whether the driver is in the application. |
+| `edition` | Optional. Tells drivers with the same name and impedance apart, see below. |
 | `nominalImpedance` | `null` when no source states it. The collected VituixCAD file does not. |
 | `productCodes` | Optional. EAN and the manufacturer's part number, see below. |
 | `verifiedBy` | What confirms the values, see below. |
@@ -47,6 +48,26 @@ them as two different states, so that neither is mistaken for a `verified` drive
 - Other spellings from the source records are kept in `aliases`.
 - The impedance is not part of `model` unless the manufacturer makes it so. Versions of the same model with different
   impedance are separate drivers with the same `model`, told apart by `nominalImpedance`. Their file names end with the impedance.
+
+### Editions
+
+Some manufacturers change a driver without changing its name. Such versions are separate drivers with the same `model`, told
+apart by `edition`. A driver is identified by `manufacturer`, `model`, `nominalImpedance` and `edition` together.
+
+- `edition` is never part of `model` or `aliases`, so that a driver is still recognised by the name printed on it.
+- `edition` is text, not a year. Use what the manufacturer uses to tell the versions apart, normally a type or order number.
+  If there is none, use a short description, for example `data sheet 2017`. The date of a data sheet is not the date of a change.
+- The field is left out when only one version is known. When there are several, all of them have it.
+- File names end with the impedance, if it is needed, and then the edition.
+
+| Situation | Files |
+|---|---|
+| The manufacturer has given the new version another name (`Sovereign 10-300` and `Sovereign 10-300/2`) | Separate drivers with different `model`, no `edition` |
+| Same name, and it is documented that the driver has been changed | Separate drivers with the same `model` and different `edition` |
+| Same name and almost the same values | One driver with several datasets |
+| Same name, different values, reason unknown | One driver with several datasets and a `note`, until the reason is known |
+
+Different values alone do not show that a driver has been changed. They may also come from an error or another way of measuring.
 
 ### Product codes
 
