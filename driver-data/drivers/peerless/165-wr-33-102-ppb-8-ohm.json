@@ -17,8 +17,10 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -29,12 +31,20 @@
         "variant": null,
         "version": null,
         "url": "http://www.djerickson.com/speakers/images/Peerless833599.pdf",
-        "retrieved": "2026-12-24"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "36.2",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
         },
         "qms": {
           "value": "1.55"
@@ -53,6 +63,10 @@
           "value": "130",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
         "mms": {
           "value": "14.4",
           "unit": "g"
@@ -60,94 +74,9 @@
         "bl": {
           "value": "7.7",
           "unit": "Tm"
-        },
-        "re": {
-          "value": "6.3",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.2",
-          "unit": "mH"
         }
       },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Peerless",
-          "model": "165 WR 33 102 PPB 8 ohm"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "34.8",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.59"
-        },
-        "qes": {
-          "value": "0.36"
-        },
-        "qts": {
-          "value": "0.29"
-        },
-        "vas": {
-          "value": "32.2",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.3",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.2",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "7.7",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "15.4",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.4",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.12",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "130",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "6.5",
-        "USPL [dB]": "88.8",
-        "BL²/Re": "9.41"
-      },
-      "note": "Differs from the published values: Mms 15.4 against 14.4."
+      "note": "The source states no Xmax. Xmax here is (winding height 14 mm - gap height 6 mm) / 2."
     }
   ],
   "rejected": []

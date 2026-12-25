@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "hifi-wiki",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://hifi-wiki.com/index.php/Dynaudio_24_W-100",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -52,86 +54,13 @@
         "sd": {
           "value": "220",
           "unit": "cm2"
-        }
-      },
-      "note": "Reference wiki that names no source. It also states Bl 6.26 Tm, the value of the 30 W-100, which does not fit Qes 0.45. Left out."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Dynaudio",
-          "model": "24 W-100"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "30.4",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.64"
-        },
-        "qes": {
-          "value": "0.45"
-        },
-        "qts": {
-          "value": "0.35"
-        },
-        "vas": {
-          "value": "62",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.2",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.73",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "8.13",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "30",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.91",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.5",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "220",
-          "unit": "cm2"
         },
         "xmax": {
           "value": "4",
           "unit": "mm"
-        },
-        "pe": {
-          "value": "350",
-          "unit": "W"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "8",
-        "USPL [dB]": "89.7",
-        "BL²/Re": "12.71"
-      },
-      "note": "Differs from the published values: Fs 30.4 against 32."
+      "note": "Reference wiki that names no source. It also states Bl 6.26 Tm, the value of the 30 W-100, which does not fit Qes 0.45. Left out. The wiki states a diaphragm stroke of 8.0 mm without saying whether it is one way or peak to peak. Xmax here is half of it."
     }
   ],
   "rejected": []
