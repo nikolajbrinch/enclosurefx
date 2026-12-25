@@ -8,10 +8,63 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8a2ea428/pdfs/JBL%20670GTI_OM_031615.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "60.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.48",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.13",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.17"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "9.45",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132.7",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "17.94",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.56",
+          "unit": "Tm"
+        }
+      },
+      "note": "Woofer of the component system. The guide gives Xmax as 5.36 mm, but its coil height (17.27 mm) and gap height (6 mm) give 5.635 mm. It is left out."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

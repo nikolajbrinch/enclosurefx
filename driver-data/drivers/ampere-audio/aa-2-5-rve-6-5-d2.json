@@ -1,0 +1,65 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ampere Audio",
+  "model": "AA-2.5 RVE 6.5 D2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://store.soundsolutionsaudio.com/ampere-audio-2-5-rve-6-5-500w-rms-subwoofer/",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55.7",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.15"
+        },
+        "qes": {
+          "value": "0.49"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "2.3",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "100.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.9",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

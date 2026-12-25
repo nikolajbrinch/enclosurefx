@@ -8,10 +8,54 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://teamaudiovideo.com/audiocontrol-spike-series-12-single-4-ohm-subwoofer/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40.4239",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.5823"
+        },
+        "qes": {
+          "value": "0.8207"
+        },
+        "qts": {
+          "value": "0.7297"
+        },
+        "vas": {
+          "value": "27.4067",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "491",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "13.7286",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",

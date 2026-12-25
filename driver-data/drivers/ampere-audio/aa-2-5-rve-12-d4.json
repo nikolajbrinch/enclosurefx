@@ -1,0 +1,47 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ampere Audio",
+  "model": "AA-2.5 RVE 12 D4",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://ampereaudio.com/products/aa-2-5-rve-series",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.3",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.71"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "vas": {
+          "value": "33.5",
+          "unit": "l"
+        }
+      },
+      "note": "The page shows the sizes as columns without a heading in the text that could be read. The size is taken from the order of the columns."
+    }
+  ],
+  "rejected": []
+}

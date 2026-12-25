@@ -1,0 +1,61 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JL Audio",
+  "model": "12W0v3-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.customsounds.com/uploads/docs/6701ce5b41180ad749fd5ed190e4d4992bcde6b9.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28.43",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.280",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "10.709"
+        },
+        "qes": {
+          "value": "0.715"
+        },
+        "qts": {
+          "value": "0.670"
+        },
+        "vas": {
+          "value": "71.64",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "481",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11.4",
+          "unit": "mm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -5,13 +5,61 @@
   "model": "AA-2.5 RVE 15 D2",
   "aliases": [],
   "nominalImpedance": {
-    "value": "1",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://store.soundsolutionsaudio.com/products/ampere-audio-2-5-rve-15-800w-rms-subwoofer",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.89"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "99",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "273.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",

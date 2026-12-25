@@ -8,10 +8,67 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwb9ef7aa6/pdfs/SERIESIII_OM_EN.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.56",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.80",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.04",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.11"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "24.22",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346.36",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.00",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "188.72",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.54",
+          "unit": "Tm"
+        }
+      },
+      "note": "The impedance is selected with a switch."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

@@ -8,10 +8,41 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/745113/Infinity-Kappa-Series.html?page=10",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "re": {
+          "value": "4.30",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.18",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.47"
+        },
+        "sd": {
+          "value": "518.7",
+          "unit": "cm2"
+        }
+      },
+      "note": "The impedance is selected with a switch. Sd is converted from 80.40 square inches. Only the values listed here could be read."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

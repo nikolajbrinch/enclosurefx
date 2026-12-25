@@ -8,10 +8,47 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.infinityspeakers.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2b75aeba/pdfs/Specification%20Sheet-KAPPA%20PERFECT%20900%20(ENG).pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45.92",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.57",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.67"
+        },
+        "qes": {
+          "value": "0.76"
+        },
+        "vas": {
+          "value": "38.03",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "24.50",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",

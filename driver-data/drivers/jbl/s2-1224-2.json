@@ -8,10 +8,67 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://global.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwfe114280/pdfs/SERIESII_OM_EN.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.90",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.00",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.20",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.64"
+        },
+        "qes": {
+          "value": "0.59"
+        },
+        "qts": {
+          "value": "0.52"
+        },
+        "vas": {
+          "value": "61.20",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "522.80",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "155.10",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.30",
+          "unit": "Tm"
+        }
+      },
+      "note": "The impedance is selected with a switch. The manual gives Xmax as 10.25 mm, the file from GitHub 11.25 mm."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

@@ -8,10 +8,58 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://eliteautogear.com/products/spk-12s2",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37.3460",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.6",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.6824"
+        },
+        "qes": {
+          "value": "0.7362"
+        },
+        "qts": {
+          "value": "0.6718"
+        },
+        "vas": {
+          "value": "25.7006",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "491",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "237.7651",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.0117",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",

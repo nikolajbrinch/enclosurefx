@@ -6,11 +6,63 @@
   "aliases": [
     "Stadium GTO960C"
   ],
-  "nominalImpedance": null,
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "nominalImpedance": {
+    "value": "2.5",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://mm.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8a0a1272/pdfs/JBL_Stadium_Speaker_OM_Global.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50.77",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.30",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "9.21"
+        },
+        "qes": {
+          "value": "0.61"
+        },
+        "qts": {
+          "value": "0.57"
+        },
+        "vas": {
+          "value": "25.60",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "227.37",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "27.88",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.72",
+          "unit": "Tm"
+        }
+      },
+      "note": "Woofer of the component system."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

@@ -1,0 +1,47 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ampere Audio",
+  "model": "AA-2.5 RVE 10 D2",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://ampereaudio.com/products/aa-2-5-rve-series",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.14"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "21.9",
+          "unit": "l"
+        }
+      },
+      "note": "The page shows the sizes as columns without a heading in the text that could be read. The size is taken from the order of the columns."
+    }
+  ],
+  "rejected": []
+}

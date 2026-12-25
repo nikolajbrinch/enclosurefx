@@ -10,10 +10,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hifistudio.fi/fi/tuotteet/autolaitteet/autosubwooferit/cerwin-vega-vpro122d-subwoofer/847169019647",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.0",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "13.3"
+        },
+        "qes": {
+          "value": "0.60"
+        },
+        "qts": {
+          "value": "0.572"
+        },
+        "vas": {
+          "value": "42.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "490",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "18.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "217.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "Re is given as 2.0/2.0 ohm and is added for the coils in series."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

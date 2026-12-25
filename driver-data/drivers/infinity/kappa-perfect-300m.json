@@ -8,10 +8,50 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0635d69f/pdfs/Specification%20Sheet-KAPPA%20PERFECT%20300M%20(ENG).pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "170.36",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.64",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "7.28"
+        },
+        "qes": {
+          "value": "1.27"
+        },
+        "qts": {
+          "value": "1.08"
+        },
+        "vas": {
+          "value": "0.54",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "4.41",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",

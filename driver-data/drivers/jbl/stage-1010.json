@@ -10,10 +10,64 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "dealer"
+    "manufacturer"
   ],
-  "default": "winisd-github",
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf28fb674/pdfs/JBL_Stage_Subwoofer_810_OM%20(Multilingual).pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.92"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "41.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "366.44",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.15",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "83.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.4",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",

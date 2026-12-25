@@ -8,10 +8,50 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
   "default": "winisd-github",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://content.abt.com/documents/80475/PERFECT600-tech.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "59.43",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.54",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.65"
+        },
+        "qes": {
+          "value": "0.82"
+        },
+        "qts": {
+          "value": "0.70"
+        },
+        "vas": {
+          "value": "9.87",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "16.89",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",

@@ -1,0 +1,65 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Ampere Audio",
+  "model": "AA-2.5 RVE 15 D4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://store.soundsolutionsaudio.com/products/ampere-audio-2-5-rve-15-800w-rms-subwoofer",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.9",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.62"
+        },
+        "qes": {
+          "value": "0.56"
+        },
+        "qts": {
+          "value": "0.5"
+        },
+        "vas": {
+          "value": "96.9",
+          "unit": "l"
+        },
+        "mms": {
+          "value": "281.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.8",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
