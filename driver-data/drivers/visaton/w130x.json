@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Visaton",
+  "model": "W 130 X",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/speaker-visaton-w-130-x-4-4-ohm-5-83-inch.html",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.69",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.59"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "5.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "94.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "37",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.19",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
