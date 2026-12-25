@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "STW-350F188PR01-04",
+  "aliases": [
+    "STW-350F-188PR01-04"
+  ],
+  "nominalImpedance": {
+    "value": "12",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848864049885",
+      "url": "https://www.soundimports.eu/en/peerless-by-tymphany-stw-350f.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "type": "mpn",
+      "value": "T04-1A0150001",
+      "url": "https://en.toutlehautparleur.com/speaker-peerless-stw-350f188pr01-04-4-ohm-15-inch.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/speaker-peerless-stw-350f188pr01-04-4-ohm-15-inch.html",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "12",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "9.19",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "14.6"
+        },
+        "qes": {
+          "value": "0.47"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "90.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "775",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "22.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "561",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "43.3",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Several versions of the data are published. Tymphany gives Fs 23 Hz for a coil pair of 6 + 6 ohm. Other dealers give Fs 25.3 Hz and Qts 0.48."
+}

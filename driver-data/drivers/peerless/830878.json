@@ -1,0 +1,53 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "830878",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/pdf/peerlesscatalog.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10"
+        },
+        "vas": {
+          "value": "3.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "50.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "38.5",
+          "unit": "g"
+        }
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Passive radiator."
+}

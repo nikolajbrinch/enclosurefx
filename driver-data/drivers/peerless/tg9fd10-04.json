@@ -1,0 +1,72 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "TG9FD10-04",
+  "aliases": [
+    "TG9FD-10-04"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/pdf/peerlesscatalog.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "113",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.07",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.0"
+        },
+        "qes": {
+          "value": "1.14"
+        },
+        "qts": {
+          "value": "0.83"
+        },
+        "vas": {
+          "value": "1.29",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "2.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.83",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "The catalogue gives Sd as 6.8 cm2, which cannot be right for a driver of this size. It is left out."
+    }
+  ],
+  "rejected": []
+}

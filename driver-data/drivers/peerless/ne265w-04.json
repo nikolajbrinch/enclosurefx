@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Peerless",
+  "model": "NE265W-04",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/pdf/peerlesscatalog.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.40",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "13.8"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "72.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "330.1",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.05",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "98.21",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.74",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
