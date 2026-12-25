@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Scan-Speak",
+  "model": "30W/4558T06",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/scan-speak-30w4558t06.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "17",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.83",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.01"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "197",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "466",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "14",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "135",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives Xmax as 28 mm, which is taken as the peak-to-peak value and halved."
+    }
+  ],
+  "rejected": []
+}

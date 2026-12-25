@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Eton",
+  "model": "12-612/C8/62 RP",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/eton-12-612-c8-62-rp.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.60",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.16"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "134",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "515",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.5",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "15.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "The mass is given as Mmd (78 g), without the air load, and is left out."
+    }
+  ],
+  "rejected": []
+}

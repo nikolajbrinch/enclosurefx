@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "12LF400-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848791009709",
+      "url": "https://www.soundimports.eu/en/dayton-audio-12lf400-8.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/dayton-audio-12lf400-8.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.47",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.19"
+        },
+        "qes": {
+          "value": "0.22"
+        },
+        "qts": {
+          "value": "0.21"
+        },
+        "vas": {
+          "value": "147.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "533",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "88.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives Xmax as both 9.55 and 9.25 mm. The latter fits the displacement volume and is used."
+    }
+  ],
+  "rejected": []
+}

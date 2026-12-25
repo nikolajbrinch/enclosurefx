@@ -1,0 +1,72 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "W22NY003",
+  "aliases": [
+    "E0097-08"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/seas-w22ny003.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.13",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.66"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "164",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "220",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "23.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives Xmax as 34 mm without saying how it is measured. It is left out."
+    }
+  ],
+  "rejected": []
+}
