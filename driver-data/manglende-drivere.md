@@ -6,34 +6,35 @@ Sidst opdateret 2026-12-25.
 
 ## SoundImports
 
-Læst: side 9-30 af omkring 60 på https://www.soundimports.eu/en/audio-components/woofers/
+Læst: side 9-31 af omkring 60 på https://www.soundimports.eu/en/audio-components/woofers/
 
 | Mærke | Mangler |
 |---|---|
 | Accuton | AS190-4-251 |
 | Beyma | 3FR30V2 |
+| Bliesma | M74B-6 |
 | CSS | W5-06 |
-| Dayton Audio | DMA80-4, CFC100-4, DML25-4, E150MR-4 (siden åbner ikke), RC180-55, slaveenhederne CE70PR-4, DMA80-PR, DMA105-PR, E150HE-PR, E180HE-PR, ND105-PR og ND140-PR |
-| Dynavox | 206158, 206160 (forhandleren viser ikke værdierne), 206157 |
-| FaitalPRO | 2FE24-4, 3FE25-16, 4FE35-4, 5HX220 |
-| GRS | 4SMP-4, 5SBM-8, 6AS-4 |
-| HiVi | D10.8 |
-| Markaudio | CHN-50P (siden hos SoundImports åbner ikke), Alpair-7MS Grey, CHN-719, MA200-P Mica |
-| Monacor | SPM-200X/4, SPX-30M |
-| Morel | Integra 524, UW1058 |
-| Peerless | GBS-115N25AL01-04, NE265W-08, PMT-2040N1625AL01-04, SDS-135F25CP02-04 |
+| Dayton Audio | 15LF500-8, DML25-4, E150MR-4 (siden åbner ikke), MB620-8, RC180-55, slaveenhederne CE70PR-4, E150HE-PR, E180HE-PR og SS8-PR |
+| Dynavox | 206157, 206158, 206160 (forhandleren viser ikke værdierne) |
+| FaitalPRO | 2FE24-4, 3FE25-16, 4FE35-4 (siden åbner ikke), 5FE120-4 |
+| Fountek | FR58EX |
+| GRS | 10SFPC-B, 4SMP-4, 5SBM-8 (lukket mellemtone, forhandleren viser ikke værdierne) |
+| HiVi | D10.8 (forhandleren viser ikke Q-værdierne) |
+| Markaudio | CHN-50P (siden hos SoundImports åbner ikke) |
+| Monacor | SPM-200X/4 |
+| Morel | Integra 524, TiCW954Ft, UW1058 (Fs, masse og eftergivelighed hos forhandleren modsiger hinanden) |
+| Peerless | GBS-115N25AL01-04, NE265W-08, PMT-2040N1625AL01-04, SDS-135F25CP02-04, PLS-P830984 |
 | PRV Audio | 6CX380-4 Slim |
-| Purifi | PTT8.0X08-NAB-01, PTT6.5X08-NFA-06 |
 | Radian | 6CRN38LT6 |
-| Redcatt | omkring 10 modeller, 101FHWX4 |
+| Redcatt | omkring 10 modeller |
 | RS Speakers | W 140.38, slaveenheden Passivo 6,5x10 |
-| SB Acoustics | SB15BAC30-8-COAX, SB20PFC30-4, SB23CACS45-4, SB65WBAC25-4 |
+| SB Acoustics | SB15BAC30-8-COAX, SB20PFC30-4, SB23CACS45-4, SB65WBAC25-4, SB12PFC25-8 |
 | SB Audience | ROSSO-6C200D (se `manglende-opslag.md`) |
 | Scan-Speak | 11M/4631G05, 18W/4545-03 (forhandleren bruger værdierne fra 18W/4545-00) |
 | SEAS | C16NX001/F, C16NX001/X, Exotic W8 X2-08, L26ROY3 |
 | Sure Electronics | AA-SP15116 |
 | Tang Band | T3-2190S, W3-315E, T0-2008S, T1-2121SD (forhandleren viser ikke værdierne) |
-| Visaton | B 80, B 100, FR 58 (forhandleren viser ikke værdierne), FRS 5 |
+| Visaton | B 80, B 100, FR 58 (forhandleren viser ikke værdierne), FRS 5, W 100 X |
 | Volt | CX165, VM527 |
 | Wavecor | FR070WA03 |
 
