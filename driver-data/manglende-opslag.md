@@ -64,3 +64,11 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 **Hvorfor:** tabellerne er koblet til modellerne via rækkefølge og Qms. Et skærmbillede af siden med tabellerne kan bekræfte det.
 
 - http://narbi.free.fr/manuels/HP%20-%20SUB/Focal/Polyglass%20V2/Ancienne%20ligne%20Polyglass/Sub%20HVK%20-%20315%20ko.pdf
+
+## Nye drivere
+
+### SB Audience ROSSO-6C200D
+
+**Hvorfor:** driveren mangler i basen. Databladet kunne ikke læses, og forhandlerens værdier er ikke entydige (4 eller 8 ohm).
+
+- https://www.sbaudience.com/index.php/download_file/-/view/3618/
