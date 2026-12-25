@@ -44,10 +44,11 @@ Fundet ved søgning 2026-12-25, men ikke lagt ind endnu:
 
 | Mærke | Mangler |
 |---|---|
-| Fane | Colossus 18-1500 og AXA 15B-300 (datablade hos toutlehautparleur.com: `COL_18-1500-8.pdf` og `AX_15-300B-8.pdf`) |
+| Fane | Studio 5FRK (datablad hos Thomann: https://images.static-thomann.de/pics/atg/atgdata/document/specs/315245.pdf), Colossus 18-1500 og AXA 15B-300 (datablade hos toutlehautparleur.com: `COL_18-1500-8.pdf` og `AX_15-300B-8.pdf`) |
 | Sica | datablade uden modelnavn i søgningen: Z004950, Z005061, Z006781, Z007931, Z007942 og Z007996 på sica.it, Z008364 hos toutlehautparleur.com. Navnet skal slås op først |
 | Audax | HM100Z10 (næsten ens med HM100Z0, som har modstridende værdier) |
 | Precision Devices | de øvrige udgåede modeller på https://www.precision-devices.com/products/archived-products/ |
+| PHL | 1752NdU og de øvrige datablade på phlaudio.com (`<model>_SpecSheet.pdf`) |
 | Ciare | de øvrige modeller på http://oem.ciare.com/ |
 
 ## Audiophonics

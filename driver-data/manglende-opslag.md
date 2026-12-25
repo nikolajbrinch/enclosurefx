@@ -7,6 +7,14 @@ Sidst opdateret 2026-12-25.
 
 ## Størst udbytte først
 
+### Vilkår for VituixCAD- og WinISD-samlingerne
+
+**Hvorfor:** 3.423 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+
+- VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
+  producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
+- WinISD kaldes freeware på http://www.linearteam.org/, uden vilkår for samlingen. Se efter en licenstekst i installationen, eller spørg Linearteam.
+
 ### selfmadehifi.de: TSP.ZIP må ikke bruges uden tilladelse
 
 Pakken er modtaget, men intet fra den er lagt i basen. Den medfølgende tekst forbyder automatisk import og konvertering til andre formater
