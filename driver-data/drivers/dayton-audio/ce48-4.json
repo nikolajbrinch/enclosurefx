@@ -1,0 +1,65 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "CE48-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/285-163--dayton-audio-ce48-4-specification-sheet.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "151",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.37",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.03"
+        },
+        "qes": {
+          "value": "1.04"
+        },
+        "qts": {
+          "value": "0.95"
+        },
+        "vas": {
+          "value": "0.068",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "9.1",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "1.9",
+          "unit": "g"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
