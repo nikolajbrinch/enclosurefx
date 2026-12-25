@@ -76,6 +76,13 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873, HDS-P835022 og 
 
 - https://daytonaudio.com/product/1415/es180tia-8-7-esoteric-series-woofer-8-ohm (ES180TiA-8)
 
+### Rockford Fosgate PCH: 4 drivere i 2 datablade
+
+**Hvorfor:** producentens datablade fra 1992 er scannede billeder, som jeg ikke kan læse. Jeg mangler alle værdier.
+
+- PCH-104 og PCH-108: http://www.rockfordfosgate.com/rftech/library/1992/5_subwoofers/pch-104_108-ts.pdf
+- PCH-124 og PCH-128: http://www.rockfordfosgate.com/rftech/library/1992/5_subwoofers/pch-124_128-ts.pdf
+
 ### Selenium hos Lautsprechershop: 7 datablade
 
 **Hvorfor:** jeg mangler kun Xmax. Siden svarer ikke på mine hentninger eller afviser dem, men linkene står på dealerens egen side. Hent
@@ -117,7 +124,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 1.062 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 1.048 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -160,7 +167,7 @@ der ligger flere filer til 10-18 tommer i samme tråd.
 - http://www.beyma.de/fileadmin/seiten/download/pdf/Oldies/15GT200.pdf
 - https://www.beyma.de/fileadmin/seiten/download/pdf/Oldies/18_GT200.pdf
 
-### Audiobahn: op til 26 drivere
+### Audiobahn: op til 22 drivere
 
 **Hvorfor:** driverne er ubekræftede, og manualerne er den eneste kendte kilde.
 
@@ -171,12 +178,11 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 | https://www.manualslib.com/manual/211658/Audiobahn-Awis-12.html?page=8 | AWIS-12, AWIS-15, AWISD-12, AWISD-15 |
 | https://www.manualslib.com/manual/211678/Audiobahn-Aw101t.html?page=8 | AW101T, AW121T, AW151T |
 | https://www.manualslib.com/manual/211655/Audiobahn-Aw102t.html?page=8 | AW102T, AW122T, AW152T |
-| https://www.manualslib.com/manual/211680/Audiobahn-Aw1251t.html | AW831T, AW1051T, AW1251T |
 | https://www.manualslib.com/manual/211660/Audiobahn-Awp310t.html?page=8 | AWP310T, AWP312T |
-| https://www.manualslib.com/manual/211716/Audiobahn-Awc10t.html?page=8 | AWC10T, AWC12T |
-| https://www.manualslib.com/manual/211713/Audiobahn-Aw1006t.html | AW1006T, måske AW1206T og AW1506T |
-| https://www.manualslib.com/manual/211675/Audiobahn-Aw1008t.html | AW1008T, måske AW1208T og AW1508T |
-| https://www.manualslib.com/manual/211715/Audiobahn-Aw100t.html | AW100T, måske AW120T og AW150T |
+| https://www.manualslib.com/manual/211716/Audiobahn-Awc10t.html?page=8 | AWC10T |
+| https://www.manualslib.com/manual/211675/Audiobahn-Aw1008t.html | AW1008T, måske AW1208T |
+| https://www.manualslib.com/manual/211715/Audiobahn-Aw100t.html | AW100T, måske AW150T |
+| https://www.manualslib.com/manual/674096/Audiobahn-Awt10x.html?page=8 | AWT10X, AWT12X, AWT15X, AWT18X, AWT34X (kun Sd mangler) |
 
 ### Eminence: en del af de 33, der mangler
 
