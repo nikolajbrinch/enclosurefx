@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Beyma",
+  "model": "18QLEX1600Fe",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/beyma/18QLEX1600FE-8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.9",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.5"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "195",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1255",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "323",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "36.4",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

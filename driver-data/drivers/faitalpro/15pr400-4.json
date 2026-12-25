@@ -1,0 +1,61 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "FaitalPRO",
+  "model": "15PR400-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/en/products/LF_Loudspeakers/product_details/datasheet.php?id=101060101",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.0"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "248.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "857",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.75",
+          "unit": "mm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

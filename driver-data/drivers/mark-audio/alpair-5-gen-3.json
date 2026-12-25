@@ -4,7 +4,8 @@
   "manufacturer": "Markaudio",
   "model": "Alpair 5 Gen. 3",
   "aliases": [
-    "Alpair 5 Grey"
+    "Alpair 5 Grey",
+    "Alpair 5 Gold"
   ],
   "nominalImpedance": {
     "value": "4",
@@ -14,8 +15,60 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "dealer",
+  "default": "dealer-gold",
   "datasets": [
+    {
+      "id": "dealer-gold",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/markaudio-alpair-5-gold.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "94.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.039",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.3"
+        },
+        "qts": {
+          "value": "0.5"
+        },
+        "vas": {
+          "value": "1.78",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "28",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "1.93",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page describes the version with a gold cone. The values agree with the grey one."
+    },
     {
       "id": "dealer",
       "kind": "dealer",

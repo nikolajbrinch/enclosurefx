@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SB Acoustics",
+  "model": "SATORI MW19PNW-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://sbacoustics.com/wp-content/uploads/2024/10/7.5in-SATORI-MW19PNW-4.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.14",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.53"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "61",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "158",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "17.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "The data sheet gives the linear travel as 13.6 mm peak to peak. Older data sheets and dealers give Fs 32 Hz and Vas 78 l."
+    }
+  ],
+  "rejected": []
+}

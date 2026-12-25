@@ -1,0 +1,79 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "CE53N-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848791009341",
+      "url": "https://www.soundimports.eu/en/dayton-audio-ce53n-4.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/dayton-audio-ce53n-4.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "132",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.47",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.13",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.22"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "0.15",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "11.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "1.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.44",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives Qts as 1, which does not fit Qms and Qes. It is left out."
+    }
+  ],
+  "rejected": []
+}

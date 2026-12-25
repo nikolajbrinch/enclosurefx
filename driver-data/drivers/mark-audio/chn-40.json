@@ -1,0 +1,52 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Markaudio",
+  "model": "CHN-40",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/markaudio-chn-40.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "97.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "qts": {
+          "value": "0.64"
+        },
+        "vas": {
+          "value": "1.15",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        }
+      },
+      "note": "The values for Sd, moving mass and Bl on the page are obviously wrong and are left out."
+    }
+  ],
+  "rejected": []
+}
