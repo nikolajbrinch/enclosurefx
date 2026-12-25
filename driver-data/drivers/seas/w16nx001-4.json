@@ -1,0 +1,84 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "W16NX001-4",
+  "aliases": [
+    "E0049-04",
+    "E0049-04S"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "E0049-04",
+      "url": "https://www.seas.no/images/stories/excel/pdfdataheet/e0049-04_w16nx001_datasheet.pdf",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/images/stories/excel/pdfdataheet/e0049-04_w16nx001_datasheet.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.25",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.66"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "15",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "94",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "14.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.3",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

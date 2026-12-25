@@ -1,0 +1,83 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "FEA18RCZ",
+  "aliases": [
+    "H1794-08"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "H1794-08",
+      "url": "https://seas.no/images/stories/prestige/pdfdatasheet/FEA18RCZ-H1794-08_Datasheet.pdf",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://seas.no/images/stories/prestige/pdfdatasheet/FEA18RCZ-H1794-08_Datasheet.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.49",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.29"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "31",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "136",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "12.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.6",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
