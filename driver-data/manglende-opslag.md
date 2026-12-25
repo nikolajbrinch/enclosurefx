@@ -72,3 +72,10 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 **Hvorfor:** driveren mangler i basen. Databladet kunne ikke læses, og forhandlerens værdier er ikke entydige (4 eller 8 ohm).
 
 - https://www.sbaudience.com/index.php/download_file/-/view/3618/
+
+### Axiomedia: Tang Band, side 2-6
+
+**Hvorfor:** 37 Tang Band-drivere er ubekræftede, og hver driver har en side med værdier. Listen kan kun bladres i en browser. Kopiér
+teksten eller gem siderne, så jeg får modelnavne og links. Derefter kan jeg selv læse de enkelte drivere.
+
+- https://www.axiomedia.it/en/brand/4/tb-speaker?page=2 (og `page=3` til `page=6`)

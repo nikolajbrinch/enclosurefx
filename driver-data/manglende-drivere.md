@@ -6,28 +6,30 @@ Sidst opdateret 2026-12-25.
 
 ## SoundImports
 
-Læst: side 9-14, 16 og 17 af omkring 60 på https://www.soundimports.eu/en/audio-components/woofers/
+Læst: side 9-18 af omkring 60 på https://www.soundimports.eu/en/audio-components/woofers/
 
 | Mærke | Mangler |
 |---|---|
 | Accuton | AS190-4-251 |
-| Dayton Audio | DMA70-4, DMA80-8, MX5-22, ND91-8, PC83-8, RC180-55, RS100P-4, RS52AN-8, GF180-4, slaveenhederne E150HE-PR, DS175-PR, ND105-PR og ND90-PR |
-| FaitalPRO | 3FE22-4F, 3FE25-4F, 4FE32-4F, 4FE32-8F, 10RS430-8P |
+| Beyma | 3FR30V2 |
+| Dayton Audio | DC130A-8, DMA70-4, MX5-22, ND90-4, PS220-8, RC180-55, RS100P-4, RS75-8, slaveenhederne CE70PR-4, DMA105-PR, DS175-PR, DS215-PR, E150HE-PR, E180HE-PR, ND90-PR, ND105-PR og ND140-PR |
+| FaitalPRO | 2FE22-8, 2FE24-4, 2FE24-8, 3FE22-8, 3FE25-8, 3FE25-16, 3FE26-8, 4FE32-8, 4FE32-16, 10RS430-8P |
+| HiVi | M8N-1B |
 | Markaudio | CHBW-70, CHN-50P |
-| Monacor | SPM-200X/4 |
+| Monacor | SPH-170C, SPH-174KE, SPM-116/8, SPM-200X/4, SPX-200WP |
 | Morel | Integra 524 |
 | Peerless | GBS-115N25AL01-04, NE265W-08, PLS-P830985, SDS-135F25CP02-04 |
 | Purifi | PTT10.0X04-NAB-01 |
 | Radian | 6CRN38LT6 |
 | Redcatt | omkring 10 modeller |
 | RS Speakers | W 140.38 |
-| SB Acoustics | SB15BAC30-8-COAX, SB20PFC30-4, SB23CACS45-4 |
+| SB Acoustics | SB15BAC30-8-COAX, SB20PFC30-4, SB23CACS45-4, SB65WBAC25-4 |
 | SB Audience | ROSSO-6C200D (se `manglende-opslag.md`) |
 | Scan-Speak | 11M/4631G05 |
-| SEAS | C16NX001/F, C16NX001/X, Exotic W8 X2-08, FEA18RCZ, L22ROY2, L26ROY3, W16NX001-4, W18NX003 |
-| Tang Band | T3-2190S |
+| SEAS | C16NX001/F, C16NX001/X, Exotic W8 X2-08, L22ROY2, L26ROY3 |
+| Tang Band | T3-2190S, W3-315E |
 | Visaton | B 80, B 100 |
-| Volt | CX165 |
+| Volt | CX165, VM527 |
 | Wavecor | FR070WA03 |
 
 ## Audiophonics
@@ -37,5 +39,9 @@ Dayton Audio, Monacor, Supravox, Tang Band, Atohm og Fountek.
 
 ## Axiomedia
 
-Ikke læst endnu: https://www.axiomedia.it/en/ (italiensk forhandler). Interessante mærker: Beyma, Faital, Tang Band
-(https://www.axiomedia.it/en/brand/4/tb-speaker), Morel, Scan-Speak og DS18. Tang Band først, fordi 37 af basens er ubekræftede.
+Italiensk forhandler: https://www.axiomedia.it/en/. Hver driver har sin egen side med Thiele-Small-værdier, så siden kan bruges som kilde.
+Kun første side af hver kategori kan læses automatisk. Side 2 og frem kræver en browser.
+
+- Læst: første side af full range (20 af 116) og Tang Band (20 af 102, mest diskanter).
+- Tang Band: https://www.axiomedia.it/en/brand/4/tb-speaker
+- Resten af kategorierne er ikke læst.
