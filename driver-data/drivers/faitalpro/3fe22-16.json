@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "FaitalPRO",
+  "model": "3FE22-16",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "16",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/en/products/LF_Loudspeakers/product_details/index.php?id=401000102",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "110",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "12.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.6"
+        },
+        "qes": {
+          "value": "0.64"
+        },
+        "qts": {
+          "value": "0.56"
+        },
+        "vas": {
+          "value": "1.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "33",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.83",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.5",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

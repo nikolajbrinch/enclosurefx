@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "FaitalPRO",
+  "model": "3FE25-4",
+  "aliases": [
+    "3FE25-4F"
+  ],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/en/products/LF_Loudspeakers/product_details/index.php?id=401000151",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "110",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.04",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.9"
+        },
+        "qes": {
+          "value": "0.60"
+        },
+        "qts": {
+          "value": "0.52"
+        },
+        "vas": {
+          "value": "1.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "33",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.73",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
