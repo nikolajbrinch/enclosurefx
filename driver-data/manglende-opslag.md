@@ -196,3 +196,20 @@ teksten eller gem siderne, så jeg får modelnavne og links. Derefter kan jeg se
 - Celestions samlede katalog for 2024 (`Pro_Speaker_Catalogue_2024.pdf`) er læst. Det dækker næsten alle aktuelle modeller. TF0512HE og TF1830 står ikke i det.
 - Eminence, retro- og PA-serien fra 2020 (`soundhouse.co.jp`) er læst. Guitarmodellerne RetroGT og RetroSE er ikke lagt ind, fordi 8 og 16 ohm står med samme Bl.
 - Eminences datablade ligger hos toutlehautparleur.com og lautsprechershop.de under `eminence_<model>.pdf`.
+
+## Samlede kataloger
+
+Læst og brugt:
+
+- B&C 2023 (`B&C_2023Catalogue.pdf`), tegn 0-300000 af 333341
+- Sica 2017 (`catalog_sica_2017.pdf`)
+- JBL, liste med T/S-værdier hos Harman (`harman.helpjuice.com`). Rækker, der er forskudt i kilden, er sprunget over.
+- Fane Sovereign, 15 modeller (`fane_sovereign_6-100_1_13377.pdf`)
+- Eighteen Sound 2014, de første neodymmodeller (`18sound_GeneralCatalogue_2014_LOW.pdf`). Resten har ulæselige tal.
+
+Fundet, men ikke til at læse automatisk:
+
+- Visaton 2019/2020 (`mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7466/4750.PDF`). Søgningen viser kataloget, men adressen giver et andet dokument.
+- Eminence, hele kataloget (`bekafun.com`). Teksten mangler tallene.
+- SB Acoustics hos Wagner (`SB-Acoustics-Catalogue.pdf`). Har kun Fs, Re, Q og Vas.
+- Fostex 2010, 2014 og 2024. Har kun Fs, Qts og masse.

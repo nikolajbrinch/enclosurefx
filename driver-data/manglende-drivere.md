@@ -32,7 +32,6 @@ Læst: side 9-38 af omkring 60 på https://www.soundimports.eu/en/audio-componen
 | SB Audience | ROSSO-6C200D (se `manglende-opslag.md`) |
 | Scan-Speak | 16W/4434G00, 16W/4538G05, 11M/4631G05, 18W/4545-03 (forhandleren bruger værdierne fra 18W/4545-00) |
 | SEAS | M64F001 (dome), C16NX001/F, C16NX001/X, Exotic W8 X2-08, L26ROY3, RW220 (L0022-04S), RM120 (L0021-04S), FL8RCND/S |
-| Sica | 10 C 2 CP |
 | Sure Electronics | AA-SP15116 |
 | Tang Band | T3-2190S, W3-315E, T0-2008S, T1-2121SD (forhandleren viser ikke værdierne), T1-1931S (lukket modul, databladet har kun Fs) |
 | Visaton | W 100 X (dobbelt svingspole, forhandlerens tal er tvetydige), FR 8 WP og FR 131.30 (producenten oplyser ikke T/S-værdier), FR 8, FR 13 (fundet på visaton.de) |
@@ -82,8 +81,7 @@ Kun første side af hver kategori kan læses automatisk. Side 2 og frem kræver 
 
 - Læst: første side af midwoofers, woofers, subwoofers, coaxials og passive radiators. Side 2 ligger på `?page=2`.
 - Beyma mangler: 12CMV3, 15LEX1200ND, 15LEX1600FE-4, 5CX200ND/N
-- FaitalPRO mangler: 10FE400 (4 ohm), 12FE300 (4 ohm), 12HX240, 12HX500, 15HX500, 8HX200. For de fire HX-modeller findes producentens datablad, men tabellen kan ikke læses automatisk.
-- FaitalPRO, impedanser der mangler: 10FH500 (4), 10FH520 (16), 10PR300 (4 og 16), 10PR310 (4 og 16), 12FH500 (4), 15HP1030 (4), 15HP1060 (4), 15XL1400 (4), 18FH500 (4). Databladene ligger på `faitalpro.com/products/files/<model>/<impedans>/<model>_datasheet_<impedans>.pdf`
+- FaitalPRO mangler: 12FE300 (4 ohm), 12HX240, 12HX500, 15HX500, 8HX200, 15HP1030 (4 ohm), 15HP1060 (4 ohm). Producentens datablad findes for dem alle, men tabellen kan ikke læses automatisk.
 - Slaveenheder mangler: Scan-Speak 26W/0-00-00, RS Speakers PR6X10, SB Acoustics SB12PAC-00, SB12PFC-00, SB16PFC-00, SB23MFCL-00 og SB29RNX-00
 - Læst: første side af full range (20 af 116) og Tang Band (20 af 102, mest diskanter).
 - Tang Band: https://www.axiomedia.it/en/brand/4/tb-speaker
