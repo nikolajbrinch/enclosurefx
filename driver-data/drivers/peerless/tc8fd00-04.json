@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Peerless",
+  "model": "TC8FD00-04",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/peerless_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "125",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.29",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.03",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.7"
+        },
+        "qes": {
+          "value": "1.23"
+        },
+        "qts": {
+          "value": "0.92"
+        },
+        "vas": {
+          "value": "0.99",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "33.2",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "2.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.32",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "2.4",
+          "unit": "mm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

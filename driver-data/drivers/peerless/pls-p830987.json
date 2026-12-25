@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Peerless",
+  "model": "PLS-P830987",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/peerless_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "108",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.15",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.05",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.19"
+        },
+        "qes": {
+          "value": "1.14"
+        },
+        "qts": {
+          "value": "0.96"
+        },
+        "vas": {
+          "value": "1.03",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "28.8",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "2.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "2.1",
+          "unit": "mm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

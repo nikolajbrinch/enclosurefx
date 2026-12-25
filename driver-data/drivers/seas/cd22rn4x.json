@@ -13,9 +13,10 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer"
+    "manufacturer",
+    "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -54,6 +55,60 @@
         }
       },
       "note": "The datasheet states the linear coil travel peak to peak (14 mm). Xmax here is half of that."
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/seas_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.47",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.28"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "108",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "230",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "41.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.4",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        }
+      }
     },
     {
       "id": "vituixcad",

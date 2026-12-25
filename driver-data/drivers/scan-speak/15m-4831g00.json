@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Scan-Speak",
+  "model": "15M/4831G00",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/scanspeak_alt.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.17",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.8"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "24",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "95",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "11",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

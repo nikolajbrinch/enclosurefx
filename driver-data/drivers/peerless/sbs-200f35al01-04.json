@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Peerless",
+  "model": "SBS-200F35AL01-04",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/peerless_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "44",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.97",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.96",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.38"
+        },
+        "qes": {
+          "value": "0.78"
+        },
+        "qts": {
+          "value": "0.7"
+        },
+        "vas": {
+          "value": "11.78",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "213.8",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "70.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "9.1",
+          "unit": "mm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

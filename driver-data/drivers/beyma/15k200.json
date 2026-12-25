@@ -15,7 +15,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "winisd",
+  "default": "dealer-table",
   "datasets": [
     {
       "id": "dealer",
@@ -52,6 +52,52 @@
         }
       },
       "note": "Only the values listed here were read from the page."
+    },
+    {
+      "id": "dealer-table",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pa/beyma_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.01"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "345",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "880",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        }
+      }
     },
     {
       "id": "vituixcad",

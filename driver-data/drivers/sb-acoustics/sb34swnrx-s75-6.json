@@ -11,9 +11,10 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer"
+    "manufacturer",
+    "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -52,6 +53,60 @@
         }
       },
       "note": "The page states the linear coil travel peak to peak (22 mm). Xmax here is half of that."
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/sbacoustics_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "164",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "508",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "154",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.4",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "11",
+          "unit": "mm"
+        }
+      }
     },
     {
       "id": "vituixcad",

@@ -11,9 +11,10 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer"
+    "manufacturer",
+    "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -54,6 +55,60 @@
         "mms": {
           "value": "31.2",
           "unit": "g"
+        }
+      }
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/sbacoustics_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.37",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.54"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "93.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "216",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "31.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.9",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
         }
       }
     },

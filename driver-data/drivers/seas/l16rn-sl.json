@@ -13,9 +13,10 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer"
+    "manufacturer",
+    "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -41,6 +42,60 @@
         }
       },
       "note": "Product overview; states only these values."
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/seas_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.64",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.48"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "19",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "104",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "14.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.1",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        }
+      }
     },
     {
       "id": "vituixcad",

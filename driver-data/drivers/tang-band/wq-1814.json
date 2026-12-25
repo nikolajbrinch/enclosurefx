@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Tang Band",
+  "model": "WQ-1814",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/tangband_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.181",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.19"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "61.04",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "500",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "129.72",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.23",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

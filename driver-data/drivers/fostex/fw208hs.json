@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Fostex",
+  "model": "FW208HS",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/fostex_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.427",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "12.927"
+        },
+        "qes": {
+          "value": "0.427"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "42.69",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "206",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "37",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.565",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

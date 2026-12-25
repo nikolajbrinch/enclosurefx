@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Tang Band",
+  "model": "W4-1757",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "6",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/tangband_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "75",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.019",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.55"
+        },
+        "qes": {
+          "value": "0.65"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "4.19",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "57",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "4.99",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.51",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

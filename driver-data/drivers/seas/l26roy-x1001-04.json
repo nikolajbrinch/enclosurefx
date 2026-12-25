@@ -15,7 +15,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "winisd-github",
+  "default": "dealer-table",
   "datasets": [
     {
       "id": "dealer",
@@ -40,6 +40,60 @@
         }
       },
       "note": "Only the values listed here were read from the page. SEAS lists the L26ROY with the number XM001-04 at Fs 26 Hz, Vas 50 l and Qts 0.42."
+    },
+    {
+      "id": "dealer-table",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/seas_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.73",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.60"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "56",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "342",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "118",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "14",
+          "unit": "mm"
+        }
+      }
     },
     {
       "id": "winisd-github",

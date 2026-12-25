@@ -11,9 +11,10 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "dealer-datasheet"
+    "dealer-datasheet",
+    "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "datasheet",
@@ -29,6 +30,60 @@
         "re": {
           "value": "6.32",
           "unit": "ohm"
+        },
+        "xmax": {
+          "value": "7.7",
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/peerless_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.32",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.21",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.84"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "50.16",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "227",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "35.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.52",
+          "unit": "Tm"
         },
         "xmax": {
           "value": "7.7",

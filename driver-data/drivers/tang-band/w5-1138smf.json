@@ -19,9 +19,10 @@
   ],
   "status": "verified",
   "verifiedBy": [
-    "manufacturer"
+    "manufacturer",
+    "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -73,6 +74,60 @@
         }
       },
       "note": "Only the values listed here were read from the page."
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/tangband_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.34",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.56"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "qts": {
+          "value": "0.49"
+        },
+        "vas": {
+          "value": "4.85",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "94",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "28.81",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.17",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "9.25",
+          "unit": "mm"
+        }
+      }
     },
     {
       "id": "vituixcad",

@@ -11,9 +11,10 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "archived-datasheet"
+    "archived-datasheet",
+    "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "datasheet",
@@ -54,6 +55,52 @@
         "mms": {
           "value": "1.66",
           "unit": "g"
+        }
+      }
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/fostex_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "200",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.56"
+        },
+        "qes": {
+          "value": "1.03"
+        },
+        "qts": {
+          "value": "0.84"
+        },
+        "vas": {
+          "value": "1.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "58.1",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "1.66",
+          "unit": "g"
+        },
+        "xmax": {
+          "value": "0.5",
+          "unit": "mm"
         }
       }
     },

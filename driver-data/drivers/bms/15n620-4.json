@@ -1,0 +1,70 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "BMS",
+  "model": "15N620-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pa/bms_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.9",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.05"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "144.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "880",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "117",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.06",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

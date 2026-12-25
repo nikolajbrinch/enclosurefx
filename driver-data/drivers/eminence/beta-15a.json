@@ -16,9 +16,10 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "manufacturer"
+    "manufacturer",
+    "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -67,6 +68,60 @@
         "bl": {
           "value": "11.5",
           "unit": "Tm"
+        }
+      }
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pa/eminence_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.32",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.1"
+        },
+        "qes": {
+          "value": "0.63"
+        },
+        "qts": {
+          "value": "0.58"
+        },
+        "vas": {
+          "value": "334.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "823.7",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "60",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.5",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
         }
       }
     },

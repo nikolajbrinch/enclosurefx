@@ -13,7 +13,7 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "vituixcad",
+  "default": "dealer-table",
   "datasets": [
     {
       "id": "dealer",
@@ -58,6 +58,60 @@
         "bl": {
           "value": "5.53",
           "unit": "Tm"
+        }
+      }
+    },
+    {
+      "id": "dealer-table",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/tangband_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "60",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.023",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.8"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "11.69",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "94",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "5.99",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.53",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
         }
       }
     },

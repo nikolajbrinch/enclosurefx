@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Scan-Speak",
+  "model": "12M/4631G05",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/hifi/scanspeak_alt.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "75",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.22",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.57"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "2.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "49",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "6.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.3",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

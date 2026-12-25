@@ -13,9 +13,10 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "dealer-datasheet"
+    "dealer-datasheet",
+    "dealer"
   ],
-  "default": "matt",
+  "default": "dealer",
   "datasets": [
     {
       "id": "datasheet",
@@ -67,6 +68,60 @@
         }
       },
       "note": "The catalogue lists a Re of 6.6 ohm, which contradicts the other values, so it is left out."
+    },
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/peerless_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.63",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.4"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "87.41",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "227",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "24",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.92",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        }
+      }
     },
     {
       "id": "matt",

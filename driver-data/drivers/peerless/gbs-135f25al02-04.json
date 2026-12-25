@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Peerless",
+  "model": "GBS-135F25AL02-04",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/chassis/peerless_en.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "63",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.28",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.21",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.12"
+        },
+        "qes": {
+          "value": "0.66"
+        },
+        "qts": {
+          "value": "0.57"
+        },
+        "vas": {
+          "value": "5.35",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "85.7",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "12.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.91",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "3.3",
+          "unit": "mm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
