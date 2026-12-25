@@ -22,6 +22,7 @@ together with the import code. Until then, `sources/...` paths in the JSON files
 
 | Field | Meaning |
 |---|---|
+| `type` | `driver` or `passive-radiator`, see below. |
 | `status` | Assessment of the data. It does not decide whether the driver is in the application. |
 | `edition` | Optional. Tells drivers with the same name and impedance apart, see below. |
 | `nominalImpedance` | `null` when no source states it. The collected VituixCAD file does not. |
@@ -41,6 +42,18 @@ together with the import code. Until then, `sources/...` paths in the JSON files
 `unreviewed` and `unverified` are not the same. An `unreviewed` driver may still be confirmed, nobody has looked yet.
 An `unverified` driver has been looked up without result. Both are in the catalogue, and the application must show
 them as two different states, so that neither is mistaken for a `verified` driver.
+
+### Passive radiators
+
+A passive radiator has a cone and a suspension, but no motor. It is used in an enclosure instead of a port, so it is a part of
+the enclosure and never the driver that is powered. `type` tells the two apart. Nothing else, such as the name, a note or
+a missing value, may be used for that.
+
+- A passive radiator can have `fs`, `qms`, `vas`, `sd`, `xmax`, `mms`, `cms` and `rms`. They are for the unit without added mass.
+- It never has `re`, `le`, `qes`, `qts`, `bl`, `pe` or `voiceCoils`, and `nominalImpedance` is `null`. They do not exist for it,
+  which is not the same as unknown.
+- Some sources give values that only make sense for a passive radiator, such as the largest mass that can be added. They get
+  their own names here when the first one is added, and are never put in a driver parameter.
 
 ### Names
 
@@ -125,6 +138,7 @@ Any other value is an error in the file. A new value is added here before it is 
 |---|---|---|
 | `format` | `enclosurefx-driver` | no |
 | `version` | `1` | no |
+| `type` | `driver`, `passive-radiator` | no |
 | `status` | `unreviewed`, `verified`, `unverified`, `conflict` | no |
 | `verifiedBy` (list) | `manufacturer`, `dealer-datasheet`, `archived-datasheet`, `database`, `dealer`, `transcription` | empty list unless `verified` |
 | `productCodes.type` | `ean`, `mpn` | no |

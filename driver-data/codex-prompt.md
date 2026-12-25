@@ -41,7 +41,7 @@ This has happened in the data once.
 Many fields have fixed values. "Fixed values" in the README is the complete list, with the meaning of each value, the units of
 each parameter and the rules between fields. Read them as enums, so that the rest of the program never compares text:
 
-- Make one enum per field: status, verification source, product code type, dataset kind, origin format, origin variant,
+- Make one enum per field: type, status, verification source, product code type, dataset kind, origin format, origin variant,
   encoding, coil wiring, parameter and unit. `verifiedBy` and `kind` share some words but are different fields, so do not merge them.
 - Give each enum constant the exact text from the file, and look it up by that text. Do not derive it from the constant's Java
   name, and do not accept other letter cases or spellings.
@@ -118,9 +118,12 @@ that a missing Le is not treated as 0 without the user being told.
   Let the user see them and choose another one than the default.
 - `kind: measurement` is a measurement of one unit. Never present it as the manufacturer's values.
 - `voiceCoils` says how many coils there are and whether the values are for `series` or `parallel`. `wiring: null` is unknown.
-- 48 files are passive radiators. Today only the text "Passive radiator" in a `note` tells them apart, and they have no Re or
-  impedance. They must not be offered as active drivers. This should be a field with fixed values and not a text. Propose it
-  together with step 1, and the data will be changed.
+- 51 files have `type: passive-radiator`, see "Passive radiators" in the README. They must not be offered as drivers. Read them,
+  keep them in the database with their type, and leave them out of the driver list for now. Do not report their missing Re,
+  Qes, Qts, Bl and impedance as missing values, because a passive radiator does not have them.
+- Simulating an enclosure with a passive radiator comes later. It will be an alternative to the port and not a driver, with its own
+  parameters and an added mass. Do not build it now, but do not make choices that prevent it, for example a passive radiator
+  stored as a driver with empty fields.
 
 ## Step 6: price lookup
 
