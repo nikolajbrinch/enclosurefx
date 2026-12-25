@@ -17,8 +17,10 @@
       "retrieved": "2026-12-25"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "dealer",
   "datasets": [
     {
@@ -61,6 +63,10 @@
           "value": "28.3",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "2.7",
+          "unit": "mm"
+        },
         "mms": {
           "value": "3.0",
           "unit": "g"
@@ -69,7 +75,8 @@
           "value": "3.72",
           "unit": "Tm"
         }
-      }
+      },
+      "note": "The page states no Xmax. Xmax here is the stated displacement volume Vd of 7.64 cm3 divided by Sd."
     }
   ],
   "rejected": []

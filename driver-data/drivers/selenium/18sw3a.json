@@ -9,10 +9,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pdf/selenium/selenium_18sw3a.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.19",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.853",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.51"
+        },
+        "qes": {
+          "value": "0.57"
+        },
+        "qts": {
+          "value": "0.55"
+        },
+        "vas": {
+          "value": "126.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1194",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "239.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",

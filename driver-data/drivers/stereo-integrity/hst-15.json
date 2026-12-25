@@ -9,10 +9,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "manufacturer",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer-2",
   "datasets": [
+    {
+      "id": "manufacturer-2",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://stereointegrity.com/product/hst-15/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.85",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "3.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.46"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "84.56",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "754.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "40",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "607.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "27.69",
+          "unit": "Tm"
+        }
+      },
+      "note": "Sd is converted from 116.9 square inches. Xmax is stated one way at 70 % Bl."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
