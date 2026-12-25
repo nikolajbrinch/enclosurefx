@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "PC83-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848791004018",
+      "url": "https://www.parts-express.com/Dayton-Audio-PC83-8-3-Full-Range-Poly-Cone-Driver-295-156",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/295-156--dayton-audio-pc83-8-specifications.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "82.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.38",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.68"
+        },
+        "qes": {
+          "value": "0.76"
+        },
+        "qts": {
+          "value": "0.63"
+        },
+        "vas": {
+          "value": "1.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "30.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "Vas is converted from 0.06 cubic feet."
+    }
+  ],
+  "rejected": []
+}

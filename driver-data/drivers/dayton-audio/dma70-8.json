@@ -20,8 +20,62 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "manufacturer",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/295-585--dayton-audio-dma70-8-specification-sheet.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "113.7",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.06"
+        },
+        "qes": {
+          "value": "0.66"
+        },
+        "qts": {
+          "value": "0.50"
+        },
+        "vas": {
+          "value": "0.539",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "22.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

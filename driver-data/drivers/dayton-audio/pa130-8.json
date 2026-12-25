@@ -1,0 +1,73 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "PA130-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/295-010-dayton-audio-pa130-8-specifications-46131.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "83.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.71",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.21"
+        },
+        "qes": {
+          "value": "0.60"
+        },
+        "qts": {
+          "value": "0.51"
+        },
+        "vas": {
+          "value": "3.95",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "73.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.44",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
