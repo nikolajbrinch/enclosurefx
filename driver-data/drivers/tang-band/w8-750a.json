@@ -9,10 +9,41 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://techtalk.parts-express.com/filedata/fetch?id=1167307&d=1436191210",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.36"
+        },
+        "vas": {
+          "value": "82.16",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "3.9",
+          "unit": "mm"
+        }
+      },
+      "note": "From a list of drivers shared on the Parts Express forum. The list gives only these values."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -104,6 +135,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

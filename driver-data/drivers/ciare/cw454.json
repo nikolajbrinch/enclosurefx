@@ -9,10 +9,52 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "http://www.cadaudio.dk/ciare_cw454_dsn.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "12.63"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "230",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        }
+      },
+      "note": "From a cabinet design that lists the data of the driver."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -105,6 +147,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "A dealer catalogue confirms that the driver existed, but no source for its values was found."
+  "rejected": []
 }

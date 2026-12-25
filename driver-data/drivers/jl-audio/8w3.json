@@ -9,10 +9,54 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manualslib.com/manual/486424/Jl-Audio-8w3.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.82",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.612"
+        },
+        "qes": {
+          "value": "0.355"
+        },
+        "qts": {
+          "value": "0.312"
+        },
+        "vas": {
+          "value": "52.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "198",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.2",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -97,5 +141,5 @@
     }
   ],
   "rejected": [],
-  "note": "The values do not match the 8W3-D2, 8W3-D4 or 8W3-D6. No data sheet for a single coil 8W3 was found."
+  "note": "An earlier single coil version. It is not the 8W3-D2, 8W3-D4 or 8W3-D6."
 }

@@ -4,7 +4,9 @@
   "type": "driver",
   "manufacturer": "JL Audio",
   "model": "10W0-8",
-  "aliases": [],
+  "aliases": [
+    "10W-8"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
@@ -13,8 +15,51 @@
   "verifiedBy": [
     "archived-datasheet"
   ],
-  "default": "winisd",
+  "default": "manual",
   "datasets": [
+    {
+      "id": "manual",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://manualsnet.com/jl-audio/10w0",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.43",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "8.560"
+        },
+        "qes": {
+          "value": "0.413"
+        },
+        "qts": {
+          "value": "0.394"
+        },
+        "vas": {
+          "value": "69.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "353",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.6",
+          "unit": "mm"
+        }
+      },
+      "note": "The manual prints the model as 10W-8."
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -23,7 +68,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.manualslib.com/manual/490302/Jl-Audio-10w0.html?page=2",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {

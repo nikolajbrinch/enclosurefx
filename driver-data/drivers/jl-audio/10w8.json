@@ -4,15 +4,62 @@
   "type": "driver",
   "manufacturer": "JL Audio",
   "model": "10W8",
-  "aliases": [],
+  "aliases": [
+    "10W-8"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://manualsnet.com/jl-audio/10w0",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.43",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "8.560"
+        },
+        "qes": {
+          "value": "0.413"
+        },
+        "qts": {
+          "value": "0.394"
+        },
+        "vas": {
+          "value": "69.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "353",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.6",
+          "unit": "mm"
+        }
+      },
+      "note": "The manual prints the model as 10W-8. It belongs to the W0 series."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -100,5 +147,5 @@
     }
   ],
   "rejected": [],
-  "note": "The values are those of the 10W0-8. The number after W is probably the impedance, not the W series."
+  "note": "The same driver as the 10W0-8. The number after W is the impedance, not the W series."
 }
