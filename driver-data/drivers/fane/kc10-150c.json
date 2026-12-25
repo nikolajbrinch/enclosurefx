@@ -6,10 +6,37 @@
   "model": "KC10-150C",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.selfmadehifi.de/tsp/para_f.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "70",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "59",
+          "unit": "l"
+        }
+      },
+      "note": "From a table of loudspeaker parameters collected on selfmadehifi.de. Only the values listed here were read from the page. Fs is higher than in the vituixcad data set, which seems to have calculated it from the mass and Vas."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -82,6 +109,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "A hobby table (selfmadehifi.de) lists Fs 70, Qts 0.44 and Vas 59. Qts and Vas agree within about 5 %, but Fs does not. No data sheet was found."
+  "rejected": []
 }

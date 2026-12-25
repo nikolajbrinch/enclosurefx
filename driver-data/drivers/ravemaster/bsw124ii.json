@@ -9,10 +9,47 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.selfmadehifi.de/tsp/para_r.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.74"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "94.4",
+          "unit": "l"
+        }
+      },
+      "note": "From a table of loudspeaker parameters collected on selfmadehifi.de. Only the values listed here were read from the page."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -87,6 +124,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

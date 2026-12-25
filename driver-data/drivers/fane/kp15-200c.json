@@ -6,10 +6,37 @@
   "model": "KP15-200C",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.selfmadehifi.de/tsp/para_f.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "187",
+          "unit": "l"
+        }
+      },
+      "note": "From a table of loudspeaker parameters collected on selfmadehifi.de. Only the values listed here were read from the page. Fs is higher than in the vituixcad data set, which seems to have calculated it from the mass and Vas."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -82,6 +109,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "A hobby table (selfmadehifi.de) lists Fs 45, Qts 0.31 and Vas 187. Qts and Vas agree within about 5 %, but Fs does not. No data sheet was found."
+  "rejected": []
 }

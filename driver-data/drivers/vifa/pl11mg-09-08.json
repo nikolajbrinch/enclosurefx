@@ -9,10 +9,37 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://techtalk.parts-express.com/filedata/fetch?id=1167307&d=1436191210",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "73",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.51"
+        },
+        "vas": {
+          "value": "4.25",
+          "unit": "l"
+        }
+      },
+      "note": "From a list of drivers shared on the Parts Express forum. The list gives only these values."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -90,6 +117,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "No data sheet for this model was found."
+  "rejected": []
 }

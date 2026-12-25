@@ -9,10 +9,50 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.transistek.com/catalogue/audio_sono/haut_parleurs/boomers_medium/38_cm/haut_parleur_eminence_magnum_15lf_15_700wrms__5399.php",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.95",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.21",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.42"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "163",
+          "unit": "l"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -104,6 +144,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "A dealer page confirms Fs (37 Hz), but no other T/S value was read."
+  "rejected": []
 }

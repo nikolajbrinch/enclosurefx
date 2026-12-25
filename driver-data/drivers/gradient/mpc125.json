@@ -11,10 +11,37 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "vituixcad",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.selfmadehifi.de/tsp/para_g.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "95",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.48"
+        },
+        "vas": {
+          "value": "2.3",
+          "unit": "l"
+        }
+      },
+      "note": "From a table of loudspeaker parameters collected on selfmadehifi.de. Only the values listed here were read from the page. The table calls it MPC 125 RX/8."
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -89,6 +116,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }
