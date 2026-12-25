@@ -7,12 +7,12 @@ Sidst opdateret 2026-12-25.
 
 ## Størst udbytte først
 
-### selfmadehifi.de: samlet fil med over 5.000 datasæt
+### selfmadehifi.de: TSP.ZIP må ikke bruges uden tilladelse
 
-**Hvorfor:** siden dækker især tyske og europæiske mærker og har allerede bekræftet 14 drivere. Filen er sorteret efter mærke og kan
-formentlig bruges til mange af de ubekræftede. Jeg kan ikke hente den herfra. Læg ZIP-filen i chatten, som den er.
+Pakken er modtaget, men intet fra den er lagt i basen. Den medfølgende tekst forbyder automatisk import og konvertering til andre formater
+eller databaser, og 2.210 af de 5.601 filer har krypterede værdier. Den kan kun bruges, hvis forfatteren giver skriftlig tilladelse.
 
-- https://www.selfmadehifi.de/download/TSP.ZIP (4 MB, forklaret på https://www.selfmadehifi.de/basscad.htm)
+- https://www.selfmadehifi.de/basscad.htm
 
 ### Scribd: samlet tabel på 92 sider
 
