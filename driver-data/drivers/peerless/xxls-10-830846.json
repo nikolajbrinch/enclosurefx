@@ -13,10 +13,65 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "dealer-datasheet"
+    "dealer-datasheet",
+    "archived-datasheet"
   ],
-  "default": "vituixcad",
+  "default": "datasheet-2",
   "datasets": [
+    {
+      "id": "datasheet-2",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.wescomponents.com/datasheets/Speakers/Peerless/830846.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.6",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.24"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "81.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "352",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "89.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.1",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -65,82 +120,6 @@
           "value": "10.1",
           "unit": "Tm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Peerless",
-          "model": "XXLS-12\" 830846"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "24.3",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "9.24"
-        },
-        "qes": {
-          "value": "0.34"
-        },
-        "qts": {
-          "value": "0.33"
-        },
-        "vas": {
-          "value": "81.8",
-          "unit": "l"
-        },
-        "re": {
-          "value": "2.6",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.6",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "10.1",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "89.7",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.48",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.48",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "352",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "12.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "350",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "S",
-        "Size [in]": "10",
-        "USPL [dB]": "92.3",
-        "BL²/Re": "39.23"
       }
     }
   ],

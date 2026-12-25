@@ -13,10 +13,65 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "dealer"
+    "dealer",
+    "archived-datasheet"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.fullcompass.com/common/files/17977-Impero12ASpecSheet.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42.75",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.58",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.46",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "13.84"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "70.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "545.4",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.22",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "83.47",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.49",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -57,84 +112,6 @@
           "value": "6.2",
           "unit": "mm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Eminence",
-          "model": "IMPERO 12A"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "43",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "13.84"
-        },
-        "qes": {
-          "value": "0.33"
-        },
-        "qts": {
-          "value": "0.32"
-        },
-        "vas": {
-          "value": "70.2",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.58",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.46",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "19.49",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "83",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.17",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.57",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "545.4",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "6.22",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "1100",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "12",
-        "USPL [dB]": "95.8",
-        "BL²/Re": "68.08",
-        "Updated": "2016-02-28/Datasheet Import"
       }
     }
   ],

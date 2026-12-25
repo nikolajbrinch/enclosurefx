@@ -15,8 +15,58 @@
   "verifiedBy": [
     "dealer"
   ],
-  "default": "vituixcad",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.kpodj.com/eminence-impero-18c-p-102449",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31.48",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.13",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.09",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.13"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "317.02",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1159",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.13",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "147.56",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -57,84 +107,6 @@
           "value": "8.1",
           "unit": "mm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Eminence",
-          "model": "IMPERO 18C"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "31",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "10.13"
-        },
-        "qes": {
-          "value": "0.35"
-        },
-        "qts": {
-          "value": "0.34"
-        },
-        "vas": {
-          "value": "317.02",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.13",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.09",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "16.1",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "148",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.17",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.98",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "1159",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "8.13",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "1200",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "18",
-        "USPL [dB]": "100.4",
-        "BL²/Re": "82.81",
-        "Updated": "2016-02-28/Datasheet Import"
       }
     }
   ],

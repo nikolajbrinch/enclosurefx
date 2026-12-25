@@ -14,10 +14,65 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "dealer-datasheet"
+    "dealer-datasheet",
+    "archived-datasheet"
   ],
-  "default": "vituixcad",
+  "default": "datasheet-2",
   "datasets": [
+    {
+      "id": "datasheet-2",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/eminence/KAPPLI3010MB-8.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50.68",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.01",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.68",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.83"
+        },
+        "qes": {
+          "value": "0.21"
+        },
+        "qts": {
+          "value": "0.20"
+        },
+        "vas": {
+          "value": "52.10",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "366.10",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.00",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "35.52",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.51",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -46,164 +101,6 @@
         }
       },
       "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Eminence",
-          "model": "KAPPALITE 3010MB"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "51",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.83"
-        },
-        "qes": {
-          "value": "0.21"
-        },
-        "qts": {
-          "value": "0.2"
-        },
-        "vas": {
-          "value": "52.1",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.01",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.68",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "16.51",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "36",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.28",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.63",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "366.1",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "400",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "10",
-        "USPL [dB]": "99.2",
-        "BL²/Re": "54.41",
-        "Updated": "2016-02-28/Datasheet Import"
-      }
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Eminence 3010MB.wdr",
-        "sidecar": "sources/matt/Eminence 3010MB_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "qms": {
-          "value": "6.83"
-        },
-        "re": {
-          "value": "5.01",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00068",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "16.51",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.03552",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00028",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.03661",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.005",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "400",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20130209",
-        "DateModified": "20130209",
-        "Znom": "8",
-        "SPL": "97.2254856178448",
-        "Vd": "0.00018305",
-        "no": "0.0321441181725732",
-        "Dd": "0.215901134162733",
-        "EBP": "243.783099923369",
-        "numVC": "1",
-        "SPLmax": "120.246085531124",
-        "SPLmaxLF": "85.815875244357",
-        "USPL": "99.2628370696581",
-        "gamma": "464.808558558559",
-        "Rme": "54.4072055888224",
-        "Mpow": "7.3761240220608",
-        "Gloss": "0.019506603648",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEEEEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
     }
   ],
   "rejected": []
