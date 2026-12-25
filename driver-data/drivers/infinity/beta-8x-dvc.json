@@ -8,10 +8,63 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.caninialtoparlanti.it/Infinity1.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.27",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.38"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "sd": {
+          "value": "216",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.40",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "47.81",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.07",
+          "unit": "Tm"
+        }
+      },
+      "note": "The table also gives a Vas about 20 percent higher than its own Cms and Sd lead to. That value is left out. The table does not state how the two coils are connected."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -108,6 +161,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

@@ -11,10 +11,47 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "matt",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.manua.ls/infinity/1262w/manual",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.84"
+        },
+        "qes": {
+          "value": "0.49"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "xmax": {
+          "value": "13",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "203",
+          "unit": "g"
+        }
+      },
+      "note": "Values quoted from the Infinity sheet on a manual site. Only the values listed here were read from the page."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -175,6 +212,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found. The owner's manual gives no Thiele-Small values."
+  "rejected": []
 }

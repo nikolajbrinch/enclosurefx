@@ -8,10 +8,66 @@
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.caninialtoparlanti.it/Infinity1.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.38",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "9.90"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "346.00",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "830",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.01",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "149",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.32",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -101,6 +157,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

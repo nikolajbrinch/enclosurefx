@@ -10,10 +10,63 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.caninialtoparlanti.it/Infinity1.htm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.13",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.87",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.58"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "sd": {
+          "value": "336",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.50",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "51.06",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.69",
+          "unit": "Tm"
+        }
+      },
+      "note": "The table also gives a Vas about 20 percent higher than its own Cms and Sd lead to. That value is left out."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -102,6 +155,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

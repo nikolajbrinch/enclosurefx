@@ -10,10 +10,57 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.rx7club.com/attachments/1st-generation-specific-1979-1985-18/invisible-tiny-subwoofer-1096063/infinity-ref860w-specs-574132d1456668976",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.60",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.30",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.31",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.10"
+        },
+        "vas": {
+          "value": "15.23",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "214.00",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "124.20",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.56",
+          "unit": "Tm"
+        }
+      },
+      "note": "Copy of the Infinity technical sheet. Qes, Qts and Xmax could not be read."
+    },
     {
       "id": "matt",
       "kind": "database",
@@ -95,6 +142,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found. The owner's manual gives no Thiele-Small values."
+  "rejected": []
 }
