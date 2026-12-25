@@ -124,7 +124,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 1.048 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 1.010 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -232,15 +232,11 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 
 - https://www.ln271828.net/CETEC-GAUSS/PREFACE/data-1.jpg
 
-### Infinity og JBL Club WS: 4 drivere
+### Infinity Reference 1262w: 1 driver
 
-**Hvorfor:** her mangler kun få værdier. Et skærmbillede af tabellen "Thiele-Small Parameters" er nok. Tag begge kolonner med (2 og 4 ohm).
+**Hvorfor:** kun Vas mangler. Databladet er en scanning, som ikke kan læses automatisk. Et skærmbillede af tabellen "Thiele-Small Parameters" er nok.
 
-| Driver | Mangler | Link |
-|---|---|---|
-| JBL Club WS1000 (2 og 4 ohm) | alt | https://pdf.crutchfieldonline.com/ImageBank/v20170912124600/Manuals/109/109CL1200.PDF |
-| Infinity Reference 1262w | Vas | https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw015c7a61/pdfs/REFERENCE%201262W%5EINF%5Ees%5E%5E%5E%5E.pdf |
-| Infinity Reference Flex 8D (2 ohm) | Qes og Qts, hvis de står der | https://www.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw69482b0d/pdfs/Infinity_Reference_Flex_8D%20&%208S.pdf |
+- https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw015c7a61/pdfs/REFERENCE%201262W%5EINF%5Ees%5E%5E%5E%5E.pdf
 
 ### Alpine RS-W10D4 og RS-W12D4: 2 drivere
 
@@ -273,12 +269,6 @@ formentlig på numrene omkring. Kopiér teksten fra siderne, eller tag skærmbil
 
 ## Supplering af drivere, der allerede er bekræftet
 
-### Infinity Reference 860w
-
-**Hvorfor:** Qes, Qts og Xmax mangler, fordi kun en del af databladet kunne læses.
-
-- https://www.rx7club.com/attachments/1st-generation-specific-1979-1985-18/invisible-tiny-subwoofer-1096063/infinity-ref860w-specs-574132d1456668976
-
 ### Focal 27 V, 33 V, 38 V og 38 KX SPL
 
 **Hvorfor:** tabellerne er koblet til modellerne via rækkefølge og Qms. Et skærmbillede af siden med tabellerne kan bekræfte det.
@@ -310,6 +300,7 @@ teksten eller gem siderne, så jeg får modelnavne og links. Derefter kan jeg se
 - Celestions samlede katalog for 2024 (`Pro_Speaker_Catalogue_2024.pdf`) er læst. Det dækker næsten alle aktuelle modeller. TF0512HE og TF1830 står ikke i det.
 - Eminence, retro- og PA-serien fra 2020 (`soundhouse.co.jp`) er læst. Guitarmodellerne RetroGT og RetroSE er ikke lagt ind, fordi 8 og 16 ohm står med samme Bl.
 - Eminences datablade ligger hos toutlehautparleur.com og lautsprechershop.de under `eminence_<model>.pdf`.
+- Blueprint 1201: et indlæg på Home Theater Forum har alle værdier undtagen Mms, men siger ikke, hvor de kommer fra (`hometheaterforum.com`, tråd 281661). Et gammelt datablad fra Blueprint eller en forhandler kan afgøre det.
 
 ## Samlede kataloger
 
@@ -330,7 +321,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (96)
+### Xmax mangler (95)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -338,8 +329,8 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 
 | Mappe | Antal | Filer |
 |---|---|---|
+| infinity | 9 | kappa-20mx, kappa-463xf, kappa-53xf, kappa-63xf, kappa-683xf, kappa-90csx, kappa-perfect-300m, kappa-perfect-600, kappa-perfect-900 |
 | mckenzie | 9 | 10-60-gp, 12-100-gp, 12-50-gp, 12-70-gp, 12-85-gp, c12-100-bass, c12-100-gp, c12-85-bass, studio-mk-c15-200bs |
-| infinity | 8 | kappa-463xf, kappa-53xf, kappa-63xf, kappa-683xf, kappa-perfect-300m, kappa-perfect-600, kappa-perfect-900, reference-860w |
 | fostex | 6 | fe103nv, fe108ns, fe126nv, fe166nv, fe206nv, fe83nv |
 | selenium | 6 | 12g1, 15sw3a, 15sws1100, 69qd4ta, wpu1509-4, wpu1805-x |
 | phl | 5 | 1343, 1362, 4071-1, 4071nds-19, 5550mnds |
@@ -352,12 +343,10 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | visaton | 3 | bgs40, dsm38ffl, ws32aw |
 | wavecor | 3 | wf120bd01, wf120bd02, wf165tu01 |
 | ciare | 2 | pm200, pw391 |
-| jbl | 2 | gt152, gto960c |
 | peavey | 2 | 1508-8-alcp-pro-rider, 1508-8-cucp-pro-rider |
 | seas | 2 | p18rnx-p, w22ny003 |
 | sica | 2 | lp-208-38-1100-er-8w, lp-266-25-280-er-8w |
 | sound-splinter | 2 | rl-s12, rl-s15 |
-| stereo-integrity | 2 | hst-18-d1, ht-18-d2 |
 | audax | 1 | hm210k0 |
 | crunch | 1 | cmx10 |
 | davis | 1 | 17klv6a |
@@ -365,6 +354,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | faitalpro | 1 | 10fe400 |
 | gorlich | 1 | tt-130-g |
 | grs | 1 | 6as-4 |
+| jbl | 1 | gto960c |
 | kef | 1 | b110-a |
 | mach5audio | 1 | ixl-18-4 |
 | monacor | 1 | sph-380tc |
@@ -372,12 +362,13 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | peerless | 1 | 250-wf-33-102-ppb-8-ohm |
 | purifi-audio | 1 | ptt10-0x08-nab-01 |
 | redcatt | 1 | cx10f140f |
+| stereo-integrity | 1 | hst-18-d1 |
 | supravox | 1 | 400-gmf-pro |
 | tectonic-elements | 1 | tebm28c10-4a |
 | the-box | 1 | speaker-18-500-8-a |
 | vifa | 1 | ne123w-08 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (281)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (279)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -422,7 +413,6 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | audiofrog | 1 | gb12d2 |
 | audiotechnology | 1 | 12-b-77-25-10 |
 | aurasound | 1 | nsf8-495-8b |
-| b-c-speakers | 1 | 10cl51 |
 | beyma | 1 | 12g250-r |
 | blaupunkt | 1 | tsw1200 |
 | cerwin-vega | 1 | stroker-18d |
@@ -435,12 +425,11 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | p-audio | 1 | tm-12 |
 | peerless-india | 1 | w5-ka538a-sh |
 | phy-hp | 1 | h30lb15sag |
-| pioneer | 1 | ts-d12d4 |
 | precision-devices | 1 | pd-808 |
 | silver-flute | 1 | w17rc38-04 |
 | tc-sounds | 1 | lms-r |
 
-### Kilden passer ikke (49)
+### Kilden passer ikke (48)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
@@ -465,7 +454,6 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | eighteen-sound | 1 | 8cx401f |
 | eton | 1 | 7-372-32-hex |
 | gradient | 1 | mds08 |
-| infinity | 1 | kappa-perfect-12-1 |
 | jbl | 1 | 2214h |
 | kicker | 1 | s15l72 |
 | mckenzie | 1 | c12-85-gp |
@@ -478,6 +466,6 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | tectonic-elements | 1 | tebm46c20n-4b |
 | vifa | 1 | tg9fd10-08 |
 
-### Kun bekræftet af en anden database (14)
+### Kun bekræftet af en anden database (6)
 
-ae-speakers/td15x-8, audax/at080m0, aurum-cantus/ac200-50c2c, b-c-speakers/15pl100, b-c-speakers/18rbx100-4, b-c-speakers/21sw150, bms/15s430v2, bms/18n850v2, eighteen-sound/10nda520, eighteen-sound/10nmb500, eighteen-sound/15w1301, jbl/2242hpl, kef/b139-b, vifa/pl11mh-09-08
+audax/at080m0, aurum-cantus/ac200-50c2c, eighteen-sound/10nmb500, jbl/2242hpl, kef/b139-b, vifa/pl11mh-09-08

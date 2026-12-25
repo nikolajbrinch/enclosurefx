@@ -27,7 +27,7 @@ and database schema 1.1. Continue from there. Check the code before you rely on 
 `driver-data/` is on the branch `data/driver-data` and is not in `feature/driver-data-integration`. Agree with the owner how
 the generator gets it. Until then, use `--master-data` with a checkout of that branch.
 
-The data has 4,808 files: 3,662 `verified`, 1,122 `unverified`, 15 `unreviewed` and 9 `conflict`. Numbers in this document are
+The data has 4,808 files: 3,697 `verified`, 1,095 `unverified`, 7 `unreviewed` and 9 `conflict`. Numbers in this document are
 from 2026-12-25, and the data still grows. Do not hard-code them.
 
 ## Step 1: strict reading
