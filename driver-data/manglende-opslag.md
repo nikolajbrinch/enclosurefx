@@ -31,6 +31,12 @@ der ligger flere filer til 10-18 tommer i samme tråd.
 
 - https://techtalk.parts-express.com/filedata/fetch?id=1167307&d=1436191210
 
+### Precision Devices: gammelt katalog
+
+**Hvorfor:** 8 udgåede modeller mangler en kilde (P15-300, PD.102ER, PD.152, PD.156R, PD.2500, PD.912, PD.915 og PD.918). Kataloget kan ikke hentes automatisk.
+
+- https://www.loudspeakerindustrysourcebook.com/uploads/curriculum-vitae/precision-devices,-ltd--35901.pdf
+
 ### Beyma: gamle datablade
 
 **Hvorfor:** Beyma Tyskland har haft et arkiv med udgåede modeller. Filerne kan ikke hentes automatisk.

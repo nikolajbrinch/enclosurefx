@@ -11,7 +11,7 @@ Læst: side 9-36 af omkring 60 på https://www.soundimports.eu/en/audio-componen
 | Mærke | Mangler |
 |---|---|
 | Accuton | AS190-4-251 |
-| Beyma | 3FR30V2, 8NMFW |
+| Beyma | 3FR30V2 |
 | Bliesma | M74B-6 |
 | CSS | W5-06 |
 | Dayton Audio | DML25-4, E150MR-4 (siden åbner ikke), RC180-55, CE32A-4, CE32A-8, slaveenhederne CE70PR-4, DS115-PR, DSA115-PR, E150HE-PR, E180HE-PR og RSS460-PR |
@@ -37,6 +37,18 @@ Læst: side 9-36 af omkring 60 på https://www.soundimports.eu/en/audio-componen
 | Visaton | W 100 X (dobbelt svingspole, forhandlerens tal er tvetydige), FR 8 WP og FR 131.30 (producenten oplyser ikke T/S-værdier), FR 8, FR 13 (fundet på visaton.de) |
 | Volt | CX165, VM527 |
 | Wavecor | FR070WA03 |
+
+## Franske og italienske forhandlere og producenter
+
+Fundet ved søgning 2026-12-25, men ikke lagt ind endnu:
+
+| Mærke | Mangler |
+|---|---|
+| Fane | Colossus 18-1500 og AXA 15B-300 (datablade hos toutlehautparleur.com: `COL_18-1500-8.pdf` og `AX_15-300B-8.pdf`) |
+| Sica | datablade uden modelnavn i søgningen: Z004950, Z005061, Z006781, Z007931, Z007942 og Z007996 på sica.it, Z008364 hos toutlehautparleur.com. Navnet skal slås op først |
+| Audax | HM100Z10 (næsten ens med HM100Z0, som har modstridende værdier) |
+| Precision Devices | de øvrige udgåede modeller på https://www.precision-devices.com/products/archived-products/ |
+| Ciare | de øvrige modeller på http://oem.ciare.com/ |
 
 ## Audiophonics
 
