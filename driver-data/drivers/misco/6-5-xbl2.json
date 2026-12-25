@@ -1,0 +1,94 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "MISCO",
+  "model": "6.5\" XBL2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Misco%206.5%20XBL2%20___.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.3"
+        },
+        "qes": {
+          "value": "0.608"
+        },
+        "qts": {
+          "value": "0.574110744407774"
+        },
+        "vas": {
+          "value": "0.0075",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0002",
+          "unit": "H"
+        },
+        "sd": {
+          "value": "0.0109",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.009",
+          "unit": "m"
+        }
+      },
+      "calculatedInSource": [
+        "bl",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "Manufacturer": "Misco",
+        "ProvidedBy": "Misco",
+        "DateAdded": "20201023",
+        "DateModified": "20201023",
+        "Znom": "8",
+        "SPL": "83.9139435354346",
+        "Vd": "0.0000981",
+        "no": "0.00149950884698884",
+        "Dd": "0.117806243627463",
+        "EBP": "82.2368421052632",
+        "numVC": "1",
+        "SPLmaxLF": "80.397791744934",
+        "USPL": "84.8878725060816",
+        "gamma": "381.105148764125",
+        "Rme": "11.7647561114299",
+        "Mpow": "3.42997902492565",
+        "Gloss": "0.0110402376174015",
+        "VCCon": "1",
+        "c": "343.684120962282",
+        "roo": "1.20095217680035",
+        "ParState": "EENCEENNCENCEECCCECENCCENNNCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "The model number is not known."
+}

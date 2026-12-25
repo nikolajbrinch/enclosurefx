@@ -1,0 +1,91 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Adire Audio",
+  "model": "Brahma 10-D2 M2.5",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Adire%20Audio%20Brahma%2010-D2%20M2.5.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.92",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.64"
+        },
+        "qes": {
+          "value": "0.364"
+        },
+        "re": {
+          "value": "3.64",
+          "unit": "ohm"
+        },
+        "mms": {
+          "value": "0.2391",
+          "unit": "kg"
+        },
+        "sd": {
+          "value": "0.03345",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.028",
+          "unit": "m"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "vas",
+        "bl",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "Manufacturer": "Adire Audio",
+        "ProvidedBy": "Adire Audio",
+        "DateAdded": "20190818",
+        "DateModified": "20190818",
+        "Znom": "6",
+        "SPL": "82.9799790791259",
+        "Vd": "0.0009366",
+        "no": "0.00120935160870822",
+        "Dd": "0.206373115427837",
+        "EBP": "73.956043956044",
+        "numVC": "2",
+        "SPLmaxLF": "99.9954946687621",
+        "USPL": "86.4046939531212",
+        "gamma": "84.1080712430976",
+        "Rme": "111.104875326933",
+        "Mpow": "10.5406297405294",
+        "Gloss": "0.0122420118743546",
+        "VCCon": "2",
+        "c": "343.684120962152",
+        "roo": "1.20095217714682",
+        "ParState": "CENCENNNCENCEECCEECCNCCENNNCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

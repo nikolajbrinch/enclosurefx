@@ -1,0 +1,105 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "S2-1024",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "utf-8",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/JBL%20S2-1024%20%284o%29.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.74",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "2.6"
+        },
+        "qes": {
+          "value": "0.601"
+        },
+        "qts": {
+          "value": "0.48815995001562"
+        },
+        "vas": {
+          "value": "0.03089",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "4.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00077",
+          "unit": "H"
+        },
+        "sd": {
+          "value": "0.03301",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "bl",
+        "mms",
+        "cms",
+        "rms",
+        "xmax"
+      ],
+      "extra": {
+        "Manufacturer": "JBL",
+        "ProvidedBy": "JBL",
+        "DateAdded": "20180414",
+        "DateModified": "20180414",
+        "Znom": "4",
+        "SPL": "83.7738168233195",
+        "fLe": "1000",
+        "KLe": "0.0610352403831326",
+        "Vd": "0.0003053425",
+        "no": "0.00145189884938198",
+        "Dd": "0.205011310350692",
+        "EBP": "51.1480865224626",
+        "numVC": "1",
+        "Hc": "0.0245",
+        "Hg": "0.006",
+        "SPLmax": "104.75321691004",
+        "SPLmaxLF": "90.2601567412278",
+        "USPL": "86.4748609780095",
+        "gamma": "101.49945138418",
+        "Rme": "43.1081698082577",
+        "Mpow": "6.56568121433395",
+        "Mcost": "109.566598262655",
+        "Gloss": "0.0284191758805757",
+        "VCCon": "1",
+        "c": "343.684120962152",
+        "roo": "1.20095217714682",
+        "Thick": "0.017",
+        "Depth": "0.125",
+        "Basket": "0.228",
+        "Outer": "0.272",
+        "Vcd": "0.05",
+        "ParState": "EEECEEECCCNCEECCCECENCCEEECCCNNNCCCCCCEENNEEENNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

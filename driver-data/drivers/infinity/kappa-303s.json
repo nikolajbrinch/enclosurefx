@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Infinity",
+  "model": "Kappa 303S",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Infinity%20Kappa%20303S.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "212.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "12.282"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "vas": {
+          "value": "0.000198",
+          "unit": "m3"
+        },
+        "bl": {
+          "value": "5.64",
+          "unit": "Tm"
+        },
+        "sd": {
+          "value": "0.003526",
+          "unit": "m2"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "re",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "Manufacturer": "Infinity",
+        "ProvidedBy": "Infinity",
+        "DateAdded": "20240919",
+        "DateModified": "20240919",
+        "Znom": "4",
+        "SPL": "87.2109083743",
+        "no": "0.00320365334259791",
+        "Dd": "0.0670033031628754",
+        "EBP": "367.068965517241",
+        "numVC": "1",
+        "USPL": "91.820660507846",
+        "gamma": "1133.04221184873",
+        "Rme": "11.4804933214478",
+        "Mpow": "3.38828766804824",
+        "VCCon": "1",
+        "c": "343.684120962282",
+        "roo": "1.20095217680035",
+        "ParState": "CENCCNNNENNCEECCCENENCCENNNNCNNNCCCCNNNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

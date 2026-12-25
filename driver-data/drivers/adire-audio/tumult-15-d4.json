@@ -1,0 +1,91 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Adire Audio",
+  "model": "Tumult 15 D4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Adire%20Audio%20Tumult%2015%20D4.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.55",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.82"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "0.13363",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.36",
+          "unit": "ohm"
+        },
+        "sd": {
+          "value": "0.079173",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.034",
+          "unit": "m"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "bl",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "Manufacturer": "Adire Audio",
+        "ProvidedBy": "Adire Audio",
+        "DateAdded": "20200910",
+        "DateModified": "20200910",
+        "Znom": "10",
+        "SPL": "87.2591243178473",
+        "Vd": "0.002691882",
+        "no": "0.00323941889215143",
+        "Dd": "0.317499912559542",
+        "EBP": "49.0217391304348",
+        "numVC": "2",
+        "SPLmaxLF": "109.165531966382",
+        "USPL": "88.2602818718489",
+        "gamma": "76.8761848990115",
+        "Rme": "102.096448741835",
+        "Mpow": "10.1042787343697",
+        "Gloss": "0.0143677555169364",
+        "VCCon": "2",
+        "c": "343.684120962282",
+        "roo": "1.20095217680034",
+        "ParState": "CENCENNNCENCEECCCECENCCENNNCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

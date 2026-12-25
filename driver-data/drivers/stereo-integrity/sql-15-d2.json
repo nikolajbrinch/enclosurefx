@@ -1,0 +1,91 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Stereo Integrity",
+  "model": "SQL-15 D2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Stereo%20Integrity%20SQL-15%20%28D2%29.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23.8",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "5.83"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "0.115",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.25",
+          "unit": "ohm"
+        },
+        "bl": {
+          "value": "20.417",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "0.028",
+          "unit": "m"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "mms",
+        "cms",
+        "rms",
+        "sd"
+      ],
+      "extra": {
+        "Manufacturer": "Stereo Integrity",
+        "ProvidedBy": "Stereo Integrity",
+        "DateAdded": "20200910",
+        "DateModified": "20200910",
+        "Znom": "4",
+        "SPL": "87.4054285416424",
+        "Vd": "0.00234217610205247",
+        "no": "0.00335040673506557",
+        "Dd": "0.326351652683928",
+        "EBP": "52.8888888888889",
+        "numVC": "2",
+        "SPLmaxLF": "107.95680250578",
+        "USPL": "91.3223236423395",
+        "gamma": "52.8975726666058",
+        "Rme": "128.262735076923",
+        "Mpow": "11.3253139063305",
+        "Gloss": "0.0156620639679107",
+        "VCCon": "2",
+        "c": "343.684120962282",
+        "roo": "1.20095217680034",
+        "ParState": "CENCENNNEENCEECCCCCENCCENNNCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

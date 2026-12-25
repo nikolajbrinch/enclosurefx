@@ -1,0 +1,104 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Infinity",
+  "model": "Kappa 1000W",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "utf-8",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Infinity%20Kappa%201000W%20%282o%29.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.48",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4"
+        },
+        "qes": {
+          "value": "0.408"
+        },
+        "qts": {
+          "value": "0.370235934664247"
+        },
+        "vas": {
+          "value": "0.02706",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "1.9983",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.0011",
+          "unit": "H"
+        },
+        "sd": {
+          "value": "0.033",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "450",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "bl",
+        "mms",
+        "cms",
+        "rms",
+        "xmax"
+      ],
+      "extra": {
+        "Manufacturer": "Infinity",
+        "ProvidedBy": "Infinity",
+        "DateAdded": "20180315",
+        "DateModified": "20180315",
+        "Znom": "2",
+        "SPL": "84.7703917371648",
+        "fLe": "1000",
+        "KLe": "0.0871932005473322",
+        "Vd": "0.00033825",
+        "no": "0.00182639139557536",
+        "Dd": "0.204980255088778",
+        "EBP": "74.7058823529412",
+        "numVC": "1",
+        "Hc": "0.0285",
+        "Hg": "0.008",
+        "SPLmax": "108.302516874918",
+        "SPLmaxLF": "91.1491677052341",
+        "USPL": "90.7995135638853",
+        "gamma": "77.628311767904",
+        "Rme": "73.0616946689261",
+        "Mpow": "8.54761339023509",
+        "Mcost": "166.671990963488",
+        "Gloss": "0.0260859794691728",
+        "VCCon": "1",
+        "c": "343.684120962152",
+        "roo": "1.20095217714682",
+        "Depth": "0.159",
+        "Basket": "0.231",
+        "Outer": "0.27",
+        "Vcd": "0.051",
+        "ParState": "EEECEEECCCNCEECCCECENCCEEECCCNNNCCCCCCNENNEEENNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

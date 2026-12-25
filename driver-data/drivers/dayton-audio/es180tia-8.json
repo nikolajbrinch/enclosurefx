@@ -1,0 +1,93 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "ES180TiA-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Dayton%20Audio%20ES180TiA-8.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33.7",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.9"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "0.0207",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "7.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00113",
+          "unit": "H"
+        },
+        "sd": {
+          "value": "0.01327",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0053",
+          "unit": "m"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "bl",
+        "mms",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "Manufacturer": "Dayton Audio",
+        "ProvidedBy": "Dayton Audio",
+        "DateAdded": "20200907",
+        "DateModified": "20200907",
+        "Znom": "12",
+        "SPL": "84.5873402800119",
+        "fLe": "1000",
+        "KLe": "0.0895711969258958",
+        "Vd": "0.000070331",
+        "no": "0.00175101032465914",
+        "Dd": "0.129984186571427",
+        "EBP": "76.5909090909091",
+        "numVC": "1",
+        "SPLmaxLF": "77.5073474466395",
+        "USPL": "84.9307517931879",
+        "gamma": "363.744220303365",
+        "Rme": "12.9525030290734",
+        "Mpow": "3.59895860341202",
+        "Gloss": "0.0412691256253214",
+        "VCCon": "1",
+        "c": "343.684120962282",
+        "roo": "1.20095217680035",
+        "ParState": "CENCEEECCENCEECCCECENCCENNNCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

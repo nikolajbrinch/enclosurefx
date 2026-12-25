@@ -1,0 +1,79 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Infinity",
+  "model": "Kappa 20mx",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Infinity%20Kappa%2020mx.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "635",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.5"
+        },
+        "qes": {
+          "value": "0.72"
+        },
+        "qts": {
+          "value": "0.64819944598338"
+        },
+        "re": {
+          "value": "2.3",
+          "unit": "ohm"
+        },
+        "mms": {
+          "value": "0.0015",
+          "unit": "kg"
+        },
+        "sd": {
+          "value": "0.001963",
+          "unit": "m2"
+        }
+      },
+      "calculatedInSource": [
+        "vas",
+        "bl",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "Manufacturer": "Infinity",
+        "ProvidedBy": "Infinity",
+        "DateAdded": "20201024",
+        "DateModified": "20201024",
+        "Znom": "2.5",
+        "SPL": "91.1400213667225",
+        "no": "0.00791693019194853",
+        "Dd": "0.0499936918652256",
+        "EBP": "881.944444444444",
+        "numVC": "1",
+        "USPL": "96.5584717170324",
+        "gamma": "2914.93474628948",
+        "Rme": "8.312130562623",
+        "Mpow": "2.88307657938928",
+        "VCCon": "1",
+        "c": "343.684120962282",
+        "roo": "1.20095217680034",
+        "ParState": "EENCENNNCNNCEECCEENCNCCENNNNCNNNCCCCNNNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

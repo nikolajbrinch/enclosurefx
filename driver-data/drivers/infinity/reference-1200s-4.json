@@ -1,0 +1,105 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Infinity",
+  "model": "Reference 1200S",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "utf-8",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Infinity%20Reference%201200S%20%284o%29.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22.82",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "3.57"
+        },
+        "qes": {
+          "value": "0.638"
+        },
+        "qts": {
+          "value": "0.541269011406844"
+        },
+        "re": {
+          "value": "4.16",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00071",
+          "unit": "H"
+        },
+        "mms": {
+          "value": "0.17702",
+          "unit": "kg"
+        },
+        "sd": {
+          "value": "0.050273",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "250",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "vas",
+        "bl",
+        "cms",
+        "rms",
+        "xmax"
+      ],
+      "extra": {
+        "Manufacturer": "Infinity",
+        "ProvidedBy": "Infinity",
+        "DateAdded": "20180405",
+        "DateModified": "20180405",
+        "Znom": "4",
+        "SPL": "84.6695379720251",
+        "fLe": "1000",
+        "KLe": "0.0562792476260053",
+        "Vd": "0.00038458845",
+        "no": "0.00178446681488424",
+        "Dd": "0.253001129705918",
+        "EBP": "35.7680250783699",
+        "numVC": "1",
+        "Hc": "0.0233",
+        "Hg": "0.008",
+        "SPLmax": "105.648938058745",
+        "SPLmaxLF": "92.2643363462735",
+        "USPL": "87.5143333762434",
+        "gamma": "72.6729704447093",
+        "Rme": "39.7829666887391",
+        "Mpow": "6.30737399309246",
+        "Mcost": "77.8254285848459",
+        "Gloss": "0.062354560651097",
+        "VCCon": "1",
+        "c": "343.684120962152",
+        "roo": "1.20095217714682",
+        "Thick": "0.0168",
+        "Depth": "0.0825",
+        "Basket": "0.2818",
+        "Outer": "0.31",
+        "Vcd": "0.051",
+        "ParState": "EEECEEECCCNCEECCEECCNCCEEECCCNNNCCCCCCEENNEEENNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

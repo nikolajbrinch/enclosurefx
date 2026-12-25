@@ -1,0 +1,87 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "OneAudio",
+  "model": "WB3.e",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/OneAudio%20WB3.e.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "147",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.19"
+        },
+        "qes": {
+          "value": "0.332"
+        },
+        "vas": {
+          "value": "0.0004869",
+          "unit": "m3"
+        },
+        "bl": {
+          "value": "4.979",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.002815",
+          "unit": "kg"
+        },
+        "xmax": {
+          "value": "0.0041",
+          "unit": "m"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "re",
+        "cms",
+        "rms",
+        "sd"
+      ],
+      "extra": {
+        "Manufacturer": "OneAudio",
+        "ProvidedBy": "OneAudio",
+        "DateAdded": "20240905",
+        "DateModified": "20240905",
+        "Znom": "4",
+        "SPL": "88.7158035150283",
+        "Vd": "0.0000117711209647392",
+        "no": "0.00453038416218863",
+        "Dd": "0.0604605428643788",
+        "EBP": "442.771084337349",
+        "numVC": "1",
+        "SPLmaxLF": "61.9807680515181",
+        "USPL": "92.7470648859011",
+        "gamma": "1768.73889875666",
+        "Rme": "7.83136595192003",
+        "Mpow": "2.79845778097866",
+        "Gloss": "0.00280377018147963",
+        "VCCon": "1",
+        "c": "343.684120962282",
+        "roo": "1.20095217680035",
+        "ParState": "CENCCNNNEENCEECCECCENCCENNNCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,90 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Audiofrog",
+  "model": "GS25",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Audiofrog%20GS25.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "180.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.07"
+        },
+        "qes": {
+          "value": "0.73"
+        },
+        "vas": {
+          "value": "0.000181",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "2.29",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00006",
+          "unit": "H"
+        },
+        "mms": {
+          "value": "0.00321",
+          "unit": "kg"
+        },
+        "xmax": {
+          "value": "0.004",
+          "unit": "m"
+        }
+      },
+      "calculatedInSource": [
+        "qts",
+        "bl",
+        "cms",
+        "rms",
+        "sd"
+      ],
+      "extra": {
+        "Manufacturer": "Audiofrog",
+        "ProvidedBy": "Audiofrog",
+        "DateAdded": "20201003",
+        "DateModified": "20201003",
+        "Znom": "4",
+        "SPL": "83.671139898902",
+        "fLe": "1000",
+        "KLe": "0.00475599275712721",
+        "Vd": "9.18092724029802E-6",
+        "no": "0.0014179753094861",
+        "Dd": "0.0540590409175091",
+        "EBP": "247.260273972603",
+        "numVC": "1",
+        "SPLmaxLF": "59.8221425089606",
+        "USPL": "89.1085137859889",
+        "gamma": "1052.76716751544",
+        "Rme": "4.98699860672108",
+        "Mpow": "2.23315888523882",
+        "Gloss": "0.00190610374683691",
+        "VCCon": "1",
+        "c": "343.684120962282",
+        "roo": "1.20095217680035",
+        "ParState": "CENCEEECCENCEECCECCENCCENNNCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Infinity",
+  "model": "Kappa Perfect 300M",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Infinity%20Kappa%20Perfect%20300M.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "170.36",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.28"
+        },
+        "qes": {
+          "value": "1.27"
+        },
+        "qts": {
+          "value": "1.0813567251462"
+        },
+        "vas": {
+          "value": "0.000544",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "3.64",
+          "unit": "ohm"
+        },
+        "mms": {
+          "value": "0.00441",
+          "unit": "kg"
+        }
+      },
+      "calculatedInSource": [
+        "bl",
+        "cms",
+        "rms",
+        "sd"
+      ],
+      "extra": {
+        "Manufacturer": "Infinity",
+        "ProvidedBy": "Infinity",
+        "DateAdded": "20200619",
+        "DateModified": "20200619",
+        "Znom": "4",
+        "SPL": "85.292247293638",
+        "no": "0.00205958352055664",
+        "Dd": "0.074864688086442",
+        "EBP": "134.141732283465",
+        "numVC": "1",
+        "USPL": "88.7169621676332",
+        "gamma": "834.07150916149",
+        "Rme": "3.71691276361119",
+        "Mpow": "1.92792965732964",
+        "VCCon": "1",
+        "c": "343.684120962282",
+        "roo": "1.20095217680035",
+        "ParState": "EENCENNNCNNCEECCECNENCCENNNNCNNNCCCCNNNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,163 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "SEAS",
+  "model": "L22ROY2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/SEAS%20Extreme%20L22ROY2-08.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "27.44",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "4.11"
+        },
+        "vas": {
+          "value": "0.02744",
+          "unit": "m3"
+        },
+        "le": {
+          "value": "0.0004",
+          "unit": "H"
+        },
+        "bl": {
+          "value": "13.6",
+          "unit": "Tm"
+        },
+        "rms": {
+          "value": "3.55030578311193",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.02206",
+          "unit": "m2"
+        }
+      },
+      "calculatedInSource": [
+        "qes",
+        "qts",
+        "re",
+        "mms",
+        "cms",
+        "xmax"
+      ],
+      "extra": {
+        "Manufacturer": "SEAS",
+        "ProvidedBy": "SEAS",
+        "DateAdded": "20240130",
+        "DateModified": "20240130",
+        "Znom": "10",
+        "SPL": "82.6423465044513",
+        "Vd": "0.00025369",
+        "no": "0.00111889499017387",
+        "Dd": "0.167593747964707",
+        "EBP": "55.6872373368724",
+        "numVC": "1",
+        "Hc": "0.031",
+        "Hg": "0.008",
+        "SPLmaxLF": "88.6504785664907",
+        "USPL": "83.7220885239091",
+        "gamma": "160.692387000436",
+        "Rme": "29.6127777818654",
+        "Mpow": "5.44176237829854",
+        "Mcost": "72.181145843297",
+        "Gloss": "0.0286876441039814",
+        "VCCon": "1",
+        "c": "343.684120962282",
+        "roo": "1.20095217680035",
+        "ParState": "CENCCENNECECECECCECENCCEEENCCNNNCCCCCCNNNNNNNNNCC"
+      }
+    },
+    {
+      "id": "measured-audioxpress",
+      "kind": "measurement",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/SEAS%20Extreme%20L22ROY2-08%20%28VC%20TB%29.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.4",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "6.9"
+        },
+        "vas": {
+          "value": "0.0186",
+          "unit": "m3"
+        },
+        "re": {
+          "value": "6.14",
+          "unit": "ohm"
+        },
+        "rms": {
+          "value": "2.63509341956833",
+          "unit": "kg/s"
+        },
+        "sd": {
+          "value": "0.0227",
+          "unit": "m2"
+        },
+        "xmax": {
+          "value": "0.0116",
+          "unit": "m"
+        }
+      },
+      "calculatedInSource": [
+        "qes",
+        "qts",
+        "bl",
+        "mms",
+        "cms"
+      ],
+      "extra": {
+        "Manufacturer": "SEAS",
+        "ProvidedBy": "AudioXpress",
+        "DateAdded": "20240202",
+        "DateModified": "20240202",
+        "Znom": "10",
+        "SPL": "82.8095492233114",
+        "Vd": "0.00026332",
+        "no": "0.00116281225767187",
+        "Dd": "0.170007463558187",
+        "EBP": "54.3248375812094",
+        "numVC": "1",
+        "SPLmaxLF": "88.9740885257358",
+        "USPL": "83.9635942223855",
+        "gamma": "157.841042220192",
+        "Rme": "28.7134317442618",
+        "Mpow": "5.35849155493053",
+        "Gloss": "0.0180961448749916",
+        "VCCon": "1",
+        "c": "343.684120962282",
+        "roo": "1.20095217680035",
+        "ParState": "CENCENNNCENCECECCECENCCENNNCCNNNCCCCNCNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

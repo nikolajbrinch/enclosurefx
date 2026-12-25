@@ -1,0 +1,105 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "JBL",
+  "model": "Club WS1000",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "utf-8",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/JBL%20Club%20WS1000%20%282o%29.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.62",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "13.84"
+        },
+        "qes": {
+          "value": "0.63"
+        },
+        "qts": {
+          "value": "0.602570836212854"
+        },
+        "re": {
+          "value": "1.83",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.00058",
+          "unit": "H"
+        },
+        "mms": {
+          "value": "0.15476",
+          "unit": "kg"
+        },
+        "sd": {
+          "value": "0.0353",
+          "unit": "m2"
+        },
+        "pe": {
+          "value": "200",
+          "unit": "W"
+        }
+      },
+      "calculatedInSource": [
+        "vas",
+        "bl",
+        "cms",
+        "rms",
+        "xmax"
+      ],
+      "extra": {
+        "Manufacturer": "JBL",
+        "ProvidedBy": "JBL",
+        "DateAdded": "20180405",
+        "DateModified": "20180405",
+        "Znom": "2",
+        "SPL": "82.9056975932931",
+        "fLe": "1000",
+        "KLe": "0.0459745966522297",
+        "Vd": "0.000270045",
+        "no": "0.00118884281687072",
+        "Dd": "0.212003197921992",
+        "EBP": "42.2539682539683",
+        "numVC": "1",
+        "Hc": "0.0233",
+        "Hg": "0.008",
+        "SPLmax": "102.915997549933",
+        "SPLmaxLF": "89.1931344106697",
+        "USPL": "89.3169154064746",
+        "gamma": "56.0299028390674",
+        "Rme": "41.0871569550209",
+        "Mpow": "6.40992643912712",
+        "Mcost": "80.3767507932597",
+        "Gloss": "0.0458229876222217",
+        "VCCon": "1",
+        "c": "343.684120962152",
+        "roo": "1.20095217714682",
+        "Thick": "0.0158",
+        "Depth": "0.0831",
+        "Basket": "0.2398",
+        "Outer": "0.268",
+        "Vcd": "0.051",
+        "ParState": "EEECEEECCCNCEECCEECCNCCEEECCCNNNCCCCCCEENNEEENNCC"
+      }
+    }
+  ],
+  "rejected": []
+}

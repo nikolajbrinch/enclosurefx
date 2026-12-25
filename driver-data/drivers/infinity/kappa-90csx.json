@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Infinity",
+  "model": "Kappa 90csx",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "unreviewed",
+  "verifiedBy": [],
+  "default": "winisd-github",
+  "datasets": [
+    {
+      "id": "winisd-github",
+      "kind": "database",
+      "origin": {
+        "format": "wdr",
+        "variant": "parstate",
+        "version": null,
+        "encoding": "ascii",
+        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Infinity%20Kappa%2090csx.wdr",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "qms": {
+          "value": "8.42"
+        },
+        "qes": {
+          "value": "0.579"
+        },
+        "vas": {
+          "value": "0.02291",
+          "unit": "m3"
+        },
+        "bl": {
+          "value": "5.94",
+          "unit": "Tm"
+        },
+        "mms": {
+          "value": "0.02578",
+          "unit": "kg"
+        },
+        "sd": {
+          "value": "0.022737",
+          "unit": "m2"
+        }
+      },
+      "calculatedInSource": [
+        "fs",
+        "qts",
+        "re",
+        "cms",
+        "rms"
+      ],
+      "extra": {
+        "Manufacturer": "Infinity",
+        "ProvidedBy": "Infinity",
+        "DateAdded": "20190312",
+        "DateModified": "20190312",
+        "Znom": "4",
+        "SPL": "90.47138031114",
+        "no": "0.00678723224111859",
+        "Dd": "0.170145959483743",
+        "EBP": "96.8596850692642",
+        "numVC": "1",
+        "USPL": "95.9874384621825",
+        "gamma": "230.411171450737",
+        "Rme": "15.6893818851976",
+        "Mpow": "3.96098243939525",
+        "VCCon": "1",
+        "c": "343.684120962152",
+        "roo": "1.20095217714682",
+        "ParState": "CCNCCNNNENNCEECCEENENCCENNNNCNNNCCCCNNNNNNNNNNNCC"
+      }
+    }
+  ],
+  "rejected": []
+}
