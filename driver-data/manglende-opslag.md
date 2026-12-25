@@ -332,3 +332,13 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | soundstream | 1 | spl-170 |
 | tc-sounds | 1 | lms-r |
 | wavecor | 1 | pr263wa01 |
+
+### Kilden passer ikke med de værdier, der bruges (39)
+
+Kilden modsiger sig selv, gælder en anden udgave eller afviger fra samlingen. De har status `unverified`, indtil der findes en bedre kilde.
+
+bms/18n850, bms/18s430, dls/w510c, dls/w512c, eighteen-sound/21lw2500, eighteen-sound/8cx401f, fostex/fe168-sigma, fostex/fe83, gradient/ax-05, gradient/ax-08, gradient/axt-08, kicker/s15l72, monacor/sp-382pa, morel/caw-938, morel/mw-114-s, morel/mw-143, morel/mw-144, peerless/205-wr-33-102-sd-4l-al-8-ohm, rcf/l12p300, scan-speak/12w-8524g00, selenium/8pw3, selenium/wpu1507, soundstream/spl-12, vifa/ne123w-04, visaton/bgs40, visaton/dsm38ffl, visaton/fr10-8, visaton/r10s-4, visaton/r10s-8, visaton/w250, visaton/w300, visaton/ws20e-4, visaton/ws20e-8, visaton/ws32aw, wavecor/sw182bd01, wavecor/sw182bd02, wavecor/wf120bd03-07, wavecor/wf120bd04-08, wavecor/wf152bd04
+
+### Kun bekræftet af en anden database (14)
+
+ae-speakers/td15x-8, audax/at080m0, aurum-cantus/ac200-50c2c, b-c-speakers/15pl100, b-c-speakers/18rbx100-4, b-c-speakers/21sw150, bms/15s430v2, bms/18n850v2, eighteen-sound/10nda520, eighteen-sound/10nmb500, eighteen-sound/15w1301, vifa/pl11mh-09-08, jbl/2242hpl, seas/w22ex001

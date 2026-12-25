@@ -242,8 +242,9 @@ Sources in order of preference:
 
 1. `manufacturer`: the manufacturer's own page, datasheet or manual.
 2. `dealer-datasheet`, `archived-datasheet`: the manufacturer's document hosted by a dealer or an archive.
-3. `database`, `dealer`: values copied by, for example, loudspeakerdatabase or a dealer.
+3. `dealer`: values copied by a dealer.
 4. `transcription`: manufacturer values quoted in an article or forum post. Used only for discontinued drivers.
+5. `database`: values copied by, for example, loudspeakerdatabase. It can support another source, but is not enough on its own.
 
 speakerboxlite does not count as confirmation: its old Fane values equal the VituixCAD file, including the wrong ones.
 The chosen dataset is also checked for internal consistency (Fs, Qes, Qts and Vas from the other parameters).
