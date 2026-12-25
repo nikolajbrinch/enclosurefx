@@ -1,0 +1,66 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Selenium",
+  "model": "15W1A",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.eprodance.cz/user/documents/related_files/streetbass-12w1a-15w1a_new.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "10.21"
+        },
+        "qes": {
+          "value": "0.76"
+        },
+        "qts": {
+          "value": "0.71"
+        },
+        "vas": {
+          "value": "204",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "954",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.75",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "10.5",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

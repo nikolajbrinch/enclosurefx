@@ -9,10 +9,47 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "conflict",
-  "verifiedBy": [],
-  "default": null,
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "vituixcad",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://shop.speakerenco.nl/ne123w-04",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "66",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.04",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.7"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.41"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -142,5 +179,5 @@
     }
   ],
   "rejected": [],
-  "note": "The data sheet gives Fs 156 Hz and Vas 0.67 l, while VituixCAD gives 66 Hz and 3.81 l. The 8 ohm version is published with 61 Hz and 5.89 l, which supports VituixCAD."
+  "note": "The manufacturer has published several sets of values for the same model number. A dealer gives 66 Hz under the Vifa name, like the vituixcad record. Later sheets give 156 Hz, 92 Hz and 78 Hz. The values to use depend on when the driver was made."
 }
