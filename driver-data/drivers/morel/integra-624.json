@@ -1,0 +1,62 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Morel",
+  "model": "Integra 624",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/Morel-Integra-624-Hybrid-Series-6-Point-Source-Coaxial-Full-Range-297-028",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "58",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.68",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.53",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.84"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "15.3",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        }
+      },
+      "note": "Values of the woofer in this coaxial driver. Vas is converted from 0.54 cubic feet."
+    }
+  ],
+  "rejected": []
+}
