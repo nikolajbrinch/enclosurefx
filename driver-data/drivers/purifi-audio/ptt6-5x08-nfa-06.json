@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Purifi Audio",
+  "model": "PTT6.5X08-NFA-06",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/purify-ptt65x08-nfa-06.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.53",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.6"
+        },
+        "qes": {
+          "value": "0.32"
+        },
+        "qts": {
+          "value": "0.3"
+        },
+        "vas": {
+          "value": "26.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "24.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.5",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

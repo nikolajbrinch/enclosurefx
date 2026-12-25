@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "FaitalPRO",
+  "model": "5HX220",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/faitalpro-5hx220-8p.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "135",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.20",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.2"
+        },
+        "qes": {
+          "value": "0.63"
+        },
+        "qts": {
+          "value": "0.59"
+        },
+        "vas": {
+          "value": "2.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "90.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.57",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "7.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.7",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": [],
+  "note": "Coaxial driver. The values apply to the woofer."
+}

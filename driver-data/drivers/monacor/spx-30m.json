@@ -1,0 +1,82 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Monacor",
+  "model": "SPX-30M",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "4007754221312",
+      "url": "https://www.soundimports.eu/en/monacor-spx-30m.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/monacor-spx-30m.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "100",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.18",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.453"
+        },
+        "qes": {
+          "value": "0.89"
+        },
+        "qts": {
+          "value": "0.71"
+        },
+        "vas": {
+          "value": "1.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "32",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.05",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
