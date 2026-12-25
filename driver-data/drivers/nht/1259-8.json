@@ -1,0 +1,71 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "NHT",
+  "model": "1259",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/pdf/nht1259.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.55",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.833"
+        },
+        "qes": {
+          "value": "0.705"
+        },
+        "qts": {
+          "value": "0.564"
+        },
+        "vas": {
+          "value": "223.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "491",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.0",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "11.14",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet states the moving mass without air load (90.1 g), so Mms is left out."
+    }
+  ],
+  "rejected": []
+}

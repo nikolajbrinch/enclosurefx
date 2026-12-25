@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Atohm",
+  "model": "LD230TDR04",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiophonics.fr/en/woofer/athom-ld230tdr04-p-20985.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.47",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.42"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "21",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "240",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "68.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.1",
+          "unit": "Tm"
+        }
+      },
+      "note": "The dealer states a linear excursion and a larger maximum. Xmax here is the linear one."
+    }
+  ],
+  "rejected": []
+}

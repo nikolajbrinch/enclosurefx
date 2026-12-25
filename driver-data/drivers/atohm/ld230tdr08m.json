@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Atohm",
+  "model": "LD230TDR08M",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiophonics.fr/en/woofer/atohm-ld230tdr08m-p-20987.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.97",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.46"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "20",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "240",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "155",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "The dealer states a linear excursion and a larger maximum. Xmax here is the linear one."
+    }
+  ],
+  "rejected": []
+}

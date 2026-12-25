@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Dayton Audio",
+  "model": "PCS175-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiophonics.fr/en/woofer/dayton-audio-pcs175-4-p-21990.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "56",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.85"
+        },
+        "qes": {
+          "value": "0.98"
+        },
+        "qts": {
+          "value": "0.73"
+        },
+        "vas": {
+          "value": "13.71",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "143",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "17.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.78",
+          "unit": "Tm"
+        }
+      },
+      "note": "Vas is converted from 0.484 cu ft."
+    }
+  ],
+  "rejected": []
+}

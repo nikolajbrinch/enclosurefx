@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "SEAS",
+  "model": "ML15RCY/TP",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "9506657265393",
+      "url": "https://www.soundimports.eu/en/seas-ml15rcytp.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "type": "mpn",
+      "value": "H2009-04",
+      "url": "https://www.soundimports.eu/en/seas-ml15rcytp.html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/seas-ml15rcytp.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "48",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.24",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.53"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "10",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "75",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "8.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "SEAS states the linear coil travel peak to peak. Xmax here is half of it."
+    }
+  ],
+  "rejected": []
+}

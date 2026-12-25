@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Monacor",
+  "model": "SPH-6M",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiophonics.fr/en/woofer/monacor-sph-6m-speaker-driver-woofer-60w-8-ohm-88db-39hz-3000hz-o165cm-p-5790.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "39",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.33",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.82",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.26"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.30"
+        },
+        "vas": {
+          "value": "17.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "127",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "20",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.68",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

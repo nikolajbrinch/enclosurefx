@@ -1,0 +1,85 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Dayton Audio",
+  "model": "18SW1200F-8",
+  "aliases": [
+    "Odeum 18F"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848791008498",
+      "url": "https://www.parts-express.com/Dayton-Audio-18SW1200F-8-18-Professional-Subwoofer-295-641",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/Dayton-Audio-18SW1200F-8-18-Professional-Subwoofer-295-641",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.25",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.975"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "287.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1200",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "193.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "24.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "Vas is converted from 10.16 cu ft."
+    }
+  ],
+  "rejected": []
+}

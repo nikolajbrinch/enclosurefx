@@ -1,0 +1,51 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "passive-radiator",
+  "manufacturer": "Creative Sound Solutions",
+  "model": "APR10",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/css-apr10.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7"
+        },
+        "vas": {
+          "value": "67",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "320",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "66",
+          "unit": "g"
+        }
+      },
+      "note": "The dealer states two moving masses, 66 g and 1200 g. Only 66 g fits Fs, Vas and Sd."
+    }
+  ],
+  "rejected": [],
+  "note": "Passive radiator."
+}

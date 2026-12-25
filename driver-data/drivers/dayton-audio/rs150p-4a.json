@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Dayton Audio",
+  "model": "RS150P-4A",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiophonics.fr/en/woofer/dayton-audio-rs150p-4a-reference-speaker-woofer-paper-40w-4-ohm-903db-45hz-10khz-o15cm-p-13423.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43.7",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.39",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.85"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "sd": {
+          "value": "85",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "8.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.4",
+          "unit": "Tm"
+        },
+        "cms": {
+          "value": "1.54",
+          "unit": "mm/N"
+        }
+      },
+      "note": "The dealer states Cms and no Vas."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,72 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Dayton Audio",
+  "model": "PCS115-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiophonics.fr/en/woofer/dayton-audio-pcs115-4-p-21966.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "88",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.37",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.11"
+        },
+        "qts": {
+          "value": "0.79"
+        },
+        "vas": {
+          "value": "1.77",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "51.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.75",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6.95",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "The dealer states Qes 1.5, which does not fit Qms and Qts, so it is left out. The dealer also states Xmax 3.5 mm elsewhere on the page. Vas is converted from 0.0625 cu ft."
+    }
+  ],
+  "rejected": []
+}

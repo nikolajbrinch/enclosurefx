@@ -9,10 +9,98 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet",
+    "transcription"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://madisound.com/pdf/nht1259.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "16.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.52",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.06",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.680"
+        },
+        "qes": {
+          "value": "0.533"
+        },
+        "qts": {
+          "value": "0.445"
+        },
+        "vas": {
+          "value": "238.4",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "491",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13.0",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "9.574",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet states the moving mass without air load (128.0 g), so Mms is left out."
+    },
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://diysubwoofers.org/projects/home/1259/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.6"
+        },
+        "qes": {
+          "value": "0.56"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "190",
+          "unit": "l"
+        }
+      }
+    },
     {
       "id": "vituixcad",
       "kind": "database",
@@ -86,5 +174,5 @@
     }
   ],
   "rejected": [],
-  "note": "No usable source for the values was found."
+  "note": "Two sets of values are published. The data sheet gives Fs 16.5 Hz and Vas 238 l. A project page gives Fs 19 Hz and Vas 190 l, close to the vituixcad record."
 }

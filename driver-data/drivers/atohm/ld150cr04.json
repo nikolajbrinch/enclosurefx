@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Atohm",
+  "model": "LD150CR04",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiophonics.fr/en/midrange-midbass-full-range/atohm-ld150cr04-speaker-driver-midbass-100w-4-ohm-91db-o15cm-p-13153.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "59.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.24",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.72"
+        },
+        "qes": {
+          "value": "0.56"
+        },
+        "qts": {
+          "value": "0.53"
+        },
+        "vas": {
+          "value": "9.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "104.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.9",
+          "unit": "Tm"
+        }
+      },
+      "note": "The dealer states a linear excursion and a larger maximum. Xmax here is the linear one."
+    }
+  ],
+  "rejected": []
+}

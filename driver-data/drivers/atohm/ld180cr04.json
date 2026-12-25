@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Atohm",
+  "model": "LD180CR04",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiophonics.fr/en/midrange-midbass-full-range/atohm-ld180cr04-speaker-driver-midbass-150w-4-ohm-93db-o18cm-p-11286.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.58",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.94"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "24.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "160",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "18.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.2",
+          "unit": "Tm"
+        }
+      },
+      "note": "The dealer states a linear excursion and a larger maximum. Xmax here is the linear one."
+    }
+  ],
+  "rejected": []
+}

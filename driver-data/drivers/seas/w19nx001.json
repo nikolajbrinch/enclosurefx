@@ -1,0 +1,89 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "SEAS",
+  "model": "W19NX001",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "8785256848768",
+      "url": "https://www.soundimports.eu/en/seas-w19nx001.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "type": "mpn",
+      "value": "E0076-08",
+      "url": "https://www.soundimports.eu/en/seas-w19nx001.html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/seas-w19nx001.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.23",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.3"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "24",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "136",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "23.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.3",
+          "unit": "Tm"
+        }
+      },
+      "note": "SEAS states the linear coil travel peak to peak. Xmax here is half of it."
+    }
+  ],
+  "rejected": []
+}

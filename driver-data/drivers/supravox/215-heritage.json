@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Supravox",
+  "model": "215 Héritage",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiophonics.fr/en/woofer/supravox-215-heritage-speaker-driver-woofer-midrange-25w-8-ohm-975db-60hz-10khz-p-13960.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "64",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.30",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.67"
+        },
+        "qes": {
+          "value": "0.71"
+        },
+        "qts": {
+          "value": "0.63"
+        },
+        "vas": {
+          "value": "65",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "263",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "9.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.4",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

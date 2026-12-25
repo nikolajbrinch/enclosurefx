@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Dayton Audio",
+  "model": "PCS115-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiophonics.fr/en/woofer/dayton-audio-pcs115-8-p-21989.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "87",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.55",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.69"
+        },
+        "qes": {
+          "value": "1.22"
+        },
+        "qts": {
+          "value": "0.84"
+        },
+        "vas": {
+          "value": "1.77",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "51.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.6",
+          "unit": "Tm"
+        }
+      },
+      "note": "Vas is converted from 0.0625 cu ft."
+    }
+  ],
+  "rejected": []
+}

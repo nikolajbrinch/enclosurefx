@@ -9,10 +9,63 @@
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.diymobileaudio.com/threads/phoenix-gold-xmax.76887/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.81",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.06",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.26",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.38"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "sd": {
+          "value": "859",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "196.45",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.05",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page states 26 mm peak to peak. Xmax here is half of it. The page states Vas 306.71 l, which does not fit Sd and Cms on the same page, so it is left out."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -103,5 +156,5 @@
     }
   ],
   "rejected": [],
-  "note": "No usable source for the values was found. Bill McFadden's list from 1999 gives other values: Fs 20 Hz, Vas 360 l and Qts 0.34."
+  "note": "Bill McFadden's list from 1999 gives other values: Fs 20 Hz, Vas 360 l and Qts 0.34."
 }
