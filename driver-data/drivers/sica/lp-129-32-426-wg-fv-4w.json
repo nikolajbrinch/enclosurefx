@@ -9,10 +9,41 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "winisd",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://techtalk.parts-express.com/filedata/fetch?id=1167307&d=1436191210",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "79",
+          "unit": "Hz"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "7.5",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        }
+      },
+      "note": "From a list of drivers shared on the Parts Express forum. The list gives only these values."
+    },
     {
       "id": "winisd",
       "kind": "database",
@@ -105,6 +136,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "The model name is from an older Sica range that is not in the 2023 catalogue. No data sheet was found."
+  "rejected": []
 }
