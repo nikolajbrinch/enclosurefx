@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.diyparadiso.com/datasheets/speaker/peerless/csx%20217h.htm",
-        "retrieved": "2026-12-24"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -60,85 +62,13 @@
         "bl": {
           "value": "10.4",
           "unit": "Tm"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Peerless",
-          "model": "217 WR 33 102 SD 4L AL 8ohm"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "27.4",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.66"
-        },
-        "qes": {
-          "value": "0.31"
-        },
-        "qts": {
-          "value": "0.28"
-        },
-        "vas": {
-          "value": "79.7",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.9",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "2.6",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "10.4",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "32.73",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.54",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "235",
-          "unit": "cm2"
         },
         "xmax": {
-          "value": "3.5",
+          "value": "4.0",
           "unit": "mm"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "8",
-        "USPL [dB]": "90.6",
-        "BL²/Re": "18.33"
-      },
-      "note": "Differs from the published values: Qes 0.31 against 0.29, Mms 32.73 against 30.5."
+      "note": "The source states no Xmax. Xmax here is (winding height 14 mm - gap height 6 mm) / 2."
     }
   ],
   "rejected": [],

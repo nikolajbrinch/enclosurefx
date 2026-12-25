@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://sbacoustics.com/product/5in-sb15nrxc30-8/",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -52,86 +54,13 @@
         "mms": {
           "value": "8.1",
           "unit": "g"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "SB Acoustics",
-          "model": "SB15NRXC30-8"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "38",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.8"
-        },
-        "qes": {
-          "value": "0.35"
-        },
-        "qts": {
-          "value": "0.33"
-        },
-        "vas": {
-          "value": "20.7",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.7",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.14",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "5.6",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "8.1",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "2.2",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.4",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "82",
-          "unit": "cm2"
         },
         "xmax": {
-          "value": "5",
+          "value": "5.0",
           "unit": "mm"
-        },
-        "pe": {
-          "value": "50",
-          "unit": "W"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "5",
-        "USPL [dB]": "88.6",
-        "BL²/Re": "5.5",
-        "Updated": "2016-03-05/Kimmo Saunisto"
-      }
+      "note": "Xmax is half of the stated linear coil travel of 10 mm peak to peak."
     }
   ],
   "rejected": []

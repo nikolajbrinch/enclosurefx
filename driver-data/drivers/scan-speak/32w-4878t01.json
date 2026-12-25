@@ -9,10 +9,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "manufacturer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hifikit.se/media/hifikit-driver-reference.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "23",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "170",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "531",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "112",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -49,86 +105,6 @@
         }
       },
       "note": "The product page does not state Qms, Qes or Xmax."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Scan-Speak",
-          "model": "32W/4878T01"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "23",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6"
-        },
-        "qes": {
-          "value": "0.3"
-        },
-        "qts": {
-          "value": "0.28"
-        },
-        "vas": {
-          "value": "170",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.1",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.3",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "13",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "112",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.43",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.7",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "526",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "7",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "12",
-        "Beta": "0",
-        "USPL [dB]": "94.5",
-        "BL²/Re": "54.52",
-        "Revision": "May 18, 2020",
-        "Updated": "2020-11-09/Kimmo Saunisto"
-      }
     }
   ],
   "rejected": []

@@ -6,8 +6,10 @@
   "model": "SB34NRX-00",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "dealer",
   "datasets": [
     {
@@ -36,60 +38,6 @@
           "value": "665",
           "unit": "g"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "SB Acoustics",
-          "model": "SB34NRX-00"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "8.7",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "12.1"
-        },
-        "vas": {
-          "value": "183",
-          "unit": "l"
-        },
-        "mms": {
-          "value": "665",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.5",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "508",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "17",
-          "unit": "mm"
-        }
-      },
-      "extra": {
-        "Type": "PR",
-        "Status": "Active",
-        "Size [in]": "12",
-        "Updated": "2024-07-25/Kimmo Saunisto"
       }
     }
   ],

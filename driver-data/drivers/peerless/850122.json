@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -60,87 +62,13 @@
         "sd": {
           "value": "143",
           "unit": "cm2"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Peerless",
-          "model": "850122"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "38.4",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.22"
-        },
-        "qes": {
-          "value": "0.53"
-        },
-        "qts": {
-          "value": "0.43"
-        },
-        "vas": {
-          "value": "27.7",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.1",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.3",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "7.03",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "17.8",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.97",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.93",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "143",
-          "unit": "cm2"
         },
         "xmax": {
-          "value": "2.75",
+          "value": "5.5",
           "unit": "mm"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "6.5",
-        "Z1k [ohm]": "9",
-        "Z10k [ohm]": "25",
-        "USPL [dB]": "87.9",
-        "BL²/Re": "8.1"
-      }
+      "note": "Only the values listed here were read from the page. The source states no Xmax. Xmax here is (winding height 17 mm - gap height 6 mm) / 2."
     }
   ],
   "rejected": []

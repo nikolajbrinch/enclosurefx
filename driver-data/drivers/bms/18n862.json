@@ -17,8 +17,10 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -29,7 +31,7 @@
         "variant": null,
         "version": null,
         "url": "https://bmsspeakers.com/product/18-neodymium-ultra-low-distortion-woofer-2/",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -56,88 +58,13 @@
         "mms": {
           "value": "267",
           "unit": "g"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "BMS",
-          "model": "18N862"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "25.1",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.75"
-        },
-        "qes": {
-          "value": "0.36"
-        },
-        "qts": {
-          "value": "0.34"
-        },
-        "vas": {
-          "value": "312",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.56",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.81",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "25.52",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "267",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.15",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "6.26",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "1219",
-          "unit": "cm2"
         },
         "xmax": {
           "value": "19",
           "unit": "mm"
-        },
-        "pe": {
-          "value": "1500",
-          "unit": "W"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "18",
-        "USPL [dB]": "94.9",
-        "BL²/Re": "117.13",
-        "Revision": "2012-02",
-        "Updated": "2016-03-02/Datasheet Import"
-      }
+      "note": "Only the values listed here were read from the page."
     }
   ],
   "rejected": []

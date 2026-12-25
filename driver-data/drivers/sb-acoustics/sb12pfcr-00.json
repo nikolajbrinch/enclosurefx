@@ -6,8 +6,10 @@
   "model": "SB12PFCR-00",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "dealer",
   "datasets": [
     {
@@ -40,60 +42,6 @@
           "value": "18.8",
           "unit": "g"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "SB Acoustics",
-          "model": "SB12PFCR-00"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "34",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "12.5"
-        },
-        "vas": {
-          "value": "4.2",
-          "unit": "l"
-        },
-        "mms": {
-          "value": "18.8",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.2",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.32",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "50",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "9",
-          "unit": "mm"
-        }
-      },
-      "extra": {
-        "Type": "PR",
-        "Status": "Active",
-        "Size [in]": "4",
-        "Updated": "2024-07-25/Kimmo Saunisto"
       }
     }
   ],

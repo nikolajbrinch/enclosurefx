@@ -9,10 +9,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "manufacturer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hifikit.se/media/hifikit-driver-reference.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.8"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.5"
+        },
+        "vas": {
+          "value": "17",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "95",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "13",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -102,90 +158,8 @@
           "value": "6.5",
           "unit": "mm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Scan-Speak",
-          "model": "15W/8530K01"
-        }
       },
-      "parameters": {
-        "fs": {
-          "value": "38",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.8"
-        },
-        "qes": {
-          "value": "0.55"
-        },
-        "qts": {
-          "value": "0.5"
-        },
-        "vas": {
-          "value": "17",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.9",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "2.65",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "5.8",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "13",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.33",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.54",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "95",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "6.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "60",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "5.25",
-        "Beta": "0",
-        "Leb [mH]": "0.122",
-        "Ke [sH]": "0.025",
-        "Rss [ohm]": "228",
-        "USPL [dB]": "85.6",
-        "BL²/Re": "5.7",
-        "Revision": "May 18, 2020",
-        "Updated": "2020-11-09/Kimmo Saunisto"
-      }
+      "note": "These values differ from the ones Scan-Speak states today, probably an earlier edition of the driver."
     }
   ],
   "rejected": []

@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Scan-Speak",
+  "model": "16W/4538G05",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hifikit.se/media/hifikit-driver-reference.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.18",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.82"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "24",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "123",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "16.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.5",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

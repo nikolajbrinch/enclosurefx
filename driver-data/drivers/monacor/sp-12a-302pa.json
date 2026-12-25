@@ -25,10 +25,66 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "manufacturer",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer-2",
   "datasets": [
+    {
+      "id": "manufacturer-2",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://monacor-webshop.com/sp-12a-302pa.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "50",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.87"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "77",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "50",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.98",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -77,79 +133,6 @@
           "value": "16.98",
           "unit": "Tm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Monacor",
-          "model": "SP-12A-302PA"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "50",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "7.9"
-        },
-        "qes": {
-          "value": "0.35"
-        },
-        "qts": {
-          "value": "0.34"
-        },
-        "vas": {
-          "value": "77",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.4",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "17.24",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "51.8",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.196",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.058",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "530",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "300",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "12",
-        "Z10k [ohm]": "35",
-        "USPL [dB]": "97.4",
-        "BL²/Re": "46.44",
-        "Updated": "2017-07-01/Data import"
       }
     }
   ],

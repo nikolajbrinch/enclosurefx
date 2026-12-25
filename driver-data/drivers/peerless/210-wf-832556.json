@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://madisound.com/pdf/peerless/832556.pdf",
-        "retrieved": "2026-12-24"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -60,85 +62,13 @@
         "bl": {
           "value": "7.7",
           "unit": "Tm"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Peerless",
-          "model": "210 WF/832556"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "30.7",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.38"
-        },
-        "qes": {
-          "value": "0.46"
-        },
-        "qts": {
-          "value": "0.38"
-        },
-        "vas": {
-          "value": "82.4",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.1",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.6",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "7.7",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "23.1",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.2",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.87",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "225",
-          "unit": "cm2"
         },
         "xmax": {
-          "value": "4",
+          "value": "4.0",
           "unit": "mm"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "8",
-        "USPL [dB]": "90.3",
-        "BL²/Re": "9.72"
-      },
-      "note": "Differs from the published values: Mms 23.1 against 21.1."
+      "note": "The source states no Xmax. Xmax here is (winding height 14 mm - gap height 6 mm) / 2."
     }
   ],
   "rejected": []

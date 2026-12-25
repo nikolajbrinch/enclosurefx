@@ -9,28 +9,34 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Scan-Speak",
-          "model": "18WU/4747T00"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hifikit.se/media/hifikit-driver-reference.html",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "36",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.37",
+          "unit": "mH"
         },
         "qms": {
           "value": "3.72"
@@ -45,30 +51,6 @@
           "value": "36",
           "unit": "l"
         },
-        "re": {
-          "value": "3.3",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "4.72",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "5.9",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "18.1",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.1",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.1",
-          "unit": "kg/s"
-        },
         "sd": {
           "value": "154",
           "unit": "cm2"
@@ -77,26 +59,16 @@
           "value": "9",
           "unit": "mm"
         },
-        "pe": {
-          "value": "70",
-          "unit": "W"
+        "mms": {
+          "value": "18.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.9",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "6.5",
-        "Beta": "0",
-        "Leb [mH]": "0.047",
-        "Ke [sH]": "0.077",
-        "Rss [ohm]": "5",
-        "USPL [dB]": "92.2",
-        "BL²/Re": "10.55",
-        "Revision": "May 18, 2020",
-        "Updated": "2020-11-09/Kimmo Saunisto"
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

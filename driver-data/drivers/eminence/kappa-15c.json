@@ -12,8 +12,10 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -24,7 +26,7 @@
         "variant": null,
         "version": null,
         "url": "https://eminence.com/speakers/speaker-detail/?model=Kappa_15c",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -59,85 +61,15 @@
         "bl": {
           "value": "14.7",
           "unit": "Tm"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Eminence",
-          "model": "KAPPA_15C"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "31",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "10.14"
-        },
-        "qes": {
-          "value": "0.25"
-        },
-        "qts": {
-          "value": "0.25"
-        },
-        "vas": {
-          "value": "329.9",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.68",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.88",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "14.7",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "77",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.35",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.45",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "856.3",
-          "unit": "cm2"
         },
         "xmax": {
           "value": "2.4",
           "unit": "mm"
         },
-        "pe": {
-          "value": "450",
-          "unit": "W"
+        "sd": {
+          "value": "856.3",
+          "unit": "cm2"
         }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "15",
-        "USPL [dB]": "101.3",
-        "BL²/Re": "58.72",
-        "Updated": "2016-02-28/Datasheet Import"
       }
     }
   ],

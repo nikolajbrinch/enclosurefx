@@ -25,8 +25,10 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -37,7 +39,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.visaton.de/en/products/drivers/woofers/ws-17-e-4-ohm",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "re": {
@@ -72,81 +74,13 @@
         "bl": {
           "value": "3.9",
           "unit": "Tm"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Visaton",
-          "model": "WS17E-4"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "45",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.35"
-        },
-        "qes": {
-          "value": "0.9"
-        },
-        "qts": {
-          "value": "0.65"
-        },
-        "vas": {
-          "value": "22",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.2",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "4.05",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "16.3",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.768",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.959",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "143",
-          "unit": "cm2"
         },
         "xmax": {
           "value": "3.5",
           "unit": "mm"
-        },
-        "pe": {
-          "value": "60",
-          "unit": "W"
         }
       },
-      "extra": {
-        "Z1k [ohm]": "5",
-        "Z10k [ohm]": "16",
-        "USPL [dB]": "89.5",
-        "BL²/Re": "5.13",
-        "Updated": "2017-07-01/Data import"
-      }
+      "note": "Visaton states no Xmax. Xmax here is (winding height 12 mm - pole plate 5 mm) / 2."
     }
   ],
   "rejected": []

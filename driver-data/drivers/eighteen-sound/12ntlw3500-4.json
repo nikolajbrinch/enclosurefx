@@ -11,8 +11,10 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -23,7 +25,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.eighteensound.it/en/products/lf-driver/12-0/4/12ntlw3500%20-%204ohm",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -50,86 +52,11 @@
         "sd": {
           "value": "531.0",
           "unit": "cm2"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Eighteen Sound",
-          "model": "12NTLW3500-4"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "54",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "13.1"
-        },
-        "qes": {
-          "value": "0.34"
-        },
-        "qts": {
-          "value": "0.33"
-        },
-        "vas": {
-          "value": "41",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.1",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.29",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "16.3",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "85",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.1029",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.186",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "531",
-          "unit": "cm2"
         },
         "xmax": {
-          "value": "8",
+          "value": "8.3",
           "unit": "mm"
-        },
-        "pe": {
-          "value": "900",
-          "unit": "W"
         }
-      },
-      "extra": {
-        "Type": "S",
-        "Status": "Active",
-        "Size [in]": "12",
-        "Beta": "0",
-        "USPL [dB]": "98.9",
-        "BL²/Re": "85.71",
-        "Updated": "2021-02-24/Kimmo Saunisto"
       }
     }
   ],

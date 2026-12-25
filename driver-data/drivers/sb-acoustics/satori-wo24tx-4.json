@@ -9,8 +9,10 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "dealer",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://en.toutlehautparleur.com/speaker-sb-acoustics-satori-wo24tx-4-impedance-4-ohm-9-5-inch.html",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -53,87 +55,13 @@
         "bl": {
           "value": "7.9",
           "unit": "Tm"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "SB Acoustics",
-          "model": "SATORI WO24TX-4"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "26.3",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.66"
-        },
-        "qes": {
-          "value": "0.37"
-        },
-        "qts": {
-          "value": "0.35"
-        },
-        "vas": {
-          "value": "79",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.3",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.29",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "7.9",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "42.8",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.86",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.25",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "255",
-          "unit": "cm2"
         },
         "xmax": {
           "value": "8.75",
           "unit": "mm"
-        },
-        "pe": {
-          "value": "90",
-          "unit": "W"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "9.5",
-        "Beta": "0",
-        "USPL [dB]": "91.7",
-        "BL²/Re": "18.91"
-      }
+      "note": "Only the values listed here were read from the page."
     }
   ],
   "rejected": []

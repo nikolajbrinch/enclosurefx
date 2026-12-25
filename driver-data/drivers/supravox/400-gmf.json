@@ -17,8 +17,10 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -29,7 +31,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.audiokit.it/gb/index.php?controller=attachment%3Fid_attachment%3D1810",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -64,80 +66,13 @@
         "bl": {
           "value": "15.8",
           "unit": "Tm"
-        }
-      },
-      "note": "The sheet states a linear excursion of 10 mm."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Supravox",
-          "model": "400 GMF"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "26",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "10"
-        },
-        "qes": {
-          "value": "0.33"
-        },
-        "qts": {
-          "value": "0.32"
-        },
-        "vas": {
-          "value": "489",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.5",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "15.8",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "70",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.48",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.14",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "855",
-          "unit": "cm2"
         },
         "xmax": {
           "value": "10",
           "unit": "mm"
-        },
-        "pe": {
-          "value": "120",
-          "unit": "W"
         }
       },
-      "extra": {
-        "Size [in]": "15",
-        "USPL [dB]": "97.1",
-        "BL²/Re": "38.41"
-      }
+      "note": "The sheet states a linear excursion of 10 mm. It does not say whether that is one way or peak to peak; it is used here as stated."
     }
   ],
   "rejected": []

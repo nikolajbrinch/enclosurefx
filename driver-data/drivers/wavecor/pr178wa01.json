@@ -6,8 +6,10 @@
   "model": "PR178WA01",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "dealer",
   "datasets": [
     {
@@ -42,61 +44,6 @@
         }
       },
       "note": "The dealer states Fs for all extra weights and for none; the value here is without extra weight."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Wavecor",
-          "model": "PR178WA01"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "26",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "24"
-        },
-        "vas": {
-          "value": "18.1",
-          "unit": "l"
-        },
-        "mms": {
-          "value": "50",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.7",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.353",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "131",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "10",
-          "unit": "mm"
-        }
-      },
-      "extra": {
-        "Type": "PR",
-        "Status": "Active",
-        "Size [in]": "6.5",
-        "Updated": "2016-03-25/Kimmo Saunisto"
-      },
-      "note": "Differs from the published values: Vas 18.1 against 17."
     }
   ],
   "rejected": [],

@@ -6,8 +6,10 @@
   "model": "PR182BD01",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "dealer",
   "datasets": [
     {
@@ -42,61 +44,6 @@
         }
       },
       "note": "The dealer states Fs for all extra weights and for none; the value here is without extra weight."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Wavecor",
-          "model": "PR182BD01"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "10",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "9"
-        },
-        "vas": {
-          "value": "85",
-          "unit": "l"
-        },
-        "mms": {
-          "value": "72",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "3.5",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.505",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "131",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "10",
-          "unit": "mm"
-        }
-      },
-      "extra": {
-        "Type": "PR",
-        "Status": "Active",
-        "Size [in]": "6.5",
-        "Revision": "May 7, 2011",
-        "Updated": "2016-03-16/Kimmo Saunisto"
-      }
     }
   ],
   "rejected": [],

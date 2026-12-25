@@ -6,8 +6,10 @@
   "model": "PR270WA01",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "dealer",
   "datasets": [
     {
@@ -42,60 +44,6 @@
         }
       },
       "note": "The dealer states Fs for all extra weights and for none; the value here is without extra weight."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Wavecor",
-          "model": "PR270WA01"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "26",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "24"
-        },
-        "vas": {
-          "value": "45.9",
-          "unit": "l"
-        },
-        "mms": {
-          "value": "112",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.33",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.773",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "312",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "20",
-          "unit": "mm"
-        }
-      },
-      "extra": {
-        "Type": "PR",
-        "Status": "Active",
-        "Size [in]": "10",
-        "Updated": "2016-03-25/Kimmo Saunisto"
-      }
     }
   ],
   "rejected": [],

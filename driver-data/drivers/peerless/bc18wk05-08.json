@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/peerless/BC18WK05-08.pdf",
-        "retrieved": "2026-12-24"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -56,85 +58,11 @@
         "mms": {
           "value": "11.6",
           "unit": "g"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Peerless",
-          "model": "BC18WK05-08"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "59.35",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.5"
-        },
-        "qes": {
-          "value": "0.57"
-        },
-        "qts": {
-          "value": "0.46"
-        },
-        "vas": {
-          "value": "16.82",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.55",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.28",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "6.51",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "11.6",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.6205",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.7",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "138.9",
-          "unit": "cm2"
         },
         "xmax": {
           "value": "3.4",
           "unit": "mm"
-        },
-        "pe": {
-          "value": "60",
-          "unit": "W"
         }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "6.5",
-        "Beta": "0",
-        "USPL [dB]": "91.5",
-        "BL²/Re": "7.64"
       }
     }
   ],

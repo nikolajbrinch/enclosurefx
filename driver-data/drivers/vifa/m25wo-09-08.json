@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://sharksystems.narod.ru/vifa/data/m25wo-49-08d.htm",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -60,84 +62,13 @@
         "bl": {
           "value": "11.0",
           "unit": "Tm"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Vifa",
-          "model": "M25WO-09-08"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "25",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.7"
-        },
-        "qes": {
-          "value": "0.31"
-        },
-        "qts": {
-          "value": "0.28"
-        },
-        "vas": {
-          "value": "164",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.7",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "2.2",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "11",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "41.42",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.98",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.76",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "346",
-          "unit": "cm2"
         },
         "xmax": {
-          "value": "4",
+          "value": "4.0",
           "unit": "mm"
-        },
-        "pe": {
-          "value": "80",
-          "unit": "W"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "10",
-        "USPL [dB]": "92.6",
-        "BL²/Re": "21.23"
-      }
+      "note": "The source states no Xmax. Xmax here is (winding height 14 mm - gap height 6 mm) / 2."
     }
   ],
   "rejected": [],
