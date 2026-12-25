@@ -9,9 +9,11 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://130.com.ua/manuals/en/Manual-Car-subwoofer-DLS-Ultimate-SP12i.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "voiceCoils": {
         "count": 2,
@@ -32,6 +34,20 @@
           "value": "42.3",
           "unit": "Hz"
         },
+        "re": {
+          "value": "1.92",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.62"
+        },
+        "qes": {
+          "value": "0.40"
+        },
         "qts": {
           "value": "0.37"
         },
@@ -39,110 +55,20 @@
           "value": "13.9",
           "unit": "l"
         },
+        "sd": {
+          "value": "314.6",
+          "unit": "cm2"
+        },
         "xmax": {
           "value": "14",
           "unit": "mm"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/DLS UR10.wdr"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": null
-      },
-      "parameters": {
-        "fs": {
-          "value": "34.46",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.38"
-        },
-        "qes": {
-          "value": "0.554"
-        },
-        "qts": {
-          "value": "0.476"
-        },
-        "vas": {
-          "value": "0.02316",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "1.92",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.0008",
-          "unit": "H"
         },
         "bl": {
-          "value": "9.85",
+          "value": "13.1",
           "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1293",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.000165",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "8.2821",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.03146",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.014",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "400",
-          "unit": "W"
         }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020330",
-        "DateModified": "20020330",
-        "Znom": "2",
-        "SPL": "84.37",
-        "fLe": "1000",
-        "KLe": "0.063413",
-        "Vd": "0.00044",
-        "no": "0.001664",
-        "Dd": "0.2001",
-        "EBP": "62.2",
-        "numVC": "2",
-        "Hc": "0.042",
-        "Hg": "0.014",
-        "SPLmax": "107.39",
-        "SPLmaxLF": "93.44",
-        "USPL": "90.57",
-        "gamma": "76.17943",
-        "Rme": "50.53255",
-        "Mpow": "7.10863",
-        "Mcost": "101.0651",
-        "c": "343.68",
-        "roo": "1.20095"
-      },
-      "note": "Differs from the published values: Fs 34.46 against 42.3, Vas 23.16 against 13.9."
+      }
     }
   ],
-  "rejected": [],
-  "note": "DLS revised the data for this model in 2003. The complete WinISD set is kept as default."
+  "rejected": []
 }

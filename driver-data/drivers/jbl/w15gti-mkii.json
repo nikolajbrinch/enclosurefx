@@ -11,9 +11,11 @@
     "value": "3",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -23,13 +25,17 @@
         "variant": null,
         "version": null,
         "url": "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa7c3bd77/pdfs/W15GTI,W15GTI%20II%5EJBL%5Ees%5Esound%20quality%5E%5E%5E.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "voiceCoils": {
         "count": 2,
         "wiring": "parallel"
       },
       "parameters": {
+        "fs": {
+          "value": "25.20",
+          "unit": "Hz"
+        },
         "re": {
           "value": "2.95",
           "unit": "ohm"
@@ -38,46 +44,8 @@
           "value": "1.06",
           "unit": "mH"
         },
-        "vas": {
-          "value": "132.20",
-          "unit": "l"
-        },
-        "xmax": {
-          "value": "20.32",
-          "unit": "mm"
-        },
-        "mms": {
-          "value": "260.67",
-          "unit": "g"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "JBL",
-          "model": "W15GTi-MkII"
-        }
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "parallel"
-      },
-      "parameters": {
-        "fs": {
-          "value": "25.2",
-          "unit": "Hz"
-        },
         "qms": {
-          "value": "7.2"
+          "value": "7.20"
         },
         "qes": {
           "value": "0.51"
@@ -86,32 +54,8 @@
           "value": "0.48"
         },
         "vas": {
-          "value": "132.2",
+          "value": "132.20",
           "unit": "l"
-        },
-        "re": {
-          "value": "2.95",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "15.39",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "260.67",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.153",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "5.726",
-          "unit": "kg/s"
         },
         "sd": {
           "value": "780",
@@ -121,19 +65,14 @@
           "value": "20.32",
           "unit": "mm"
         },
-        "pe": {
-          "value": "800",
-          "unit": "W"
+        "mms": {
+          "value": "260.67",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.39",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Type": "S",
-        "Status": "Active",
-        "Size [in]": "15",
-        "Beta": "0",
-        "USPL [dB]": "92.5",
-        "BL²/Re": "80.29",
-        "Updated": "2022-11-08/Janne Panu"
       }
     }
   ],

@@ -11,9 +11,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -23,9 +25,13 @@
         "variant": null,
         "version": null,
         "url": "https://www.audioalchemy.ro/difuzoare/focal/7W4411.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
+        "fs": {
+          "value": "39.5",
+          "unit": "Hz"
+        },
         "re": {
           "value": "7.8",
           "unit": "ohm"
@@ -33,35 +39,6 @@
         "le": {
           "value": "0.69",
           "unit": "mH"
-        },
-        "sd": {
-          "value": "165.1",
-          "unit": "cm2"
-        },
-        "mms": {
-          "value": "18.33",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "9.67",
-          "unit": "Tm"
-        }
-      }
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Focal 7W4411.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "39.5",
-          "unit": "Hz"
         },
         "qms": {
           "value": "7"
@@ -73,66 +50,25 @@
           "value": "0.36"
         },
         "vas": {
-          "value": "0.0339",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "7.8",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "9.7125",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0185",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0008767",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "0.65653",
-          "unit": "kg/s"
+          "value": "33.9",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.01651",
-          "unit": "m2"
+          "value": "165.1",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.0055",
-          "unit": "m"
+          "value": "5.5",
+          "unit": "mm"
         },
-        "pe": {
-          "value": "90",
-          "unit": "W"
+        "mms": {
+          "value": "18.33",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.67",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040421",
-        "DateModified": "20040421",
-        "Znom": "8",
-        "SPL": "89.44",
-        "Vd": "9E-5",
-        "no": "0.005347",
-        "Dd": "0.14503429006858",
-        "EBP": "103.95",
-        "numVC": "1",
-        "SPLmax": "105.98",
-        "SPLmaxLF": "79.73",
-        "USPL": "89.55",
-        "gamma": "524.5139",
-        "Rme": "12.09393",
-        "Mpow": "3.47763",
-        "Gloss": "0.028947",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Thick": "0.005",
-        "Depth": "0.0745",
-        "Basket": "0.155",
-        "Outer": "0.179"
       }
     }
   ],

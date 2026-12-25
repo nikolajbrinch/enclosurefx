@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -21,116 +23,16 @@
         "variant": null,
         "version": null,
         "url": "https://images.static-thomann.de/pics/atg/atgdata/document/specs/228254_datasheet.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "50",
           "unit": "Hz"
-        },
-        "vas": {
-          "value": "67",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "510",
-          "unit": "cm2"
-        },
-        "mms": {
-          "value": "55",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "17.6",
-          "unit": "Tm"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Fane",
-          "model": "Crescendo 12MB"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "50",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.8"
-        },
-        "qes": {
-          "value": "0.31"
-        },
-        "qts": {
-          "value": "0.29"
-        },
-        "vas": {
-          "value": "67",
-          "unit": "l"
         },
         "re": {
           "value": "5.6",
           "unit": "ohm"
-        },
-        "bl": {
-          "value": "17.6",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "55",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.18",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.6",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "510",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4.3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "300",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Size [in]": "12",
-        "USPL [dB]": "97.9",
-        "BL²/Re": "55.31"
-      }
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Fane Crescendo 12MB.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "50",
-          "unit": "Hz"
         },
         "qms": {
           "value": "4.8"
@@ -142,64 +44,25 @@
           "value": "0.295"
         },
         "vas": {
-          "value": "0.067",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "5.6",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "17.68087",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0558",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0001816",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "3.65181",
-          "unit": "kg/s"
+          "value": "67",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.051",
-          "unit": "m2"
+          "value": "510",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.0043",
-          "unit": "m"
+          "value": "4.3",
+          "unit": "mm"
         },
-        "pe": {
-          "value": "300",
-          "unit": "W"
+        "mms": {
+          "value": "55",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.6",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "45-3.5Khz",
-        "DateAdded": "20040416",
-        "DateModified": "20040416",
-        "Znom": "8",
-        "SPL": "96.29",
-        "Vd": "0.00022",
-        "no": "0.025939",
-        "Dd": "0.254762509525019",
-        "EBP": "159.24",
-        "numVC": "1",
-        "SPLmax": "118.06",
-        "SPLmaxLF": "87.39",
-        "USPL": "97.85",
-        "gamma": "316.88706",
-        "Rme": "55.82381",
-        "Mpow": "7.47153",
-        "Gloss": "0.023107",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.330200660401321"
       }
     }
   ],

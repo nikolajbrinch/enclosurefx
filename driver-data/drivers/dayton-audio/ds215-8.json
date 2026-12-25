@@ -12,10 +12,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer-2",
   "datasets": [
+    {
+      "id": "manufacturer-2",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://daytonaudio.com/product/1057/ds215-8-8-designer-series-woofer-speaker-8-ohm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.3",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.25",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.75"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "43.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "211.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "29.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.89",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -46,87 +102,6 @@
           "value": "0.38"
         }
       }
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Dayton Audio DS215-8.wdr",
-        "sidecar": "sources/matt/Dayton Audio DS215-8_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "qms": {
-          "value": "1.84"
-        },
-        "re": {
-          "value": "5.8",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00126",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "10",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0304",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00062",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.02112",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0055",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "80",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20120417",
-        "DateModified": "20120417",
-        "Znom": "8",
-        "SPL": "88.808512645193",
-        "Vd": "0.00011616",
-        "no": "0.00462811581986848",
-        "Dd": "0.163984204071022",
-        "EBP": "90.2648270711748",
-        "numVC": "1",
-        "SPLmax": "104.839412515112",
-        "SPLmaxLF": "81.8656126471264",
-        "USPL": "90.2099614200495",
-        "gamma": "328.947368421053",
-        "Rme": "17.2413793103448",
-        "Mpow": "4.152273992687",
-        "Gloss": "0.0336064980363636",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      },
-      "note": "Differs from the published values: Qms 1.84 against 1.75."
     },
     {
       "id": "matt-measurement",

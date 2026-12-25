@@ -11,10 +11,67 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://audio-hi.fi/download/pdf/AudioTechnology_Flexunits_8I52-20-06-SD.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "33",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.20",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.85"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "70",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "225",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "23.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.96",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet states 8 mm linear excursion. Coil (20 mm) and gap (8 mm) give 6 mm one way, which is used here."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -45,82 +102,6 @@
           "value": "180",
           "unit": "W"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Audio Technology",
-          "model": "Flexunits 8 I 52 20 08 SD"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "33",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.85"
-        },
-        "qes": {
-          "value": "0.3"
-        },
-        "qts": {
-          "value": "0.26"
-        },
-        "vas": {
-          "value": "70",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.2",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "9.96",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "23.5",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.64",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "225",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "180",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "8",
-        "USPL [dB]": "92.5",
-        "BL²/Re": "16.53"
       }
     }
   ],

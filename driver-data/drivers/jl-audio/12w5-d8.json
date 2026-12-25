@@ -9,9 +9,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -20,8 +22,8 @@
         "format": "web-page",
         "variant": null,
         "version": null,
-        "url": "https://www.manualslib.com/manual/490241/Jl-Audio-12w5-D4.html",
-        "retrieved": "2026-12-23"
+        "url": "https://www.libble.eu/jl-audio-12w5/online-manual-884708/",
+        "retrieved": "2026-12-25"
       },
       "voiceCoils": {
         "count": 2,
@@ -31,6 +33,10 @@
         "fs": {
           "value": "32.2",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "13.96",
+          "unit": "ohm"
         },
         "qms": {
           "value": "5.225"
@@ -54,93 +60,7 @@
           "unit": "mm"
         }
       },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/JL Audio 12W5-D8.wdr"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "parallel"
-      },
-      "parameters": {
-        "fs": {
-          "value": "32.2",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.225"
-        },
-        "qes": {
-          "value": "0.616"
-        },
-        "qts": {
-          "value": "0.551"
-        },
-        "vas": {
-          "value": "0.0901",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.49",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "10.62452",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0985",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0002481",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "3.81318",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0506",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0071",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "250",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020406",
-        "DateModified": "20020406",
-        "Znom": "4",
-        "SPL": "88.92",
-        "Vd": "0.000359",
-        "no": "0.004749",
-        "Dd": "0.2538",
-        "EBP": "52.27",
-        "numVC": "2",
-        "SPLmax": "109.9",
-        "SPLmaxLF": "91.67",
-        "USPL": "92.53",
-        "gamma": "107.8875",
-        "Rme": "32.34396",
-        "Mpow": "5.68718",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
+      "note": "The manual gives Re with the two voice coils in series."
     }
   ],
   "rejected": []

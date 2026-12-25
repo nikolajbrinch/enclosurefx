@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.precision-devices.com/products/archived-products/pd-188/",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -49,93 +51,24 @@
           "value": "201.69",
           "unit": "l"
         },
+        "sd": {
+          "value": "1134.11",
+          "unit": "cm2"
+        },
         "xmax": {
           "value": "6",
           "unit": "mm"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "cp1252",
-        "file": "sources/winisd/Precision Devices PD.188.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "37.41",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "8.406"
-        },
-        "qes": {
-          "value": "0.289"
-        },
-        "qts": {
-          "value": "0.279"
-        },
-        "vas": {
-          "value": "0.22442",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "5.58",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "25.84179",
-          "unit": "Tm"
         },
         "mms": {
-          "value": "0.1471",
-          "unit": "kg"
+          "value": "173.02",
+          "unit": "g"
         },
-        "cms": {
-          "value": "0.000123",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "4.11452",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.11341",
-          "unit": "m2"
-        },
-        "pe": {
-          "value": "600",
-          "unit": "W"
+        "bl": {
+          "value": "29.28",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "Our designer's brief was to create a driver that offered superb performance when used in either a horn-loaded or reflex enclosure. The PD188 meets these exacting criteria. This low frequency unit has a 4\" voice coil capable of dissipating heat build up. A further advantage is the double suspension which ensures pure piston action.¤¤¤",
-        "DateAdded": "20040418",
-        "DateModified": "20040418",
-        "Znom": "8",
-        "SPL": "98.12",
-        "no": "0.039539",
-        "Dd": "0.37998475996952",
-        "EBP": "129.45",
-        "numVC": "1",
-        "SPLmax": "122.9",
-        "USPL": "99.69",
-        "gamma": "175.62296",
-        "Rme": "119.67711",
-        "Mpow": "10.9397",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.457200914401829"
-      },
-      "note": "Differs from the published values: Qes 0.289 against 0.27, Qms 8.406 against 13.04, Vas 224.42 against 201.69."
+      }
     }
   ],
-  "rejected": [],
-  "note": "Precision Devices now publishes other values for this model than the older ones in the WinISD set. The older set is default because it is complete."
+  "rejected": []
 }

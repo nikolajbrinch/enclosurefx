@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://akustyk.com.pl/public/upload/catalog/product/174/1451043732NE225W_08.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -32,38 +34,9 @@
           "value": "6.32",
           "unit": "ohm"
         },
-        "qms": {
-          "value": "8.84"
-        },
-        "sd": {
-          "value": "227",
-          "unit": "cm2"
-        },
-        "mms": {
-          "value": "35.9",
-          "unit": "g"
-        }
-      },
-      "note": "This sheet is for the NE225W-08."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Vifa",
-          "model": "NE225W-08-HS"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "31.9",
-          "unit": "Hz"
+        "le": {
+          "value": "0.21",
+          "unit": "mH"
         },
         "qms": {
           "value": "8.84"
@@ -78,30 +51,6 @@
           "value": "50.16",
           "unit": "l"
         },
-        "re": {
-          "value": "6.32",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.21",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "11.52",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "35.9",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.6934",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.81",
-          "unit": "kg/s"
-        },
         "sd": {
           "value": "227",
           "unit": "cm2"
@@ -110,20 +59,16 @@
           "value": "7.7",
           "unit": "mm"
         },
-        "pe": {
-          "value": "175",
-          "unit": "W"
+        "mms": {
+          "value": "35.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.52",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "S",
-        "Status": "Active",
-        "Size [in]": "8",
-        "USPL [dB]": "89.8",
-        "BL²/Re": "21",
-        "Revision": "1.0",
-        "Updated": "2016-03-03/Datasheet Import"
-      }
+      "note": "This sheet is for the NE225W-08."
     }
   ],
   "rejected": []

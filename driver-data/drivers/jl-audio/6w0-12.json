@@ -9,9 +9,11 @@
     "value": "12",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -20,13 +22,17 @@
         "format": "web-page",
         "variant": null,
         "version": null,
-        "url": "https://www.manualslib.com/manual/486422/Jl-Audio-6w0.html?page=2",
-        "retrieved": "2026-12-23"
+        "url": "https://www.libble.de/jl-audio-6w0/p/884684/?page=0002",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "41.7",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "11.59",
+          "unit": "ohm"
         },
         "qms": {
           "value": "7.261"
@@ -36,90 +42,19 @@
         },
         "qts": {
           "value": "0.498"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/JL Audio 6W0-12.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "41.7",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "7.216"
-        },
-        "qes": {
-          "value": "0.535"
-        },
-        "qts": {
-          "value": "0.498"
         },
         "vas": {
-          "value": "0.00968435240848712",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "11.59",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "14.85669",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0389",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0003746",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.41195",
-          "unit": "kg/s"
+          "value": "9.68",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.0135",
-          "unit": "m2"
+          "value": "135",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.007",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "75",
-          "unit": "W"
+          "value": "7.0",
+          "unit": "mm"
         }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020401",
-        "DateModified": "20020401",
-        "Znom": "12",
-        "SPL": "83.21",
-        "Vd": "9.5E-5",
-        "no": "0.001277",
-        "Dd": "0.1311",
-        "EBP": "77.94",
-        "numVC": "1",
-        "SPLmax": "98.96",
-        "SPLmaxLF": "80.07",
-        "USPL": "81.6",
-        "gamma": "382.05291",
-        "Rme": "19.04411",
-        "Mpow": "4.36396",
-        "c": "343.68",
-        "roo": "1.20095"
       }
     }
   ],

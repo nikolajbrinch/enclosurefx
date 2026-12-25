@@ -9,9 +9,11 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -21,16 +23,37 @@
         "variant": null,
         "version": null,
         "url": "https://130.com.ua/manuals/en/Manual-Car-subwoofer-DLS-Ultimate-SP12i.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "33.2",
           "unit": "Hz"
         },
+        "re": {
+          "value": "1.25",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.57",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.22"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.32"
+        },
         "vas": {
           "value": "191.7",
           "unit": "l"
+        },
+        "sd": {
+          "value": "754.8",
+          "unit": "cm2"
         },
         "xmax": {
           "value": "12",
@@ -41,103 +64,10 @@
           "unit": "Tm"
         }
       },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/DLS SP15.wdr"
-      },
       "voiceCoils": {
         "count": 2,
-        "wiring": null
-      },
-      "parameters": {
-        "fs": {
-          "value": "33.21",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.22"
-        },
-        "qes": {
-          "value": "0.346"
-        },
-        "qts": {
-          "value": "0.32"
-        },
-        "vas": {
-          "value": "0.19378",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "1.25",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00057",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "8.49",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0957",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00024",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "4.73193",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.07548",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.014",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "1200",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020330",
-        "DateModified": "20020330",
-        "Znom": "2",
-        "SPL": "95.15",
-        "fLe": "1000",
-        "KLe": "0.045182",
-        "Vd": "0.001057",
-        "no": "0.01995",
-        "Dd": "0.31",
-        "EBP": "95.9",
-        "numVC": "2",
-        "Hc": "0.042",
-        "Hg": "0.014",
-        "SPLmax": "122.94",
-        "SPLmaxLF": "101.04",
-        "USPL": "103.22",
-        "gamma": "88.71473",
-        "Rme": "57.66408",
-        "Mpow": "7.59369",
-        "Mcost": "115.32816",
-        "c": "343.68",
-        "roo": "1.20095"
-      },
-      "note": "Differs from the published values: Xmax 14 against 12."
+        "wiring": "parallel"
+      }
     }
   ],
   "rejected": []

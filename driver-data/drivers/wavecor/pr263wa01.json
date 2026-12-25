@@ -6,9 +6,11 @@
   "model": "PR263WA01",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -18,29 +20,7 @@
         "variant": null,
         "version": null,
         "url": "http://www.wavecor.com/html/pr263wa01.html",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "fs": {
-          "value": "18.5",
-          "unit": "Hz"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Wavecor",
-          "model": "PR263WA01"
-        }
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -51,20 +31,8 @@
           "value": "26"
         },
         "vas": {
-          "value": "40.3",
+          "value": "40.5",
           "unit": "l"
-        },
-        "mms": {
-          "value": "255",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.29",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.14",
-          "unit": "kg/s"
         },
         "sd": {
           "value": "314",
@@ -73,13 +41,11 @@
         "xmax": {
           "value": "30",
           "unit": "mm"
+        },
+        "mms": {
+          "value": "255",
+          "unit": "g"
         }
-      },
-      "extra": {
-        "Type": "PR",
-        "Status": "Active",
-        "Size [in]": "10",
-        "Updated": "2016-03-25/Kimmo Saunisto"
       }
     }
   ],

@@ -11,9 +11,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -23,43 +25,16 @@
         "variant": null,
         "version": null,
         "url": "https://ciare.com/en/products/coaxial/6.5/4/CZ170",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "104",
           "unit": "Hz"
         },
-        "qes": {
-          "value": "2.16"
-        },
-        "qts": {
-          "value": "1.47"
-        },
-        "sd": {
-          "value": "133",
-          "unit": "cm2"
-        },
-        "mms": {
-          "value": "7.05",
-          "unit": "g"
-        }
-      }
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Ciare CZ 170.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "104",
-          "unit": "Hz"
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
         },
         "qms": {
           "value": "4.59"
@@ -68,69 +43,28 @@
           "value": "2.16"
         },
         "qts": {
-          "value": "1.469"
+          "value": "1.47"
         },
         "vas": {
-          "value": "0.00816",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.5",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "2.75534",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0072",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0003266",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.02076",
-          "unit": "kg/s"
+          "value": "8.2",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.0132709677419355",
-          "unit": "m2"
+          "value": "133",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.0011",
-          "unit": "m"
+          "value": "2.1",
+          "unit": "mm"
         },
-        "pe": {
-          "value": "50",
-          "unit": "W"
+        "mms": {
+          "value": "7.05",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.73",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040419",
-        "DateModified": "20040419",
-        "Znom": "4",
-        "SPL": "88.32",
-        "Vd": "1E-5",
-        "no": "0.004133",
-        "Dd": "0.13004826009652",
-        "EBP": "48.15",
-        "numVC": "1",
-        "SPLmax": "102.31",
-        "SPLmaxLF": "63.85",
-        "USPL": "91.91",
-        "gamma": "384.28437",
-        "Rme": "2.16911",
-        "Mpow": "1.47279",
-        "Gloss": "0.020879",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Thick": "0.006",
-        "Depth": "0.059",
-        "Magnet": "0.08",
-        "Outer": "0.165"
       }
     }
   ],

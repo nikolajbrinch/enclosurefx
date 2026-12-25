@@ -11,9 +11,11 @@
     "value": "0.7",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -23,57 +25,12 @@
         "variant": null,
         "version": null,
         "url": "https://www.powersoft.com/api/media/file/PS_MFORCE301P02_DS.pdf?v=ms9fk8ct",
-        "retrieved": "2026-12-24"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "26",
           "unit": "Hz"
-        },
-        "re": {
-          "value": "0.26",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "14.42"
-        },
-        "qes": {
-          "value": "0.23"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "M-Force",
-          "model": "301P02"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "26",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "14.42"
-        },
-        "qes": {
-          "value": "0.23"
-        },
-        "qts": {
-          "value": "0.226"
-        },
-        "vas": {
-          "value": "222",
-          "unit": "l"
         },
         "re": {
           "value": "0.26",
@@ -83,21 +40,18 @@
           "value": "4.3",
           "unit": "mH"
         },
-        "bl": {
-          "value": "21",
-          "unit": "Tm"
+        "qms": {
+          "value": "14.42"
         },
-        "mms": {
-          "value": "2436",
-          "unit": "g"
+        "qes": {
+          "value": "0.23"
         },
-        "cms": {
-          "value": "0.015",
-          "unit": "mm/N"
+        "qts": {
+          "value": "0.23"
         },
-        "rms": {
-          "value": "27.6",
-          "unit": "kg/s"
+        "vas": {
+          "value": "222",
+          "unit": "l"
         },
         "sd": {
           "value": "3210",
@@ -107,19 +61,14 @@
           "value": "18",
           "unit": "mm"
         },
-        "pe": {
-          "value": "5000",
-          "unit": "W"
+        "mms": {
+          "value": "2436",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Type": "S",
-        "Status": "Active",
-        "Size [in]": "30",
-        "Beta": "0",
-        "USPL [dB]": "109.2",
-        "BL²/Re": "1696.15",
-        "Updated": "2024-02-14/Kimmo Saunisto"
       }
     }
   ],

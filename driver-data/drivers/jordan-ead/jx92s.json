@@ -11,9 +11,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -23,7 +25,7 @@
         "variant": null,
         "version": null,
         "url": "https://cdn.abicart.com/shop/17596/art98/5057998-970e45-Jordan_JX92S_Acrobat4.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -47,65 +49,6 @@
           "value": "12",
           "unit": "l"
         },
-        "bl": {
-          "value": "4.0",
-          "unit": "Tm"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Jordan (EAD)",
-          "model": "jx92s"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "51",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.1"
-        },
-        "qes": {
-          "value": "0.76"
-        },
-        "qts": {
-          "value": "0.56"
-        },
-        "vas": {
-          "value": "12",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.4",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "4",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "7.01",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.4",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.07",
-          "unit": "kg/s"
-        },
         "sd": {
           "value": "78.5",
           "unit": "cm2"
@@ -113,13 +56,13 @@
         "xmax": {
           "value": "4.5",
           "unit": "mm"
+        },
+        "bl": {
+          "value": "4.0",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Size [in]": "5",
-        "USPL [dB]": "86.9",
-        "BL²/Re": "2.96"
-      }
+      "note": "Xmax is half of the stated 9.0 mm peak to peak."
     }
   ],
   "rejected": [],

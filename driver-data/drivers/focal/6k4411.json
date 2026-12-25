@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -21,51 +23,20 @@
         "variant": null,
         "version": null,
         "url": "https://site.diy-loudspeakers.com/images/datasheets/loudspeakers/focal/recent_focal_drivers/FOCAL_WOOFER_6K4411.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "52.0",
           "unit": "Hz"
         },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
         "le": {
           "value": "0.57",
           "unit": "mH"
-        },
-        "qes": {
-          "value": "0.41"
-        },
-        "qts": {
-          "value": "0.39"
-        },
-        "vas": {
-          "value": "16.0",
-          "unit": "l"
-        },
-        "xmax": {
-          "value": "3.5",
-          "unit": "mm"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Focal",
-          "model": "6 K 4411"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "52",
-          "unit": "Hz"
         },
         "qms": {
           "value": "7.41"
@@ -77,32 +48,8 @@
           "value": "0.39"
         },
         "vas": {
-          "value": "16",
+          "value": "16.0",
           "unit": "l"
-        },
-        "re": {
-          "value": "5.8",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.57",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "7.7",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "12.7",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.73",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.56",
-          "unit": "kg/s"
         },
         "sd": {
           "value": "124.7",
@@ -112,16 +59,14 @@
           "value": "3.5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "90",
-          "unit": "W"
+        "mms": {
+          "value": "12.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.7",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "6.5",
-        "USPL [dB]": "90.8",
-        "BL²/Re": "10.22"
       }
     }
   ],

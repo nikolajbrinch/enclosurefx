@@ -17,9 +17,11 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -29,7 +31,7 @@
         "variant": null,
         "version": null,
         "url": "https://en.toutlehautparleur.com/speaker-audax-ht240m0-8-ohm-9-96-inch.html",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -44,42 +46,8 @@
           "value": "0.6",
           "unit": "mH"
         },
-        "sd": {
-          "value": "340",
-          "unit": "cm2"
-        },
-        "mms": {
-          "value": "23",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "7.41",
-          "unit": "Tm"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Audax",
-          "model": "HT240M0"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "28.3",
-          "unit": "Hz"
-        },
         "qms": {
-          "value": "1.83"
+          "value": "1.81"
         },
         "qes": {
           "value": "0.47"
@@ -91,30 +59,6 @@
           "value": "223",
           "unit": "l"
         },
-        "re": {
-          "value": "6.3",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.6",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "7.41",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "23",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.4",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.23",
-          "unit": "kg/s"
-        },
         "sd": {
           "value": "340",
           "unit": "cm2"
@@ -123,15 +67,14 @@
           "value": "4.5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "80",
-          "unit": "W"
+        "mms": {
+          "value": "23",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.41",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Size [in]": "10",
-        "USPL [dB]": "93.4",
-        "BL²/Re": "8.72"
       }
     }
   ],

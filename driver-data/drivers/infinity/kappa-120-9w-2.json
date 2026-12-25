@@ -9,9 +9,11 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -24,6 +26,10 @@
         "retrieved": "2026-12-25"
       },
       "parameters": {
+        "fs": {
+          "value": "27.20",
+          "unit": "Hz"
+        },
         "re": {
           "value": "2.10",
           "unit": "ohm"
@@ -38,98 +44,31 @@
         "qes": {
           "value": "0.51"
         },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "54.43",
+          "unit": "l"
+        },
         "sd": {
           "value": "518.7",
           "unit": "cm2"
+        },
+        "xmax": {
+          "value": "17.50",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "237.00",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.87",
+          "unit": "Tm"
         }
       },
       "note": "The impedance is selected with a switch. Sd is converted from 80.40 square inches. Only the values listed here could be read."
-    },
-    {
-      "id": "winisd-github",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "utf-8",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Infinity%20Kappa%20120.9w%20%282o%29.wdr",
-        "retrieved": "2026-12-25"
-      },
-      "parameters": {
-        "fs": {
-          "value": "27.2",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.38"
-        },
-        "qes": {
-          "value": "0.511"
-        },
-        "qts": {
-          "value": "0.457611940298507"
-        },
-        "re": {
-          "value": "2.1",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00118",
-          "unit": "H"
-        },
-        "mms": {
-          "value": "0.237",
-          "unit": "kg"
-        },
-        "sd": {
-          "value": "0.05188",
-          "unit": "m2"
-        },
-        "pe": {
-          "value": "350",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "vas",
-        "bl",
-        "cms",
-        "rms",
-        "xmax"
-      ],
-      "extra": {
-        "Manufacturer": "Infinity",
-        "ProvidedBy": "Infinity",
-        "DateAdded": "20180405",
-        "DateModified": "20180405",
-        "Znom": "2",
-        "SPL": "85.4021116063127",
-        "fLe": "1000",
-        "KLe": "0.0935345242235019",
-        "Vd": "0.0007782",
-        "no": "0.00211234980700931",
-        "Dd": "0.257012971619839",
-        "EBP": "53.2289628180039",
-        "numVC": "1",
-        "Hc": "0.04",
-        "Hg": "0.01",
-        "SPLmax": "107.842792049815",
-        "SPLmaxLF": "98.3862361291954",
-        "USPL": "91.2156473694593",
-        "gamma": "54.437655197197",
-        "Rme": "79.2640425913943",
-        "Mpow": "8.90303558295676",
-        "Mcost": "198.160106478486",
-        "Gloss": "0.022383699754139",
-        "VCCon": "1",
-        "c": "343.684120962152",
-        "roo": "1.20095217714682",
-        "Basket": "0.283",
-        "Outer": "0.32",
-        "Vcd": "0.051",
-        "ParState": "EEECEEECCCNCEECCEECCNCCEEECCCNNNCCCCCCNNNNEEENNCC"
-      }
     }
   ],
   "rejected": []

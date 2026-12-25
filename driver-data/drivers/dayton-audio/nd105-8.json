@@ -9,10 +9,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/dayton-audio-nd105-8.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "66.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.25",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.57"
+        },
+        "qes": {
+          "value": "0.74"
+        },
+        "qts": {
+          "value": "0.66"
+        },
+        "vas": {
+          "value": "2.97",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "51.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6.8",
+          "unit": "g"
+        }
+      },
+      "note": "The stated Bl of 0.84 Tm is a misprint and is left out."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -50,164 +103,6 @@
           "unit": "g"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Dayton Audio",
-          "model": "ND105-8"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "66.6",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.57"
-        },
-        "qes": {
-          "value": "0.74"
-        },
-        "qts": {
-          "value": "0.66"
-        },
-        "vas": {
-          "value": "2.97",
-          "unit": "l"
-        },
-        "re": {
-          "value": "7.7",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.25",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "5.44",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "6.8",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.84",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.511",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "51.5",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "30",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "4",
-        "Beta": "0",
-        "USPL [dB]": "82.9",
-        "BL²/Re": "3.84"
-      }
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Dayton Audio ND105-8.wdr",
-        "sidecar": "sources/matt/Dayton Audio ND105-8_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "fs": {
-          "value": "65.3",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "7.61"
-        },
-        "qes": {
-          "value": "0.73"
-        },
-        "vas": {
-          "value": "0.0035",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "7.6",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00137",
-          "unit": "H"
-        },
-        "sd": {
-          "value": "0.00515",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0045",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "30",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "qts",
-        "bl",
-        "mms",
-        "cms",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20120225",
-        "DateModified": "20120225",
-        "Znom": "12",
-        "SPL": "83.2881828261362",
-        "Vd": "2.3175E-5",
-        "no": "0.00129828857962937",
-        "Dd": "0.0809764388904951",
-        "EBP": "89.4520547945205",
-        "numVC": "1",
-        "SPLmax": "95.0593953733328",
-        "SPLmaxLF": "67.8648754363367",
-        "USPL": "83.5157756138141",
-        "gamma": "817.879663469425",
-        "Rme": "3.589013997034",
-        "Mpow": "1.89446931805031",
-        "Gloss": "0.0129455963844589",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CEECEENNCEECEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      },
-      "note": "Differs from the published values: Qms 7.61 against 5.57."
     }
   ],
   "rejected": []

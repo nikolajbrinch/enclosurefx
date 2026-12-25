@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -21,64 +23,12 @@
         "variant": null,
         "version": null,
         "url": "https://bmsspeakers.com/product/12-ultra-low-distortion-driver/",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "35",
           "unit": "Hz"
-        },
-        "re": {
-          "value": "5.4",
-          "unit": "ohm"
-        },
-        "qms": {
-          "value": "5.8"
-        },
-        "qes": {
-          "value": "0.278"
-        },
-        "qts": {
-          "value": "0.265"
-        },
-        "vas": {
-          "value": "82",
-          "unit": "l"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "BMS",
-          "model": "12S305"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "35",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.8"
-        },
-        "qes": {
-          "value": "0.278"
-        },
-        "qts": {
-          "value": "0.265"
-        },
-        "vas": {
-          "value": "82",
-          "unit": "l"
         },
         "re": {
           "value": "5.4",
@@ -88,21 +38,18 @@
           "value": "0.7",
           "unit": "mH"
         },
-        "bl": {
-          "value": "20.14",
-          "unit": "Tm"
+        "qms": {
+          "value": "5.8"
         },
-        "mms": {
-          "value": "95",
-          "unit": "g"
+        "qes": {
+          "value": "0.278"
         },
-        "cms": {
-          "value": "0.218",
-          "unit": "mm/N"
+        "qts": {
+          "value": "0.265"
         },
-        "rms": {
-          "value": "3.6",
-          "unit": "kg/s"
+        "vas": {
+          "value": "82",
+          "unit": "l"
         },
         "sd": {
           "value": "515",
@@ -112,19 +59,14 @@
           "value": "11",
           "unit": "mm"
         },
-        "pe": {
-          "value": "800",
-          "unit": "W"
+        "mms": {
+          "value": "95",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.14",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "12",
-        "USPL [dB]": "94.7",
-        "BL²/Re": "75.11",
-        "Revision": "2013-04",
-        "Updated": "2018-06-26/Kimmo Saunisto"
       }
     }
   ],

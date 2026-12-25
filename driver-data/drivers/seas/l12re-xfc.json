@@ -11,9 +11,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -23,9 +25,13 @@
         "variant": null,
         "version": null,
         "url": "https://www.seas.no/images/stories/prestige/pdfdatasheet/H1602_L12RE_XFC_Datasheet--2.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
         "re": {
           "value": "3.1",
           "unit": "ohm"
@@ -33,46 +39,6 @@
         "le": {
           "value": "0.48",
           "unit": "mH"
-        },
-        "qms": {
-          "value": "2.99"
-        },
-        "qes": {
-          "value": "0.33"
-        },
-        "vas": {
-          "value": "3",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "47",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3",
-          "unit": "mm"
-        }
-      },
-      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Seas",
-          "model": "L12RE/XFC"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "55",
-          "unit": "Hz"
         },
         "qms": {
           "value": "2.99"
@@ -81,35 +47,11 @@
           "value": "0.33"
         },
         "qts": {
-          "value": "0.3"
+          "value": "0.30"
         },
         "vas": {
           "value": "3",
           "unit": "l"
-        },
-        "re": {
-          "value": "3.1",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.48",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "5.5",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "9.2",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.9",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.08",
-          "unit": "kg/s"
         },
         "sd": {
           "value": "47",
@@ -119,22 +61,16 @@
           "value": "3",
           "unit": "mm"
         },
-        "pe": {
-          "value": "80",
-          "unit": "W"
+        "mms": {
+          "value": "9.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.5",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "C",
-        "Status": "Active",
-        "Size [in]": "4.5",
-        "Z1k [ohm]": "5",
-        "Z10k [ohm]": "16.1",
-        "USPL [dB]": "87.9",
-        "BL²/Re": "9.76",
-        "Revision": "Feb 2011-1",
-        "Updated": "2016-02-27/Datasheet Import"
-      }
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
     }
   ],
   "rejected": []

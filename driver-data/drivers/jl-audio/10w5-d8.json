@@ -9,9 +9,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -20,8 +22,8 @@
         "format": "web-page",
         "variant": null,
         "version": null,
-        "url": "https://www.manualslib.com/manual/486399/Jl-Audio-10w5-D4-Speci-Cations.html",
-        "retrieved": "2026-12-23"
+        "url": "https://www.libble.eu/jl-audio-10w5/online-manual-884707/",
+        "retrieved": "2026-12-25"
       },
       "voiceCoils": {
         "count": 2,
@@ -32,33 +34,9 @@
           "value": "31.2",
           "unit": "Hz"
         },
-        "qes": {
-          "value": "0.457"
-        },
-        "qts": {
-          "value": "0.412"
-        }
-      },
-      "note": "The manual gives Re with the two voice coils in series."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/JL Audio 10W5-D8.wdr"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "parallel"
-      },
-      "parameters": {
-        "fs": {
-          "value": "31.2",
-          "unit": "Hz"
+        "re": {
+          "value": "13.56",
+          "unit": "ohm"
         },
         "qms": {
           "value": "4.206"
@@ -70,62 +48,19 @@
           "value": "0.412"
         },
         "vas": {
-          "value": "0.0583",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.39",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "10.13453",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0706",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0003684",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "3.29196",
-          "unit": "kg/s"
+          "value": "58.3",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.0334",
-          "unit": "m2"
+          "value": "334",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.0071",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "250",
-          "unit": "W"
+          "value": "7.1",
+          "unit": "mm"
         }
       },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020406",
-        "DateModified": "20020406",
-        "Znom": "4",
-        "SPL": "87.92",
-        "Vd": "0.000237",
-        "no": "0.003768",
-        "Dd": "0.2062",
-        "EBP": "68.27",
-        "numVC": "2",
-        "SPLmax": "108.9",
-        "SPLmaxLF": "88.06",
-        "USPL": "91.65",
-        "gamma": "143.48765",
-        "Rme": "30.29753",
-        "Mpow": "5.50432",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
+      "note": "The manual gives Re with the two voice coils in series."
     }
   ],
   "rejected": []

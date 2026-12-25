@@ -17,9 +17,11 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -29,39 +31,20 @@
         "variant": null,
         "version": null,
         "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/rcf/RCFOldWoofers.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "52",
           "unit": "Hz"
         },
-        "qms": {
-          "value": "5.8"
+        "re": {
+          "value": "5.1",
+          "unit": "ohm"
         },
-        "qes": {
-          "value": "0.36"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "RCF",
-          "model": "L12P530"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "52",
-          "unit": "Hz"
+        "le": {
+          "value": "0.86",
+          "unit": "mH"
         },
         "qms": {
           "value": "5.8"
@@ -76,30 +59,6 @@
           "value": "66",
           "unit": "l"
         },
-        "re": {
-          "value": "5.1",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.86",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "16.1",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "55.82",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.17",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.14",
-          "unit": "kg/s"
-        },
         "sd": {
           "value": "530",
           "unit": "cm2"
@@ -108,16 +67,14 @@
           "value": "4.5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "300",
-          "unit": "W"
+        "mms": {
+          "value": "56",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.1",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "12",
-        "USPL [dB]": "98.1",
-        "BL²/Re": "50.83"
       }
     }
   ],

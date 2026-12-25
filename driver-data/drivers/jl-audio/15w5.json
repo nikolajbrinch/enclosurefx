@@ -9,9 +9,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -20,8 +22,8 @@
         "format": "web-page",
         "variant": null,
         "version": null,
-        "url": "https://www.manualslib.com/manual/486417/Jl-Audio-15w5-Speci-Cations.html",
-        "retrieved": "2026-12-23"
+        "url": "https://manuals.online/jl-audio/subwoofer/15w5-specications/user-manual/2fb8t",
+        "retrieved": "2026-12-25"
       },
       "voiceCoils": {
         "count": 2,
@@ -48,95 +50,17 @@
         "vas": {
           "value": "500.1",
           "unit": "l"
+        },
+        "sd": {
+          "value": "823",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7.1",
+          "unit": "mm"
         }
       },
       "note": "The manual gives Re with the two voice coils in series."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/JL Audio 15W5.wdr"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "parallel"
-      },
-      "parameters": {
-        "fs": {
-          "value": "19.8",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.334"
-        },
-        "qes": {
-          "value": "0.513"
-        },
-        "qts": {
-          "value": "0.468"
-        },
-        "vas": {
-          "value": "0.5001",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.49",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "10.2499",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1241",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0005205",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "2.8952",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0823",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0071",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "250",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020406",
-        "DateModified": "20020406",
-        "Znom": "4",
-        "SPL": "90.82",
-        "Vd": "0.000584",
-        "no": "0.007359",
-        "Dd": "0.3237",
-        "EBP": "38.6",
-        "numVC": "2",
-        "SPLmax": "111.8",
-        "SPLmaxLF": "95.9",
-        "USPL": "94.43",
-        "gamma": "82.57213",
-        "Rme": "30.10328",
-        "Mpow": "5.48665",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
     }
   ],
   "rejected": []

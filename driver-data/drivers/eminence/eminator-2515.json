@@ -9,9 +9,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://reverb.com/item/2053874-eminence-eminator-2515",
-        "retrieved": "2026-12-24"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -48,88 +50,23 @@
         "vas": {
           "value": "274.84",
           "unit": "l"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Eminence Eminator 2515.wdr",
-        "sidecar": "sources/matt/Eminence Eminator 2515_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "qms": {
-          "value": "10.72"
         },
-        "re": {
-          "value": "3.73",
-          "unit": "ohm"
+        "sd": {
+          "value": "856.3",
+          "unit": "cm2"
         },
-        "le": {
-          "value": "0.00249",
-          "unit": "H"
+        "xmax": {
+          "value": "6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "113.3",
+          "unit": "g"
         },
         "bl": {
           "value": "14.17",
           "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1133",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00027",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.08563",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.006",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "300",
-          "unit": "W"
         }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20170530",
-        "DateModified": "20170530",
-        "Znom": "6",
-        "SPL": "94.484615345792",
-        "Vd": "0.00051378",
-        "no": "0.0171007236510703",
-        "Dd": "0.330193128662109",
-        "EBP": "75.6172867898797",
-        "numVC": "1",
-        "SPLmax": "116.255827892989",
-        "SPLmaxLF": "94.7800244681145",
-        "USPL": "97.8032557381909",
-        "gamma": "125.066195939982",
-        "Rme": "53.8308042895442",
-        "Mpow": "7.33694788652231",
-        "Gloss": "0.049999205025",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
       }
     }
   ],

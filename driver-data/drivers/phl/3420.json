@@ -12,9 +12,11 @@
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -24,7 +26,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/phl/3420-6.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -35,29 +37,9 @@
           "value": "4.2",
           "unit": "ohm"
         },
-        "qms": {
-          "value": "4.7"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "PHL",
-          "model": "B25-3420"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "50",
-          "unit": "Hz"
+        "le": {
+          "value": "0.87",
+          "unit": "mH"
         },
         "qms": {
           "value": "4.7"
@@ -72,26 +54,6 @@
           "value": "39",
           "unit": "l"
         },
-        "re": {
-          "value": "4.2",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "15.6",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "46.1",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.22",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.082",
-          "unit": "kg/s"
-        },
         "sd": {
           "value": "356",
           "unit": "cm2"
@@ -100,17 +62,14 @@
           "value": "5.5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "300",
-          "unit": "W"
+        "mms": {
+          "value": "46",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.5",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Z1k [ohm]": "7",
-        "Z10k [ohm]": "59",
-        "USPL [dB]": "97.7",
-        "BL²/Re": "57.94",
-        "Updated": "2017-07-01/Data import"
       }
     },
     {

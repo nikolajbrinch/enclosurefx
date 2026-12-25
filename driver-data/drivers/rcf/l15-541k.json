@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -21,39 +23,16 @@
         "variant": null,
         "version": null,
         "url": "https://www.toutlehautparleur.com/media/catalog/product/datasheet/rcf/RCFOldWoofers.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "31",
           "unit": "Hz"
         },
-        "qms": {
-          "value": "2.5"
-        },
-        "qes": {
-          "value": "0.26"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "RCF",
-          "model": "L15/541K"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "30.9",
-          "unit": "Hz"
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
         },
         "qms": {
           "value": "2.5"
@@ -62,31 +41,11 @@
           "value": "0.26"
         },
         "qts": {
-          "value": "0.23"
+          "value": "0.24"
         },
         "vas": {
           "value": "300",
           "unit": "l"
-        },
-        "re": {
-          "value": "5.5",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "17.6",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "75",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.35",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "5.83",
-          "unit": "kg/s"
         },
         "sd": {
           "value": "779",
@@ -96,16 +55,14 @@
           "value": "7",
           "unit": "mm"
         },
-        "pe": {
-          "value": "400",
-          "unit": "W"
+        "mms": {
+          "value": "75",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "17.6",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "15",
-        "USPL [dB]": "98.9",
-        "BL²/Re": "56.32"
       }
     }
   ],

@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://faitalpro.com/en/products/LF_Loudspeakers/product_details/datasheet.php?id=201070125",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -32,33 +34,9 @@
           "value": "5",
           "unit": "ohm"
         },
-        "qes": {
-          "value": "0.38"
-        },
-        "pe": {
-          "value": "1200",
-          "unit": "W"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "FaitalPRO",
-          "model": "18HP1060"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "35",
-          "unit": "Hz"
+        "le": {
+          "value": "1.26",
+          "unit": "mH"
         },
         "qms": {
           "value": "11.1"
@@ -70,57 +48,31 @@
           "value": "0.37"
         },
         "vas": {
-          "value": "175",
+          "value": "200.3",
           "unit": "l"
         },
-        "re": {
-          "value": "5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.26",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "24.8",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "211.8",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.1",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "4.19",
-          "unit": "kg/s"
-        },
         "sd": {
-          "value": "1124",
+          "value": "1212",
           "unit": "cm2"
         },
         "xmax": {
           "value": "12.45",
           "unit": "mm"
         },
+        "mms": {
+          "value": "211.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "24.8",
+          "unit": "Tm"
+        },
         "pe": {
           "value": "1200",
           "unit": "W"
         }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "18",
-        "USPL [dB]": "97",
-        "BL²/Re": "123.01",
-        "Revision": "June 17th, 2018",
-        "Updated": "2018-06-17/Datasheet Import"
       }
     }
   ],
-  "rejected": [],
-  "note": "Only part of the current manufacturer page has been read. What was read agrees with the 2018 data except as noted there, so the complete 2018 data is used."
+  "rejected": []
 }

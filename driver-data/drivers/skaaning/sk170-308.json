@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://madisound.com/pdf/skaaning.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -42,87 +44,29 @@
         "qes": {
           "value": "0.365"
         },
-        "bl": {
-          "value": "7.4737",
-          "unit": "Tm"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Skaaning",
-          "model": "SK170-308"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "36.7",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.7"
-        },
-        "qes": {
-          "value": "0.36"
-        },
         "qts": {
-          "value": "0.3"
+          "value": "0.300"
         },
         "vas": {
           "value": "47.66",
           "unit": "l"
-        },
-        "re": {
-          "value": "5.49",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.24",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "7.44",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "15.98",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.2",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.16",
-          "unit": "kg/s"
         },
         "sd": {
           "value": "170",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "2.5",
+          "value": "5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "200",
-          "unit": "W"
+        "mms": {
+          "value": "15.98",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.4737",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "7.5",
-        "USPL [dB]": "91.8",
-        "BL²/Re": "10.08"
       }
     }
   ],

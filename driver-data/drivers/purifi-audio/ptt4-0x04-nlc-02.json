@@ -9,10 +9,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer-2",
   "datasets": [
+    {
+      "id": "manufacturer-2",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://purifi-audio.com/web/content/10817",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.38",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.6"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "6.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "56.7",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "13.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax here is the linear excursion that Purifi calls Xlin."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -34,86 +91,6 @@
         }
       },
       "note": "Xmax is what Purifi calls linear excursion (Xlin). The mechanical limit is higher. Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Purifi Audio",
-          "model": "PTT4.0X04-NLC-02"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "38",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.6"
-        },
-        "qes": {
-          "value": "0.34"
-        },
-        "qts": {
-          "value": "0.32"
-        },
-        "vas": {
-          "value": "6",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.9",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.38",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "6",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "13.1",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.31",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.7",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "56.7",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "8.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "60",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "4",
-        "Beta": "0",
-        "USPL [dB]": "85",
-        "BL²/Re": "9.23",
-        "Revision": "(1.00) February 2022",
-        "Updated": "2023-05-06/Kimmo Saunisto"
-      }
     }
   ],
   "rejected": []

@@ -11,9 +11,11 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -23,12 +25,20 @@
         "variant": null,
         "version": null,
         "url": "https://www.manualslib.com/manual/164052/Soundstream-Spl-170.html?page=4",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "26.2",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "2.24",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.475",
+          "unit": "mH"
         },
         "qms": {
           "value": "7.43"
@@ -42,169 +52,25 @@
         "vas": {
           "value": "180",
           "unit": "l"
-        }
-      },
-      "note": "Only the values listed here were read from the page. Vas is stated as 6.36 cubic feet."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Soundstream SPL 170.wdr"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": null
-      },
-      "parameters": {
-        "fs": {
-          "value": "26.2",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "7.43"
-        },
-        "qes": {
-          "value": "0.39"
-        },
-        "qts": {
-          "value": "0.371"
-        },
-        "vas": {
-          "value": "0.18027",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "2.24",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00248",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "14.74675",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.23",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0001604",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "5.09589",
-          "unit": "kg/s"
         },
         "sd": {
-          "value": "0.089",
-          "unit": "m2"
+          "value": "845",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.0095",
-          "unit": "m"
+          "value": "9.5",
+          "unit": "mm"
         },
-        "pe": {
-          "value": "800",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020324",
-        "DateModified": "20020324",
-        "Znom": "4",
-        "SPL": "91.23",
-        "fLe": "1000",
-        "KLe": "0.196185",
-        "Vd": "0.000845",
-        "no": "0.008085",
-        "Dd": "0.3366",
-        "EBP": "67.18",
-        "numVC": "2",
-        "SPLmax": "117.26",
-        "SPLmaxLF": "99.11",
-        "USPL": "96.76",
-        "gamma": "64.11629",
-        "Rme": "97.08327",
-        "Mpow": "9.85308",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/SoundStream SPL170.wdr",
-        "sidecar": "sources/matt/SoundStream SPL170_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "qms": {
-          "value": "7.43"
-        },
-        "re": {
-          "value": "2.24",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.002475",
-          "unit": "H"
+        "mms": {
+          "value": "230",
+          "unit": "g"
         },
         "bl": {
           "value": "14.75",
           "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.23",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00016",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.089",
-          "unit": "m2"
         }
       },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20130701",
-        "DateModified": "20130701",
-        "Znom": "4",
-        "SPL": "91.2329896112504",
-        "no": "0.00808820062723655",
-        "Dd": "0.336627864980648",
-        "EBP": "67.2091368525436",
-        "numVC": "1",
-        "USPL": "96.7662381383946",
-        "gamma": "64.1304347826087",
-        "Rme": "97.1261160714286",
-        "Mpow": "9.85525829552065",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCNCEENNENNEECCCEENCNCCENNNNCNNNCCCCNNNNNNNNNNNCC"
-      }
+      "note": "Vas is stated as 6.36 cubic feet. Sd is stated as 131.0 square inches."
     }
   ],
   "rejected": []

@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.beyma.fr/wp-content/uploads/2021/11/12GU-34853.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -31,6 +33,10 @@
         "re": {
           "value": "7",
           "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
         },
         "qms": {
           "value": "3.46"
@@ -44,98 +50,23 @@
         "vas": {
           "value": "60",
           "unit": "l"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Beyma 12 GU.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "70",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.46"
-        },
-        "qes": {
-          "value": "0.551"
-        },
-        "qts": {
-          "value": "0.475"
-        },
-        "vas": {
-          "value": "0.06",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "7",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.0006",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "13.85005",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0343",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0001506",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "4.36395",
-          "unit": "kg/s"
         },
         "sd": {
-          "value": "0.053",
-          "unit": "m2"
+          "value": "530",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.002",
-          "unit": "m"
+          "value": "2",
+          "unit": "mm"
         },
-        "pe": {
-          "value": "100",
-          "unit": "W"
+        "mms": {
+          "value": "34",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.5",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Manufacturer": "Acoustica Beyma",
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "60-1200Hz",
-        "DateAdded": "20040331",
-        "DateModified": "20040331",
-        "Znom": "8",
-        "SPL": "97.76",
-        "Vd": "0.00011",
-        "no": "0.036324",
-        "Dd": "0.259842519685039",
-        "EBP": "127.04",
-        "numVC": "1",
-        "SPLmax": "114.76",
-        "SPLmaxLF": "81.07",
-        "USPL": "98.34",
-        "gamma": "403.43458",
-        "Rme": "27.4034",
-        "Mpow": "5.23483",
-        "Gloss": "0.025347",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.32"
       }
     }
   ],

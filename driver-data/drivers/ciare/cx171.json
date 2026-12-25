@@ -9,9 +9,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://ciare.com/en/products/coaxial/6.5/4/CX171",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -32,11 +34,18 @@
           "value": "3.2",
           "unit": "ohm"
         },
+        "qms": {
+          "value": "3.41"
+        },
         "qes": {
           "value": "0.65"
         },
         "qts": {
           "value": "0.55"
+        },
+        "vas": {
+          "value": "13.6",
+          "unit": "l"
         },
         "sd": {
           "value": "133",
@@ -46,100 +55,16 @@
           "value": "4.3",
           "unit": "mm"
         },
+        "mms": {
+          "value": "10",
+          "unit": "g"
+        },
         "bl": {
           "value": "4.6",
           "unit": "Tm"
         }
       },
       "note": "Ciare now calculates Xmax as (winding height - gap height) / 2 + gap height / 4. Older Ciare data leaves out the last part."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Ciare CX171.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "67",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.41"
-        },
-        "qes": {
-          "value": "0.65"
-        },
-        "qts": {
-          "value": "0.546"
-        },
-        "vas": {
-          "value": "0.0136",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.2",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "4.63491",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0104",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0005444",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.27965",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0132709677419355",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.003",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "60",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040419",
-        "DateModified": "20040419",
-        "Znom": "4",
-        "SPL": "90.02",
-        "Vd": "4E-5",
-        "no": "0.00612",
-        "Dd": "0.13004826009652",
-        "EBP": "103.08",
-        "numVC": "1",
-        "SPLmax": "104.8",
-        "SPLmaxLF": "72.56",
-        "USPL": "94.01",
-        "gamma": "447.14714",
-        "Rme": "6.71323",
-        "Mpow": "2.59099",
-        "Gloss": "0.018445",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Thick": "0.006",
-        "Depth": "0.064",
-        "Magnet": "0.086",
-        "Outer": "0.165"
-      },
-      "note": "Differs from the published values: Xmax 3 against 4.3."
     }
   ],
   "rejected": []

@@ -9,9 +9,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -20,34 +22,17 @@
         "format": "web-page",
         "variant": null,
         "version": null,
-        "url": "https://www.manualslib.com/manual/486394/Jl-Audio-10w1-4.html",
-        "retrieved": "2026-12-23"
-      },
-      "parameters": {
-        "qms": {
-          "value": "6.673"
-        },
-        "vas": {
-          "value": "95.2",
-          "unit": "l"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/JL Audio 10W1-4.wdr"
+        "url": "https://manuals.online/jl-audio/subwoofer/10w1-4/user-manual/2fb7o",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "23.6",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.65",
+          "unit": "ohm"
         },
         "qms": {
           "value": "6.673"
@@ -59,61 +44,17 @@
           "value": "0.397"
         },
         "vas": {
-          "value": "0.0952",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.65",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "9.84666",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0756",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0006016",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.67987",
-          "unit": "kg/s"
+          "value": "95.2",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.0334",
-          "unit": "m2"
+          "value": "334",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.008",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "125",
-          "unit": "W"
+          "value": "8.0",
+          "unit": "mm"
         }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020401",
-        "DateModified": "20020401",
-        "Znom": "4",
-        "SPL": "86.75",
-        "Vd": "0.000267",
-        "no": "0.002884",
-        "Dd": "0.2062",
-        "EBP": "55.92",
-        "numVC": "1",
-        "SPLmax": "104.72",
-        "SPLmaxLF": "89.1",
-        "USPL": "90.16",
-        "gamma": "130.25167",
-        "Rme": "26.56349",
-        "Mpow": "5.15398",
-        "c": "343.68",
-        "roo": "1.20095"
       }
     }
   ],

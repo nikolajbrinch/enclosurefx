@@ -9,9 +9,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -21,9 +23,13 @@
         "variant": null,
         "version": null,
         "url": "https://support.infinityspeakers.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf4f857fb/pdfs/BETA%2015X%20(FIFTEEN)%5EINF%5Ees%5E%5E%5E%5E.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
+        "fs": {
+          "value": "24.39",
+          "unit": "Hz"
+        },
         "re": {
           "value": "3.21",
           "unit": "ohm"
@@ -49,97 +55,18 @@
           "value": "829.00",
           "unit": "cm2"
         },
-        "bl": {
-          "value": "16.48",
-          "unit": "Tm"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "legacy-main",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Infinity Beta 15X.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "24.39",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.82"
-        },
-        "qes": {
-          "value": "0.261"
-        },
-        "qts": {
-          "value": "0.25"
-        },
-        "vas": {
-          "value": "0.28727",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.21",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00308",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "16.48",
-          "unit": "Tm"
+        "xmax": {
+          "value": "10.0",
+          "unit": "mm"
         },
         "mms": {
-          "value": "0.1443",
-          "unit": "kg"
+          "value": "144.34",
+          "unit": "g"
         },
-        "cms": {
-          "value": "0.000295",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "3.8007",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0829",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.01",
-          "unit": "m"
+        "bl": {
+          "value": "16.48",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020324",
-        "DateModified": "20020324",
-        "Znom": "4",
-        "SPL": "94.07",
-        "fLe": "1000",
-        "KLe": "0.244141",
-        "Vd": "0.000829",
-        "no": "0.01553",
-        "Dd": "0.3249",
-        "EBP": "93.32",
-        "numVC": "1",
-        "Hc": "0.029",
-        "Hg": "0.009",
-        "SPLmaxLF": "98.94",
-        "USPL": "98.04",
-        "gamma": "114.20651",
-        "Rme": "84.6076",
-        "Mpow": "9.19824",
-        "Mcost": "178.61604",
-        "c": "343.68",
-        "roo": "1.20095"
       }
     }
   ],

@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -21,12 +23,20 @@
         "variant": null,
         "version": null,
         "url": "https://www.diyparadiso.com/datasheets/speaker/peerless/xls12.htm",
-        "retrieved": "2026-12-24"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "18.1",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.2",
+          "unit": "mH"
         },
         "qms": {
           "value": "3.70"
@@ -37,92 +47,28 @@
         "qts": {
           "value": "0.20"
         },
+        "vas": {
+          "value": "139.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "466",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.5",
+          "unit": "mm"
+        },
         "mms": {
           "value": "166.3",
           "unit": "g"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Peerless 830500 12in XLS.wdr",
-        "sidecar": "sources/matt/Peerless 830500 12in XLS_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "qms": {
-          "value": "3.7"
-        },
-        "re": {
-          "value": "3.5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.0042",
-          "unit": "H"
         },
         "bl": {
           "value": "17.6",
           "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1663",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00046",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.0466",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0125",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
         }
       },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20121114",
-        "DateModified": "20121114",
-        "Znom": "6",
-        "SPL": "88.0258322379518",
-        "Vd": "0.0005825",
-        "no": "0.00386488145859771",
-        "Dd": "0.243583584801313",
-        "EBP": "84.7003439088489",
-        "numVC": "1",
-        "SPLmax": "106.786744828509",
-        "SPLmaxLF": "95.8703991739672",
-        "USPL": "91.6208805049349",
-        "gamma": "105.832832230908",
-        "Rme": "88.5028571428572",
-        "Mpow": "9.40759571531734",
-        "Gloss": "0.060015128936",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      "note": "The source states no Xmax. Xmax here is (winding height 33 mm - gap height 8 mm) / 2."
     }
   ],
   "rejected": []

@@ -9,28 +9,34 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "manufacturer",
+      "kind": "datasheet",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Purifi Audio",
-          "model": "PTT6.5X04-NLA-10"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://purifi-audio.com/web/content/10871",
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "30",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.40",
+          "unit": "mH"
         },
         "qms": {
           "value": "6.2"
@@ -45,30 +51,6 @@
           "value": "23.9",
           "unit": "l"
         },
-        "re": {
-          "value": "3.7",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.4",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "7.8",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "28.7",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.96",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.89",
-          "unit": "kg/s"
-        },
         "sd": {
           "value": "132.7",
           "unit": "cm2"
@@ -77,23 +59,17 @@
           "value": "9.8",
           "unit": "mm"
         },
-        "pe": {
-          "value": "80",
-          "unit": "W"
+        "mms": {
+          "value": "28.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.8",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "6.5",
-        "Beta": "0",
-        "USPL [dB]": "88.1",
-        "BL²/Re": "16.44",
-        "Revision": "(1.00) November 2022",
-        "Updated": "2023-05-19/Kimmo Saunisto"
-      }
+      "note": "Xmax here is the linear excursion that Purifi calls Xlin."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

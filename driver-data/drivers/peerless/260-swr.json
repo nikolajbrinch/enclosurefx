@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://russbutton.com/Russ/img/831727.html",
-        "retrieved": "2026-12-24"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -44,86 +46,29 @@
         },
         "qts": {
           "value": "0.34"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Peerless 260 SWR.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "22.3",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.62"
-        },
-        "qes": {
-          "value": "0.38"
-        },
-        "qts": {
-          "value": "0.332"
         },
         "vas": {
-          "value": "0.1362",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "5.4",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "10.07517",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.051",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0009991",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "2.72643",
-          "unit": "kg/s"
+          "value": "136.2",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.031",
-          "unit": "m2"
+          "value": "310",
+          "unit": "cm2"
         },
-        "pe": {
-          "value": "220",
-          "unit": "W"
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "50.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.0",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040408",
-        "DateModified": "20040408",
-        "Znom": "8",
-        "SPL": "88.03",
-        "no": "0.003865",
-        "Dd": "0.198628397256795",
-        "EBP": "58.68",
-        "numVC": "1",
-        "SPLmax": "108.45",
-        "USPL": "89.74",
-        "gamma": "197.6252",
-        "Rme": "18.79799",
-        "Mpow": "4.33566",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.254000508001016"
-      }
+      "note": "The source states no Xmax. Xmax here is (winding height 26 mm - gap height 8 mm) / 2."
     }
   ],
   "rejected": []

@@ -6,10 +6,49 @@
   "model": "RSS210-PR",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/dayton-audio-rss210-pr.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.5",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "10.7"
+        },
+        "vas": {
+          "value": "39.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "213",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "20",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "110.0",
+          "unit": "g"
+        }
+      },
+      "note": "The dealer does not say whether the excursion of 20 mm is linear or mechanical."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -28,60 +67,6 @@
         "qms": {
           "value": "10.70"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Dayton Audio",
-          "model": "RSS210-PR"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "19.5",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "10.7"
-        },
-        "vas": {
-          "value": "39.2",
-          "unit": "l"
-        },
-        "mms": {
-          "value": "110",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.61",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.25",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "213",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "20",
-          "unit": "mm"
-        }
-      },
-      "extra": {
-        "Type": "PR",
-        "Status": "Active",
-        "Size [in]": "8",
-        "Updated": "2024-07-14/Kimmo Saunisto"
       }
     }
   ],

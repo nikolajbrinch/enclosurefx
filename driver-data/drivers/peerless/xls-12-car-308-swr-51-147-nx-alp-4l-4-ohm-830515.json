@@ -9,9 +9,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.diyparadiso.com/datasheets/speaker/peerless/xls12%20car.htm",
-        "retrieved": "2026-12-24"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -45,91 +47,28 @@
         "qts": {
           "value": "0.30"
         },
+        "vas": {
+          "value": "80.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "466",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12.5",
+          "unit": "mm"
+        },
         "mms": {
           "value": "118.5",
           "unit": "g"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Peerless XLS-12 CAR 308 SWR 51 147 NX ALP 4L 4 ohm 830515.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "28.2",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.81"
-        },
-        "qts": {
-          "value": "0.298606210393682"
-        },
-        "re": {
-          "value": "1.8",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.0019",
-          "unit": "H"
         },
         "bl": {
           "value": "10.9",
           "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1186",
-          "unit": "kg"
-        },
-        "sd": {
-          "value": "0.0466",
-          "unit": "m2"
         }
       },
-      "calculatedInSource": [
-        "qes",
-        "vas",
-        "cms",
-        "rms",
-        "xmax"
-      ],
-      "extra": {
-        "Manufacturer": "Peerless",
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20040915",
-        "DateModified": "20040915",
-        "Znom": "4",
-        "SPL": "89.6881464566114",
-        "Vd": "0.0005825",
-        "no": "0.00566721024220757",
-        "Dd": "0.243583584801313",
-        "EBP": "88.575973340585",
-        "numVC": "1",
-        "Hc": "0.033",
-        "Hg": "0.008",
-        "SPLmaxLF": "95.870330193802",
-        "USPL": "96.1711501160642",
-        "gamma": "91.9055649241147",
-        "Rme": "66.0055555555556",
-        "Mpow": "8.12438031824924",
-        "Mcost": "169.139236111111",
-        "Gloss": "0.024989220501135",
-        "VCCon": "1",
-        "c": "343.684120962152",
-        "roo": "1.20095217714682",
-        "MagDepth": "0.035",
-        "Magnet": "0.147",
-        "Vcd": "0.051",
-        "ParState": "EENCEENNECNCECCCEECCNCCEEENCCNNNCCCCCCNNEENNENNCC"
-      }
+      "note": "The source states no Xmax. Xmax here is (winding height 33 mm - gap height 8 mm) / 2."
     }
   ],
   "rejected": []

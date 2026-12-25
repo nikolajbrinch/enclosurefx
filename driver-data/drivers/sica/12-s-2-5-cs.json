@@ -19,9 +19,11 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -31,7 +33,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.samodelka.ru/pictures/data/sica_12s2-5cs_8_ohm.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -42,91 +44,39 @@
           "value": "6.20",
           "unit": "ohm"
         },
+        "le": {
+          "value": "3.46",
+          "unit": "mH"
+        },
         "qms": {
           "value": "13.80"
-        },
-        "vas": {
-          "value": "93.7",
-          "unit": "l"
-        },
-        "xmax": {
-          "value": "7.0",
-          "unit": "mm"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Sica",
-          "model": "12S2,5CS"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "33",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "14"
         },
         "qes": {
           "value": "0.27"
         },
         "qts": {
-          "value": "0.26"
+          "value": "0.27"
         },
         "vas": {
-          "value": "94",
+          "value": "93.7",
           "unit": "l"
         },
-        "re": {
-          "value": "6",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "19.58",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "83.2",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.28",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.232",
-          "unit": "kg/s"
-        },
         "sd": {
-          "value": "490",
+          "value": "490.9",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "7",
+          "value": "7.0",
           "unit": "mm"
         },
-        "pe": {
-          "value": "250",
-          "unit": "W"
+        "mms": {
+          "value": "82.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.78",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Z1k [ohm]": "30",
-        "Z10k [ohm]": "150",
-        "USPL [dB]": "94.2",
-        "BL²/Re": "63.9",
-        "Updated": "2017-07-01/Data import"
       }
     }
   ],

@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.seas.no/images/stories/vintage/pdfdataheet/h0455_p11rcy.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -35,6 +37,15 @@
         "le": {
           "value": "0.65",
           "unit": "mH"
+        },
+        "qms": {
+          "value": "1.54"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.23"
         },
         "vas": {
           "value": "5.3",
@@ -53,175 +64,7 @@
           "unit": "Tm"
         }
       },
-      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that. Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Seas",
-          "model": "P11RCY"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "54.8",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.54"
-        },
-        "qes": {
-          "value": "0.27"
-        },
-        "qts": {
-          "value": "0.23"
-        },
-        "vas": {
-          "value": "5.3",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.7",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.65",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "7",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "6.73",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.3",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.51",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "55",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "60",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Vintage",
-        "Size [in]": "4.5",
-        "USPL [dB]": "88.6",
-        "BL²/Re": "8.6"
-      }
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Seas  P11RCY.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "55",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.54"
-        },
-        "qes": {
-          "value": "0.27"
-        },
-        "qts": {
-          "value": "0.23"
-        },
-        "vas": {
-          "value": "0.0053",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "5.7",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00065",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "7.03276",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0068",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0012351",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.52132",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0055",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.006",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "60",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Manufacturer": "Seas of Norway",
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "45-4000Hz",
-        "DateAdded": "20040331",
-        "DateModified": "20040331",
-        "Znom": "8",
-        "SPL": "87.17",
-        "Vd": "3E-5",
-        "no": "0.003176",
-        "Dd": "0.0835661671323343",
-        "EBP": "203.7",
-        "numVC": "1",
-        "SPLmax": "101.95",
-        "SPLmaxLF": "70.93",
-        "USPL": "88.65",
-        "gamma": "1037.3562",
-        "Rme": "8.67714",
-        "Mpow": "2.9457",
-        "Gloss": "0.013686",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.1094"
-      },
-      "note": "Differs from the published values: Xmax 6 against 3."
+      "note": "The datasheet states the linear coil travel peak to peak (6 mm). Xmax here is half of that."
     }
   ],
   "rejected": []
