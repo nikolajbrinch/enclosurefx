@@ -1,0 +1,64 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Infinity",
+  "model": "Kappa 63XF",
+  "aliases": [],
+  "nominalImpedance": null,
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5584f5ad/pdfs/CA_Infinity%20Kappa%20Speakers_Global_OM_online_SOP_V1_EN.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "84.70",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.70",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "10.35"
+        },
+        "qes": {
+          "value": "1.21"
+        },
+        "qts": {
+          "value": "1.08"
+        },
+        "vas": {
+          "value": "7.00",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "143.14",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "14.63",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.30",
+          "unit": "Tm"
+        }
+      },
+      "note": "Woofer of a coaxial speaker."
+    }
+  ],
+  "rejected": []
+}

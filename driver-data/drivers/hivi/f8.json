@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "HiVi",
+  "model": "F8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0844632021312",
+      "url": "https://www.soundimports.eu/en/hivi-f8.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/hivi-f8.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.71"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "38.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "214",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "30.5",
+          "unit": "g"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

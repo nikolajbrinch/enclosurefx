@@ -9,10 +9,59 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://manuals.alpine-usa.com/products/documents/OM_R-Shallow_Subs.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.53"
+        },
+        "qes": {
+          "value": "1.15"
+        },
+        "qts": {
+          "value": "0.98"
+        },
+        "vas": {
+          "value": "42.04",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "572",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "20",
+          "unit": "mm"
+        }
+      },
+      "note": "Re is given as 1.8 + 1.8 ohm and is added for the coils in series. The table lost its layout when it was read. The values were matched to the model by the ones already known."
+    },
     {
       "id": "winisd-github",
       "kind": "database",

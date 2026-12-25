@@ -1,0 +1,71 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Purifi Audio",
+  "model": "PTT10.0X08-NAB-01",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/purifi-ptt100x08-nab-01.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.06",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.1"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "81",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "360",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "118",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives Xmax as 25 mm without saying how it is measured. It is left out."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,75 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Infinity",
+  "model": "Reference 1070",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "2",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.infinity-caraudio.com.au/media/wysiwyg/Manuals/reference-sub/manual-1070-1270.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29.90",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.00",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.21",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.10"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "32.30",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "330.10",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "134.00",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.20",
+          "unit": "Tm"
+        }
+      },
+      "note": "The impedance is selected with a switch."
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "FaitalPRO",
+  "model": "21XL3000",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/faitalpro-21xl3000-8p.html",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.25",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.8"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "284.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1744",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "17.67",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "420",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "43",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

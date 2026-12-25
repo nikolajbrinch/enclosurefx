@@ -1,0 +1,79 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "SB Acoustics",
+  "model": "SW26DBAC76-3-DV",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "1.5",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
+  "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/sb-acoustics-sw26dbac76-3-dv.html",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "parallel"
+      },
+      "parameters": {
+        "fs": {
+          "value": "19.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "1.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.40",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.96"
+        },
+        "qes": {
+          "value": "0.29"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "49.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "312",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "185",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives the coils as both 2 x 3 and 2 x 4 ohm. Re fits two 3 ohm coils in parallel."
+    }
+  ],
+  "rejected": []
+}
