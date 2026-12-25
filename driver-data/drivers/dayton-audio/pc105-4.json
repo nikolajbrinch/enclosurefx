@@ -1,0 +1,78 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "PC105-4",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848791004025",
+      "url": "https://www.soundimports.eu/en/dayton-audio-pc105-4.html",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/295-158--dayton-audio-pc105-4-specifications.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "81.4",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.32",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.17"
+        },
+        "qes": {
+          "value": "0.67"
+        },
+        "qts": {
+          "value": "0.51"
+        },
+        "vas": {
+          "value": "3.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "52.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "4.2",
+          "unit": "g"
+        }
+      },
+      "note": "Vas is converted from 0.13 cubic feet."
+    }
+  ],
+  "rejected": []
+}
