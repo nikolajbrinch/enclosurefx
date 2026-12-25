@@ -28,6 +28,13 @@ Qms, Qes, Re og Sd. Hent PDF'erne, eller tag et skærmbillede af tabellen med Th
 | PR240M6 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/PR240M6-8.pdf |
 | PR380M0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/PR380M0-8.pdf |
 
+### Peerless HDS og XLS: 7 datablade hos DigiKey
+
+**Hvorfor:** jeg mangler Qms, Qes, Vas og Sd. DigiKey har et link til databladet på hver produktside. Søg på nummeret, og hent PDF'en:
+HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873, HDS-P835022 og XLS-P835028.
+
+- https://www.digikey.com/en/products/detail/peerless-by-tymphany/HDS-P832873/6557454 (HDS-P832873, de andre findes med søgning)
+
 ### Enkelte datablade, der kan åbnes, men ikke læses automatisk
 
 **Hvorfor:** hvert link er databladet for netop den driver, men teksten er rodet, eller siden afviser automatisk hentning. Et skærmbillede er nok.
@@ -47,6 +54,7 @@ Qms, Qes, Re og Sd. Hent PDF'erne, eller tag et skærmbillede af tabellen med Th
 | Focal 5NV4211DB | alt undtagen Xmax | http://nedlab.com/wp/wp-content/uploads/2014/06/Focal-5NV4211DB.pdf |
 | Peerless 832732 (WR 180) | Vas, Sd, Xmax | https://spicaspeakers.com/drivers/peerless-832732.pdf |
 | Fane Crescendo 10MB | Qms, Qes, Vas, Sd, Xmax | https://www.subaudio.org/download/fane/Fane_hp_crescendo_10MB.pdf |
+| Selenium 12PW3 | alt; Xmax er 1,25 mm ifølge søgningen | https://www.scribd.com/document/682720895/Selenium-12pw3-8Omhs |
 | JL Audio 12W5-D4 | Re | https://www.libble.eu/jl-audio-12w5/online-manual-884708/ |
 | Gradient AXT-08 | Xmax, eller spole- og spaltehøjde | https://datasheet.octopart.com/55-5600-Gradient-Acoustics-datasheet-86777923.pdf |
 
@@ -57,6 +65,13 @@ modeller det dækker.
 
 - https://sites.google.com/view/servicemanuals/fane-cat-final-indd (linket "Fane Cat FINAL.indd")
 
+### KEF: 4 drivere i én tråd
+
+**Hvorfor:** B110 A mangler kun Xmax. B110 B og B200 A har ingen kilde, og B139 B har kun en måling. Tråden har KEFs egne datablade som vedhæftede filer.
+
+- https://www.diyaudio.com/community/threads/kef-loudspeaker-systems-guide-september-1990.396109/ (filerne `Datasheet_B110A_SP1003`,
+  `Datasheet_B110B_SP1057`, `Datasheet_B139B_SP1044` og `Datasheet_B200A_SP1014`)
+
 ### Supravox 285 GMF og 400 GMF Pro: er Xmax halvt eller helt udsving?
 
 **Hvorfor:** databladene skriver "excursion linéaire" 8 og 10 mm, men ikke om det er én vej eller fra top til bund. 400 GMF er bekræftet med
@@ -64,7 +79,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 1.221 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 1.210 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -159,10 +174,12 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 - https://www.diymobileaudio.com/threads/image-dynamics-idq-10-v2-d4-specs.130216/ henviser til en tråd med databladene som
   billeder: IDQ10 D4 V.2, IDQ12 D2 V.2, IDQ12 D4 V.2
 
-### Selenium: mindst 1 driver
+### Selenium: 10PW3, 8PW3, WPU1507 og 10MB1P
 
 **Hvorfor:** 24 Selenium-drivere mangler en kilde, og her ligger originale datablade.
 
+- https://www.audiolabga.com/pdf/ ligger med andre Selenium-datablade. Prøv `10PW3.pdf`, `8PW3.pdf`, `12PW3.pdf` og `WPU1507.pdf` i samme mappe.
+  Adresserne er gæt efter mønsteret og svarede ikke, da jeg prøvede. De tre første mangler kun Xmax.
 - http://www.plus-elektronik.de/bilder_selenium/10mb1p.pdf: 10MB1P (mangler Qms, Qes, Re, Sd og Xmax). Prøv også `12mb1p.pdf` og `15sw1p.pdf` i samme mappe.
 
 ### Gauss: 12 drivere
@@ -271,7 +288,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (41)
+### Xmax mangler (31)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -281,31 +298,26 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 |---|---|---|
 | gradient | 5 | ax-05, ax-06, ax-08, axt-08, tpc80nv-4 |
 | selenium | 4 | 10pw3, 12pw3ce, 8pw3, wpu1507 |
-| peerless | 3 | 165-wr-33-102-ppb-8-ohm, 250-wf-33-102-ppb-8-ohm, xxls-10-830843 |
 | visaton | 3 | bgs40, dsm38ffl, ws32aw |
 | ciare | 2 | pm200, pw391 |
-| dynaudio | 2 | 21-w-54, 24-w-100 |
 | eminence | 2 | legend-1058, sigma-pro-18-4 |
-| jbl | 2 | gt120d, gt152 |
-| kicker | 2 | s8l72, s8l74 |
 | audax | 1 | hm210k0 |
-| aurum-cantus | 1 | ac300-75c2c |
-| b-c-speakers | 1 | 6ndl44 |
 | grs | 1 | 10pr-8 |
 | hivi | 1 | b4n |
+| jbl | 1 | gt152 |
 | kef | 1 | b110-a |
 | mach5audio | 1 | ixl-18-4 |
 | mckenzie | 1 | studio-mk-c15-200bs |
 | monacor | 1 | sph-380tc |
 | omnes-audio | 1 | bb3-01 |
-| precision-devices | 1 | pd-186 |
+| peerless | 1 | 250-wf-33-102-ppb-8-ohm |
 | scan-speak | 1 | 15m-4531k00 |
 | seas | 1 | p18rnx-p |
 | sica | 1 | lp-208-38-1100-er-8w |
 | stereo-integrity | 1 | hst-18-d1 |
 | supravox | 1 | 400-gmf-pro |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (280)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (279)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -341,7 +353,6 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | fostex | 2 | fe208-sigma, fw127 |
 | grs | 2 | 12pf-8, 12pr-8 |
 | image-dynamics | 2 | idq10-d2-v-2, idq15-d4-v-2 |
-| jbl | 2 | 2245h, gt120 |
 | monacor | 2 | sph-100al, sph-300tc |
 | phl | 2 | 2600, 3840 |
 | rockford-fosgate | 2 | rfp2412, rfp2812 |
@@ -356,6 +367,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | ciare | 1 | cw454 |
 | eton | 1 | 4-300-25-hex |
 | fountek | 1 | fw168 |
+| jbl | 1 | 2245h |
 | jl-audio | 1 | 12w5-d4 |
 | madisound | 1 | sledgehammer-1252dvc |
 | mcm | 1 | 55-1853 |
