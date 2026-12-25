@@ -17,8 +17,10 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -29,7 +31,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.yumpu.com/en/document/view/47038914/peerless-data-sheet-madisound",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -61,6 +63,10 @@
           "value": "143",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
         "mms": {
           "value": "17.9",
           "unit": "g"
@@ -69,7 +75,8 @@
           "value": "6.2",
           "unit": "Tm"
         }
-      }
+      },
+      "note": "The source states no Xmax. Xmax here is (winding height 16 mm - gap height 6 mm) / 2."
     }
   ],
   "rejected": []

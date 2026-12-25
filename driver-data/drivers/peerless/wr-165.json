@@ -17,8 +17,10 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -29,7 +31,7 @@
         "variant": null,
         "version": null,
         "url": "http://www.djerickson.com/speakers/images/Peerless833599.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -53,10 +55,6 @@
         "qts": {
           "value": "0.28"
         },
-        "mms": {
-          "value": "14",
-          "unit": "g"
-        },
         "vas": {
           "value": "32.2",
           "unit": "l"
@@ -65,11 +63,20 @@
           "value": "130",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "14",
+          "unit": "g"
+        },
         "bl": {
           "value": "7.7",
           "unit": "Tm"
         }
-      }
+      },
+      "note": "The source states no Xmax. Xmax here is (winding height 14 mm - gap height 6 mm) / 2."
     }
   ],
   "rejected": []

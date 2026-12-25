@@ -9,8 +9,10 @@
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://accuton.com/home-audio/drivers/hall-of-fame/C173-6-191E",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -31,6 +33,10 @@
         "re": {
           "value": "5.9",
           "unit": "ohm"
+        },
+        "le": {
+          "value": "0.74",
+          "unit": "mH"
         },
         "qms": {
           "value": "5.2"
@@ -49,12 +55,19 @@
           "value": "133",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
         "mms": {
           "value": "20.86",
           "unit": "g"
+        },
+        "bl": {
+          "value": "9.0",
+          "unit": "Tm"
         }
-      },
-      "note": "Only the values listed here were read from the page."
+      }
     }
   ],
   "rejected": []

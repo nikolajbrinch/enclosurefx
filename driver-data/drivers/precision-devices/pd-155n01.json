@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -53,9 +55,17 @@
           "value": "907.92",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "10.5",
+          "unit": "mm"
+        },
         "mms": {
           "value": "119.82",
           "unit": "g"
+        },
+        "bl": {
+          "value": "26.53",
+          "unit": "Tm"
         }
       }
     }

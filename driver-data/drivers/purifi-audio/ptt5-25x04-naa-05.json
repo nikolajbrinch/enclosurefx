@@ -9,8 +9,10 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -27,6 +29,10 @@
         "fs": {
           "value": "29",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
         },
         "le": {
           "value": "0.37",
@@ -49,12 +55,20 @@
           "value": "84.9",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "9.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "25.9",
+          "unit": "g"
+        },
         "bl": {
           "value": "7.9",
           "unit": "Tm"
         }
       },
-      "note": "Only the values listed here were read from the page."
+      "note": "The source states a linear excursion Xlin and a larger mechanical limit. Xmax here is Xlin."
     }
   ],
   "rejected": []

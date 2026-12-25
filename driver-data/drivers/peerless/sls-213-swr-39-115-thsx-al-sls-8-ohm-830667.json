@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.samodelka.ru/pictures/data/peerless/830667_data.pdf",
-        "retrieved": "2026-12-24"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -52,6 +54,10 @@
         "sd": {
           "value": "204",
           "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.5",
+          "unit": "mm"
         },
         "mms": {
           "value": "33",

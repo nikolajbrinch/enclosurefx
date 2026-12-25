@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.diyparadiso.com/datasheets/speaker/peerless/csx%20145h.htm",
-        "retrieved": "2026-12-24"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -53,6 +55,10 @@
           "value": "91",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
         "mms": {
           "value": "10.0",
           "unit": "g"
@@ -61,7 +67,8 @@
           "value": "6.6",
           "unit": "Tm"
         }
-      }
+      },
+      "note": "The source states no Xmax. Xmax here is (winding height 15 mm - gap height 6 mm) / 2."
     }
   ],
   "rejected": []

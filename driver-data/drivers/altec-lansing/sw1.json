@@ -6,8 +6,10 @@
   "model": "SW1",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "transcription",
   "datasets": [
     {
@@ -42,12 +44,16 @@
           "value": "57.2",
           "unit": "l"
         },
+        "sd": {
+          "value": "184",
+          "unit": "cm2"
+        },
         "xmax": {
           "value": "3.30",
           "unit": "mm"
         }
       },
-      "note": "Altec Lansing Technical Letter 267B, republished with corrections by Todd W. White. Vas is converted from 2.02 cubic feet and Xmax from 0.13 inch."
+      "note": "Altec Lansing Technical Letter 267B, republished with corrections by Todd W. White. Vas is converted from 2.02 cubic feet and Xmax from 0.13 inch. Sd is calculated as the stated displacement volume Vd of 3.70 cubic inches divided by Xmax."
     }
   ],
   "rejected": [],

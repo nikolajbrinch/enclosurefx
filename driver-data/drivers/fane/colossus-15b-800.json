@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -45,12 +47,23 @@
           "value": "139",
           "unit": "l"
         },
+        "sd": {
+          "value": "860",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.7",
+          "unit": "mm"
+        },
         "mms": {
           "value": "103",
           "unit": "g"
+        },
+        "bl": {
+          "value": "23.6",
+          "unit": "Tm"
         }
-      },
-      "note": "Only the values listed here were read from the page."
+      }
     }
   ],
   "rejected": []

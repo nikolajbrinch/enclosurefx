@@ -19,8 +19,10 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -31,7 +33,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.diyparadiso.com/datasheets/speaker/peerless/csx%20217h.htm",
-        "retrieved": "2026-12-24"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -63,6 +65,10 @@
           "value": "235",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
         "mms": {
           "value": "30.5",
           "unit": "g"
@@ -71,7 +77,8 @@
           "value": "10.4",
           "unit": "Tm"
         }
-      }
+      },
+      "note": "The source states no Xmax. Xmax here is (winding height 14 mm - gap height 6 mm) / 2."
     }
   ],
   "rejected": []

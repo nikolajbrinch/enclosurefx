@@ -9,10 +9,58 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pdf/selenium/selenium_wpu1807.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "28.13"
+        },
+        "qes": {
+          "value": "0.43"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "265",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1194",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "157.2",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -65,6 +113,5 @@
       "note": "The page gives the excursion partly as damage limit, partly as linear excursion, so Xmax is left out."
     }
   ],
-  "rejected": [],
-  "note": "The dealer set is default. A dealer copy of the Selenium data sheet also states 35 Hz, 265 l and Qts 0.43."
+  "rejected": []
 }

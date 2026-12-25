@@ -6,8 +6,10 @@
   "model": "21NPW",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -18,7 +20,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.redcatt.net/21npw.html",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -45,6 +47,10 @@
         "sd": {
           "value": "1665",
           "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
         },
         "mms": {
           "value": "480",

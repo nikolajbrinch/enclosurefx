@@ -11,8 +11,10 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -23,7 +25,7 @@
         "variant": null,
         "version": null,
         "url": "https://faitalpro.com/en/products/LF_Loudspeakers/product_details/index.php?id=401020111",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -34,11 +36,11 @@
           "value": "3",
           "unit": "ohm"
         },
-        "qes": {
-          "value": "0.45"
-        },
         "qms": {
           "value": "6.2"
+        },
+        "qes": {
+          "value": "0.45"
         },
         "qts": {
           "value": "0.42"
@@ -51,6 +53,18 @@
           "value": "131",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "4.62",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "9.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7",
+          "unit": "Tm"
+        },
         "pe": {
           "value": "130",
           "unit": "W"
@@ -58,6 +72,5 @@
       }
     }
   ],
-  "rejected": [],
-  "note": "Xmax has not been read on the manufacturer's page, but the coil and gap heights there (11.9 and 8 mm) give 4.62 mm with the manufacturer's formula."
+  "rejected": []
 }

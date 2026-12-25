@@ -9,8 +9,10 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://purifi-audio.com/shop/ptt6-5m04-naa-08-ptt6-5m04-naa-08-273",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -53,6 +55,10 @@
           "value": "132.7",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "2.9",
+          "unit": "mm"
+        },
         "mms": {
           "value": "21.6",
           "unit": "g"
@@ -62,7 +68,7 @@
           "unit": "Tm"
         }
       },
-      "note": "Only the values listed here were read from the page."
+      "note": "The source states a linear excursion Xlin and a larger mechanical limit. Xmax here is Xlin."
     }
   ],
   "rejected": []

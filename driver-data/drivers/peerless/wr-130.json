@@ -9,8 +9,10 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -21,12 +23,16 @@
         "variant": null,
         "version": null,
         "url": "https://madisound.com/store/manuals/peerless/830512.pdf",
-        "retrieved": "2026-12-24"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
           "value": "67.5",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
         },
         "qms": {
           "value": "3.48"
@@ -45,6 +51,10 @@
           "value": "91",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
         "mms": {
           "value": "9.6",
           "unit": "g"
@@ -54,7 +64,7 @@
           "unit": "Tm"
         }
       },
-      "note": "Only the values listed here were read from the page."
+      "note": "The source states no Xmax. Xmax here is (winding height 10 mm - gap height 6 mm) / 2."
     }
   ],
   "rejected": [],

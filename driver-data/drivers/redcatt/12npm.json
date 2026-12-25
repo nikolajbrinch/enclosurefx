@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://redcatt.net/12npm.html",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -52,6 +54,10 @@
         "sd": {
           "value": "531.00",
           "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.05",
+          "unit": "mm"
         },
         "mms": {
           "value": "65.60",

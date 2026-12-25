@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://madisound.com/pdf/peerless/831510.pdf",
-        "retrieved": "2026-12-24"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -53,6 +55,10 @@
           "value": "225",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
         "mms": {
           "value": "19.0",
           "unit": "g"
@@ -61,7 +67,8 @@
           "value": "4.9",
           "unit": "Tm"
         }
-      }
+      },
+      "note": "The source states no Xmax. Xmax here is (winding height 13 mm - gap height 6 mm) / 2."
     }
   ],
   "rejected": [],

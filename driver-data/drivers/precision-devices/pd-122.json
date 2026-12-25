@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.precision-devices.com/products/archived-products/pd-122/",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -53,12 +55,19 @@
           "value": "530.93",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "4.7",
+          "unit": "mm"
+        },
         "mms": {
           "value": "65.12",
           "unit": "g"
+        },
+        "bl": {
+          "value": "24.29",
+          "unit": "Tm"
         }
-      },
-      "note": "Only the values listed here were read from the page."
+      }
     }
   ],
   "rejected": [],

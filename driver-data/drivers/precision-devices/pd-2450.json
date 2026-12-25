@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "http://www.einklang-audio.com/treiber/precisiondevices/pd2450.pdf",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-25"
       },
       "parameters": {
         "fs": {
@@ -53,6 +55,10 @@
           "value": "2248.01",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "7.5",
+          "unit": "mm"
+        },
         "mms": {
           "value": "342.347",
           "unit": "g"
@@ -61,7 +67,8 @@
           "value": "32.357",
           "unit": "Tm"
         }
-      }
+      },
+      "note": "The sheet states Xmax 36 mm, which cannot be the linear excursion. Xmax here is (winding depth 30 mm - gap depth 15 mm) / 2."
     }
   ],
   "rejected": []

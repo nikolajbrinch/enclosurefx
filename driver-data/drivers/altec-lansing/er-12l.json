@@ -6,8 +6,10 @@
   "model": "ER-12L",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "transcription",
   "datasets": [
     {
@@ -42,12 +44,16 @@
           "value": "82.12",
           "unit": "l"
         },
+        "sd": {
+          "value": "501",
+          "unit": "cm2"
+        },
         "xmax": {
           "value": "3.30",
           "unit": "mm"
         }
       },
-      "note": "Altec Lansing Technical Letter 267B, republished with corrections by Todd W. White. Vas is converted from 2.90 cubic feet and Xmax from 0.13 inch. The table gives a reference efficiency of 4.30 percent, but Fs, Vas and Qes lead to 5.3 percent."
+      "note": "Altec Lansing Technical Letter 267B, republished with corrections by Todd W. White. Vas is converted from 2.90 cubic feet and Xmax from 0.13 inch. The table gives a reference efficiency of 4.30 percent, but Fs, Vas and Qes lead to 5.3 percent. Sd is calculated as the stated displacement volume Vd of 10.10 cubic inches divided by Xmax."
     }
   ],
   "rejected": [],

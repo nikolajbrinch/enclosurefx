@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -49,12 +51,16 @@
           "value": "12",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "0.6",
+          "unit": "mm"
+        },
         "bl": {
           "value": "1.6",
           "unit": "Tm"
         }
       },
-      "note": "The moving mass is rounded to 0.5 g, which is too coarse to fit Qes. It is left out."
+      "note": "The moving mass is rounded to 0.5 g, which is too coarse to fit Qes. It is left out. The source states no Xmax. Xmax here is (winding height 3.7 mm - gap height 2.5 mm) / 2."
     }
   ],
   "rejected": []

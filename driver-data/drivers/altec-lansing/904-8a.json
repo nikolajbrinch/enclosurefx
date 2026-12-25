@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "transcription",
   "datasets": [
     {
@@ -45,12 +47,16 @@
           "value": "401.5",
           "unit": "l"
         },
+        "sd": {
+          "value": "804",
+          "unit": "cm2"
+        },
         "xmax": {
           "value": "3.30",
           "unit": "mm"
         }
       },
-      "note": "Altec Lansing Technical Letter 267B, republished with corrections by Todd W. White. Vas is converted from 14.18 cubic feet and Xmax from 0.13 inch."
+      "note": "Altec Lansing Technical Letter 267B, republished with corrections by Todd W. White. Vas is converted from 14.18 cubic feet and Xmax from 0.13 inch. Sd is calculated as the stated displacement volume Vd of 16.20 cubic inches divided by Xmax."
     }
   ],
   "rejected": []
