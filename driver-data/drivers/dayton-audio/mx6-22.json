@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "MX6-22",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-744--dayton-audio-MX6-22-spec-sheet.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "voiceCoils": {
+        "count": 2,
+        "wiring": "series"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.99"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "10",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "126.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "12",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "63.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.3",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

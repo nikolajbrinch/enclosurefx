@@ -1,0 +1,67 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "DMA70-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848791005237",
+      "url": "https://www.daytonaudio.com/product/1617/dma70-8-2-1-2-dual-magnet-aluminum-cone-full-range-driver-8-ohm",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/product/1617/dma70-8-2-1-2-dual-magnet-aluminum-cone-full-range-driver-8-ohm",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "113.7",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.06"
+        },
+        "qts": {
+          "value": "0.5"
+        },
+        "sd": {
+          "value": "22.9",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "2.6",
+          "unit": "g"
+        }
+      },
+      "note": "The page also gives Qes 0.73. It does not fit Qms and Qts, and Parts Express gives 0.66, so it is left out. Vas is only given as 0.02 cubic feet, which is too coarse to use."
+    }
+  ],
+  "rejected": []
+}

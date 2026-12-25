@@ -1,0 +1,77 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "Dayton Audio",
+  "model": "DMA58-8",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "ean",
+      "value": "0848791005213",
+      "url": "https://www.daytonaudio.com/product/1615/dma58-8-2-dual-magnet-aluminum-cone-full-range-driver-8-ohm",
+      "retrieved": "2026-12-25"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/images/resources/295-583--dayton-audio-dma58-8-specification-sheet.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "166.2",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.0",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.45"
+        },
+        "qes": {
+          "value": "0.69"
+        },
+        "qts": {
+          "value": "0.54"
+        },
+        "vas": {
+          "value": "0.150",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "14.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.0",
+          "unit": "g"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
