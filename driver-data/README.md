@@ -35,11 +35,10 @@ together with the import code. Until then, `sources/...` paths in the JSON files
 `status` is one of:
 
 - `unreviewed`: not started. The file only holds the values of the original records, and the driver still has to be checked.
-- `verified`: the Thiele/Small values in the default dataset come from a published source or agree with it. A value that the source
-  does not give is left out. If it is taken from a collected record instead, the driver is `unverified`. This also
-  applies to Le and Xmax.
+- `verified`: every value comes from a published source. A value that the source does not give is left out, and the file holds no
+  collected VituixCAD or WinISD record.
 - `unverified`: reviewed, but the values could not be confirmed, because no usable source was found, or because the source only
-  has some of them and the rest come from a collected record. What the source does state is kept as its own dataset.
+  has some of them and the rest, for example Xmax, are only known from a collected record. What the source does state is kept as its own dataset.
 - `conflict`: the sources or the values contradict each other and it cannot be resolved.
 
 `unreviewed` and `unverified` are not the same. An `unreviewed` driver may still be confirmed, nobody has looked yet.

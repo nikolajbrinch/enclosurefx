@@ -218,7 +218,8 @@ Fundet, men ikke til at læse automatisk:
 
 ### Xmax mangler (130)
 
-Disse er `verified` med deres egen kilde, men den oplyser ikke Xmax. Samlingens datasæt ligger stadig i filen, og dets Xmax er ikke bekræftet.
+Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
+datasæt fjernes, og driveren kan blive `verified`.
 Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læses automatisk.
 
 | Mappe | Antal | Filer |
