@@ -36,8 +36,8 @@ together with the import code. Until then, `sources/...` paths in the JSON files
 
 - `unreviewed`: not started. The file only holds the values of the original records, and the driver still has to be checked.
 - `verified`: the Thiele/Small values in the default dataset come from a published source or agree with it. A value that the source
-  does not give is left out. If it is taken from a collected record instead, the driver is `unverified`. This does not apply to
-  Le and Xmax.
+  does not give is left out. If it is taken from a collected record instead, the driver is `unverified`. This also
+  applies to Le and Xmax.
 - `unverified`: reviewed, but the values could not be confirmed, because no usable source was found, or because the source only
   has some of them and the rest come from a collected record. What the source does state is kept as its own dataset.
 - `conflict`: the sources or the values contradict each other and it cannot be resolved.
@@ -130,6 +130,7 @@ and versions with different impedance are separate drivers.
 - When the published source is incomplete, `default` may point to a complete dataset that agrees with it.
 - The collected VituixCAD and WinISD records (`kind` `database`) are temporary. When a driver has a source of its own with the
   values a simulation needs, the collected records are removed from the file. They only remain where the source lacks something.
+  A collected record in a `verified` driver is never the default. Its values are unconfirmed.
 - A value that contradicts the other values of its own source is left out, and the dataset's `note` says which.
 - `kind` tells what sort of source it is, see "Fixed values".
 - Numbers are stored as text in the unit of the source. Other source fields are kept in `extra`.
