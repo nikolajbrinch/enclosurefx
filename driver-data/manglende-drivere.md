@@ -6,33 +6,34 @@ Sidst opdateret 2026-12-25.
 
 ## SoundImports
 
-Læst: side 9-28 af omkring 60 på https://www.soundimports.eu/en/audio-components/woofers/
+Læst: side 9-29 af omkring 60 på https://www.soundimports.eu/en/audio-components/woofers/
 
 | Mærke | Mangler |
 |---|---|
 | Accuton | AS190-4-251 |
-| Beyma | 3FR30V2 |
+| Beyma | 3FR30V2, 21LEX1600Nd |
 | CSS | W5-06 |
-| Dayton Audio | CE41N-4, CFC100-4, DML25-4, E150MR-4, RC180-55, RS75T-8, RS180P-4, slaveenhederne CE70PR-4, DMA80-PR, DMA105-PR, E150HE-PR, E180HE-PR, ND105-PR og ND140-PR |
+| Dayton Audio | CE41N-4, CFC100-4, DML25-4, E150MR-4, RC180-55, RS75T-8, RS180P-4, RS180S-8, PA165-8, SS12-22, slaveenhederne CE70PR-4, DMA80-PR, DMA105-PR, DSA175-PR, E150HE-PR, E180HE-PR, ND105-PR og ND140-PR |
 | Dynavox | 206158, 206160 (forhandleren viser ikke værdierne) |
-| FaitalPRO | 2FE24-4, 3FE25-16, 4FE35-4, 5HX220 |
+| FaitalPRO | 2FE24-4, 3FE25-16, 4FE35-4, 5HX220, 21XL3000 |
 | GRS | 4SMP-4 |
+| HiVi | B3S, F8 |
 | Markaudio | CHN-50P (siden hos SoundImports åbner ikke) |
 | Monacor | SPM-200X/4 |
 | Morel | Integra 524 |
 | Peerless | GBS-115N25AL01-04, NE265W-08, PMT-2040N1625AL01-04, SDS-135F25CP02-04 |
 | PRV Audio | 6CX380-4 Slim |
-| Purifi | PTT10.0X04-NAB-01 |
+| Purifi | PTT10.0X08-NAB-01 |
 | Radian | 6CRN38LT6 |
 | Redcatt | omkring 10 modeller |
-| RS Speakers | W 140.38 |
-| SB Acoustics | SB15BAC30-8-COAX, SB20PFC30-4, SB23CACS45-4, SB65WBAC25-4 |
+| RS Speakers | W 140.38, slaveenheden Passivo 6,5x10 |
+| SB Acoustics | SB15BAC30-8-COAX, SB20PFC30-4, SB23CACS45-4, SB65WBAC25-4, SW26DBAC76-3-DV |
 | SB Audience | ROSSO-6C200D (se `manglende-opslag.md`) |
-| Scan-Speak | 11M/4631G05, 18W/4545-03 (forhandleren bruger værdierne fra 18W/4545-00) |
+| Scan-Speak | 11M/4631G05, 18W/4545-03 (forhandleren bruger værdierne fra 18W/4545-00), 10M/4614G06 |
 | SEAS | C16NX001/F, C16NX001/X, Exotic W8 X2-08, L26ROY3 |
 | Sure Electronics | AA-SP15116 |
-| Tang Band | T3-2190S, W3-315E |
-| Visaton | B 80, B 100, FR 58 (forhandleren viser ikke værdierne) |
+| Tang Band | T3-2190S, W3-315E, T0-2008S, T1-2121SD |
+| Visaton | B 80, B 100, FR 58 (forhandleren viser ikke værdierne), FRS 5 |
 | Volt | CX165, VM527 |
 | Wavecor | FR070WA03 |
 
@@ -67,32 +68,28 @@ Værdierne på listen fra 1999 bruges kun som kontrol. For flere Electro-Voice-d
 
 ## mwisbest/winisddrivers
 
-https://github.com/mwisbest/winisddrivers er lagt ind som 81 drivere med status `unreviewed`. 28 af dem er siden bekræftet.
-Disse 53 mangler stadig en kilde (2 og 4 ohm er hver sin driver):
+https://github.com/mwisbest/winisddrivers er lagt ind som 81 drivere med status `unreviewed`. 53 af dem er siden bekræftet.
+Disse 28 mangler stadig en kilde (2 og 4 ohm er hver sin driver):
 
 | Mærke | Mangler kilde |
 |---|---|
 | Adire Audio | Brahma 10-D2 M2.5, Brahma 10-D4 M2.5, Brahma 12-D2 M2.5, Brahma 15-D4 M2.5 |
-| Alpine | RS-W10D2, RS-W12D2 |
-| Ampere Audio | AA-2.5 RVE 15 D2 |
-| AudioControl | SPK-12S2, SPK-12S4 |
+| Alpine | RS-W12D2 |
 | Audison | APS 10 D |
-| Cerwin-Vega | VPRO122D |
 | Creative Sound Solutions | SDX10 |
 | Focal | ES 165 K2 |
-| Infinity | Kappa 100.9w, Kappa 1000W, Kappa 120.9w, Kappa 20mx, Kappa 303S, Kappa 800W, Kappa 90csx, Kappa Perfect 300M, Kappa Perfect 600, Kappa Perfect 900, Reference 1000S, Reference Flex 8D, Reference Flex 8S |
-| JBL | 670GTi, Club WS1000, Club WS1200, GTO960C, S2-1024, S2-1224, S3-1024, S3-1224, Stage 1210, Stage 810 |
-| JL Audio | 12W6v2-D4, 15W0v3-4 |
+| Infinity | Kappa 100.9w, Kappa 1000W, Kappa 20mx, Kappa 303S, Kappa 800W, Kappa 90csx, Reference 1000S, Reference Flex 8D |
+| JBL | Club WS1000, Club WS1200 |
+| JL Audio | 15W0v3-4 |
 | MISCO | 6.5" XBL2 |
 | OneAudio | WB3.e |
-| Pioneer | TS-D12D4 |
 | Purifi Audio | PTT6.5W04-01A |
 
-Manualer, der er fundet, men ikke læst endnu:
+Fundet, men ikke læst endnu:
 
-- JBL S2: https://global.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwfe114280/pdfs/SERIESII_OM_EN.pdf
-- JBL S3: https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwb9ef7aa6/pdfs/SERIESIII_OM_EN.pdf
-- JBL Stage: https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf28fb674/pdfs/JBL_Stage_Subwoofer_810_OM%20(Multilingual).pdf
-- JBL Club WS: https://pdf.crutchfieldonline.com/ImageBank/v20170912124600/Manuals/109/109CL1200.PDF
-- Infinity Kappa 100.9w og 120.9w: https://www.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwa0c2850f/pdfs/Kappa100-9_120-9_OM_EN.pdf
-- Oversigt over JBL-manualer: https://www.cieri.net/Documenti/JBL/FullFileList.html
+- Alpine RS-W12D2 (og RS-W10D4 og RS-W12D4, som mangler i basen): https://manuals.alpine-usa.com/products/documents/OM_R-Shallow_Subs.pdf
+- Infinity Kappa 303S: https://www.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5584f5ad/pdfs/CA_Infinity%20Kappa%20Speakers_Global_OM_online_SOP_V1_EN.pdf
+- Infinity Reference 1070 og 1270, som mangler i basen: https://www.infinity-caraudio.com.au/media/wysiwyg/Manuals/reference-sub/manual-1070-1270.pdf
+- JBL Stadium 1024 og 1224, P1222 og andre JBL-modeller, som mangler i basen: https://www.cieri.net/Documenti/JBL/FullFileList.html
+- CSS SDX10 findes i en nyere version med andre værdier: https://www.css-audio.com/products/css-sdx10-10-xbl-2-subwoofer
+- Infinity og JBL Club WS: se `manglende-opslag.md`.

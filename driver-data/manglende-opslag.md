@@ -66,6 +66,19 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 
 - https://www.ln271828.net/CETEC-GAUSS/PREFACE/data-1.jpg
 
+### Infinity og JBL Club WS: op til 13 drivere
+
+**Hvorfor:** driverne er lagt ind fra GitHub med status `unreviewed`. Manualerne har alle værdier, men er billeder eller må ikke hentes
+automatisk. Et skærmbillede af tabellen "Thiele-Small Parameters" er nok. Tag begge kolonner med (2 og 4 ohm).
+
+| Manual | Drivere |
+|---|---|
+| https://pdf.crutchfieldonline.com/ImageBank/v20170912124600/Manuals/109/109CL1200.PDF | JBL Club WS1000 og WS1200 |
+| https://www.manualslib.com/manual/1513121/Infinity-Kappa-Series.html | Infinity Kappa 800W og 1000W |
+| https://www.manualslib.com/manual/745113/Infinity-Kappa-Series.html (siderne før side 10) | Infinity Kappa 100.9w |
+| https://www.manualslib.com/products/Infinity-Reference-Flex-8s-8794264.html (side 4) | Infinity Reference Flex 8D og resten af 8S |
+| https://manualzz.com/doc/en/4572613/infinity-reference-1200s-owner-s-manual | Infinity Reference 1000S i 2 ohm |
+
 ### McCauley: 8 drivere
 
 **Hvorfor:** 6222, 6224, 6232, 6234, 6254, 6328, 6338 og 6342 mangler i basen. Producentens sider har alle værdier, men kunne ikke hentes
