@@ -67,31 +67,5 @@ Værdierne på listen fra 1999 bruges kun som kontrol. For flere Electro-Voice-d
 
 ## mwisbest/winisddrivers
 
-https://github.com/mwisbest/winisddrivers har 108 WinISD-filer fra 2018-2025. Hver fil angiver, hvem tallene kommer fra, og hvilke felter der er
-tastet ind. Repoet har ingen licens. Hvor vi har samme driver og udgave, stemmer Fs, Qts og Vas næsten altid med producentens tal.
-
-Omkring 80 af filerne dækker drivere eller udgaver, som ikke er i basen:
-
-| Mærke | Mangler |
-|---|---|
-| Adire Audio | Brahma 10, 12 og 15 som særskilte M2.5-udgaver (D2 og D4), Koda 8, Tumult 15 D4 |
-| Alpine | RS-W10D2, RS-W12D2 |
-| Ampere Audio | AA-2.5 RVE 15 D2 |
-| AudioControl | SPK-12S2, SPK-12S4 |
-| Audiofrog | GB12D2, GB25, GB40, GB60, GS25, GS690 |
-| Audiomobile | Encore 4412 |
-| Audison | APS 10 D |
-| Cerwin-Vega | VPRO122D |
-| CSS | SDX10 |
-| Dayton Audio | ES180TiA-8 |
-| Focal | ES 165 K2 |
-| Infinity | Kappa 20mx, 90csx, 100.9w, 120.9w, 303S, 800W, 1000W, 1200W, Kappa Perfect 300M, 600 og 900, Reference 1000S, 1200S, Flex 8D og Flex 8S |
-| JBL | 670GTi, Arena 8, Arena X, Club WS1000 og WS1200, GTO960C, S2-1024, S2-1224, S3-1024, S3-1224, Stage 810, 1010 og 1210 |
-| JL Audio | 8W7-3, 10TW3-D4, 12W6v2-D4, 12W6v3-D4, 15W0v3-4 |
-| Misco | 6.5" XBL2 |
-| OneAudio | WB3.e |
-| Pioneer | TS-D12D4 |
-| Purifi | PTT6.5W04-01A, PTT8.0X04-NAB-01, PTT10.0X04-NAB-01 |
-| Scan-Speak | D7608/9200-10 |
-| SEAS | L22ROY2, L26ROY i en udgave, som afviger fra den i basen |
-| Stereo Integrity | SQL-15 D2 |
+https://github.com/mwisbest/winisddrivers er lagt ind som 81 drivere med status `unreviewed`. De skal have en kilde, før de kan bekræftes.
+Hver fil angiver i `extra.ProvidedBy`, hvem tallene kommer fra.
