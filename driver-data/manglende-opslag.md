@@ -18,8 +18,9 @@ Kilden til tallene er ikke oplyst, så værdierne skal først sammenlignes med d
 
 ### Parts Express-forummet: stor liste over ældre drivere
 
-**Hvorfor:** listen har Fs, Qts, Vas og Xmax for mange udgåede modeller og har allerede bekræftet fire Tang Band. Siden kan ikke
-hentes automatisk. Gem den som tekst- eller CSV-fil.
+**Hvorfor:** listen har Fs, Qts, Vas og Xmax for mange udgåede modeller og har allerede bekræftet 41 drivere fra Tang Band, Sica og
+Sinus. Jeg kan kun se brudstykker af den via søgning, og de går op til 8 tommer. Gem den som tekst- eller CSV-fil. Se også efter, om
+der ligger flere filer til 10-18 tommer i samme tråd.
 
 - https://techtalk.parts-express.com/filedata/fetch?id=1167307&d=1436191210
 
