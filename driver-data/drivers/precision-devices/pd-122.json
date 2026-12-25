@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "winisd",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -50,6 +50,14 @@
         "vas": {
           "value": "44.03",
           "unit": "l"
+        },
+        "sd": {
+          "value": "530.93",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "65.12",
+          "unit": "g"
         }
       },
       "note": "Only the values listed here were read from the page."
@@ -137,5 +145,5 @@
     }
   ],
   "rejected": [],
-  "note": "Precision Devices now publishes other values for this model than the older ones in the WinISD set. The older set is default because it is complete."
+  "note": "Precision Devices now publishes other values for this model than the older ones in the WinISD set (Fs 42.9 Hz, Vas 90 l). The published values are the default."
 }

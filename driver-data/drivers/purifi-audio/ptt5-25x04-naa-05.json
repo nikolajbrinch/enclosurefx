@@ -1,0 +1,63 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Purifi Audio",
+  "model": "PTT5.25X04-NAA-05",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://purifi-audio.com/shop/ptt5-25x04-naa-05-ptt5-25x04-naa-05-3004?category=91",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "le": {
+          "value": "0.37",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.9"
+        },
+        "qes": {
+          "value": "0.28"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "11.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "84.9",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "7.9",
+          "unit": "Tm"
+        }
+      },
+      "note": "Only the values listed here were read from the page."
+    }
+  ],
+  "rejected": []
+}

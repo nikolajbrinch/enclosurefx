@@ -13,7 +13,7 @@
   "verifiedBy": [
     "manufacturer"
   ],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -62,6 +62,10 @@
         "bl": {
           "value": "7.0",
           "unit": "Tm"
+        },
+        "xmax": {
+          "value": "8.8",
+          "unit": "mm"
         }
       },
       "note": "Xmax is what Purifi calls linear excursion (Xlin). The mechanical limit is higher. Only the values listed here were read from the page."

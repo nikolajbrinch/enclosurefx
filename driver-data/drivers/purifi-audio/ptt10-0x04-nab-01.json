@@ -11,10 +11,57 @@
   },
   "status": "verified",
   "verifiedBy": [
-    "dealer"
+    "dealer",
+    "manufacturer"
   ],
-  "default": "winisd-github",
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://purifi-audio.com/shop/ptt10-0x04-nab-01-ptt10-0x04-nab-01-2043",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "24",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.62",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.5"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "82",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "360",
+          "unit": "cm2"
+        },
+        "bl": {
+          "value": "12.8",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",

@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Precision Devices",
+  "model": "PD.186/2",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://precision-devices.com/wp-content/uploads/2020/09/PD186-2-DS-280220.pdf",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "34.18",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.19",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.95",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "10.77"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.52"
+        },
+        "vas": {
+          "value": "192.15",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1134.11",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "203.93",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.18",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,66 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Precision Devices",
+  "model": "PDN.10MH25",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.precision-devices.com/products/archived-products/pdn-10mh25/",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "73.73",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.19",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.39",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.7"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "23.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "363.05",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "36.41",
+          "unit": "g"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
