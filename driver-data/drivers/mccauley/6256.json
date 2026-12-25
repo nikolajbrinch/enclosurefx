@@ -1,0 +1,74 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "McCauley",
+  "model": "6256",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.mccauleysound.com/product_specifications.cfm?ID=125",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "12.5"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "390.77",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1283.87",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.57",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "174",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25.3",
+          "unit": "Tm"
+        }
+      },
+      "note": "The driver is made in several impedances. The published Re belongs to the 8 ohm version."
+    }
+  ],
+  "rejected": []
+}

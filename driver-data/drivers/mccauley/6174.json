@@ -1,0 +1,66 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "manufacturer": "McCauley",
+  "model": "6174",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.mccauleysound.com/product_specifications.cfm?ID=126",
+        "retrieved": "2026-12-25"
+      },
+      "parameters": {
+        "fs": {
+          "value": "20",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.9"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "733.41",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1283.87",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "15.24",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "222",
+          "unit": "g"
+        }
+      },
+      "note": "The driver is made in several impedances. The published Re belongs to the 8 ohm version. The page gives Bl as 15.3 Tm and Le as 1.1 mH. Bl fits the 4 ohm version, so both are left out."
+    }
+  ],
+  "rejected": []
+}
