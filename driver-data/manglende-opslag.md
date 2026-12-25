@@ -54,21 +54,27 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873, HDS-P835022 og 
 | Driver | Mangler | Link |
 |---|---|---|
 | Scan-Speak 15M/4531K00 | Qms, Qes, Xmax | https://www.scan-speak.dk/datasheet/pdf/15m-4531k00.pdf |
-| SEAS P14RCY | Fs, Sd | https://www.seas.no/images/stories/vintage/pdfdataheet/h0393_p14rcy.pdf |
 | SEAS P14RC/TV | Sd, Xmax | https://www.seas.no/images/stories/vintage/pdfdataheet/h0626_p14rctv.pdf |
-| SEAS CB17RCY | Sd | https://www.seas.no/images/stories/vintage/pdfdataheet/h0404_cb17rcy.pdf |
-| SEAS P21RFX/P | Fs | https://www.seas.no/images/stories/vintage/pdfdataheet/h0512_p21rfxp.pdf |
 | SEAS 25F-WBX | Qms, Qes, Vas | https://www.seas.no/images/stories/vintage/pdfdataheet/h157_and_h166_25f-wbx_and_dd_.pdf |
-| PHL 3840 | Vas, Sd | https://phlaudio.com/fileadmin/user_upload/phl_audio/3840_SpecSheet.pdf |
-| Monacor SPH-100AL | Fs, Sd, Xmax | https://www.monacor.com/media/FLE/K184CO-EN@C244.pdf |
 | Monacor SPH-380TC | Sd, Xmax | https://www.monacor.com/media/FLE/SPH-380TC@G0103260AT-EN.pdf |
 | Focal 7K4412 | Qms, Qes | http://nedlab.com/wp/wp-content/uploads/2014/06/Focal-7K4412-woofer.pdf |
 | Focal 5NV4211DB | alt undtagen Xmax | http://nedlab.com/wp/wp-content/uploads/2014/06/Focal-5NV4211DB.pdf |
 | Peerless 832732 (WR 180) | Vas, Sd, Xmax | https://spicaspeakers.com/drivers/peerless-832732.pdf |
 | Fane Crescendo 10MB | Qms, Qes, Vas, Sd, Xmax | https://www.subaudio.org/download/fane/Fane_hp_crescendo_10MB.pdf |
-| Selenium 12PW3 | alt; Xmax er 1,25 mm ifølge søgningen | https://www.scribd.com/document/682720895/Selenium-12pw3-8Omhs |
 | JL Audio 12W5-D4 | Re | https://www.libble.eu/jl-audio-12w5/online-manual-884708/ |
-| Gradient AXT-08 | Xmax, eller spole- og spaltehøjde | https://datasheet.octopart.com/55-5600-Gradient-Acoustics-datasheet-86777923.pdf |
+
+### Electro-Voice EVM: 4 datablade
+
+**Hvorfor:** jeg mangler Re, Qms, Qes, Sd og Xmax. Bladene ligger hos Electro-Voice, men siden kan ikke hentes automatisk. Søg på
+"Engineering Data Sheet" og modellen: EVM-12L Series II, EVM-12S Series II, EVM-15B Series II og EVM-18B Series II. For EVM-12L mangler kun Re.
+
+- https://www.electrovoice.com/tools-resources/resource-center
+
+### Dayton Audio: 1 datablad hos producenten
+
+**Hvorfor:** siden afviser automatisk hentning. Kopiér tabellen med Thiele-Small-værdier.
+
+- https://daytonaudio.com/product/1415/es180tia-8-7-esoteric-series-woofer-8-ohm (ES180TiA-8)
 
 ### Fane: stort katalog
 
@@ -91,7 +97,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 1.188 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 1.123 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -158,12 +164,12 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 
 - https://jedistar.com/pdf/eminence_catalog_2002.pdf (hele kataloget)
 
-### Vifa: omkring 10 drivere
+### Vifa: 9 drivere
 
 **Hvorfor:** de er udgåede modeller, og siden samler gamle datablade.
 
 - http://nedlab.com/wp/?page_id=38 (find Vifa på siden): C20WJ-19-08, K10MD-19-08, P13WG-10-04, P21WN-29-04, P21WO-12-08,
-  PL11MG-09-08, PL11WG-09-04, PL14WJ-09-04, PL18WO-09-04, PL22WR-09-04
+  PL11MG-09-08, PL14WJ-09-04, PL18WO-09-04, PL22WR-09-04
 - http://www.geocities.ws/pd071/vifa.pdf (tabel med Fs, Qts, Vas og Xmax for de gamle modeller)
 
 ### SEAS: op til 5 drivere
@@ -298,7 +304,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (31)
+### Xmax mangler (26)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -306,8 +312,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 
 | Mappe | Antal | Filer |
 |---|---|---|
-| gradient | 5 | ax-05, ax-06, ax-08, axt-08, tpc80nv-4 |
-| selenium | 4 | 10pw3, 12pw3ce, 8pw3, wpu1507 |
+| gradient | 4 | ax-05, ax-06, ax-08, tpc80nv-4 |
 | visaton | 3 | bgs40, dsm38ffl, ws32aw |
 | ciare | 2 | pm200, pw391 |
 | eminence | 2 | legend-1058, sigma-pro-18-4 |
@@ -327,7 +332,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | stereo-integrity | 1 | hst-18-d1 |
 | supravox | 1 | 400-gmf-pro |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (269)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (253)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -338,19 +343,18 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | peerless | 19 | 140-wr-26-72-sadn-can-8-6ohm, 180-wr-832732, 830237-100-wr-26-72-cd-4ohm, 831735, 831759, 831858, csc-165-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, oc16sc04-04, resolution-15-p822009, wf-165, wr-180, xls-p835028 |
 | gold-sound | 17 | 1240-dvc, 405, 410, 505, 512-4, 512-8, 612-4, 612-8, 620-4, 620-8, 6x9w, 820-4, 820-8, 840-4, 840-8, 8ac-4, 8ac-8 |
 | focal | 16 | 10v01, 12v726, 4-v-211, 4k211, 5k013l, 5n313, 5n411l, 5n412dbl, 5nv4211db, 6v415, 7k011dbl, 7k4412, 7n515, 7v313, 8k415s, 8v416j |
-| seas | 16 | 25f-wb, 25f-wbx, cb17rcy, exotic-f8-4, exotic-f8, l22roy2, mt14-h696, p14rc-tv, p14rcy, p21rfx-p, sl26r, sp18r, sp22r, sp26r, wa211d, wp171 |
 | tang-band | 16 | w3-926s, w4-639sa, w4-792sc, w4-992s, w5-610s, w5-704, w5-753sa, w6-1139sa, w6-623, w6-658a, w6-789, w7-337s, w8-750a, w8-754sb, w8-933, w8-997 |
+| seas | 13 | 25f-wb, 25f-wbx, exotic-f8-4, exotic-f8, l22roy2, mt14-h696, p14rc-tv, sl26r, sp18r, sp22r, sp26r, wa211d, wp171 |
 | audax | 12 | at100m0, hm130g0, hm170g0, hm210g0, ht080m0, ht100k0, ht130k0, ht170k0, pr170m0, pr240m6, pr240z2, pr380m0 |
-| vifa | 12 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m21wg-09-08, m26wr-19-04, ne149w-08-hs, ne315w-08-hs, p11wh-00-08, pl11mg-09-08, pl11wg-09-04, pl11wh-09-04 |
 | gradient | 11 | mds05, mds06, mds12dvc, mpc125, w115-4, w115-8, w148-4, w176-4, w176-8, w218-4, w218-8 |
+| vifa | 10 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m21wg-09-08, m26wr-19-04, ne149w-08-hs, ne315w-08-hs, p11wh-00-08, pl11mg-09-08 |
 | ample-audio | 8 | acwd-1000, acwd-1200, acwd-1500, exonic-1000, exonic-10x, exonic-1200, exonic-12x, exonic-1500 |
-| dynaudio | 7 | 15-w-75-4, 15-w-75-8, 17-w-75-ext, 19-w-38, 20-w-75, 24-w-75, 30-w-54 |
+| dynaudio | 6 | 15-w-75-4, 15-w-75-8, 17-w-75-ext, 19-w-38, 20-w-75, 30-w-54 |
 | selenium | 6 | 10mb1p, 10sw2, wpu1205, wpu1207, wpu1505, wpu1805 |
 | sinus | 6 | 10ws-7-3-bp-8, 16ws-10-3-bp-8, 16ws-7-34-bp-8, 20wba-10-3-bp-8, 30wba-12-5-bp-8, 30wba-15-6-bp-8 |
 | audiobahn | 5 | awt10x, awt12x, awt15x, awt18x, awt34x |
 | dayton-audio | 5 | dvc385-88, es180tia-8, st305-8, tit280c-4, tit400c-4 |
 | electro-voice | 5 | dl18w, evm-12l, evm-12s, evm-15b, evm-18b |
-| visaton | 5 | dsm25ffl, dsm50ffl, fr10-4, frs8-4, sc8n |
 | infinity | 4 | beta-10, beta-12, beta-8, reference-1262w |
 | ravemaster | 4 | axx1212, bsw104ii, bsw124ii, vxt104 |
 | adire-audio | 3 | brahma-12-d2-m2-5-rev-a, brahma-12-d4-m2-5-rev-a, tumult-15-d4 |
@@ -360,13 +364,11 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | audiomobile | 2 | encore-4412, mass-2012-s24 |
 | crunch | 2 | ds-12e, ds-15e |
 | eminence | 2 | 3015lf, kappalite-3010lf-4 |
-| fostex | 2 | fe208-sigma, fw127 |
 | grs | 2 | 12pf-8, 12pr-8 |
 | image-dynamics | 2 | idq10-d2-v-2, idq15-d4-v-2 |
-| monacor | 2 | sph-100al, sph-300tc |
-| phl | 2 | 2600, 3840 |
 | rockford-fosgate | 2 | rfp2412, rfp2812 |
 | stereo-integrity | 2 | bm-mkv-d2, hs24-d2 |
+| visaton | 2 | dsm25ffl, dsm50ffl |
 | audiotechnology | 1 | 12-b-77-25-10 |
 | aurasound | 1 | nsf8-495-8b |
 | b-c-speakers | 1 | 10cl51 |
@@ -375,39 +377,36 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | cerwin-vega | 1 | stroker-18d |
 | ciare | 1 | cw454 |
 | eton | 1 | 4-300-25-hex |
-| jbl | 1 | 2245h |
 | jl-audio | 1 | 12w5-d4 |
 | madisound | 1 | sledgehammer-1252dvc |
 | mcm | 1 | 55-1853 |
 | p-audio | 1 | tm-12 |
+| peerless-india | 1 | w5-ka538a-sh |
+| phl | 1 | 2600 |
 | phy-hp | 1 | h30lb15sag |
 | pioneer | 1 | ts-d12d4 |
 | precision-devices | 1 | pd-808 |
-| radian | 1 | 5210 |
-| sb-acoustics | 1 | sw26dac76-3-dv |
 | tc-sounds | 1 | lms-r |
 
-### Kilden passer ikke (45)
+### Kilden passer ikke (37)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
 | Mappe | Antal | Filer |
 |---|---|---|
-| visaton | 6 | fr10-8, r10s-4, r10s-8, w250, w300, ws33ng |
+| visaton | 5 | r10s-4, r10s-8, w250, w300, ws33ng |
 | wavecor | 5 | sw182bd01, sw182bd02, wf120bd03-07, wf120bd04-08, wf152bd04 |
 | morel | 4 | caw-938, mw-114-s, mw-143, mw-144 |
-| bms | 2 | 18n850, 18s430 |
 | dls | 2 | w510c, w512c |
-| eighteen-sound | 2 | 21lw2500, 8cx401f |
-| fostex | 2 | fe168-sigma, fe83 |
 | monacor | 2 | sp-382pa, sph-250ctc |
 | precision-devices | 2 | pd-121, pd-158 |
-| vifa | 2 | ne123w-04, tg9fd10-08 |
+| ae-speakers | 1 | ib15ht-8 |
 | alpine | 1 | sws-15d4 |
 | ase | 1 | 18wn225-08 |
 | audax | 1 | hd38s100 |
 | audiomobile | 1 | mass-2012-s4 |
 | dynaudio | 1 | 17-w-75-xl |
+| eighteen-sound | 1 | 8cx401f |
 | eton | 1 | 7-372-32-hex |
 | gradient | 1 | mds08 |
 | infinity | 1 | kappa-perfect-12-1 |
@@ -415,10 +414,9 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | kicker | 1 | s15l72 |
 | mivoc | 1 | awm104 |
 | phl | 1 | 1240 |
-| rcf | 1 | l12p300 |
-| soundstream | 1 | spl-12 |
 | stereo-integrity | 1 | ib-24 |
 | supravox | 1 | 285-gmf |
+| vifa | 1 | tg9fd10-08 |
 
 ### Kun bekræftet af en anden database (14)
 
