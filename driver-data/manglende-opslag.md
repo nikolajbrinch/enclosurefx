@@ -16,6 +16,13 @@ Kilden til tallene er ikke oplyst, så værdierne skal først sammenlignes med d
 - https://pdfcoffee.com/speaker-driver-specs-amp-parameters-pdf-free.html (samme liste efter titlen, prøv denne først)
 - https://www.scribd.com/doc/20580589/speaker-driver-specs-parameters
 
+### Parts Express-forummet: stor liste over ældre drivere
+
+**Hvorfor:** listen har Fs, Qts, Vas og Xmax for mange udgåede modeller og har allerede bekræftet fire Tang Band. Siden kan ikke
+hentes automatisk. Gem den som tekst- eller CSV-fil.
+
+- https://techtalk.parts-express.com/filedata/fetch?id=1167307&d=1436191210
+
 ### Audiobahn: op til 26 drivere
 
 **Hvorfor:** driverne er ubekræftede, og manualerne er den eneste kendte kilde.
@@ -46,6 +53,20 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 
 - http://nedlab.com/wp/?page_id=38 (find Vifa på siden): C20WJ-19-08, K10MD-19-08, P13WG-10-04, P21WN-29-04, P21WO-12-08,
   PL11MG-09-08, PL11WG-09-04, PL14WJ-09-04, PL18WO-09-04, PL22WR-09-04
+- http://www.geocities.ws/pd071/vifa.pdf (tabel med Fs, Qts, Vas og Xmax for de gamle modeller)
+
+### SEAS: op til 5 drivere
+
+**Hvorfor:** siden har en tabel over udgåede modeller. Den skal åbnes med `http`, og det kan ikke gøres automatisk.
+
+- http://home.snafu.de/cas/seas.htm (tabellen "Technische Daten"): WP171, WA211D, W17PPI, MT14 og måske WT171
+
+### Ciare: op til 12 drivere
+
+**Hvorfor:** katalogerne har fulde værdier for hver model, men serveren afviser automatisk hentning.
+
+- https://www.lautsprechershop.de/pdf/ciare/journals/ciare_professional.pdf (CW320ND, CW327, CW329, CW386, PW329, PW454, PM202, PX250)
+- https://www.lautsprechershop.de/pdf/ciare/journals/ciare_car1.pdf (CW165C, CX230)
 
 ### Image Dynamics: 3 drivere
 
