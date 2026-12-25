@@ -7,13 +7,6 @@ Sidst opdateret 2026-12-25.
 
 ## Størst udbytte først
 
-### Bill McFaddens liste over basenheder (1999)
-
-**Hvorfor:** det er den nyeste kendte udgave (12. maj 1999) af den liste, som allerede har bekræftet en del Fane-, Electro-Voice- og andre
-ældre drivere ud fra 1995-udgaven. Den kan give flere af de udgåede. Den indeholder Fs, Vas (kubikfod), Qts og Xmax. Gem siden som tekst.
-
-- http://www.rdrop.com/users/billmc/speakers.txt
-
 ### Scribd: samlet tabel på 92 sider
 
 **Hvorfor:** tabellen dækker mange mærker, blandt andet Alpine, Airborne og Altec, og er formentlig fra omkring 2009. Den kan måske
