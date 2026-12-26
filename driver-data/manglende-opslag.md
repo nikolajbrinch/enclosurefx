@@ -80,12 +80,12 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873 og HDS-P835022.
 - PCH-104 og PCH-108: http://www.rockfordfosgate.com/rftech/library/1992/5_subwoofers/pch-104_108-ts.pdf
 - PCH-124 og PCH-128: http://www.rockfordfosgate.com/rftech/library/1992/5_subwoofers/pch-124_128-ts.pdf
 
-### Selenium hos Lautsprechershop: 4 datablade
+### Selenium hos Lautsprechershop: 3 datablade
 
 **Hvorfor:** jeg mangler kun Xmax. Siden svarer ikke på mine hentninger eller afviser dem, men linkene står på dealerens egen side. Hent
 PDF'erne, eller notér "Xmax" (ikke "Xlim") for hver. Adressen er `https://www.lautsprechershop.de/pdf/selenium/` plus filnavnet.
 
-selenium_wpu1509_4.pdf, selenium_12g1.pdf, selenium_4tr5a.pdf og selenium_5tr5a.pdf
+selenium_12g1.pdf, selenium_4tr5a.pdf og selenium_5tr5a.pdf
 
 ### Sica: 3 datablade hos Toutlehautparleur
 
@@ -107,13 +107,26 @@ modeller det dækker.
 
 - https://sites.google.com/view/servicemanuals/fane-cat-final-indd (linket "Fane Cat FINAL.indd")
 
-### KEF: 2 drivere i én tråd
+### KEF B200 A: Q-værdier og Vas
 
-**Hvorfor:** B110 A mangler kun Xmax, og B200 A mangler Q-værdierne. Tråden har KEFs egne datablade som vedhæftede filer.
+**Hvorfor:** KEFs datablad findes, men jeg kan ikke læse Qms, Qes, Qts og Vas for B200 A. Hvert link nedenfor er nok.
 
-- https://www.diyaudio.com/community/threads/kef-loudspeaker-systems-guide-september-1990.396109/ (filerne `Datasheet_B110A_SP1003`
-  og `Datasheet_B200A_SP1014`)
-- http://p10hifi.net/TLS/drivers/images/B200_SP1014.gif og http://p10hifi.net/TLS/drivers/images/B110/B110_SP1003.gif (samme blade som billeder)
+- https://www.diyaudio.com/community/threads/kef-loudspeaker-systems-guide-september-1990.396109/ (filen
+  `Datasheet_B200A_SP1014`)
+- http://p10hifi.net/TLS/drivers/images/B200_SP1014.gif (samme blad som billede)
+- https://www.scribd.com/document/469759908/Kef-Driver-Spec-Sheets-pdf (siden "Model B200:A")
+
+### Scan-Speak 18W/16831G00 og 15M/4831G00: Xmax
+
+**Hvorfor:** jeg mangler kun "Linear excursion". Det tilgængelige datablad for 15M/4831G00 har feltet tomt, og databladet for 18W/16831G00
+kan jeg ikke hente. En kopi af Scan-Speaks gamle arkivside har linket "PDF Specs" ud for 18W/16831G0.
+
+- https://website.audiocomponents.nl/scanspeak-dk/www.scan-speak.dk/archive.htm
+
+### Wavecor WF165TU01: Xmax
+
+**Hvorfor:** alle andre værdier er på plads. Voice Coil Magazine testede driveren i december 2025, og artiklen har normalt producentens Xmax.
+Notér "XMAX" fra tabellen, hvis du har adgang til bladet.
 
 ### Sica LP 208.38/1100 8 ohm: Xmax
 
@@ -131,7 +144,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 869 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 860 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -374,7 +387,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (49)
+### Xmax mangler (47)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -386,17 +399,16 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | mckenzie | 9 | 10-60-gp, 12-100-gp, 12-50-gp, 12-70-gp, 12-85-gp, c12-100-bass, c12-100-gp, c12-85-bass, studio-mk-c15-200bs |
 | ampere-audio | 4 | aa-2-5-rve-15-d2, aa-2-5-rve-15-d4, aa-2-5-rve-6-5-d2, aa-2-5-rve-6-5-d4 |
 | mark-audio | 3 | maop-10, maop-11, maop-5 |
-| selenium | 3 | 12g1, 69qd4ta, wpu1509-4 |
 | visaton | 3 | bgs40, dsm38ffl, ws32aw |
 | fostex | 2 | fe108ns, fe206nv |
 | scan-speak | 2 | 15m-4831g00, 18w-16831g00 |
+| selenium | 2 | 12g1, 69qd4ta |
 | adire-audio | 1 | brahma-10-d2-m2-5 |
 | crunch | 1 | cmx10 |
 | eminence | 1 | legend-1058 |
 | gorlich | 1 | tt-130-g |
 | grs | 1 | 6as-4 |
 | jbl | 1 | gto960c |
-| kef | 1 | b110-a |
 | omnes-audio | 1 | bb3-01 |
 | peerless | 1 | 250-wf-33-102-ppb-8-ohm |
 | sica | 1 | lp-208-38-1100-er-8w |
@@ -477,6 +489,6 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | vifa | 1 | tg9fd10-08 |
 | visaton | 1 | ws33ng |
 
-### Kun bekræftet af en anden database (3)
+### Kun bekræftet af en anden database (2)
 
-aurum-cantus/ac200-50c2c, jbl/2242hpl, vifa/pl11mh-09-08
+aurum-cantus/ac200-50c2c, vifa/pl11mh-09-08
