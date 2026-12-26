@@ -9,41 +9,26 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Vifa",
-          "model": "PL22WR-09-04"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.yumpu.com/en/document/view/34446024/pl22wr09-04-tymphany",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
-          "value": "25",
+          "value": "26",
           "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.42"
-        },
-        "qes": {
-          "value": "0.32"
-        },
-        "qts": {
-          "value": "0.3"
-        },
-        "vas": {
-          "value": "60",
-          "unit": "l"
         },
         "re": {
           "value": "3.2",
@@ -53,21 +38,18 @@
           "value": "1.7",
           "unit": "mH"
         },
-        "bl": {
-          "value": "8.63",
-          "unit": "Tm"
+        "qms": {
+          "value": "5.91"
         },
-        "mms": {
-          "value": "47.45",
-          "unit": "g"
+        "qes": {
+          "value": "0.33"
         },
-        "cms": {
-          "value": "0.85",
-          "unit": "mm/N"
+        "qts": {
+          "value": "0.31"
         },
-        "rms": {
-          "value": "1.38",
-          "unit": "kg/s"
+        "vas": {
+          "value": "56",
+          "unit": "l"
         },
         "sd": {
           "value": "224",
@@ -77,19 +59,17 @@
           "value": "4",
           "unit": "mm"
         },
-        "pe": {
-          "value": "125",
-          "unit": "W"
+        "mms": {
+          "value": "47",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.7",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "8",
-        "USPL [dB]": "90.6",
-        "BL²/Re": "23.27"
-      }
+      "note": "Xmax here is (winding height 16 mm - gap height 8 mm) / 2."
     }
   ],
-  "rejected": [],
-  "note": "Only the data sheet for the 8 ohm version was found."
+  "rejected": []
 }

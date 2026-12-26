@@ -6,31 +6,37 @@
   "model": "12F3CPAluFerrit",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Sica",
-          "model": "12F3CPAluFerrit"
-        }
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.samodelka.ru/pictures/data/sica_12f3cp_8_ohm.pdf",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
-          "value": "55",
+          "value": "54.8",
           "unit": "Hz"
         },
+        "re": {
+          "value": "5.07",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.02",
+          "unit": "mH"
+        },
         "qms": {
-          "value": "9.1"
+          "value": "9.11"
         },
         "qes": {
           "value": "0.25"
@@ -39,51 +45,27 @@
           "value": "0.24"
         },
         "vas": {
-          "value": "53",
+          "value": "53.1",
           "unit": "l"
         },
-        "re": {
-          "value": "5.1",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "19.39",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "53.3",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.157",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.026",
-          "unit": "kg/s"
-        },
         "sd": {
-          "value": "491",
+          "value": "490.8",
           "unit": "cm2"
         },
         "xmax": {
           "value": "2.5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "350",
-          "unit": "W"
+        "mms": {
+          "value": "54.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.51",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Z1k [ohm]": "12",
-        "Z10k [ohm]": "40",
-        "USPL [dB]": "99.4",
-        "BL²/Re": "73.72",
-        "Updated": "2017-07-01/Data import"
       }
     }
   ],
-  "rejected": [],
-  "note": "No data sheet for this model was found."
+  "rejected": []
 }

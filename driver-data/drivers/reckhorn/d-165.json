@@ -9,28 +9,34 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Reckhorn",
-          "model": "D-165"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.alubutyl-kaufen.de/carhifi/reckhorn-d-165-subwoofer-einbaulautsprecher-175-mm-65-2-stueck",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
           "value": "28",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.195",
+          "unit": "mH"
         },
         "qms": {
           "value": "5.69"
@@ -39,35 +45,11 @@
           "value": "0.32"
         },
         "qts": {
-          "value": "0.3"
+          "value": "0.30"
         },
         "vas": {
           "value": "17",
           "unit": "l"
-        },
-        "re": {
-          "value": "3.6",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.2",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "9.38",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "43",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.696",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.435",
-          "unit": "kg/s"
         },
         "sd": {
           "value": "132",
@@ -77,23 +59,17 @@
           "value": "8",
           "unit": "mm"
         },
-        "pe": {
-          "value": "80",
-          "unit": "W"
+        "mms": {
+          "value": "43",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "9.38",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "S",
-        "Status": "Active",
-        "Size [in]": "6.5",
-        "Z1k [ohm]": "16.4",
-        "Z10k [ohm]": "70",
-        "USPL [dB]": "86.1",
-        "BL²/Re": "24.44",
-        "Updated": "2017-07-25/Kimmo Saunisto"
-      }
+      "note": "Xmax here is (winding height 24 mm - pole plate 8 mm) / 2."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }
