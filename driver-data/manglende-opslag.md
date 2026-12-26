@@ -7,6 +7,23 @@ Sidst opdateret 2026-12-26.
 
 ## Størst udbytte først
 
+### Achenbach: 5 tabeller
+
+**Hvorfor:** forhandleren har komplette tabeller med Fs, Re, Q, Vas, Sd og Xmax for hver driver, men disse sider kan ikke hentes automatisk. Åbn siden, og kopiér hele tabellen ind i en tekstfil.
+
+- http://lsv-achenbach.de/listen/focal.htm
+- http://lsv-achenbach.de/listen/gradient.htm (MPC 125 og TPC 145)
+- http://lsv-achenbach.de/listen/vifa.htm
+- http://lsv-achenbach.de/listen/ciare.htm
+- http://lsv-achenbach.de/listen/rcf.htm (L5/090 og L10/CX1AK)
+
+### Adire Audio hos Aranmar: 2 tabeller
+
+**Hvorfor:** jeg kan kun se en del af tabellerne. Kopiér dem ind i en tekstfil.
+
+- Tempest 15D4, mangler Xmax: http://www.aranmaracoustics.com.au/tempestNew2.html
+- Tumult 18D2, mangler Re og Vas: http://www.aranmaracoustics.com.au/tumultNew.html
+
 ### Audax hos TLHP: 1 datablad
 
 **Hvorfor:** databladet er et scannet billede uden tekst. Notér værdierne, eller tag et skærmbillede af tabellen.
@@ -47,6 +64,7 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873 og HDS-P835022.
 
 - https://www.electrovoice.com/tools-resources/resource-center
 - https://manualzz.com/doc/22869863/electro-voice-evm-12l-series-ii-data-sheet og
+  https://manualzz.com/doc/68929436/electro-voice-evm-15b-engineering-data og
   https://manualzz.com/doc/22851167/electro-voice-evm-18b-pro-line-data-sheet (jeg kan kun se dele af teksten)
 
 ### Dayton Audio: 1 datablad hos producenten
@@ -113,7 +131,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 879 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 869 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -356,7 +374,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (53)
+### Xmax mangler (49)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -372,11 +390,8 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | visaton | 3 | bgs40, dsm38ffl, ws32aw |
 | fostex | 2 | fe108ns, fe206nv |
 | scan-speak | 2 | 15m-4831g00, 18w-16831g00 |
-| sound-splinter | 2 | rl-s12, rl-s15 |
 | adire-audio | 1 | brahma-10-d2-m2-5 |
-| ciare | 1 | pm200 |
 | crunch | 1 | cmx10 |
-| davis | 1 | 17klv6a |
 | eminence | 1 | legend-1058 |
 | gorlich | 1 | tt-130-g |
 | grs | 1 | 6as-4 |
@@ -390,7 +405,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | tectonic-elements | 1 | tebm28c10-4a |
 | wavecor | 1 | wf165tu01 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (198)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (196)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -400,7 +415,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | sica | 21 | lp-101-25-160-f-cx-4w, lp-101-25-270-mr-4w, lp-102-20-160-er-8w, lp-102-25-245-cx-4w, lp-102-25-270-wg-4w, lp-129-25-160-er-8w, lp-129-25-245-wg-4w, lp-129-25-280-w-6w, lp-129-25-280-w-car-4-w, lp-129-25-380-wp-8w, lp-129-32-426-wg-fv-4w, lp-165-25-380-swg-4w, lp-165-25-380-wp-8w, lp-165-32-426-mr-8w, lp-165-32-426-w-8w, lp-165-32-426-wg-4w, lp-165-32-426x2-wg-4w, lp-209-38-640-hd202-4w, lp-209-50-640-wt-8w, lp-209-50-810-t-8w, lp-9x15-25-160-cx-4w |
 | gold-sound | 17 | 1240-dvc, 405, 410, 505, 512-4, 512-8, 612-4, 612-8, 620-4, 620-8, 6x9w, 820-4, 820-8, 840-4, 840-8, 8ac-4, 8ac-8 |
 | focal | 15 | 10v01, 12v726, 4-v-211, 4k211, 5k013l, 5n313, 5n412dbl, 5v412dbl, 6v415, 7k011dbl, 7n515, 7v313, 8k415s, 8k516j, 8v416j |
-| peerless | 15 | 140-wr-26-72-sadn-can-8-6ohm, 830237-100-wr-26-72-cd-4ohm, 831735, 831759, 831858, csc-165-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, resolution-15-p822009, wf-165 |
+| peerless | 14 | 830237-100-wr-26-72-cd-4ohm, 831735, 831759, 831858, csc-165-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, resolution-15-p822009, wf-165 |
 | tang-band | 14 | w4-639sa, w4-792sc, w4-992s, w5-610s, w5-753sa, w6-1139sa, w6-623, w6-658a, w6-789, w7-337s, w8-750a, w8-754sb, w8-933, w8-997 |
 | gradient | 9 | mds12dvc, mpc125, w115-4, w115-8, w148-4, w176-4, w176-8, w218-4, w218-8 |
 | ample-audio | 8 | acwd-1000, acwd-1200, acwd-1500, exonic-1000, exonic-10x, exonic-1200, exonic-12x, exonic-1500 |
@@ -413,11 +428,11 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | electro-voice | 5 | dl18w, evm-12l, evm-12s, evm-15b, evm-18b |
 | seas | 5 | 25f-wb, 25f-wbx, l22roy2-4, mt14-h696, sl26r |
 | infinity | 3 | beta-10, beta-8, kappa-303s |
-| aci | 2 | sv10, sv12 |
 | crunch | 2 | ds-12e, ds-15e |
 | peavey | 2 | black-widow-1205-8, black-widow-1501-4dt |
 | rockford-fosgate | 2 | rfp2412, rfp2812 |
 | visaton | 2 | dsm25ffl, dsm50ffl |
+| aci | 1 | sv10 |
 | audax | 1 | hm170g0 |
 | audiomobile | 1 | encore-4412 |
 | audiotechnology | 1 | 12-b-77-25-10 |
