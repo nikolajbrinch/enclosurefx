@@ -105,7 +105,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 913 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 903 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -193,6 +193,7 @@ Send mig listen over filnavne, for eksempel ved at kopiere hele siden.
 
 - http://www.beyma.de/fileadmin/seiten/download/pdf/Oldies/15GT200.pdf
 - https://www.beyma.de/fileadmin/seiten/download/pdf/Oldies/18_GT200.pdf
+- Bladene for 18GT200 hos Beyma og 18G480 hos Blue Aran er scannede billeder uden tekst.
 
 ### Audiobahn: op til 22 drivere
 
@@ -211,18 +212,36 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 | https://www.manualslib.com/manual/211715/Audiobahn-Aw100t.html | AW100T, måske AW150T |
 | https://www.manualslib.com/manual/674096/Audiobahn-Awt10x.html?page=8 | AWT10X, AWT12X, AWT15X, AWT18X, AWT34X (kun Sd mangler) |
 
+### DLS: samlet tabel over basser
+
+**Hvorfor:** dokumentet har værdier for blandt andet W110B, W112B, W310, W312 og X-12, men siden kan ikke hentes automatisk.
+
+- https://manualzilla.com/doc/7429392 (afsnittet med tabellen "Data 1/1-2000")
+
+### Pioneer TS-W304C og TS-W252C
+
+**Hvorfor:** tabellen i manualen er rodet, når den læses automatisk. Et skærmbillede af side 3 er nok.
+
+- https://www.manualowl.com/m/Pioneer/TS-W304C/Manual/258807?page=3
+
+### Vifa PL26WR-09-04: luftspaltens højde
+
+**Hvorfor:** databladet er læst, men linjen med "Height of the gap" mangler i teksten. Den skal bruges til at beregne Xmax.
+
+- https://www.yumpu.com/en/document/view/50047699/pl26wr09-04-tymphany
+
 ### Eminence: en del af de 33, der mangler
 
 **Hvorfor:** de er udgåede modeller, og kataloget fra 2002 er det bedste bud på databladsværdier.
 
 - https://jedistar.com/pdf/eminence_catalog_2002.pdf (hele kataloget)
 
-### Vifa: 9 drivere
+### Vifa: 7 drivere
 
 **Hvorfor:** de er udgåede modeller, og siden samler gamle datablade.
 
 - http://nedlab.com/wp/?page_id=38 (find Vifa på siden): C20WJ-19-08, K10MD-19-08, P13WG-10-04, P21WN-29-04, P21WO-12-08,
-  PL11MG-09-08, PL14WJ-09-04, PL18WO-09-04, PL22WR-09-04
+  PL11MG-09-08, PL14WJ-09-04
 - http://www.geocities.ws/pd071/vifa.pdf (tabel med Fs, Qts, Vas og Xmax for de gamle modeller)
 
 ### Ciare: op til 12 drivere
@@ -238,6 +257,7 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 
 - https://www.diymobileaudio.com/threads/image-dynamics-idq-10-v2-d4-specs.130216/ henviser til en tråd med databladene som
   billeder: IDQ10 D4 V.2, IDQ12 D2 V.2, IDQ12 D4 V.2
+- https://www.caraudioforums.com/threads/image-dynamics-v-2-spec-sheets-idq10-d2-d4-amp-idq12-d2-d4.524874/ (selve tråden)
 
 ### Gauss: 12 drivere
 
@@ -374,7 +394,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | tectonic-elements | 1 | tebm28c10-4a |
 | wavecor | 1 | wf165tu01 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (215)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (214)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -402,7 +422,6 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | audax | 2 | hm170g0, pr240z2 |
 | audiomobile | 2 | encore-4412, mass-2012-s24 |
 | crunch | 2 | ds-12e, ds-15e |
-| dayton-audio | 2 | dvc385-88, es180tia-8 |
 | peavey | 2 | black-widow-1205-8, black-widow-1501-4dt |
 | ravemaster | 2 | axx1212, vxt104 |
 | rockford-fosgate | 2 | rfp2412, rfp2812 |
@@ -413,6 +432,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | blaupunkt | 1 | tsw1200 |
 | cerwin-vega | 1 | stroker-18d |
 | ciare | 1 | cw454 |
+| dayton-audio | 1 | es180tia-8 |
 | eton | 1 | 4-300-25-hex |
 | image-dynamics | 1 | idq15-d4-v-2 |
 | jl-audio | 1 | 12w5-d4 |
