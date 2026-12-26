@@ -9,9 +9,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.audiofrog.com/gb12d2-12-300-mm-audiophile-grade-automotive-subwoofer/",
-        "retrieved": "2026-12-25"
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
@@ -52,85 +54,13 @@
         "mms": {
           "value": "189",
           "unit": "g"
+        },
+        "bl": {
+          "value": "16.74",
+          "unit": "Tm"
         }
       },
-      "note": "The page gives Bl as 8.37 Tm for the 1 ohm setting. The impedance is selected with a switch."
-    },
-    {
-      "id": "winisd-github",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Audiofrog%20GB12D2.wdr",
-        "retrieved": "2026-12-25"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "series"
-      },
-      "parameters": {
-        "fs": {
-          "value": "29.5",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "8.44"
-        },
-        "qes": {
-          "value": "0.52"
-        },
-        "qts": {
-          "value": "0.489821428571429"
-        },
-        "vas": {
-          "value": "0.057",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "4.16",
-          "unit": "ohm"
-        },
-        "mms": {
-          "value": "0.189",
-          "unit": "kg"
-        },
-        "xmax": {
-          "value": "0.0176",
-          "unit": "m"
-        }
-      },
-      "calculatedInSource": [
-        "bl",
-        "cms",
-        "rms",
-        "sd"
-      ],
-      "extra": {
-        "Manufacturer": "Audiofrog",
-        "ProvidedBy": "Audiofrog",
-        "DateAdded": "20210311",
-        "DateModified": "20210311",
-        "Znom": "2",
-        "SPL": "86.5266421638862",
-        "Vd": "0.00089900179338067",
-        "no": "0.00273664771747311",
-        "Dd": "0.255022796899889",
-        "EBP": "56.7307692307692",
-        "numVC": "2",
-        "SPLmaxLF": "99.6396227591309",
-        "USPL": "89.3714375681046",
-        "gamma": "88.5757898203472",
-        "Rme": "67.3690378464996",
-        "Mpow": "8.20786439011389",
-        "Gloss": "0.0162182592770842",
-        "VCCon": "2",
-        "c": "343.684120962282",
-        "roo": "1.20095217680035",
-        "ParState": "EENCENNNCENCEECCECCENCCENNNCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      "note": "The values are for the 4 ohm setting (coils in series). The page gives Bl as 8.37 Tm for the 1 ohm setting, which is 16.74 Tm in series. Re is not stated and follows from Qes, Fs, Mms and Bl."
     }
   ],
   "rejected": []

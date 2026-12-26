@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://phlaudio.com/fileadmin/user_upload/phl_audio/2560-3_SpecSheet.pdf",
-        "retrieved": "2026-12-25"
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
@@ -48,6 +50,22 @@
         "bl": {
           "value": "10.4",
           "unit": "Tm"
+        },
+        "sd": {
+          "value": "198",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "21.0",
+          "unit": "g"
+        },
+        "le": {
+          "value": "0.697",
+          "unit": "mH"
         }
       },
       "note": "Only the values listed here were read from the page. Coaxial. The values are for the woofer."

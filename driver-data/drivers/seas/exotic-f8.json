@@ -12,10 +12,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiohobby.eu/en/fullrange/6830-fullrange-seas-exotic-x1-08-exotic-f8.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.07",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.2"
+        },
+        "qes": {
+          "value": "0.5"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "143",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "222",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.1",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "5.25",
+          "unit": "Tm"
+        }
+      },
+      "note": "The linear coil travel is stated as 4.2 mm peak to peak and is halved here. The stated moving mass (10.0 g) leaves out the air load and is not stored as Mms."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -40,88 +93,6 @@
         }
       },
       "note": "Product overview; states only these values."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Seas",
-          "model": "Exotic F8, 8 ohm"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "32",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.2"
-        },
-        "qes": {
-          "value": "0.5"
-        },
-        "qts": {
-          "value": "0.44"
-        },
-        "vas": {
-          "value": "143",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.7",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.07",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "5.25",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "10",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "2.5",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.57",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "222",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "2.1",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "35",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "F",
-        "Status": "Active",
-        "Size [in]": "8",
-        "Z1k [ohm]": "8.9",
-        "Z10k [ohm]": "10.8",
-        "USPL [dB]": "93.2",
-        "BL²/Re": "4.84",
-        "Revision": "Dec 2007-1",
-        "Updated": "2016-02-27/Datasheet Import"
-      },
-      "note": "Mms here is SEAS's 'Moving Mass', which leaves out the air load. The Mms that fits Fs and Vas is higher."
     }
   ],
   "rejected": []

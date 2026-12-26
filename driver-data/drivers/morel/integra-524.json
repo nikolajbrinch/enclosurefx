@@ -9,10 +9,62 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/morel-integra-524.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "62",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.63",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.49",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.65"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "12.93",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "97",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "5.05",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",

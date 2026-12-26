@@ -17,10 +17,67 @@
       "retrieved": "2026-12-25"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/290-912-grs-10sfpc-b-spec-sheet.pdf",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.72",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.00"
+        },
+        "qes": {
+          "value": "0.85"
+        },
+        "qts": {
+          "value": "0.66"
+        },
+        "vas": {
+          "value": "93.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "356.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "38.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "The dealer data set beside this one gives other values, most likely an earlier version of the published data."
+    },
     {
       "id": "dealer",
       "kind": "dealer",

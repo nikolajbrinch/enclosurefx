@@ -19,10 +19,58 @@
       "retrieved": "2026-12-25"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.rumoh.eu/speakers/woofer/woofer-8-inch/2267/hivi-m8n-1",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.02"
+        },
+        "qes": {
+          "value": "0.50"
+        },
+        "qts": {
+          "value": "0.45"
+        },
+        "vas": {
+          "value": "53.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "214",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.8",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "36.5",
+          "unit": "g"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",

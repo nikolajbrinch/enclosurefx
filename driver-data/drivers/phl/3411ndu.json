@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://phlaudio.com/fileadmin/user_upload/phl_audio/3411NdU_SpecSheet.pdf",
-        "retrieved": "2026-12-25"
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
@@ -40,6 +42,26 @@
         "vas": {
           "value": "33.3",
           "unit": "l"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "sd": {
+          "value": "356",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "62.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.2",
+          "unit": "Tm"
         }
       },
       "note": "Only the values listed here were read from the page."

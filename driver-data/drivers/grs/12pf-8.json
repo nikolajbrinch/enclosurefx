@@ -9,10 +9,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.parts-express.com/pedocs/specs/GRS%20Spec%20Sheets/292-412--grs-12pf-8-spec-sheet.pdf",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "38",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.49"
+        },
+        "qes": {
+          "value": "2.76"
+        },
+        "qts": {
+          "value": "1.93"
+        },
+        "vas": {
+          "value": "112.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "524.3",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "61.8",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -51,84 +107,7 @@
         }
       },
       "note": "Only the values listed here were read from the page. Vas is stated as 3.97 cubic feet."
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/GRS 12PF-8.wdr",
-        "sidecar": "sources/matt/GRS 12PF-8_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "fs": {
-          "value": "35",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.97"
-        },
-        "qes": {
-          "value": "2.08"
-        },
-        "vas": {
-          "value": "0.149512809113485",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "7.56",
-          "unit": "ohm"
-        },
-        "sd": {
-          "value": "0.0498",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0035",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "120",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "qts",
-        "bl",
-        "mms",
-        "cms",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20150209",
-        "DateModified": "20150209",
-        "Znom": "12",
-        "SPL": "86.9215275392919",
-        "Vd": "0.0001743",
-        "no": "0.00299713087893903",
-        "Dd": "0.251808120059324",
-        "EBP": "16.8269230769231",
-        "numVC": "1",
-        "SPLmax": "104.713339999768",
-        "SPLmaxLF": "85.3904283222059",
-        "USPL": "87.1720382947656",
-        "gamma": "128.170663687994",
-        "Rme": "5.14415072038017",
-        "Mpow": "2.26807202715879",
-        "Gloss": "0.0579371070300951",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CEECENNNCENCEECCCECENCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      },
-      "note": "Differs from the published values: Fs 35 against 38, Qes 2.08 against 2.76, Qms 5.97 against 6.49, Vas 149.513 against 112.42."
     }
   ],
-  "rejected": [],
-  "note": "The dealer page gives Fs 38 Hz, Qts 1.93 and Vas 112 l, so the stored values are not confirmed. The published set lacks Bl and is kept beside it."
+  "rejected": []
 }

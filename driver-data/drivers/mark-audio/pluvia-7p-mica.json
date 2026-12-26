@@ -9,10 +9,58 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://kjfaudio.com/product/pluvia-7-p-mica-pair/",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "72",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.30",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "3.39"
+        },
+        "qes": {
+          "value": "0.55"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "4.46",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "50.00",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.00",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "3.24",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",

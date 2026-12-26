@@ -17,10 +17,67 @@
       "retrieved": "2026-12-25"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.opentip.com/GRS-12SFPC-B-12-Square-Frame-Paper-Cone-Woofer-Black-p-1261778.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "36",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.11"
+        },
+        "qes": {
+          "value": "1.04"
+        },
+        "qts": {
+          "value": "0.83"
+        },
+        "vas": {
+          "value": "166.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "500",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "40.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.3",
+          "unit": "Tm"
+        }
+      },
+      "note": "Vas is converted from 5.87 cubic feet."
+    },
     {
       "id": "dealer",
       "kind": "dealer",

@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.fast-forward.sk/znacky/pdf/W6v2_MAN.pdf",
-        "retrieved": "2026-12-25"
+        "retrieved": "2026-12-26"
       },
       "voiceCoils": {
         "count": 2,
@@ -52,6 +54,10 @@
         "xmax": {
           "value": "21.6",
           "unit": "mm"
+        },
+        "sd": {
+          "value": "648",
+          "unit": "cm2"
         }
       },
       "note": "Re is given for the coils in series. Xmax is converted from inches."
