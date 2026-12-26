@@ -124,7 +124,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 1.006 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 1.001 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -327,7 +327,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (96)
+### Xmax mangler (73)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -338,42 +338,36 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | infinity | 9 | kappa-20mx, kappa-463xf, kappa-53xf, kappa-63xf, kappa-683xf, kappa-90csx, kappa-perfect-300m, kappa-perfect-600, kappa-perfect-900 |
 | mckenzie | 9 | 10-60-gp, 12-100-gp, 12-50-gp, 12-70-gp, 12-85-gp, c12-100-bass, c12-100-gp, c12-85-bass, studio-mk-c15-200bs |
 | fostex | 6 | fe103nv, fe108ns, fe126nv, fe166nv, fe206nv, fe83nv |
-| selenium | 6 | 12g1, 15sw3a, 15sws1100, 69qd4ta, wpu1509-4, wpu1805-x |
-| phl | 5 | 1343, 1362, 4071-1, 4071nds-19, 5550mnds |
-| tang-band | 5 | w2-803, w3-1285, w3-871s, wq-1814, wt-1427 |
 | ampere-audio | 4 | aa-2-5-rve-15-d2, aa-2-5-rve-15-d4, aa-2-5-rve-6-5-d2, aa-2-5-rve-6-5-d4 |
 | gradient | 4 | ax-05, ax-06, ax-08, tpc80nv-4 |
 | mark-audio | 4 | maop-10, maop-11, maop-5, maop-7 |
-| scan-speak | 4 | 15m-4531k00, 15m-4831g00, 18w-16831g00, 38we-8582t00 |
-| eminence | 3 | legend-1058, legend-ca154, sigma-pro-18-4 |
+| scan-speak | 3 | 15m-4531k00, 15m-4831g00, 18w-16831g00 |
+| selenium | 3 | 12g1, 69qd4ta, wpu1509-4 |
 | visaton | 3 | bgs40, dsm38ffl, ws32aw |
-| wavecor | 3 | wf120bd01, wf120bd02, wf165tu01 |
 | ciare | 2 | pm200, pw391 |
-| peavey | 2 | 1508-8-alcp-pro-rider, 1508-8-cucp-pro-rider |
-| seas | 2 | p18rnx-p, w22ny003 |
 | sica | 2 | lp-208-38-1100-er-8w, lp-266-25-280-er-8w |
 | sound-splinter | 2 | rl-s12, rl-s15 |
+| tang-band | 2 | wq-1814, wt-1427 |
 | adire-audio | 1 | brahma-10-d2-m2-5 |
 | audax | 1 | hm210k0 |
 | crunch | 1 | cmx10 |
 | davis | 1 | 17klv6a |
 | dayton-audio | 1 | pc68-8 |
-| faitalpro | 1 | 10fe400 |
+| eminence | 1 | legend-1058 |
 | gorlich | 1 | tt-130-g |
 | grs | 1 | 6as-4 |
 | jbl | 1 | gto960c |
 | kef | 1 | b110-a |
 | mach5audio | 1 | ixl-18-4 |
-| monacor | 1 | sph-380tc |
 | omnes-audio | 1 | bb3-01 |
 | peerless | 1 | 250-wf-33-102-ppb-8-ohm |
-| purifi-audio | 1 | ptt10-0x08-nab-01 |
 | redcatt | 1 | cx10f140f |
 | stereo-integrity | 1 | hst-18-d1 |
 | supravox | 1 | 400-gmf-pro |
 | tectonic-elements | 1 | tebm28c10-4a |
 | the-box | 1 | speaker-18-500-8-a |
 | vifa | 1 | ne123w-08 |
+| wavecor | 1 | wf165tu01 |
 
 ### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (278)
 
@@ -436,7 +430,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | silver-flute | 1 | w17rc38-04 |
 | tc-sounds | 1 | lms-r |
 
-### Kilden passer ikke (49)
+### Kilden passer ikke (48)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
@@ -456,7 +450,6 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | audax | 1 | hd38s100 |
 | audiomobile | 1 | mass-2012-s4 |
 | aurasound | 1 | ns6-255-8a |
-| dayton-audio | 1 | nd65-4 |
 | dynaudio | 1 | 17-w-75-xl |
 | eighteen-sound | 1 | 8cx401f |
 | eton | 1 | 7-372-32-hex |
