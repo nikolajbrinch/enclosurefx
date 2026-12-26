@@ -69,6 +69,14 @@ PDF'erne, eller notér "Xmax" (ikke "Xlim") for hver. Adressen er `https://www.l
 
 selenium_wpu1509_4.pdf, selenium_12g1.pdf, selenium_4tr5a.pdf og selenium_5tr5a.pdf
 
+### Sica: 3 datablade hos Toutlehautparleur
+
+**Hvorfor:** Sicas gamle LP-modeller sælges under nye navne. Databladene kan ikke hentes automatisk, og siderne viser ikke alle værdier.
+
+- https://www.toutlehautparleur.com/media/catalog/product/datasheet/sica/Z007902C.pdf (12 L 2,5 SL, 8 ohm)
+- https://www.toutlehautparleur.com/media/catalog/product/datasheet/sica/Z002310C.pdf (5 D 1 CS, 4 ohm, måske LP 129.25/280 W Car)
+- https://www.toutlehautparleur.com/media/catalog/product/datasheet/sica/Z008210C.pdf (15 E 2,5 CS, 8 ohm, måske LP 385.65/1450 WT)
+
 ### Mark Audio: Xmax for 3 drivere
 
 **Hvorfor:** producentens sider for MAOP 5, MAOP 10 og MAOP 11 har alle værdier undtagen Xmax. For MAOP 5 angiver forhandlerne 1,5, 3 og
@@ -105,7 +113,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 885 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 879 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -382,14 +390,14 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | tectonic-elements | 1 | tebm28c10-4a |
 | wavecor | 1 | wf165tu01 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (201)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (198)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
 | Mappe | Antal | Filer |
 |---|---|---|
 | fane | 23 | colossus-15-bass, colossus-18-bass, crescendo-10mb, kc10-150c, kc12-300c, kc18-300c, kp10-100, kp12-100, kp12-100ct, kp12-150c, kp12-200c, kp12-300c, kp12-85, kp15-150c, kp15-200c, kp15-300c, kp8-50, studio-10m, studio-12b, studio-12l, studio-15b, studio-15l, studio-5m |
-| sica | 23 | lp-101-25-160-f-cx-4w, lp-101-25-270-mr-4w, lp-102-20-160-er-8w, lp-102-25-245-cx-4w, lp-102-25-270-wg-4w, lp-129-25-160-er-8w, lp-129-25-245-wg-4w, lp-129-25-270-cx-4w, lp-129-25-280-w-6w, lp-129-25-280-w-car-4-w, lp-129-25-380-wp-8w, lp-129-32-426-wg-fv-4w, lp-165-25-380-swg-4w, lp-165-25-380-wp-8w, lp-165-32-426-mr-8w, lp-165-32-426-w-8w, lp-165-32-426-wg-4w, lp-165-32-426x2-wg-4w, lp-208-25-380-w-8w, lp-209-38-640-hd202-4w, lp-209-50-640-wt-8w, lp-209-50-810-t-8w, lp-9x15-25-160-cx-4w |
+| sica | 21 | lp-101-25-160-f-cx-4w, lp-101-25-270-mr-4w, lp-102-20-160-er-8w, lp-102-25-245-cx-4w, lp-102-25-270-wg-4w, lp-129-25-160-er-8w, lp-129-25-245-wg-4w, lp-129-25-280-w-6w, lp-129-25-280-w-car-4-w, lp-129-25-380-wp-8w, lp-129-32-426-wg-fv-4w, lp-165-25-380-swg-4w, lp-165-25-380-wp-8w, lp-165-32-426-mr-8w, lp-165-32-426-w-8w, lp-165-32-426-wg-4w, lp-165-32-426x2-wg-4w, lp-209-38-640-hd202-4w, lp-209-50-640-wt-8w, lp-209-50-810-t-8w, lp-9x15-25-160-cx-4w |
 | gold-sound | 17 | 1240-dvc, 405, 410, 505, 512-4, 512-8, 612-4, 612-8, 620-4, 620-8, 6x9w, 820-4, 820-8, 840-4, 840-8, 8ac-4, 8ac-8 |
 | focal | 15 | 10v01, 12v726, 4-v-211, 4k211, 5k013l, 5n313, 5n412dbl, 5v412dbl, 6v415, 7k011dbl, 7n515, 7v313, 8k415s, 8k516j, 8v416j |
 | peerless | 15 | 140-wr-26-72-sadn-can-8-6ohm, 830237-100-wr-26-72-cd-4ohm, 831735, 831759, 831858, csc-165-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, resolution-15-p822009, wf-165 |
@@ -406,11 +414,11 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | seas | 5 | 25f-wb, 25f-wbx, l22roy2-4, mt14-h696, sl26r |
 | infinity | 3 | beta-10, beta-8, kappa-303s |
 | aci | 2 | sv10, sv12 |
-| audax | 2 | hm170g0, pr240z2 |
 | crunch | 2 | ds-12e, ds-15e |
 | peavey | 2 | black-widow-1205-8, black-widow-1501-4dt |
 | rockford-fosgate | 2 | rfp2412, rfp2812 |
 | visaton | 2 | dsm25ffl, dsm50ffl |
+| audax | 1 | hm170g0 |
 | audiomobile | 1 | encore-4412 |
 | audiotechnology | 1 | 12-b-77-25-10 |
 | aurasound | 1 | nsf8-495-8b |
