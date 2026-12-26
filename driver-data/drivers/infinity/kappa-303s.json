@@ -5,11 +5,45 @@
   "manufacturer": "Infinity",
   "model": "Kappa 303S",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unreviewed",
+  "nominalImpedance": {
+    "value": "3",
+    "unit": "ohm"
+  },
+  "status": "unverified",
   "verifiedBy": [],
-  "default": "winisd-github",
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5584f5ad/pdfs/CA_Infinity%20Kappa%20Speakers_Global_OM_online_SOP_V1_EN.pdf",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "212.9",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "12.282"
+        },
+        "qes": {
+          "value": "0.58"
+        },
+        "vas": {
+          "value": "0.198",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "35.26",
+          "unit": "cm2"
+        }
+      }
+    },
     {
       "id": "winisd-github",
       "kind": "database",
@@ -74,5 +108,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The manual states no Re and no Xmax."
 }

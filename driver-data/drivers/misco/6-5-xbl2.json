@@ -9,10 +9,65 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
-  "default": "winisd-github",
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://store.miscospeakers.com/6-5-xbl-2-high-excursion-ultra-low-distortion-woofer-82141",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "45",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.2",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.4"
+        },
+        "qes": {
+          "value": "0.65"
+        },
+        "qts": {
+          "value": "0.61"
+        },
+        "vas": {
+          "value": "7.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "109",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "22.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.2",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax is stated as at least 9.5 mm. Fs does not fit the other values."
+    },
     {
       "id": "winisd-github",
       "kind": "database",
@@ -91,5 +146,5 @@
     }
   ],
   "rejected": [],
-  "note": "The model number is not known."
+  "note": "Probably the BWX-6502 (82141), which has the same Vas, Sd and Re. The manufacturer states Fs 45 Hz for it, but its own Vas, Qes and moving mass fit 50 Hz."
 }

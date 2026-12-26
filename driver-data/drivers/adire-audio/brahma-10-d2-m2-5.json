@@ -9,10 +9,57 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unreviewed",
+  "status": "unverified",
   "verifiedBy": [],
-  "default": "winisd-github",
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.teamspb.co.uk/adire-audio-brahma-10-p/adire-audio-brahma-10.htm",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26.9",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.64",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "4.64"
+        },
+        "qes": {
+          "value": "0.364"
+        },
+        "qts": {
+          "value": "0.338"
+        },
+        "vas": {
+          "value": "23.23",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "334.50",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "239",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.24",
+          "unit": "Tm"
+        }
+      },
+      "note": "Both 2 ohm coils in series."
+    },
     {
       "id": "winisd-github",
       "kind": "database",
@@ -88,5 +135,6 @@
       }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "A dealer lists the same values, but the Xmax on its page could not be read."
 }
