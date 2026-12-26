@@ -3,7 +3,7 @@
 Midlertidig liste over sider, som ikke kan læses automatisk, men som kan åbnes i en browser. Gem filen eller tag et
 skærmbillede af tabellen, og læg det i chatten. Listen udvides løbende. Slet filen, når alt er slået op.
 
-Sidst opdateret 2026-12-25.
+Sidst opdateret 2026-12-26.
 
 ## Størst udbytte først
 
@@ -124,7 +124,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 1.010 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 1.006 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -238,6 +238,12 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 
 - https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw015c7a61/pdfs/REFERENCE%201262W%5EINF%5Ees%5E%5E%5E%5E.pdf
 
+### Adire Brahma 10 Mark 2.5: 1 driver
+
+**Hvorfor:** kun Xmax mangler. Den står efter Bl i teksten under "Technical Specs", men teksten kan kun læses delvist automatisk. Kopiér linjen.
+
+- https://www.teamspb.co.uk/adire-audio-brahma-10-p/adire-audio-brahma-10.htm
+
 ### Alpine RS-W10D4 og RS-W12D4: 2 drivere
 
 **Hvorfor:** driverne mangler i basen. Manualen har værdierne, men tabellen falder fra hinanden, når den læses automatisk. Et skærmbillede af
@@ -245,10 +251,10 @@ tabellen "Thiel-Small Parameters" er nok.
 
 - https://manuals.alpine-usa.com/products/documents/OM_R-Shallow_Subs.pdf
 
-### Infinity Kappa 303S, 503CF, 603CF, 693C og 693M: 5 drivere
+### Infinity Kappa 503CF, 603CF, 693C og 693M: 4 drivere
 
 **Hvorfor:** manualen har værdierne, men det kan ikke ses, hvilken kolonne der hører til hvilken model. Et skærmbillede af siderne med
-specifikationer er nok. Kappa 303S er lagt ind fra GitHub og mangler en kilde. De andre mangler i basen.
+specifikationer er nok. Driverne mangler i basen.
 
 - https://www.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5584f5ad/pdfs/CA_Infinity%20Kappa%20Speakers_Global_OM_online_SOP_V1_EN.pdf
 
@@ -321,7 +327,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (95)
+### Xmax mangler (96)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -347,6 +353,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | seas | 2 | p18rnx-p, w22ny003 |
 | sica | 2 | lp-208-38-1100-er-8w, lp-266-25-280-er-8w |
 | sound-splinter | 2 | rl-s12, rl-s15 |
+| adire-audio | 1 | brahma-10-d2-m2-5 |
 | audax | 1 | hm210k0 |
 | crunch | 1 | cmx10 |
 | davis | 1 | 17klv6a |
@@ -368,7 +375,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | the-box | 1 | speaker-18-500-8-a |
 | vifa | 1 | ne123w-08 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (279)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (278)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -392,14 +399,14 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | sinus | 6 | 10ws-7-3-bp-8, 16ws-10-3-bp-8, 16ws-7-34-bp-8, 20wba-10-3-bp-8, 30wba-12-5-bp-8, 30wba-15-6-bp-8 |
 | altec-lansing | 5 | 405-8h, 409-8e, 515-8hhp, er-15b, er-15l |
 | audiobahn | 5 | awt10x, awt12x, awt15x, awt18x, awt34x |
+| infinity | 5 | beta-10, beta-12, beta-8, kappa-303s, reference-1262w |
 | selenium | 5 | 10mb1p, 10sw2, wpu1205, wpu1505, wpu1805 |
-| adire-audio | 4 | brahma-12-d2-m2-5-rev-a, brahma-12-d4-m2-5-rev-a, tumult-15-d2, tumult-15-d4 |
 | grs | 4 | 10sfpc-b, 12pf-8, 12pr-8, 12sfpc-b |
-| infinity | 4 | beta-10, beta-12, beta-8, reference-1262w |
 | ravemaster | 4 | axx1212, bsw104ii, bsw124ii, vxt104 |
 | dls | 3 | mw110, mw112, mw12 |
 | jl-audio | 3 | 10w6v2-d4, 12w5-d4, 13w6v2-d4 |
 | aci | 2 | sv10, sv12 |
+| adire-audio | 2 | tumult-15-d2, tumult-15-d4 |
 | audiomobile | 2 | encore-4412, mass-2012-s24 |
 | crunch | 2 | ds-12e, ds-15e |
 | dayton-audio | 2 | dvc385-88, es180tia-8 |
@@ -429,7 +436,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | silver-flute | 1 | w17rc38-04 |
 | tc-sounds | 1 | lms-r |
 
-### Kilden passer ikke (48)
+### Kilden passer ikke (49)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
@@ -457,6 +464,7 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | jbl | 1 | 2214h |
 | kicker | 1 | s15l72 |
 | mckenzie | 1 | c12-85-gp |
+| misco | 1 | 6-5-xbl2 |
 | mivoc | 1 | awm104 |
 | p-audio | 1 | sd18-1700el |
 | phl | 1 | 1240 |
@@ -466,6 +474,6 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | tectonic-elements | 1 | tebm46c20n-4b |
 | vifa | 1 | tg9fd10-08 |
 
-### Kun bekræftet af en anden database (6)
+### Kun bekræftet af en anden database (5)
 
-audax/at080m0, aurum-cantus/ac200-50c2c, eighteen-sound/10nmb500, jbl/2242hpl, kef/b139-b, vifa/pl11mh-09-08
+audax/at080m0, aurum-cantus/ac200-50c2c, jbl/2242hpl, kef/b139-b, vifa/pl11mh-09-08
