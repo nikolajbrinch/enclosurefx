@@ -7,7 +7,7 @@ Sidst opdateret 2026-12-27.
 
 ## Størst udbytte først
 
-### Achenbach: 5 tabeller
+### Achenbach: 6 tabeller
 
 **Hvorfor:** forhandleren har komplette tabeller med Fs, Re, Q, Vas, Sd og Xmax for hver driver, men disse sider kan ikke hentes automatisk. Åbn siden, og kopiér hele tabellen ind i en tekstfil.
 
@@ -16,6 +16,7 @@ Sidst opdateret 2026-12-27.
 - http://lsv-achenbach.de/listen/vifa.htm
 - http://lsv-achenbach.de/listen/ciare.htm
 - http://lsv-achenbach.de/listen/rcf.htm (L5/090 og L10/CX1AK)
+- http://lsv-achenbach.de/listen/precdev.htm (Precision Devices: P15-300, PD-156R, PD-2500, PD-808, PD-912, PD-915 og PD-918)
 
 ### Adire Audio hos Aranmar: 2 tabeller
 
@@ -175,7 +176,7 @@ Notér "XMAX" fra tabellen, hvis du har adgang til bladet.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 839 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 836 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -314,6 +315,7 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 
 - https://www.lautsprechershop.de/pdf/ciare/journals/ciare_professional.pdf (CW320ND, CW327, CW329, CW386, PW329, PW454, PM202, PX250)
 - https://www.lautsprechershop.de/pdf/ciare/journals/ciare_car1.pdf (CW165C, CX230)
+- https://lautsprechershop.de/pdf/ciare/journals/ciare_car2.pdf (samme bilserie, hvis en model mangler i den første)
 
 ### Image Dynamics: 3 drivere
 
@@ -495,7 +497,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | precision-devices | 1 | pd-808 |
 | selenium | 1 | 10sw2 |
 
-### Kilden passer ikke (22)
+### Kilden passer ikke (21)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
@@ -504,7 +506,6 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | selenium | 3 | 10b1, 4tr5a, 5tr5a |
 | dls | 2 | w510c, w512c |
 | monacor | 2 | sp-382pa, sph-250ctc |
-| ae-speakers | 1 | ib15ht-8 |
 | alpine | 1 | sws-15d4 |
 | ase | 1 | 18wn225-08 |
 | audax | 1 | hd38s100 |

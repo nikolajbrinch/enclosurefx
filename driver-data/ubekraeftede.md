@@ -1,9 +1,9 @@
 # Ubekræftede drivere, delt efter sværhed
 
-Midlertidig arbejdsliste. 877 drivere er ubekræftede. Den lette gruppe tages først. Opdelingen er et skøn ud fra mærke, alder og
+Midlertidig arbejdsliste. 874 drivere er ubekræftede. Den lette gruppe tages først. Opdelingen er et skøn ud fra mærke, alder og
 hvad der hidtil er fundet, så en driver kan skifte gruppe. Ting, der skal slås op i en browser, står i `manglende-opslag.md`.
 
-## Burde være lettere (316)
+## Burde være lettere (313)
 
 Mærker, der stadig findes, eller nyere modeller, hvor der bør ligge et datablad, en manual eller en forhandlerside.
 
@@ -14,7 +14,7 @@ Mærker, der stadig findes, eller nyere modeller, hvor der bør ligge et databla
 | selenium | 26 | 10b1, 10sw1, 10sw2, 12cv3ce, 12g1, 12mb1p, 12sw1, 12sw2, 15cv3ce-4, 15cv3ce, 15pw3ce, 4mr2, 4tr5a, 5mr1, 5tr5a, 69qd4ta, 6mb2, 8sw1, 8sw2, mb64, mr54, sw104, sw108, sw124f, sw128f, sw84f |
 | peerless | 25 | 130-wr-26-102-ppb-4-ohm, 145-wr-26-90-sd-al-4ohm, 165-wf-33-102-ppb-4-ohm, 165-wf-33-102-ppb-8-ohm, 165-wf-33-102-sp-8-ohm, 210-wf-33-102-ppb-4-ohm, 210-wr-39-115-ppb-8-ohm, 250-wf-33-102-ppb-4-ohm, 250-wf-33-102-ppb-8-ohm, 265-swr-55-147-hpx-al-plusalp-4l-xls-8, 830237-100-wr-26-72-cd-4ohm, 830238-130-wr-26-81-cd-4ohm, csc-130-c, csc-165-c, csx-130-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, resolution-10-822007, resolution-12-822008, resolution-12-p822008, resolution-15-p822009 |
 | vifa | 19 | a13wg-01-04, a13wh-01-04, a17wg-01-04, bc14sg89-08, bc18sg59-08, c13mh-09-08, c13wg-19-08, c17wg-29-08, c20wj-09-08, c20wj-19-08, m21wo-39-04, m26wr-19-04, p13wg-10-04, p17wh-09-04, p21wn-29-04, pl11mg-09-08, pl11mh-09-08, pl26wr-09-04, tg9fd10-08 |
-| ciare | 13 | cw165c, cw320nd, cw327, cw329, cw386, cw454, cx230, hw251, mw100, pm202, pw329, pw454, px250 |
+| ciare | 12 | cw165c, cw320nd, cw327, cw329, cw386, cw454, cx230, hw251, pm202, pw329, pw454, px250 |
 | infinity | 12 | beta-10, beta-8, kappa-20mx, kappa-303s, kappa-463xf, kappa-53xf, kappa-63xf, kappa-683xf, kappa-90csx, kappa-perfect-300m, kappa-perfect-600, kappa-perfect-900 |
 | ampere-audio | 10 | aa-2-5-rve-10-d2, aa-2-5-rve-10-d4, aa-2-5-rve-12-d2, aa-2-5-rve-12-d4, aa-2-5-rve-15-d2, aa-2-5-rve-15-d4, aa-2-5-rve-6-5-d2, aa-2-5-rve-6-5-d4, aa-2-5-rve-8-d2, aa-2-5-rve-8-d4 |
 | beyma | 9 | 12-xt, 12g250-r, 15-xt, 6-m180, 8-ag-1n, 8-cx-n, sm-110, sm-112, sm-118 |
@@ -45,13 +45,11 @@ Mærker, der stadig findes, eller nyere modeller, hvor der bør ligge et databla
 | rcf | 2 | l10cx1ak, l5-090 |
 | scan-speak | 2 | 15m-4831g00, 15w-8530k00-90mm-magnet |
 | tectonic-elements | 2 | tebm28c10-4a, tebm46c20n-4b |
-| ae-speakers | 1 | ib15ht-8 |
 | alpine | 1 | sws-15d4 |
 | aurum-cantus | 1 | ac200-50c2c |
 | b-c-speakers | 1 | 15hpl76w |
 | bms | 1 | 15m830v2 |
 | eclipse | 1 | w0838r |
-| faitalpro | 1 | 8fe200a |
 | focal | 1 | audiom-6wm |
 | grs | 1 | 6as-4 |
 | jbl | 1 | gto960c |
