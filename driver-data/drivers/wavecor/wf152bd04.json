@@ -9,10 +9,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.wavecor.com/Wavecor_woofer_specifications.pdf",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "56.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "8.7"
+        },
+        "qes": {
+          "value": "0.44"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "9.2",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "93",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "10.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.3",
+          "unit": "Tm"
+        }
+      },
+      "note": "The table gives the values before burn-in."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -66,87 +119,8 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Wavecor",
-          "model": "WF152BD04"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "51",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "7.3"
-        },
-        "qes": {
-          "value": "0.4"
-        },
-        "qts": {
-          "value": "0.38"
-        },
-        "vas": {
-          "value": "11.4",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.3",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.15",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "7.3",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "10.6",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.93",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.46",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "93",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "70",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "5.25",
-        "USPL [dB]": "88.8",
-        "BL²/Re": "8.46",
-        "Updated": "2016-03-25/Kimmo Saunisto"
-      },
-      "note": "Differs from the published values: Qes 0.4 against 0.33."
     }
   ],
   "rejected": [],
-  "note": "The Qes stated by the dealer does not fit its own Bl, Re and moving mass. The VituixCAD value does."
+  "note": "The dealer states a Qes of 0.33, which belongs to the 4 ohm version WF152BD03."
 }

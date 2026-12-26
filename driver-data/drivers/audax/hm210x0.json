@@ -9,41 +9,26 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Audax",
-          "model": "HM210X0"
-        }
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://elektronikjk.pl/elektroakustyka/glosniki/glosniki/HM210X0.pdf",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
-          "value": "29.7",
+          "value": "30",
           "unit": "Hz"
-        },
-        "qms": {
-          "value": "8.69"
-        },
-        "qes": {
-          "value": "0.26"
-        },
-        "qts": {
-          "value": "0.25"
-        },
-        "vas": {
-          "value": "80",
-          "unit": "l"
         },
         "re": {
           "value": "6.4",
@@ -53,21 +38,18 @@
           "value": "0.66",
           "unit": "mH"
         },
-        "bl": {
-          "value": "11.23",
-          "unit": "Tm"
+        "qms": {
+          "value": "8.85"
         },
-        "mms": {
-          "value": "27",
-          "unit": "g"
+        "qes": {
+          "value": "0.25"
         },
-        "cms": {
-          "value": "1.1",
-          "unit": "mm/N"
+        "qts": {
+          "value": "0.25"
         },
-        "rms": {
-          "value": "0.58",
-          "unit": "kg/s"
+        "vas": {
+          "value": "80",
+          "unit": "l"
         },
         "sd": {
           "value": "232",
@@ -77,19 +59,16 @@
           "value": "4.15",
           "unit": "mm"
         },
-        "pe": {
-          "value": "70",
-          "unit": "W"
+        "mms": {
+          "value": "27",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.23",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "8",
-        "USPL [dB]": "92",
-        "BL²/Re": "19.71"
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found. Bill McFadden's list from 1999 gives other values: Fs 26 Hz, Vas 107 l and Qts 0.27."
+  "rejected": []
 }

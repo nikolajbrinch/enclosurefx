@@ -12,10 +12,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.wavecor.com/Wavecor_woofer_specifications.pdf",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "71.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.0",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.7"
+        },
+        "qes": {
+          "value": "0.56"
+        },
+        "qts": {
+          "value": "0.51"
+        },
+        "vas": {
+          "value": "3.25",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "54",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6.25",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "The table gives the values before burn-in."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -69,87 +122,8 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Wavecor",
-          "model": "WF120BD04/08"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "63",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.9"
-        },
-        "qes": {
-          "value": "0.49"
-        },
-        "qts": {
-          "value": "0.45"
-        },
-        "vas": {
-          "value": "4.25",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.14",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "5.5",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "6.25",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.03",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.42",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "54",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "50",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "4.5",
-        "USPL [dB]": "86.6",
-        "BL²/Re": "5.04",
-        "Updated": "2016-03-25/Kimmo Saunisto"
-      },
-      "note": "Differs from the published values: Fs 63 against 71.5."
     }
   ],
   "rejected": [],
-  "note": "The dealer lists another Fs. The VituixCAD value fits Vas, Sd and the moving mass, so that set is default."
+  "note": "The dealer combines Fs from before burn-in with the other values from after burn-in."
 }

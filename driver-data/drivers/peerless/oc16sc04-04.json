@@ -17,10 +17,63 @@
       "retrieved": "2026-12-24"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/9036/OC16SC04-04.pdf",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "2200",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "4.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.032",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.71"
+        },
+        "qes": {
+          "value": "4.45"
+        },
+        "qts": {
+          "value": "1.7"
+        },
+        "sd": {
+          "value": "3.14",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.667",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "0.159",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "1.41",
+          "unit": "Tm"
+        }
+      },
+      "note": "Vas is rounded in the sheet to 0.001 l; Fs, Mms and Sd give about 0.0005 l, so it is left out here. The stated Xmax adds a third of the gap height to the overhang."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -53,84 +106,6 @@
         "qts": {
           "value": "1.73"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Peerless",
-          "model": "OC16SC04-04"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "2152.63",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.94"
-        },
-        "qes": {
-          "value": "4.19"
-        },
-        "qts": {
-          "value": "1.73"
-        },
-        "vas": {
-          "value": "0.00037",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.93",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.02",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "1.61",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.2",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.0269",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.935",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "3.1",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "0.01",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "100",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "T",
-        "Status": "Active",
-        "Size [in]": "0.63",
-        "Beta": "0",
-        "USPL [dB]": "84.5",
-        "BL²/Re": "0.66"
       }
     }
   ],

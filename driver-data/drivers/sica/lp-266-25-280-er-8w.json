@@ -9,10 +9,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.spectrumaudio.de/breit/sica/sicaLP266.25-8.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "76",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.45",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "19.52"
+        },
+        "qes": {
+          "value": "1.70"
+        },
+        "qts": {
+          "value": "1.56"
+        },
+        "vas": {
+          "value": "43.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "330",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "15.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.44",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",

@@ -11,10 +11,67 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "transcription",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://elektronikjk.pl/elektroakustyka/glosniki/glosniki/HT210K0.pdf",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.61",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.76"
+        },
+        "qes": {
+          "value": "0.38"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "108",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "224",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "20.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet calls the driver HT210K0."
+    },
     {
       "id": "transcription",
       "kind": "transcription",
@@ -61,82 +118,6 @@
         }
       },
       "note": "Listed there as HT210K0."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Audax",
-          "model": "HM210K0"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "28.3",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.78"
-        },
-        "qes": {
-          "value": "0.37"
-        },
-        "qts": {
-          "value": "0.31"
-        },
-        "vas": {
-          "value": "108",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.2",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.61",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "7.8",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "20.6",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.5",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.06",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "224",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "70",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "8",
-        "USPL [dB]": "91.3",
-        "BL²/Re": "9.81"
-      }
     }
   ],
   "rejected": [],

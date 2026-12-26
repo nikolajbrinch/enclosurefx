@@ -11,10 +11,67 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiohum.com/gb/diy-components/drivers/woofers/morel-caw-938-woofer",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.62",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.32"
+        },
+        "qes": {
+          "value": "0.67"
+        },
+        "qts": {
+          "value": "0.52"
+        },
+        "vas": {
+          "value": "69.9",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "219",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "27.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.88",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page gives Vas as 2.47 cubic feet."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -68,82 +125,8 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Morel",
-          "model": "CAW938"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "29",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.3"
-        },
-        "qes": {
-          "value": "0.67"
-        },
-        "qts": {
-          "value": "0.52"
-        },
-        "vas": {
-          "value": "70",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.3",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "7.04",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "28.9",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.042",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.29",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "219",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "4.75",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "10",
-        "Z10k [ohm]": "27",
-        "USPL [dB]": "87.1",
-        "BL²/Re": "7.87",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Fs 29 against 31, Qes 0.67 against 0.8, Qms 2.3 against 2.59, Vas 70 against 51, Xmax 4.75 against 4.25."
     }
   ],
   "rejected": [],
-  "note": "Two dealers list different values. The VituixCAD set agrees with https://www.audiohum.com/gb/diy-components/drivers/woofers/morel-caw-938-woofer and is default."
+  "note": "Another dealer states different values for the same model: Fs 31 Hz, Qts 0.61 and Vas 51 l."
 }

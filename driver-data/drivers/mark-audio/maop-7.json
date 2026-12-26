@@ -9,10 +9,57 @@
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "manufacturer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.madisoundspeakerstore.com/mark-audio-maop/mark-audio-maop-7-122mm-magnetic-arc-oxidized-full-range-matched-pair/",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "76.533",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.4",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "2.556"
+        },
+        "vas": {
+          "value": "3.915",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "50.265",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "3.963",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.805",
+          "unit": "Tm"
+        }
+      },
+      "note": "Qes follows from Fs, Re, Mms and Bl."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

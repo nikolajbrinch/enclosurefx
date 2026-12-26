@@ -9,10 +9,62 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.spectrumaudio.de/breit/fostex/fostexFE103NV.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "91.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.7",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.2"
+        },
+        "qes": {
+          "value": "0.50"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "4.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "50",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",

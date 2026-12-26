@@ -9,10 +9,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://elektronikjk.pl/elektroakustyka/glosniki/glosniki/HM130G0.pdf",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "41",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.39",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.24"
+        },
+        "qes": {
+          "value": "0.25"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "23.1",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "85",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.47",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer-price-list",
       "kind": "dealer",
@@ -41,81 +97,6 @@
         }
       },
       "note": "Copy of a dealer price list for Audax. States only these values."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Audax",
-          "model": "HM130G0"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "41",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.27"
-        },
-        "qes": {
-          "value": "0.25"
-        },
-        "qts": {
-          "value": "0.23"
-        },
-        "vas": {
-          "value": "23.1",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.2",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.39",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "6.47",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "6.6",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "2.3",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.52",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "85",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "2.3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "50",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Size [in]": "5",
-        "USPL [dB]": "91.1",
-        "BL²/Re": "6.75"
-      }
     }
   ],
   "rejected": []

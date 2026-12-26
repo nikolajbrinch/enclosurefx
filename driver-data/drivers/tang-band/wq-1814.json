@@ -9,10 +9,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hifi-selbstbau.de/images/stories/chassis/tangband_WQ1814S/Tangband_WQ-1814S.pdf",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.181",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.19"
+        },
+        "qes": {
+          "value": "0.53"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "61.04",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "500",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "129.72",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.23",
+          "unit": "Tm"
+        }
+      },
+      "note": "The sheet calls the driver WQ-1814S."
+    },
     {
       "id": "dealer",
       "kind": "dealer",

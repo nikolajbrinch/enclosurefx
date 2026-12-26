@@ -9,10 +9,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.yumpu.com/en/document/view/35210688/tang-band-w5-704s-pdf-ampslabcom",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "55",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.93"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "12.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "94",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "7.35",
+          "unit": "g"
+        }
+      },
+      "note": "The sheet is for the W5-704D. The stated Bl (6.1 Tm) does not fit the other values and is left out."
+    },
     {
       "id": "transcription",
       "kind": "transcription",
@@ -41,92 +94,6 @@
         }
       },
       "note": "From a list of drivers shared on the Parts Express forum. The list gives only these values."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/TangBand W5-704.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "55",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.93"
-        },
-        "qes": {
-          "value": "0.46"
-        },
-        "qts": {
-          "value": "0.371"
-        },
-        "vas": {
-          "value": "0.0126",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "6",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "6.12752",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0083",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0010053",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.49148",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0094",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.003",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "35",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Manufacturer": "TB Speakers",
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "55-13K Hz",
-        "DateAdded": "20040326",
-        "DateModified": "20040326",
-        "Znom": "8",
-        "SPL": "88.62",
-        "Vd": "3E-5",
-        "no": "0.004432",
-        "Dd": "0.109474218948438",
-        "EBP": "119.57",
-        "numVC": "1",
-        "SPLmax": "101.06",
-        "SPLmaxLF": "69.57",
-        "USPL": "89.87",
-        "gamma": "735.61613",
-        "Rme": "6.25775",
-        "Mpow": "2.50155",
-        "Gloss": "0.027372",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.127000254000508"
-      }
     }
   ],
   "rejected": []

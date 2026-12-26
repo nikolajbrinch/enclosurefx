@@ -9,10 +9,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://elektronikjk.pl/elektroakustyka/glosniki/glosniki/HT100K0.pdf",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "58",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.34",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.15"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.40"
+        },
+        "vas": {
+          "value": "5.21",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "50",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "5.23",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.83",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer-price-list",
       "kind": "dealer",
@@ -41,82 +97,6 @@
         }
       },
       "note": "Copy of a dealer price list for Audax. States only these values."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Audax",
-          "model": "HT100K0"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "57",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.11"
-        },
-        "qes": {
-          "value": "0.47"
-        },
-        "qts": {
-          "value": "0.39"
-        },
-        "vas": {
-          "value": "5.21",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.9",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.34",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "4.83",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "5.23",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.5",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.89",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "50",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "30",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "M",
-        "Size [in]": "4",
-        "USPL [dB]": "86.4",
-        "BL²/Re": "3.95"
-      }
     }
   ],
   "rejected": []
