@@ -5,29 +5,38 @@
   "manufacturer": "Creative Sound Solutions",
   "model": "SDX10 XBL2",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "transcription",
+      "kind": "transcription",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Creative Sound Solutions",
-          "model": "SDX10 XBL2"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.diymobileaudio.com/threads/css-sdx10-pre-order-10-xbl-2-for-100-shipping.33067/",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
           "value": "26",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.42",
+          "unit": "mH"
         },
         "qms": {
           "value": "4"
@@ -42,53 +51,25 @@
           "value": "53",
           "unit": "l"
         },
-        "re": {
-          "value": "3.5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.42",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "11.8",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "112",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.347",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "4.41",
-          "unit": "kg/s"
-        },
         "sd": {
-          "value": "330",
+          "value": "334",
           "unit": "cm2"
         },
         "xmax": {
           "value": "18.4",
           "unit": "mm"
         },
-        "pe": {
-          "value": "300",
-          "unit": "W"
+        "mms": {
+          "value": "112",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "11.8",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "S",
-        "Status": "Active",
-        "Size [in]": "10",
-        "USPL [dB]": "88.6",
-        "BL²/Re": "39.78",
-        "Updated": "2017-06-09/Damian Demendecki"
-      }
+      "note": "Specification from the announcement of the driver. The listed cone area of 300 cm2 does not fit Fs, Mms and Vas, so Sd is calculated from those three."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found. The manufacturer has since changed the motor, and a dealer gives a Vas of 34 l for the current version."
+  "rejected": []
 }

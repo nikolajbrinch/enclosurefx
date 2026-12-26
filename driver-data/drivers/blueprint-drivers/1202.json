@@ -6,100 +6,70 @@
   "model": "1202",
   "aliases": [],
   "nominalImpedance": {
-    "value": "2",
+    "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "transcription",
+      "kind": "transcription",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Blueprint Drivers 1202.wdr"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": null
+        "url": "https://www.hometheaterforum.com/community/threads/adire-shiva-white-paper.259286/",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
-          "value": "24.43",
+          "value": "24.6",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
         },
         "qms": {
           "value": "6.61"
         },
         "qes": {
-          "value": "0.34"
+          "value": "0.36"
         },
         "qts": {
-          "value": "0.323"
+          "value": "0.32"
         },
         "vas": {
-          "value": "0.098",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "0.75",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "7.26784",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.156",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.000272",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "3.62348",
-          "unit": "kg/s"
+          "value": "98.0",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.05039",
-          "unit": "m2"
+          "value": "514.0",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.016",
-          "unit": "m"
+          "value": "16",
+          "unit": "mm"
         },
-        "pe": {
-          "value": "600",
-          "unit": "W"
+        "cms": {
+          "value": "0.272",
+          "unit": "mm/N"
+        },
+        "mms": {
+          "value": "156",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.7",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020217",
-        "DateModified": "20020217",
-        "Znom": "2",
-        "SPL": "88.27",
-        "Vd": "0.000806",
-        "no": "0.004087",
-        "Dd": "0.2533",
-        "EBP": "71.85",
-        "numVC": "2",
-        "SPLmax": "113.05",
-        "SPLmaxLF": "98.69",
-        "USPL": "98.55",
-        "gamma": "46.58869",
-        "Rme": "70.42859",
-        "Mpow": "8.39217",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
+      "note": "Values from the builder, Destijl Engineering, quoted in a forum post. The post gives the same values for the 12 inch Beyond Audio X-One."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

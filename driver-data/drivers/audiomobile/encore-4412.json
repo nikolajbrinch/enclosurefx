@@ -9,9 +9,11 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd-github",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -20,42 +22,21 @@
         "format": "web-page",
         "variant": null,
         "version": null,
-        "url": "https://audiointensity.com/pages/sealed-box-calculator",
-        "retrieved": "2026-12-25"
+        "url": "https://proline-x.com/product/performance-optimized-wedge-sealed-dual-12-enclosure-audiomobile-encore-4412",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
-          "value": "32",
+          "value": "32.0",
           "unit": "Hz"
         },
-        "qts": {
-          "value": "0.52"
+        "re": {
+          "value": "1.68",
+          "unit": "ohm"
         },
-        "vas": {
-          "value": "30.1",
-          "unit": "l"
-        }
-      }
-    },
-    {
-      "id": "winisd-github",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "url": "https://github.com/mwisbest/winisddrivers/blob/fafd8155bc3eeae6e705ee6f30874a7b7336a0ec/Audiomobile%20Encore%204412.wdr",
-        "retrieved": "2026-12-25"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "parallel"
-      },
-      "parameters": {
-        "fs": {
-          "value": "32",
-          "unit": "Hz"
+        "le": {
+          "value": "0.979",
+          "unit": "mH"
         },
         "qms": {
           "value": "13.424"
@@ -63,59 +44,35 @@
         "qes": {
           "value": "0.538"
         },
+        "qts": {
+          "value": "0.518"
+        },
         "vas": {
-          "value": "0.0301193",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "1.68",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.000979",
-          "unit": "H"
+          "value": "30.12",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.049876",
-          "unit": "m2"
+          "value": "498.76",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.0191",
-          "unit": "m"
+          "value": "19.1",
+          "unit": "mm"
+        },
+        "cms": {
+          "value": "0.086",
+          "unit": "mm/N"
+        },
+        "mms": {
+          "value": "289.48",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.5",
+          "unit": "Tm"
         }
       },
-      "calculatedInSource": [
-        "qts",
-        "bl",
-        "mms",
-        "cms",
-        "rms"
-      ],
-      "extra": {
-        "Manufacturer": "Audiomobile",
-        "ProvidedBy": "Audiomobile",
-        "DateAdded": "20250204",
-        "DateModified": "20250204",
-        "Znom": "2",
-        "SPL": "84.668391899559",
-        "fLe": "1000",
-        "KLe": "0.0776019484871257",
-        "Vd": "0.0009526316",
-        "no": "0.00178399596933764",
-        "Dd": "0.25200018954995",
-        "EBP": "59.4795539033457",
-        "numVC": "2",
-        "SPLmaxLF": "100.142911267615",
-        "USPL": "91.4510277927861",
-        "gamma": "46.5443285908693",
-        "Rme": "108.310580607099",
-        "Mpow": "10.4072369343212",
-        "Gloss": "0.012700698747931",
-        "VCCon": "1",
-        "c": "343.684120962282",
-        "roo": "1.20095217680035",
-        "ParState": "CENCEEECCENCEECCCECENCCENNNCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      "note": "Values from the specification sheet of the manufacturer, with the two 4 ohm coils in parallel."
     }
   ],
   "rejected": []
