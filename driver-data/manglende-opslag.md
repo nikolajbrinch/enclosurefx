@@ -3,7 +3,7 @@
 Midlertidig liste over sider, som ikke kan læses automatisk, men som kan åbnes i en browser. Gem filen eller tag et
 skærmbillede af tabellen, og læg det i chatten. Listen udvides løbende. Slet filen, når alt er slået op.
 
-Sidst opdateret 2026-12-26.
+Sidst opdateret 2026-12-27.
 
 ## Størst udbytte først
 
@@ -54,7 +54,6 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873 og HDS-P835022.
 | Driver | Mangler | Link |
 |---|---|---|
 | SEAS 25F-WBX | Qms, Qes, Vas | https://www.seas.no/images/stories/vintage/pdfdataheet/h157_and_h166_25f-wbx_and_dd_.pdf |
-| Fane Crescendo 10MB | Qms, Qes, Vas, Sd, Xmax | https://www.subaudio.org/download/fane/Fane_hp_crescendo_10MB.pdf |
 | JL Audio 12W5-D4 | Re | https://www.libble.eu/jl-audio-12w5/online-manual-884708/ |
 
 ### Electro-Voice EVM: 4 datablade
@@ -80,6 +79,22 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873 og HDS-P835022.
 
 - https://pt.scribd.com/document/132378655 (Selenium BASS Man)
 - https://www.scribd.com/document/523726079 (JBL Selenium-katalog)
+
+### Selenium 12SW2: hvilken model er det på billederne? (nemt)
+
+**Hvorfor:** en ejer har skrevet alle værdierne fra Seleniums manual, men ikke modelnavnet. De er de samme som dem, jeg har for 12SW2.
+Se, om billederne i tråden viser modellen.
+
+- https://autoforum.com.br/topic/79831-selenium-bass-do-mais-antigo-%C3%A9-bom-para-sq-fotos/
+
+### Vifa og Peerless hos Samodelka: 4 billeder (nemt)
+
+**Hvorfor:** datablade som billeder uden tekst. Tag et skærmbillede af hvert.
+
+- https://www.samodelka.ru/pictures/data/pl11mg_09_08.gif
+- https://www.samodelka.ru/pictures/data/m10md_39_08.gif
+- https://www.samodelka.ru/pictures/data/vifa_p13wg10-04_1002834.pdf
+- https://www.samodelka.ru/pictures/data/peerless/831858.gif
 
 ### Rockford Fosgate PCH: 4 drivere i 2 datablade
 
@@ -136,10 +151,10 @@ modeller det dækker.
 - http://p10hifi.net/TLS/drivers/images/B200_SP1014.gif (samme blad som billede)
 - https://www.scribd.com/document/469759908/Kef-Driver-Spec-Sheets-pdf (siden "Model B200:A")
 
-### Scan-Speak 18W/16831G00 og 15M/4831G00: Xmax
+### Scan-Speak 15M/4831G00: Xmax
 
-**Hvorfor:** jeg mangler kun "Linear excursion". Det tilgængelige datablad for 15M/4831G00 har feltet tomt, og databladet for 18W/16831G00
-kan jeg ikke hente. En kopi af Scan-Speaks gamle arkivside har linket "PDF Specs" ud for 18W/16831G0.
+**Hvorfor:** jeg mangler kun "Linear excursion". Feltet er tomt i det datablad, jeg kan læse. Kopien af Scan-Speaks gamle arkivside har
+måske en anden udgave.
 
 - https://website.audiocomponents.nl/scanspeak-dk/www.scan-speak.dk/archive.htm
 
@@ -160,7 +175,7 @@ Notér "XMAX" fra tabellen, hvis du har adgang til bladet.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 849 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 844 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -285,12 +300,12 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 
 - https://jedistar.com/pdf/eminence_catalog_2002.pdf (hele kataloget)
 
-### Vifa: 7 drivere
+### Vifa: 6 drivere
 
 **Hvorfor:** de er udgåede modeller, og siden samler gamle datablade.
 
 - http://nedlab.com/wp/?page_id=38 (find Vifa på siden): C20WJ-19-08, K10MD-19-08, P13WG-10-04, P21WN-29-04, P21WO-12-08,
-  PL11MG-09-08, PL14WJ-09-04
+  PL11MG-09-08
 - http://www.geocities.ws/pd071/vifa.pdf (tabel med Fs, Qts, Vas og Xmax for de gamle modeller)
 
 ### Ciare: op til 12 drivere
@@ -408,7 +423,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (46)
+### Xmax mangler (45)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -422,7 +437,6 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | mark-audio | 3 | maop-10, maop-11, maop-5 |
 | visaton | 3 | bgs40, dsm38ffl, ws32aw |
 | fostex | 2 | fe108ns, fe206nv |
-| scan-speak | 2 | 15m-4831g00, 18w-16831g00 |
 | selenium | 2 | 12g1, 69qd4ta |
 | adire-audio | 1 | brahma-10-d2-m2-5 |
 | crunch | 1 | cmx10 |
@@ -431,19 +445,20 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | grs | 1 | 6as-4 |
 | jbl | 1 | gto960c |
 | peerless | 1 | 250-wf-33-102-ppb-8-ohm |
+| scan-speak | 1 | 15m-4831g00 |
 | sica | 1 | lp-208-38-1100-er-8w |
 | stereo-integrity | 1 | hst-18-d1 |
 | supravox | 1 | 400-gmf-pro |
 | tectonic-elements | 1 | tebm28c10-4a |
 | wavecor | 1 | wf165tu01 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (192)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (190)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
 | Mappe | Antal | Filer |
 |---|---|---|
-| fane | 23 | colossus-15-bass, colossus-18-bass, crescendo-10mb, kc10-150c, kc12-300c, kc18-300c, kp10-100, kp12-100, kp12-100ct, kp12-150c, kp12-200c, kp12-300c, kp12-85, kp15-150c, kp15-200c, kp15-300c, kp8-50, studio-10m, studio-12b, studio-12l, studio-15b, studio-15l, studio-5m |
+| fane | 22 | colossus-15-bass, colossus-18-bass, kc10-150c, kc12-300c, kc18-300c, kp10-100, kp12-100, kp12-100ct, kp12-150c, kp12-200c, kp12-300c, kp12-85, kp15-150c, kp15-200c, kp15-300c, kp8-50, studio-10m, studio-12b, studio-12l, studio-15b, studio-15l, studio-5m |
 | sica | 21 | lp-101-25-160-f-cx-4w, lp-101-25-270-mr-4w, lp-102-20-160-er-8w, lp-102-25-245-cx-4w, lp-102-25-270-wg-4w, lp-129-25-160-er-8w, lp-129-25-245-wg-4w, lp-129-25-280-w-6w, lp-129-25-280-w-car-4-w, lp-129-25-380-wp-8w, lp-129-32-426-wg-fv-4w, lp-165-25-380-swg-4w, lp-165-25-380-wp-8w, lp-165-32-426-mr-8w, lp-165-32-426-w-8w, lp-165-32-426-wg-4w, lp-165-32-426x2-wg-4w, lp-209-38-640-hd202-4w, lp-209-50-640-wt-8w, lp-209-50-810-t-8w, lp-9x15-25-160-cx-4w |
 | gold-sound | 17 | 1240-dvc, 405, 410, 505, 512-4, 512-8, 612-4, 612-8, 620-4, 620-8, 6x9w, 820-4, 820-8, 840-4, 840-8, 8ac-4, 8ac-8 |
 | focal | 15 | 10v01, 12v726, 4-v-211, 4k211, 5k013l, 5n313, 5n412dbl, 5v412dbl, 6v415, 7k011dbl, 7n515, 7v313, 8k415s, 8k516j, 8v416j |
@@ -471,7 +486,6 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | blaupunkt | 1 | tsw1200 |
 | cerwin-vega | 1 | stroker-18d |
 | ciare | 1 | cw454 |
-| eton | 1 | 4-300-25-hex |
 | image-dynamics | 1 | idq15-d4-v-2 |
 | jl-audio | 1 | 12w5-d4 |
 | madisound | 1 | sledgehammer-1252dvc |
@@ -481,7 +495,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | precision-devices | 1 | pd-808 |
 | selenium | 1 | 10sw2 |
 
-### Kilden passer ikke (21)
+### Kilden passer ikke (22)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
@@ -496,6 +510,7 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | audax | 1 | hd38s100 |
 | audiomobile | 1 | mass-2012-s4 |
 | dynaudio | 1 | 17-w-75-xl |
+| eton | 1 | 4-300-25-hex |
 | kicker | 1 | s15l72 |
 | mckenzie | 1 | c12-85-gp |
 | misco | 1 | 6-5-xbl2 |

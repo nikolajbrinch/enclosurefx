@@ -1,9 +1,9 @@
 # Ubekræftede drivere, delt efter sværhed
 
-Midlertidig arbejdsliste. 887 drivere er ubekræftede. Den lette gruppe tages først. Opdelingen er et skøn ud fra mærke, alder og
+Midlertidig arbejdsliste. 882 drivere er ubekræftede. Den lette gruppe tages først. Opdelingen er et skøn ud fra mærke, alder og
 hvad der hidtil er fundet, så en driver kan skifte gruppe. Ting, der skal slås op i en browser, står i `manglende-opslag.md`.
 
-## Burde være lettere (320)
+## Burde være lettere (316)
 
 Mærker, der stadig findes, eller nyere modeller, hvor der bør ligge et datablad, en manual eller en forhandlerside.
 
@@ -11,14 +11,14 @@ Mærker, der stadig findes, eller nyere modeller, hvor der bør ligge et databla
 |---|---|---|
 | sica | 46 | 12e2-5s, 12l2-5sl, lp-101-25-160-f-cx-4w, lp-101-25-270-mr-4w, lp-102-20-160-er-8w, lp-102-25-245-cx-4w, lp-102-25-270-wg-4w, lp-105-25-245-wg-4w, lp-129-25-160-er-8w, lp-129-25-245-wg-4w, lp-129-25-280-w-6w, lp-129-25-280-w-car-4-w, lp-129-25-380-wp-8w, lp-129-32-426-wg-fv-4w, lp-165-25-380-swg-4w, lp-165-25-380-wp-8w, lp-165-32-426-mr-8w, lp-165-32-426-w-8w, lp-165-32-426-wg-4w, lp-165-32-426x2-wg-4w, lp-208-38-1100-er-8w, lp-209-38-640-hd202-4w, lp-209-50-640-wt-8w, lp-209-50-810-t-8w, lp-259-65-1450-wt-4w, lp-266-38-426-wf-8w, lp-266-38-426-wt-8w, lp-266-50-1100-ri-8w, lp-266-50-640-wt-8w, lp-312-75-1800-wt-8w, lp-318-38-1100-er-8w, lp-318-50-1100-wt-8w, lp-318-50-810-wt-8w, lp-318-65-1450-swg-4w, lp-318-65-1450-ta-4w, lp-318-65-1450-ta-8w, lp-318-65-1450-wt-4w, lp-318-65-1450-wt-8w, lp-385-65-1450-swt-8w, lp-385-65-1450-t-8w, lp-385-65-1450-wt-8w, lp-385-75-1800-wt-8w, lp-389-75-1800-8w, lp-390-75-1800-sw-8w, lp-470-100-3300-wt-8w, lp-9x15-25-160-cx-4w |
 | tang-band | 34 | w4-639sa, w4-792sc, w4-992s, w5-1126s, w5-1138sa, w5-576s, w5-577s, w5-610s, w5-753sa, w6-1139sa, w6-1674, w6-623, w6-658a, w6-789, w6-789s, w7-337s, w8-1880, w8-750a, w8-754sb, w8-933, w8-997, wf-1000, wf-1003, wf-1007, wp-1001, wp-1004, wq-1002, wq-1005, wq-1006, wq-935, wq-999, ws-871s, wt-934, wt-998 |
-| selenium | 27 | 10b1, 10sw1, 10sw2, 12cv3ce, 12g1, 12mb1p, 12sw1, 12sw2, 15cv3ce-4, 15cv3ce, 15pw3ce, 4mr2, 4tr5a, 5mr1, 5tr5a, 69qd4ta, 6mb1, 6mb2, 8sw1, 8sw2, mb64, mr54, sw104, sw108, sw124f, sw128f, sw84f |
+| selenium | 26 | 10b1, 10sw1, 10sw2, 12cv3ce, 12g1, 12mb1p, 12sw1, 12sw2, 15cv3ce-4, 15cv3ce, 15pw3ce, 4mr2, 4tr5a, 5mr1, 5tr5a, 69qd4ta, 6mb2, 8sw1, 8sw2, mb64, mr54, sw104, sw108, sw124f, sw128f, sw84f |
 | peerless | 25 | 130-wr-26-102-ppb-4-ohm, 145-wr-26-90-sd-al-4ohm, 165-wf-33-102-ppb-4-ohm, 165-wf-33-102-ppb-8-ohm, 165-wf-33-102-sp-8-ohm, 210-wf-33-102-ppb-4-ohm, 210-wr-39-115-ppb-8-ohm, 250-wf-33-102-ppb-4-ohm, 250-wf-33-102-ppb-8-ohm, 265-swr-55-147-hpx-al-plusalp-4l-xls-8, 830237-100-wr-26-72-cd-4ohm, 830238-130-wr-26-81-cd-4ohm, csc-130-c, csc-165-c, csx-130-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, resolution-10-822007, resolution-12-822008, resolution-12-p822008, resolution-15-p822009 |
-| vifa | 20 | a13wg-01-04, a13wh-01-04, a17wg-01-04, bc14sg89-08, bc18sg59-08, c13mh-09-08, c13wg-19-08, c17wg-29-08, c20wj-09-08, c20wj-19-08, m21wo-39-04, m26wr-19-04, p13wg-10-04, p17wh-09-04, p21wn-29-04, pl11mg-09-08, pl11mh-09-08, pl14wj-09-04, pl26wr-09-04, tg9fd10-08 |
+| vifa | 19 | a13wg-01-04, a13wh-01-04, a17wg-01-04, bc14sg89-08, bc18sg59-08, c13mh-09-08, c13wg-19-08, c17wg-29-08, c20wj-09-08, c20wj-19-08, m21wo-39-04, m26wr-19-04, p13wg-10-04, p17wh-09-04, p21wn-29-04, pl11mg-09-08, pl11mh-09-08, pl26wr-09-04, tg9fd10-08 |
 | ciare | 13 | cw165c, cw320nd, cw327, cw329, cw386, cw454, cx230, hw251, mw100, pm202, pw329, pw454, px250 |
 | infinity | 12 | beta-10, beta-8, kappa-20mx, kappa-303s, kappa-463xf, kappa-53xf, kappa-63xf, kappa-683xf, kappa-90csx, kappa-perfect-300m, kappa-perfect-600, kappa-perfect-900 |
 | ampere-audio | 10 | aa-2-5-rve-10-d2, aa-2-5-rve-10-d4, aa-2-5-rve-12-d2, aa-2-5-rve-12-d4, aa-2-5-rve-15-d2, aa-2-5-rve-15-d4, aa-2-5-rve-6-5-d2, aa-2-5-rve-6-5-d4, aa-2-5-rve-8-d2, aa-2-5-rve-8-d4 |
 | beyma | 9 | 12-xt, 12g250-r, 15-xt, 6-m180, 8-ag-1n, 8-cx-n, sm-110, sm-112, sm-118 |
-| fane | 9 | colossus-15-bass, colossus-15b, colossus-18-bass, crescendo-10mb, crescendo-18mb, dx10, dx12he, dx15he, elite-300-bass-guitar |
+| fane | 8 | colossus-15-bass, colossus-15b, colossus-18-bass, crescendo-18mb, dx10, dx12he, dx15he, elite-300-bass-guitar |
 | precision-devices | 7 | p15-300, pd-156r, pd-2500, pd-808, pd-912, pd-915, pd-918 |
 | phl | 6 | 1180, 1240, 2100, 3540, 5070, 7530 |
 | seas | 6 | ca21fey, cw17e002, cw30fy001, g15rly-p, l22roy2-4, sl26r |
@@ -36,7 +36,6 @@ Mærker, der stadig findes, eller nyere modeller, hvor der bør ligge et databla
 | monacor | 3 | sp-382pa, sph-250ctc, sph-6tb |
 | morel | 3 | mw-1076, mw-114-s, mw-1275 |
 | purifi-audio | 3 | ptt6-5pr-nl1-01, ptt6-5x04-nlb-02, ptt6-5x08-nlb-02 |
-| scan-speak | 3 | 15m-4831g00, 15w-8530k00-90mm-magnet, 18w-16831g00 |
 | ase | 2 | 18wn225-08, mg18wj09-08 |
 | audiotechnology | 2 | 10-a-77-25-10, 12-b-77-25-10 |
 | dls | 2 | w510c, w512c |
@@ -44,6 +43,7 @@ Mærker, der stadig findes, eller nyere modeller, hvor der bør ligge et databla
 | eton | 2 | 4-203-25-hex, 4-300-25-hex |
 | peerless-india | 2 | w5-ka538a-sh, w8-12t-12p |
 | rcf | 2 | l10cx1ak, l5-090 |
+| scan-speak | 2 | 15m-4831g00, 15w-8530k00-90mm-magnet |
 | tectonic-elements | 2 | tebm28c10-4a, tebm46c20n-4b |
 | ae-speakers | 1 | ib15ht-8 |
 | alpine | 1 | sws-15d4 |
@@ -66,7 +66,7 @@ Mærker, der stadig findes, eller nyere modeller, hvor der bør ligge et databla
 | voxativ | 1 | ac-x-12v |
 | wavecor | 1 | wf165tu01 |
 
-## Meget gamle eller ukendte, svære at finde (536)
+## Meget gamle eller ukendte, svære at finde (535)
 
 Ophørte mærker, gamle serier og bilsubwoofere, hvor der som regel kun er databaser tilbage.
 
@@ -90,9 +90,9 @@ Ophørte mærker, gamle serier og bilsubwoofere, hvor der som regel kun er datab
 | sound-splinter | 10 | rl-i10, rl-i12, rl-m10, rl-m12, rl-m15, rl-p10, rl-p12, rl-p15, rl-x12, rl-x8 |
 | atomic | 9 | 1050, 1094, 1250, 1294, 1550, 1595, 630, 850, 894 |
 | babb | 9 | 1034, 1038, 414, 514, 534, 538, 934, 938, lorelei-6 |
-| beyma | 9 | 10b-60, 15g300, 15gt200, 18g480, 18gt200, 8b40, 8m60, 8woofer-p-v2, t-100 |
 | ample-audio | 8 | acwd-1000, acwd-1200, acwd-1500, exonic-1000, exonic-10x, exonic-1200, exonic-12x, exonic-1500 |
 | audax | 8 | bmh-405, bmh-406, lfh-506, lfh-508, lfp-502, pr17hr100-hifisound, pr240t4, tx11x25rsn-hifisound |
+| beyma | 8 | 10b-60, 15g300, 15gt200, 18g480, 18gt200, 8b40, 8m60, t-100 |
 | dai-ichi | 8 | sis8000, sp65-40, ssp10-40, ssp4-24, ssp65-30, ssp8-30, ssq10-40, ssq8-50 |
 | dynaudio | 8 | 15-w-75-4, 15-w-75-8, 17-w-75-ext, 17-w-75-xl, 19-w-38, 20-w-75, 30-w-54, d-28-2 |
 | ghost | 8 | k-3865, m-6530, p-1250-a, p-2010, p-3030, p-3050, p-3850, p-3865 |
