@@ -7,7 +7,7 @@ Sidst opdateret 2026-12-26.
 
 ## Størst udbytte først
 
-### Audax hos TLHP: 13 datablade (nemmest, start her)
+### Audax hos TLHP: 12 datablade (nemmest, start her)
 
 **Hvorfor:** databladene er scannede billeder uden tekst, så jeg kan ikke læse dem. Links er prøvet, og filerne findes. Jeg mangler typisk kun
 Qms, Qes, Re og Sd. Hent PDF'erne, eller tag et skærmbillede af tabellen med Thiele-Small-værdier.
@@ -24,7 +24,6 @@ Qms, Qes, Re og Sd. Hent PDF'erne, eller tag et skærmbillede af tabellen med Th
 | HT130F0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/HT130F0-8.pdf |
 | HT130K0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/HT130K0-8.pdf |
 | HT170K0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/HT170K0-8.pdf |
-| PR170M0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/PR170M0-8.pdf |
 | PR240M6 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/PR240M6-8.pdf |
 | PR380M0 | https://en.toutlehautparleur.com/media/catalog/product/datasheet/audax/PR380M0-8.pdf |
 
@@ -35,7 +34,7 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873, HDS-P835022 og 
 
 - https://www.digikey.com/en/products/detail/peerless-by-tymphany/HDS-P832873/6557454 (HDS-P832873, de andre findes med søgning)
 
-### Parts Express: 5 drivere
+### Parts Express: 3 drivere
 
 **Hvorfor:** siderne viser kun værdierne i en almindelig browser. Kopiér teksten under "Thiele-Small Parameters", eller tag et skærmbillede.
 
@@ -44,8 +43,6 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873, HDS-P835022 og 
 | Adire Audio Brahma 10-D2 M2.5 | https://www.parts-express.com/Adire-Audio-ADBR10D2RA-Brahma-10-XBL-DVC-Subwoofer-294-108 |
 | Adire Audio Brahma 10-D4 M2.5 | https://www.parts-express.com/Adire-Audio-ADBR10D4RA-Brahma-10-XBL-DVC-Subwoofer-294-110 |
 | Adire Audio Brahma 15-D4 M2.5 | https://www.parts-express.com/Adire-Audio-ADBR15D4RA-Brahma-15-XBL-DVC-Subwoofer-294-118 |
-| Dayton Audio TIT400C-4 | https://www.parts-express.com/Dayton-Audio-TIT400C-4-15-Titanic-Mk-III-Subwoofer-4-Ohm-295-420 |
-| B&C 10CL51 | https://bcspeakers.com/en/print/lf-driver/10/8/10CL51 (B&C's egen side) |
 
 ### Enkelte datablade, der kan åbnes, men ikke læses automatisk
 
@@ -56,7 +53,6 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873, HDS-P835022 og 
 | Scan-Speak 15M/4531K00 | Qms, Qes, Xmax | https://www.scan-speak.dk/datasheet/pdf/15m-4531k00.pdf |
 | SEAS P14RC/TV | Sd, Xmax | https://www.seas.no/images/stories/vintage/pdfdataheet/h0626_p14rctv.pdf |
 | SEAS 25F-WBX | Qms, Qes, Vas | https://www.seas.no/images/stories/vintage/pdfdataheet/h157_and_h166_25f-wbx_and_dd_.pdf |
-| Monacor SPH-380TC | Sd, Xmax | https://www.monacor.com/media/FLE/SPH-380TC@G0103260AT-EN.pdf |
 | Focal 7K4412 | Qms, Qes | http://nedlab.com/wp/wp-content/uploads/2014/06/Focal-7K4412-woofer.pdf |
 | Focal 5NV4211DB | alt undtagen Xmax | http://nedlab.com/wp/wp-content/uploads/2014/06/Focal-5NV4211DB.pdf |
 | Peerless 832732 (WR 180) | Vas, Sd, Xmax | https://spicaspeakers.com/drivers/peerless-832732.pdf |
@@ -83,20 +79,20 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873, HDS-P835022 og 
 - PCH-104 og PCH-108: http://www.rockfordfosgate.com/rftech/library/1992/5_subwoofers/pch-104_108-ts.pdf
 - PCH-124 og PCH-128: http://www.rockfordfosgate.com/rftech/library/1992/5_subwoofers/pch-124_128-ts.pdf
 
-### Selenium hos Lautsprechershop: 7 datablade
+### Selenium hos Lautsprechershop: 5 datablade
 
 **Hvorfor:** jeg mangler kun Xmax. Siden svarer ikke på mine hentninger eller afviser dem, men linkene står på dealerens egen side. Hent
 PDF'erne, eller notér "Xmax" (ikke "Xlim") for hver. Adressen er `https://www.lautsprechershop.de/pdf/selenium/` plus filnavnet.
 
-selenium_wpu1805_x.pdf, selenium_15sw3a.pdf, selenium_wpu1509_4.pdf, selenium_12g1.pdf, selenium_4tr5a.pdf, selenium_5tr5a.pdf og
+selenium_wpu1509_4.pdf, selenium_12g1.pdf, selenium_4tr5a.pdf, selenium_5tr5a.pdf og
 selenium_6tr5a.pdf
 
-### Tang Band: 6 drivere hos producenten
+### Tang Band: 3 drivere hos producenten
 
-**Hvorfor:** producentens side svarede ikke på mine hentninger. Jeg mangler Xmax for de første fem og Sd og Q-værdier for W5-704. Søg på modellen
+**Hvorfor:** producentens side svarede ikke på mine hentninger. Jeg mangler Xmax for de første to og Sd og Q-værdier for W5-704. Søg på modellen
 på https://www.tb-speaker.com, og notér værdierne eller hent databladet.
 
-W2-803SM, W3-871S, W3-1285SG, WQ-1814SB, WT-1427 og W5-704
+WQ-1814SB, WT-1427 og W5-704
 
 ### Mark Audio: Xmax for 4 drivere
 
@@ -124,7 +120,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 1.001 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 993 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -156,7 +152,7 @@ der ligger flere filer til 10-18 tommer i samme tråd.
 
 ### Precision Devices: gammelt katalog
 
-**Hvorfor:** 8 udgåede modeller mangler en kilde (P15-300, PD.102ER, PD.152, PD.156R, PD.2500, PD.912, PD.915 og PD.918). Kataloget kan ikke hentes automatisk.
+**Hvorfor:** 6 udgåede modeller mangler en kilde (P15-300, PD.156R, PD.2500, PD.912, PD.915 og PD.918). Kataloget kan ikke hentes automatisk.
 
 - https://www.loudspeakerindustrysourcebook.com/uploads/curriculum-vitae/precision-devices,-ltd--35901.pdf
 
@@ -218,12 +214,10 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 - https://www.diymobileaudio.com/threads/image-dynamics-idq-10-v2-d4-specs.130216/ henviser til en tråd med databladene som
   billeder: IDQ10 D4 V.2, IDQ12 D2 V.2, IDQ12 D4 V.2
 
-### Selenium: 10PW3, 8PW3, WPU1507 og 10MB1P
+### Selenium: 10MB1P
 
-**Hvorfor:** 24 Selenium-drivere mangler en kilde, og her ligger originale datablade.
+**Hvorfor:** 22 Selenium-drivere mangler en kilde, og her ligger originale datablade.
 
-- https://www.audiolabga.com/pdf/ ligger med andre Selenium-datablade. Prøv `10PW3.pdf`, `8PW3.pdf`, `12PW3.pdf` og `WPU1507.pdf` i samme mappe.
-  Adresserne er gæt efter mønsteret og svarede ikke, da jeg prøvede. De tre første mangler kun Xmax.
 - http://www.plus-elektronik.de/bilder_selenium/10mb1p.pdf: 10MB1P (mangler Qms, Qes, Re, Sd og Xmax). Prøv også `12mb1p.pdf` og `15sw1p.pdf` i samme mappe.
 
 ### Gauss: 12 drivere
@@ -369,7 +363,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | vifa | 1 | ne123w-08 |
 | wavecor | 1 | wf165tu01 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (278)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (257)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -381,12 +375,11 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | focal | 18 | 10v01, 12v726, 4-v-211, 4k211, 5k013l, 5n313, 5n411l, 5n412dbl, 5nv4211db, 5v412dbl, 6v415, 7k011dbl, 7k4412, 7n515, 7v313, 8k415s, 8k516j, 8v416j |
 | gold-sound | 17 | 1240-dvc, 405, 410, 505, 512-4, 512-8, 612-4, 612-8, 620-4, 620-8, 6x9w, 820-4, 820-8, 840-4, 840-8, 8ac-4, 8ac-8 |
 | tang-band | 16 | w3-926s, w4-639sa, w4-792sc, w4-992s, w5-610s, w5-704, w5-753sa, w6-1139sa, w6-623, w6-658a, w6-789, w7-337s, w8-750a, w8-754sb, w8-933, w8-997 |
-| seas | 15 | 25f-wb, 25f-wbx, exotic-f8-4, exotic-f8, l19rnx-t, l22roy2-4, l22roy2, mt14-h696, p14rc-tv, sl26r, sp18r, sp22r, sp26r, wa211d, wp171 |
+| seas | 12 | 25f-wb, 25f-wbx, l19rnx-t, l22roy2-4, mt14-h696, p14rc-tv, sl26r, sp18r, sp22r, sp26r, wa211d, wp171 |
 | audax | 11 | at100m0, hm130g0, hm170g0, hm210g0, ht080m0, ht100k0, ht130k0, ht170k0, pr240m6, pr240z2, pr380m0 |
 | gradient | 11 | mds05, mds06, mds12dvc, mpc125, w115-4, w115-8, w148-4, w176-4, w176-8, w218-4, w218-8 |
-| vifa | 10 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m21wg-09-08, m26wr-19-04, ne149w-08-hs, ne315w-08-hs, p11wh-00-08, pl11mg-09-08 |
+| vifa | 9 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m21wg-09-08, m26wr-19-04, ne149w-08-hs, p11wh-00-08, pl11mg-09-08 |
 | ample-audio | 8 | acwd-1000, acwd-1200, acwd-1500, exonic-1000, exonic-10x, exonic-1200, exonic-12x, exonic-1500 |
-| phl | 7 | 1362ndu, 2560-3, 2600, 2720, 3411ndu, 3481-14, 4031 |
 | ampere-audio | 6 | aa-2-5-rve-10-d2, aa-2-5-rve-10-d4, aa-2-5-rve-12-d2, aa-2-5-rve-12-d4, aa-2-5-rve-8-d2, aa-2-5-rve-8-d4 |
 | dynaudio | 6 | 15-w-75-4, 15-w-75-8, 17-w-75-ext, 19-w-38, 20-w-75, 30-w-54 |
 | electro-voice | 6 | 10bx, dl18w, evm-12l, evm-12s, evm-15b, evm-18b |
@@ -395,51 +388,48 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | audiobahn | 5 | awt10x, awt12x, awt15x, awt18x, awt34x |
 | infinity | 5 | beta-10, beta-12, beta-8, kappa-303s, reference-1262w |
 | selenium | 5 | 10mb1p, 10sw2, wpu1205, wpu1505, wpu1805 |
-| grs | 4 | 10sfpc-b, 12pf-8, 12pr-8, 12sfpc-b |
 | ravemaster | 4 | axx1212, bsw104ii, bsw124ii, vxt104 |
 | dls | 3 | mw110, mw112, mw12 |
-| jl-audio | 3 | 10w6v2-d4, 12w5-d4, 13w6v2-d4 |
 | aci | 2 | sv10, sv12 |
 | adire-audio | 2 | tumult-15-d2, tumult-15-d4 |
 | audiomobile | 2 | encore-4412, mass-2012-s24 |
 | crunch | 2 | ds-12e, ds-15e |
 | dayton-audio | 2 | dvc385-88, es180tia-8 |
-| eminence | 2 | 3015lf, kappalite-3010lf-4 |
 | image-dynamics | 2 | idq10-d2-v-2, idq15-d4-v-2 |
-| morel | 2 | integra-524, integra-624 |
 | peavey | 2 | black-widow-1205-8, black-widow-1501-4dt |
 | rockford-fosgate | 2 | rfp2412, rfp2812 |
 | stereo-integrity | 2 | bm-mkv-d2, hs24-d2 |
 | visaton | 2 | dsm25ffl, dsm50ffl |
-| audiofrog | 1 | gb12d2 |
 | audiotechnology | 1 | 12-b-77-25-10 |
 | aurasound | 1 | nsf8-495-8b |
 | beyma | 1 | 12g250-r |
 | blaupunkt | 1 | tsw1200 |
 | cerwin-vega | 1 | stroker-18d |
 | ciare | 1 | cw454 |
+| eminence | 1 | 3015lf |
 | eton | 1 | 4-300-25-hex |
-| hivi | 1 | m8n-1 |
+| grs | 1 | 12pr-8 |
+| jl-audio | 1 | 12w5-d4 |
 | madisound | 1 | sledgehammer-1252dvc |
-| mark-audio | 1 | pluvia-7p-mica |
 | mcm | 1 | 55-1853 |
 | p-audio | 1 | tm-12 |
 | peerless-india | 1 | w5-ka538a-sh |
+| phl | 1 | 2600 |
 | phy-hp | 1 | h30lb15sag |
 | precision-devices | 1 | pd-808 |
 | silver-flute | 1 | w17rc38-04 |
 | tc-sounds | 1 | lms-r |
 
-### Kilden passer ikke (48)
+### Kilden passer ikke (47)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
 | Mappe | Antal | Filer |
 |---|---|---|
-| selenium | 5 | 10b1, 4tr5a, 5tr5a, 6tr5a, wpu1209 |
 | visaton | 5 | r10s-4, r10s-8, w250, w300, ws33ng |
 | wavecor | 5 | sw182bd01, sw182bd02, wf120bd03-07, wf120bd04-08, wf152bd04 |
 | morel | 4 | caw-938, mw-114-s, mw-143, mw-144 |
+| selenium | 4 | 10b1, 4tr5a, 5tr5a, 6tr5a |
 | dls | 2 | w510c, w512c |
 | monacor | 2 | sp-382pa, sph-250ctc |
 | precision-devices | 2 | pd-121, pd-158 |
