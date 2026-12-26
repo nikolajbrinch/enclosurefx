@@ -9,19 +9,21 @@
     "value": "16",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet-copy",
   "datasets": [
     {
-      "id": "dealer",
-      "kind": "dealer",
+      "id": "datasheet-copy",
+      "kind": "datasheet-copy",
       "origin": {
         "format": "web-page",
         "variant": null,
         "version": null,
-        "url": "https://www.lautsprechershop.de/hifi/scanspeak_alt.htm",
-        "retrieved": "2026-12-25"
+        "url": "https://www.samodelka.ru/pictures/data/scanspeak_18w16831g00_1.pdf",
+        "retrieved": "2026-12-27"
       },
       "parameters": {
         "fs": {
@@ -31,6 +33,10 @@
         "re": {
           "value": "12.2",
           "unit": "ohm"
+        },
+        "le": {
+          "value": "0.6",
+          "unit": "mH"
         },
         "qms": {
           "value": "4.7"
@@ -48,6 +54,10 @@
         "sd": {
           "value": "150",
           "unit": "cm2"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
         },
         "mms": {
           "value": "18",

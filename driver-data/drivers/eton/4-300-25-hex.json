@@ -13,8 +13,63 @@
   },
   "status": "unverified",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": "datasheet-copy",
   "datasets": [
+    {
+      "id": "datasheet-copy",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.samodelka.ru/pictures/data/eton_4-30025_hex_1000240.pdf",
+        "retrieved": "2026-12-27"
+      },
+      "parameters": {
+        "fs": {
+          "value": "61",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.72"
+        },
+        "qes": {
+          "value": "0.40"
+        },
+        "qts": {
+          "value": "0.32"
+        },
+        "vas": {
+          "value": "4.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "55",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "5.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "5.17",
+          "unit": "Tm"
+        }
+      },
+      "note": "Fs, Re, Mms and Bl give Qes 0.51, not 0.40."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -116,5 +171,6 @@
       "note": "Differs from the published values: Vas 7.2 against 6.5."
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The data sheet contradicts itself on Qes, so the values are not confirmed."
 }

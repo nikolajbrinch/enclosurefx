@@ -5,42 +5,30 @@
   "manufacturer": "Beyma",
   "model": "8WOOFER/P-V2",
   "aliases": [],
-  "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet-copy",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "datasheet-copy",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Beyma",
-          "model": "8WOOFER/P-V2"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.samodelka.ru/pictures/data/beyma_8woofer-p_v2.pdf",
+        "retrieved": "2026-12-27"
       },
       "parameters": {
         "fs": {
           "value": "35",
           "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.72"
-        },
-        "qes": {
-          "value": "0.62"
-        },
-        "qts": {
-          "value": "0.5"
-        },
-        "vas": {
-          "value": "59",
-          "unit": "l"
         },
         "re": {
           "value": "5.8",
@@ -50,21 +38,18 @@
           "value": "0.9",
           "unit": "mH"
         },
-        "bl": {
-          "value": "7",
-          "unit": "Tm"
+        "qms": {
+          "value": "2.72"
         },
-        "mms": {
-          "value": "20",
-          "unit": "g"
+        "qes": {
+          "value": "0.62"
         },
-        "cms": {
-          "value": "0.869",
-          "unit": "mm/N"
+        "qts": {
+          "value": "0.50"
         },
-        "rms": {
-          "value": "1.95",
-          "unit": "kg/s"
+        "vas": {
+          "value": "59",
+          "unit": "l"
         },
         "sd": {
           "value": "220",
@@ -74,21 +59,17 @@
           "value": "4.5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "50",
-          "unit": "W"
+        "cms": {
+          "value": "0.8583",
+          "unit": "mm/N"
+        },
+        "bl": {
+          "value": "7.0",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "8",
-        "USPL [dB]": "89.5",
-        "BL²/Re": "8.45",
-        "Updated": "2016-02-28/Datasheet Import"
-      }
+      "note": "The moving mass is only given as 0.02 kg, which is too coarse to use."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

@@ -9,41 +9,26 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet-copy",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "datasheet-copy",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Vifa",
-          "model": "PL14WJ-09-04"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.samodelka.ru/pictures/data/vifa_pl14wj09-04.pdf",
+        "retrieved": "2026-12-27"
       },
       "parameters": {
         "fs": {
-          "value": "43",
+          "value": "45",
           "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.83"
-        },
-        "qes": {
-          "value": "0.36"
-        },
-        "qts": {
-          "value": "0.3"
-        },
-        "vas": {
-          "value": "14",
-          "unit": "l"
         },
         "re": {
           "value": "3.1",
@@ -53,21 +38,18 @@
           "value": "0.33",
           "unit": "mH"
         },
-        "bl": {
-          "value": "4.5",
-          "unit": "Tm"
+        "qms": {
+          "value": "2.31"
         },
-        "mms": {
-          "value": "8.77",
-          "unit": "g"
+        "qes": {
+          "value": "0.39"
         },
-        "cms": {
-          "value": "1.6",
-          "unit": "mm/N"
+        "qts": {
+          "value": "0.33"
         },
-        "rms": {
-          "value": "1.29",
-          "unit": "kg/s"
+        "vas": {
+          "value": "13",
+          "unit": "l"
         },
         "sd": {
           "value": "80",
@@ -77,19 +59,17 @@
           "value": "3",
           "unit": "mm"
         },
-        "pe": {
-          "value": "50",
-          "unit": "W"
+        "mms": {
+          "value": "9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.5",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "5.25",
-        "USPL [dB]": "91",
-        "BL²/Re": "6.53"
-      }
+      "note": "Xmax is calculated from a 10 mm voice coil and a 4 mm gap."
     }
   ],
-  "rejected": [],
-  "note": "Only the data sheet for the 8 ohm version was found."
+  "rejected": []
 }
