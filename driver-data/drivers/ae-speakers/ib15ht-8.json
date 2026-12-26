@@ -9,91 +9,77 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
-      "id": "matt",
-      "kind": "datasheet-copy",
+      "id": "manufacturer",
+      "kind": "manufacturer",
       "origin": {
-        "format": "wdr",
-        "variant": "parstate",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/AE IB15HT-8.wdr",
-        "sidecar": "sources/matt/AE IB15HT-8_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
+        "url": "https://aespeakers.com/shop/ibht-woofers/ib15ht/",
+        "retrieved": "2026-12-27"
       },
       "parameters": {
-        "qms": {
-          "value": "6.8"
+        "fs": {
+          "value": "16",
+          "unit": "Hz"
         },
         "re": {
           "value": "5.5",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.00033",
-          "unit": "H"
+          "value": "0.33",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.8"
+        },
+        "qes": {
+          "value": "0.78"
+        },
+        "qts": {
+          "value": "0.7"
+        },
+        "vas": {
+          "value": "440",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "830",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "18",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "220",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.45",
+          "unit": "mm/N"
+        },
+        "rms": {
+          "value": "3.25"
         },
         "bl": {
           "value": "12.49",
           "unit": "Tm"
         },
-        "mms": {
-          "value": "0.22",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00045",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.083",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.018",
-          "unit": "m"
-        },
         "pe": {
           "value": "300",
           "unit": "W"
         }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20150404",
-        "DateModified": "20150404",
-        "Znom": "8",
-        "SPL": "85.6671160793796",
-        "Vd": "0.001494",
-        "no": "0.00224524926128505",
-        "Dd": "0.325082885143187",
-        "EBP": "20.5191628411818",
-        "numVC": "1",
-        "SPLmax": "107.438328626576",
-        "SPLmaxLF": "104.051492529594",
-        "USPL": "87.299217894923",
-        "gamma": "56.7727272727273",
-        "Rme": "28.3636545454545",
-        "Mpow": "5.32575389456315",
-        "Gloss": "0.053936575",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
       }
     }
   ],
-  "rejected": [],
-  "note": "The only values are from a file shared on the AVS Forum. No source of the manufacturer or a dealer was found."
+  "rejected": []
 }

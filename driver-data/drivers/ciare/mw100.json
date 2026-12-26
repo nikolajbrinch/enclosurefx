@@ -11,24 +11,30 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet-copy",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "datasheet-copy",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Ciare MW 100.wdr"
+        "url": "https://lautsprechershop.de/pdf/ciare/journals/ciare_kithome.pdf",
+        "retrieved": "2026-12-27"
       },
       "parameters": {
         "fs": {
           "value": "68",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "6.3",
+          "unit": "ohm"
         },
         "qms": {
           "value": "1.87"
@@ -36,77 +42,29 @@
         "qes": {
           "value": "0.68"
         },
-        "qts": {
-          "value": "0.499"
-        },
         "vas": {
-          "value": "0.00428",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "6.3",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.0004",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "4.26061",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0046",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0011945",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.04778",
-          "unit": "kg/s"
+          "value": "4.28",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.0050258064516129",
-          "unit": "m2"
+          "value": "50.3",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.0018",
-          "unit": "m"
+          "value": "1.75",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "4.21",
+          "unit": "Tm"
         },
         "pe": {
           "value": "50",
           "unit": "W"
         }
       },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040419",
-        "DateModified": "20040419",
-        "Znom": "8",
-        "SPL": "85",
-        "Vd": "1E-5",
-        "no": "0.001925",
-        "Dd": "0.0800101600203201",
-        "EBP": "100",
-        "numVC": "1",
-        "SPLmax": "98.99",
-        "SPLmaxLF": "59.45",
-        "USPL": "86.04",
-        "gamma": "929.0699",
-        "Rme": "2.8814",
-        "Mpow": "1.69747",
-        "Gloss": "0.030698",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Thick": "0.005",
-        "Depth": "0.058",
-        "Magnet": "0.0796",
-        "Outer": "0.102"
-      }
+      "note": "Read from the text layer of the catalogue, where the lines of neighbouring drivers are mixed, so only the values that clearly belong to this driver are listed. Sd is calculated from the stated effective diameter of 80 mm."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }
