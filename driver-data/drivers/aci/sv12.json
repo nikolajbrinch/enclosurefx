@@ -9,10 +9,59 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://techtalk.parts-express.com/forum/tech-talk-forum/42552-audio-concepts-12-woofer",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "17.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.97",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.45",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.35"
+        },
+        "qes": {
+          "value": "0.408"
+        },
+        "qts": {
+          "value": "0.389"
+        },
+        "vas": {
+          "value": "251",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "460",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "13",
+          "unit": "mm"
+        }
+      },
+      "note": "Specification quoted in a forum post."
+    },
     {
       "id": "published",
       "kind": "transcription",
@@ -51,95 +100,6 @@
         }
       },
       "note": "Specification quoted in a forum post. A second post at techtalk.parts-express.com (thread 42552) has the same values with Re 2.97 and Xmax 13."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/ACI SV12.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "17.5",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "8.35"
-        },
-        "qes": {
-          "value": "0.408"
-        },
-        "qts": {
-          "value": "0.389"
-        },
-        "vas": {
-          "value": "0.25067",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "2.97",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00145",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "8.9",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.099",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0008355",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.30361",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.046",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0129",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "500",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020224",
-        "DateModified": "20020224",
-        "Znom": "4",
-        "SPL": "87.21",
-        "Vd": "0.000592",
-        "no": "0.003202",
-        "Dd": "0.242",
-        "EBP": "42.88",
-        "numVC": "1",
-        "Hc": "0.0318",
-        "Hg": "0.006",
-        "SPLmax": "111.2",
-        "SPLmaxLF": "96.01",
-        "USPL": "91.52",
-        "gamma": "89.89899",
-        "Rme": "26.67003",
-        "Mpow": "5.1643",
-        "Mcost": "84.49245",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
     }
   ],
   "rejected": []

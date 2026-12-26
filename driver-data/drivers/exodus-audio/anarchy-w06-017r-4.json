@@ -9,89 +9,59 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "transcription",
+      "kind": "transcription",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Exodus Audio",
-          "model": "Anarchy W06-017R-4"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.avsforum.com/threads/the-devastator-index.3094240/page-137",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
-          "value": "46.9",
+          "value": "53",
           "unit": "Hz"
         },
-        "qms": {
-          "value": "6.59"
-        },
-        "qes": {
-          "value": "0.46"
-        },
-        "qts": {
-          "value": "0.43"
-        },
-        "vas": {
-          "value": "10.6",
-          "unit": "l"
-        },
         "re": {
-          "value": "3.2",
+          "value": "3.81",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.77",
+          "value": "0.42",
           "unit": "mH"
         },
-        "bl": {
-          "value": "7.32",
-          "unit": "Tm"
+        "qms": {
+          "value": "6.7"
         },
-        "mms": {
-          "value": "26.17",
-          "unit": "g"
+        "qes": {
+          "value": "0.55"
         },
-        "cms": {
-          "value": "0.44",
-          "unit": "mm/N"
+        "qts": {
+          "value": "0.508"
         },
-        "rms": {
-          "value": "1.17",
-          "unit": "kg/s"
+        "vas": {
+          "value": "7.23",
+          "unit": "l"
         },
         "sd": {
-          "value": "131",
+          "value": "127",
           "unit": "cm2"
         },
         "xmax": {
           "value": "12",
           "unit": "mm"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
         }
       },
-      "extra": {
-        "Type": "S",
-        "Status": "Active",
-        "Size [in]": "6.5",
-        "USPL [dB]": "89.7",
-        "BL²/Re": "16.74",
-        "Updated": "2017-06-09/Damian Demendecki"
-      }
+      "note": "Specification of the 4 ohm version quoted in a forum post. Qts is calculated from the stated Qms and Qes."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found. Fs, Le, Q and Vas are those of a measured 8 ohm sample, so the set mixes two versions."
+  "rejected": []
 }

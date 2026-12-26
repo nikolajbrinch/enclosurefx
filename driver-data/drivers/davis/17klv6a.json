@@ -11,10 +11,66 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "transcription",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/listen/davis.htm",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.55",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.42"
+        },
+        "qes": {
+          "value": "0.48"
+        },
+        "qts": {
+          "value": "0.44"
+        },
+        "vas": {
+          "value": "27",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "141",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.7",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "transcription",
       "kind": "transcription",
@@ -92,5 +148,5 @@
     }
   ],
   "rejected": [],
-  "note": "The dealer gives Qms 2.46 and Qes 0.61, which differs from the other two data sets."
+  "note": "Audiophonics gives Qms 2.46 and Qes 0.61, which differs from the other data sets."
 }

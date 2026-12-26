@@ -6,41 +6,26 @@
   "model": "114 WR 26 60 SADN CAN 8 6ohm",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Peerless",
-          "model": "114 WR 26 60 SADN CAN 8 6ohm"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/listen/peerless.htm",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
-          "value": "109.6",
+          "value": "112",
           "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.32"
-        },
-        "qes": {
-          "value": "1.1"
-        },
-        "qts": {
-          "value": "0.88"
-        },
-        "vas": {
-          "value": "1.7",
-          "unit": "l"
         },
         "re": {
           "value": "5.7",
@@ -50,21 +35,18 @@
           "value": "0.8",
           "unit": "mH"
         },
-        "bl": {
-          "value": "4.6",
-          "unit": "Tm"
+        "qms": {
+          "value": "4.21"
         },
-        "mms": {
-          "value": "5.9",
-          "unit": "g"
+        "qes": {
+          "value": "1.07"
         },
-        "cms": {
-          "value": "0.36",
-          "unit": "mm/N"
+        "qts": {
+          "value": "0.85"
         },
-        "rms": {
-          "value": "0.95",
-          "unit": "kg/s"
+        "vas": {
+          "value": "1.7",
+          "unit": "l"
         },
         "sd": {
           "value": "58",
@@ -74,19 +56,17 @@
           "value": "0.5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "90",
-          "unit": "W"
+        "mms": {
+          "value": "5.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.6",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "4.5",
-        "USPL [dB]": "86.6",
-        "BL²/Re": "3.71"
-      }
+      "note": "The dealer lists it under its Peerless trade name NomEx 114. The driver is identified by size, cone type and values."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

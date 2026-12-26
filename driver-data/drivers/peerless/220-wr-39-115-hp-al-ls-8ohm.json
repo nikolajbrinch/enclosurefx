@@ -6,41 +6,26 @@
   "model": "220 WR 39 115 HP AL LS 8ohm",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Peerless",
-          "model": "220 WR 39 115 HP AL LS 8ohm"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/listen/peerless.htm",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
-          "value": "28.6",
+          "value": "29",
           "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.96"
-        },
-        "qes": {
-          "value": "0.35"
-        },
-        "qts": {
-          "value": "0.3"
-        },
-        "vas": {
-          "value": "78.8",
-          "unit": "l"
         },
         "re": {
           "value": "6.5",
@@ -50,21 +35,18 @@
           "value": "1.9",
           "unit": "mH"
         },
-        "bl": {
-          "value": "10",
-          "unit": "Tm"
+        "qms": {
+          "value": "1.89"
         },
-        "mms": {
-          "value": "30.4",
-          "unit": "g"
+        "qes": {
+          "value": "0.34"
         },
-        "cms": {
-          "value": "1",
-          "unit": "mm/N"
+        "qts": {
+          "value": "0.29"
         },
-        "rms": {
-          "value": "2.79",
-          "unit": "kg/s"
+        "vas": {
+          "value": "79",
+          "unit": "l"
         },
         "sd": {
           "value": "235",
@@ -74,19 +56,17 @@
           "value": "8.5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "150",
-          "unit": "W"
+        "mms": {
+          "value": "28.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "8",
-        "USPL [dB]": "90.1",
-        "BL²/Re": "15.38"
-      }
+      "note": "The dealer lists it under its Peerless trade name Sub 220 HP. The driver is identified by size, cone type and values."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

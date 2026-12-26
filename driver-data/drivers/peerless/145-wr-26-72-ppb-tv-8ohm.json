@@ -6,65 +6,47 @@
   "model": "145 WR 26 72 PPB TV 8ohm",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Peerless",
-          "model": "145 WR 26 72 PPB TV 8ohm"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/listen/peerless.htm",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
-          "value": "66.4",
+          "value": "68",
           "unit": "Hz"
         },
-        "qms": {
-          "value": "1.97"
-        },
-        "qes": {
-          "value": "0.54"
-        },
-        "qts": {
-          "value": "0.42"
-        },
-        "vas": {
-          "value": "6.7",
-          "unit": "l"
-        },
         "re": {
-          "value": "6.1",
+          "value": "6",
           "unit": "ohm"
         },
         "le": {
           "value": "1.1",
           "unit": "mH"
         },
-        "bl": {
-          "value": "6.3",
-          "unit": "Tm"
+        "qms": {
+          "value": "1.90"
         },
-        "mms": {
-          "value": "8.5",
-          "unit": "g"
+        "qes": {
+          "value": "0.52"
         },
-        "cms": {
-          "value": "0.66",
-          "unit": "mm/N"
+        "qts": {
+          "value": "0.40"
         },
-        "rms": {
-          "value": "1.81",
-          "unit": "kg/s"
+        "vas": {
+          "value": "6.7",
+          "unit": "l"
         },
         "sd": {
           "value": "85",
@@ -74,19 +56,17 @@
           "value": "2",
           "unit": "mm"
         },
-        "pe": {
-          "value": "110",
-          "unit": "W"
+        "mms": {
+          "value": "7.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.3",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "5.25",
-        "USPL [dB]": "88.8",
-        "BL²/Re": "6.51"
-      }
+      "note": "The dealer lists it under its Peerless trade name PT 145 TV. The driver is identified by size, cone type and values."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

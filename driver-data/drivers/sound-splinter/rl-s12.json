@@ -6,10 +6,67 @@
   "model": "RL-s12",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "transcription",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription-2",
   "datasets": [
+    {
+      "id": "transcription-2",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://forums.audioholics.com/forums/threads/dual-sealed-subs-using-rl-s12s.60847/",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "30.97",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.88",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.54",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.459"
+        },
+        "qes": {
+          "value": "1.114"
+        },
+        "qts": {
+          "value": "0.97"
+        },
+        "vas": {
+          "value": "27.65",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "507",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "38.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "344.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "13.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "Specification quoted in a forum post."
+    },
     {
       "id": "transcription",
       "kind": "transcription",

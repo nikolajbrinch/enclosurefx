@@ -6,41 +6,26 @@
   "model": "146 MR 26 90 PPB AL 8 ohm",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Peerless",
-          "model": "146 MR 26 90 PPB AL 8 ohm"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/listen/peerless.htm",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
-          "value": "56.6",
+          "value": "61",
           "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.88"
-        },
-        "qes": {
-          "value": "0.43"
-        },
-        "qts": {
-          "value": "0.35"
-        },
-        "vas": {
-          "value": "8.7",
-          "unit": "l"
         },
         "re": {
           "value": "5.9",
@@ -50,21 +35,18 @@
           "value": "0.9",
           "unit": "mH"
         },
-        "bl": {
-          "value": "6.7",
-          "unit": "Tm"
+        "qms": {
+          "value": "1.83"
         },
-        "mms": {
-          "value": "9.2",
-          "unit": "g"
+        "qes": {
+          "value": "0.42"
         },
-        "cms": {
-          "value": "0.86",
-          "unit": "mm/N"
+        "qts": {
+          "value": "0.34"
         },
-        "rms": {
-          "value": "1.74",
-          "unit": "kg/s"
+        "vas": {
+          "value": "9",
+          "unit": "l"
         },
         "sd": {
           "value": "85",
@@ -74,19 +56,17 @@
           "value": "3.5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "125",
-          "unit": "W"
+        "mms": {
+          "value": "8.6",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.7",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "5.25",
-        "USPL [dB]": "89",
-        "BL²/Re": "7.61"
-      }
+      "note": "The dealer lists it under its Peerless trade name CC 146. The driver is identified by size, coil and values."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

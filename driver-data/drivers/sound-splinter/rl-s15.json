@@ -6,10 +6,67 @@
   "model": "RL-s15",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "transcription",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription-2",
   "datasets": [
+    {
+      "id": "transcription-2",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hometheatershack.com/threads/soundsplinter-rls-15-slotport.43891/",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25.51",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "2.92",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.445",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.712"
+        },
+        "qes": {
+          "value": "1.114"
+        },
+        "qts": {
+          "value": "0.953"
+        },
+        "vas": {
+          "value": "85.37",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "876",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "38.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "491.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "14.18",
+          "unit": "Tm"
+        }
+      },
+      "note": "Specification quoted in a forum post. An earlier listing states Qes 1.144, which fits the stated Qts better than 1.114."
+    },
     {
       "id": "transcription",
       "kind": "transcription",
