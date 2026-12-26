@@ -105,7 +105,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 903 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 885 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -161,7 +161,7 @@ der ligger flere filer til 10-18 tommer i samme tråd.
 **Hvorfor:** siden samler gamle datablade, men den kan ikke hentes automatisk. Hent PDF'erne, eller tag skærmbilleder.
 
 - http://nedlab.com/wp/?page_id=38
-- Focal: 5V412DBL, 5N412DBL, 6V415, 7N515, 7V313, 10V01, 5N313 og 5N411L
+- Focal: 5V412DBL, 5N412DBL, 6V415, 7N515, 7V313, 10V01 og 5N313
 - Audax: HM170G0
 - Vifa: C13WG-19-08 og M26WR-19-04 (flere Vifa-modeller står i afsnittet om Vifa)
 - Peerless: 831759 og 831858
@@ -212,12 +212,6 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 | https://www.manualslib.com/manual/211715/Audiobahn-Aw100t.html | AW100T, måske AW150T |
 | https://www.manualslib.com/manual/674096/Audiobahn-Awt10x.html?page=8 | AWT10X, AWT12X, AWT15X, AWT18X, AWT34X (kun Sd mangler) |
 
-### DLS: samlet tabel over basser
-
-**Hvorfor:** dokumentet har værdier for blandt andet W110B, W112B, W310, W312 og X-12, men siden kan ikke hentes automatisk.
-
-- https://manualzilla.com/doc/7429392 (afsnittet med tabellen "Data 1/1-2000")
-
 ### Pioneer TS-W304C og TS-W252C
 
 **Hvorfor:** tabellen i manualen er rodet, når den læses automatisk. Et skærmbillede af side 3 er nok.
@@ -264,12 +258,6 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
 **Hvorfor:** Gauss findes ikke mere, og ingen af driverne er i basen. Tabellen er et billede fra producentens eget materiale.
 
 - https://www.ln271828.net/CETEC-GAUSS/PREFACE/data-1.jpg
-
-### Infinity Reference 1262w: 1 driver
-
-**Hvorfor:** kun Vas mangler. Databladet er en scanning, som ikke kan læses automatisk. Et skærmbillede af tabellen "Thiele-Small Parameters" er nok.
-
-- https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw015c7a61/pdfs/REFERENCE%201262W%5EINF%5Ees%5E%5E%5E%5E.pdf
 
 ### Adire Brahma 10 Mark 2.5: 1 driver
 
@@ -394,7 +382,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | tectonic-elements | 1 | tebm28c10-4a |
 | wavecor | 1 | wf165tu01 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (214)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (201)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -403,8 +391,8 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | fane | 23 | colossus-15-bass, colossus-18-bass, crescendo-10mb, kc10-150c, kc12-300c, kc18-300c, kp10-100, kp12-100, kp12-100ct, kp12-150c, kp12-200c, kp12-300c, kp12-85, kp15-150c, kp15-200c, kp15-300c, kp8-50, studio-10m, studio-12b, studio-12l, studio-15b, studio-15l, studio-5m |
 | sica | 23 | lp-101-25-160-f-cx-4w, lp-101-25-270-mr-4w, lp-102-20-160-er-8w, lp-102-25-245-cx-4w, lp-102-25-270-wg-4w, lp-129-25-160-er-8w, lp-129-25-245-wg-4w, lp-129-25-270-cx-4w, lp-129-25-280-w-6w, lp-129-25-280-w-car-4-w, lp-129-25-380-wp-8w, lp-129-32-426-wg-fv-4w, lp-165-25-380-swg-4w, lp-165-25-380-wp-8w, lp-165-32-426-mr-8w, lp-165-32-426-w-8w, lp-165-32-426-wg-4w, lp-165-32-426x2-wg-4w, lp-208-25-380-w-8w, lp-209-38-640-hd202-4w, lp-209-50-640-wt-8w, lp-209-50-810-t-8w, lp-9x15-25-160-cx-4w |
 | gold-sound | 17 | 1240-dvc, 405, 410, 505, 512-4, 512-8, 612-4, 612-8, 620-4, 620-8, 6x9w, 820-4, 820-8, 840-4, 840-8, 8ac-4, 8ac-8 |
-| focal | 16 | 10v01, 12v726, 4-v-211, 4k211, 5k013l, 5n313, 5n411l, 5n412dbl, 5v412dbl, 6v415, 7k011dbl, 7n515, 7v313, 8k415s, 8k516j, 8v416j |
-| peerless | 16 | 140-wr-26-72-sadn-can-8-6ohm, 830237-100-wr-26-72-cd-4ohm, 831735, 831759, 831858, csc-165-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, resolution-15-p822009, wf-165, wr-180 |
+| focal | 15 | 10v01, 12v726, 4-v-211, 4k211, 5k013l, 5n313, 5n412dbl, 5v412dbl, 6v415, 7k011dbl, 7n515, 7v313, 8k415s, 8k516j, 8v416j |
+| peerless | 15 | 140-wr-26-72-sadn-can-8-6ohm, 830237-100-wr-26-72-cd-4ohm, 831735, 831759, 831858, csc-165-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, resolution-15-p822009, wf-165 |
 | tang-band | 14 | w4-639sa, w4-792sc, w4-992s, w5-610s, w5-753sa, w6-1139sa, w6-623, w6-658a, w6-789, w7-337s, w8-750a, w8-754sb, w8-933, w8-997 |
 | gradient | 9 | mds12dvc, mpc125, w115-4, w115-8, w148-4, w176-4, w176-8, w218-4, w218-8 |
 | ample-audio | 8 | acwd-1000, acwd-1200, acwd-1500, exonic-1000, exonic-10x, exonic-1200, exonic-12x, exonic-1500 |
@@ -415,17 +403,15 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | altec-lansing | 5 | 405-8h, 409-8e, 515-8hhp, er-15b, er-15l |
 | audiobahn | 5 | awt10x, awt12x, awt15x, awt18x, awt34x |
 | electro-voice | 5 | dl18w, evm-12l, evm-12s, evm-15b, evm-18b |
-| infinity | 5 | beta-10, beta-12, beta-8, kappa-303s, reference-1262w |
 | seas | 5 | 25f-wb, 25f-wbx, l22roy2-4, mt14-h696, sl26r |
-| dls | 3 | mw110, mw112, mw12 |
+| infinity | 3 | beta-10, beta-8, kappa-303s |
 | aci | 2 | sv10, sv12 |
 | audax | 2 | hm170g0, pr240z2 |
-| audiomobile | 2 | encore-4412, mass-2012-s24 |
 | crunch | 2 | ds-12e, ds-15e |
 | peavey | 2 | black-widow-1205-8, black-widow-1501-4dt |
-| ravemaster | 2 | axx1212, vxt104 |
 | rockford-fosgate | 2 | rfp2412, rfp2812 |
 | visaton | 2 | dsm25ffl, dsm50ffl |
+| audiomobile | 1 | encore-4412 |
 | audiotechnology | 1 | 12-b-77-25-10 |
 | aurasound | 1 | nsf8-495-8b |
 | beyma | 1 | 12g250-r |
@@ -437,14 +423,11 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | image-dynamics | 1 | idq15-d4-v-2 |
 | jl-audio | 1 | 12w5-d4 |
 | madisound | 1 | sledgehammer-1252dvc |
-| mcm | 1 | 55-1853 |
-| p-audio | 1 | tm-12 |
 | peerless-india | 1 | w5-ka538a-sh |
 | phl | 1 | 2600 |
 | phy-hp | 1 | h30lb15sag |
 | precision-devices | 1 | pd-808 |
 | selenium | 1 | 10sw2 |
-| tc-sounds | 1 | lms-r |
 
 ### Kilden passer ikke (22)
 
