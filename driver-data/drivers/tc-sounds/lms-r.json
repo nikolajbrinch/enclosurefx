@@ -12,10 +12,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription-2",
   "datasets": [
+    {
+      "id": "transcription-2",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hometheatershack.com/threads/help-to-build-a-subwoofer.46511/",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "28",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.96",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.7",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.7"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "39",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "490.9",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "24.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "280",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "Published values quoted in a forum post. The two 2 ohm coils are in series. Sd here is calculated from the stated effective diameter of 250 mm. Xmax is the stated geometric stroke, (voice coil - gap) / 2."
+    },
     {
       "id": "transcription",
       "kind": "transcription",
@@ -58,90 +115,6 @@
         }
       },
       "note": "Only the values listed here were read from the page. Vas is stated as 1.38 cubic feet."
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/TC Sounds LMS-R 12in.wdr",
-        "sidecar": "sources/matt/TC Sounds LMS-R 12in_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "series"
-      },
-      "parameters": {
-        "qms": {
-          "value": "6.7"
-        },
-        "re": {
-          "value": "3.96",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.0047",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "20.5",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.28",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.000115",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.049062",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0294",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "1000",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20130313",
-        "DateModified": "20130313",
-        "Znom": "6",
-        "SPL": "84.7362556734926",
-        "Vd": "0.0014424228",
-        "no": "0.00181208481719378",
-        "Dd": "0.249935348728019",
-        "EBP": "60.3218477943443",
-        "numVC": "1",
-        "SPLmax": "111.736255673493",
-        "SPLmaxLF": "103.746332150964",
-        "USPL": "87.7950325247232",
-        "gamma": "73.2142857142857",
-        "Rme": "106.123737373737",
-        "Mpow": "10.3016376064069",
-        "Gloss": "0.0107406166666667",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
     }
   ],
   "rejected": []

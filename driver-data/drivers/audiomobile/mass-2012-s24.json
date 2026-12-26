@@ -9,10 +9,63 @@
     "value": "2",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://sites.google.com/bucknell.edu/ericshometheater/erics-home-theater/sonotube-subwoofer",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "22",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.507",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.80"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "92",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "456",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "20.0",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "19.80",
+          "unit": "Tm"
+        }
+      },
+      "note": "Published values quoted by an owner. Re and Bl are for the voice coils in series. The page states no Sd. It is calculated here from the stated Fs, Re, Qes, Bl and Vas."
+    },
     {
       "id": "published",
       "kind": "transcription",
@@ -67,93 +120,6 @@
         }
       },
       "note": "Quoted in a forum post. Re and Bl are for the voice coils in series."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Audiomobile MASS 2012 S24.wdr"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "parallel"
-      },
-      "parameters": {
-        "fs": {
-          "value": "22",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.8"
-        },
-        "qes": {
-          "value": "0.45"
-        },
-        "qts": {
-          "value": "0.418"
-        },
-        "vas": {
-          "value": "0.092",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "1.9",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "10.85081",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.2017",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0002594",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "4.8079",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.05",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0244",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "650",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020401",
-        "DateModified": "20020401",
-        "Znom": "2",
-        "SPL": "85.41",
-        "Vd": "0.00122",
-        "no": "0.002117",
-        "Dd": "0.2523",
-        "EBP": "48.89",
-        "numVC": "2",
-        "SPLmax": "110.54",
-        "SPLmaxLF": "102.29",
-        "USPL": "91.66",
-        "gamma": "53.78752",
-        "Rme": "61.96844",
-        "Mpow": "7.872",
-        "c": "343.68",
-        "roo": "1.20095"
-      },
-      "note": "Re is for the voice coils in parallel. Xmax is 24.4 mm here, but 20 mm in the published values."
     }
   ],
   "rejected": []

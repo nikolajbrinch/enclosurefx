@@ -12,10 +12,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription-2",
   "datasets": [
+    {
+      "id": "transcription-2",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hifitest.de/test/ausstattungsliste/lautsprecherchassis-tieftoener/mivoc-ravemaster-vxt-104-3720",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "29",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.45",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.4"
+        },
+        "qes": {
+          "value": "0.41"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "114",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "353",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "46.2",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.1",
+          "unit": "Tm"
+        }
+      },
+      "note": "Technical data listed by the magazine Hifi Test."
+    },
     {
       "id": "transcription",
       "kind": "transcription",
@@ -40,79 +97,6 @@
         }
       },
       "note": "Quoted in a building project on selfmadehifi.de."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Ravemaster",
-          "model": "Ravemaster_VXT104"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "29",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.4"
-        },
-        "qes": {
-          "value": "0.41"
-        },
-        "qts": {
-          "value": "0.35"
-        },
-        "vas": {
-          "value": "114",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.5",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "8.47",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "46.1",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.653",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.5",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "353",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "180",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "6.2",
-        "Z10k [ohm]": "17",
-        "USPL [dB]": "93.9",
-        "BL²/Re": "20.5",
-        "Updated": "2017-07-01/Data import"
-      }
     }
   ],
   "rejected": []

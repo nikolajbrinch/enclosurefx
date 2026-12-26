@@ -9,102 +9,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/DLS W112B.wdr"
+        "url": "https://www.manualshelf.com/manual/dls/reference-200/specifications-english/page-5.html",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
-          "value": "30.64",
+          "value": "30.7",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.50",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.74",
+          "unit": "mH"
         },
         "qms": {
           "value": "2.03"
         },
         "qes": {
-          "value": "0.553"
+          "value": "0.55"
         },
         "qts": {
-          "value": "0.435"
+          "value": "0.43"
         },
         "vas": {
-          "value": "0.13631",
-          "unit": "m3"
+          "value": "134.93",
+          "unit": "l"
         },
-        "re": {
-          "value": "3.5",
-          "unit": "ohm"
+        "sd": {
+          "value": "452.3",
+          "unit": "cm2"
         },
-        "le": {
-          "value": "0.00074",
-          "unit": "H"
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "57.39",
+          "unit": "g"
         },
         "bl": {
           "value": "8.36",
           "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0574",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00047",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "5.44391",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.04523",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.005",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
         }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020330",
-        "DateModified": "20020330",
-        "Znom": "4",
-        "SPL": "90.54",
-        "fLe": "1000",
-        "KLe": "0.058657",
-        "Vd": "0.000226",
-        "no": "0.006895",
-        "Dd": "0.24",
-        "EBP": "55.37",
-        "numVC": "1",
-        "Hc": "0.016",
-        "Hg": "0.006",
-        "SPLmax": "109.3",
-        "SPLmaxLF": "87.65",
-        "USPL": "94.14",
-        "gamma": "145.6446",
-        "Rme": "19.96846",
-        "Mpow": "4.46861",
-        "Mcost": "36.60884",
-        "c": "343.68",
-        "roo": "1.20095"
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found. DLS has published a table with this model, but its values could not be read."
+  "rejected": []
 }
