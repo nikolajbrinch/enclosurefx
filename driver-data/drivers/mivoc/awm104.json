@@ -11,10 +11,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pdf/mivoc/awm104.pdf",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "2.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.4"
+        },
+        "qes": {
+          "value": "0.27"
+        },
+        "qts": {
+          "value": "0.26"
+        },
+        "vas": {
+          "value": "37",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "119",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.3",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -69,82 +125,7 @@
         }
       },
       "note": "The stated Vas and Qes do not follow from the other values."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "mivoc",
-          "model": "AWM104"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "31",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "7.4"
-        },
-        "qes": {
-          "value": "0.27"
-        },
-        "qts": {
-          "value": "0.26"
-        },
-        "vas": {
-          "value": "37",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.1",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "16.34",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "119.4",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.221",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.144",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "346",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "9",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "200",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "24",
-        "Z10k [ohm]": "115",
-        "USPL [dB]": "92.2",
-        "BL²/Re": "86.13",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Fs 31 against 36, Qes 0.27 against 0.37, Qms 7.4 against 4.65, Vas 37 against 21.8."
     }
   ],
-  "rejected": [],
-  "note": "A dealer gives Fs 36 Hz and Vas 21.8 l, but that set contradicts itself, so the VituixCAD values are kept."
+  "rejected": []
 }

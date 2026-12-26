@@ -9,8 +9,10 @@
     "value": "6",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -45,10 +47,6 @@
         "qts": {
           "value": "0.60"
         },
-        "vas": {
-          "value": "5.1",
-          "unit": "l"
-        },
         "sd": {
           "value": "81",
           "unit": "cm2"
@@ -65,7 +63,8 @@
           "value": "5.95",
           "unit": "Tm"
         }
-      }
+      },
+      "note": "The stated Vas (5.1 l) does not fit Fs, Mms and Sd or the stated Cms, which give about 4.1 l. It is left out."
     }
   ],
   "rejected": []

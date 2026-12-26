@@ -9,10 +9,67 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.stereonet.com/forums/topic/10377-kef-b139-as-sub/",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "25",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.04",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6"
+        },
+        "qes": {
+          "value": "0.39"
+        },
+        "qts": {
+          "value": "0.37"
+        },
+        "vas": {
+          "value": "127",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "349",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "54",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "12.5",
+          "unit": "Tm"
+        }
+      },
+      "note": "A forum user copied these values from a KEF sheet. Moving mass and Xmax are the ones marked B. The sheet states 7 mm peak to peak, and Xmax here is half of that."
+    },
     {
       "id": "measurement",
       "kind": "measurement",
@@ -59,84 +116,7 @@
         }
       },
       "note": "A measurement of a used SP1044."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "KEF",
-          "model": "B139-B"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "25",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.5"
-        },
-        "qes": {
-          "value": "0.3"
-        },
-        "qts": {
-          "value": "0.28"
-        },
-        "vas": {
-          "value": "164",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.6",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.56",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "12.3",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "43.5",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.93",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.24",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "354",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "100",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Size [in]": "10",
-        "USPL [dB]": "92.2",
-        "BL²/Re": "22.92"
-      },
-      "note": "Differs from the published values: Fs 25 against 30.95, Re 6.6 against 7.23, Qes 0.3 against 0.554, Qms 5.5 against 5.099, Vas 164 against 62.5, Mms 43.5 against 53.63, Bl 12.3 against 11.67."
     }
   ],
-  "rejected": [],
-  "note": "A measurement of a used SP1044 gives Fs 31 Hz, Qts 0.50 and Vas 62.5 l, so the stored values are not confirmed."
+  "rejected": []
 }

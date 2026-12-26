@@ -9,10 +9,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "manufacturer",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer-2",
   "datasets": [
+    {
+      "id": "manufacturer-2",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.daytonaudio.com/product/1539/pc68-8-2-1-2-full-range-poly-cone-driver",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "109",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.47",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.27"
+        },
+        "qes": {
+          "value": "0.88"
+        },
+        "qts": {
+          "value": "0.64"
+        },
+        "sd": {
+          "value": "21.2",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.3",
+          "unit": "Tm"
+        }
+      },
+      "note": "The stated Vas (1.3 l) does not fit Fs, Mms and Sd, which give about 0.7 l, and is left out."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

@@ -17,8 +17,10 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -53,10 +55,6 @@
         "qts": {
           "value": "0.378"
         },
-        "vas": {
-          "value": "36.80",
-          "unit": "l"
-        },
         "sd": {
           "value": "213.80",
           "unit": "cm2"
@@ -73,7 +71,8 @@
           "value": "7.86",
           "unit": "Tm"
         }
-      }
+      },
+      "note": "The stated Vas (36.80 l) does not fit Fs, Mms and Sd or the stated Cms, which give about 32 l. It is left out."
     }
   ],
   "rejected": []

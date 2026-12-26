@@ -19,10 +19,67 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.visatonshop.at/en/Single-Drivers-Accessories/Woofers/W-250-8-OHM.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.8",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.57"
+        },
+        "qes": {
+          "value": "1.00"
+        },
+        "qts": {
+          "value": "0.78"
+        },
+        "vas": {
+          "value": "135",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "360",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "27",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax here is (winding height 12 mm - pole plate 6 mm) / 2. Visaton's own page now states Fs 45 Hz, which does not fit its Vas, Sd and Mms."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -70,82 +127,7 @@
         }
       },
       "note": "Visaton states no Xmax. Xmax here is (winding height 12 mm - pole plate 6 mm) / 2."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Visaton",
-          "model": "W250"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "37",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.57"
-        },
-        "qes": {
-          "value": "1"
-        },
-        "qts": {
-          "value": "0.78"
-        },
-        "vas": {
-          "value": "135",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.8",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "6.27",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "24.9",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.744",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.62",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "360",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "90",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "10",
-        "Z10k [ohm]": "26",
-        "USPL [dB]": "91.1",
-        "BL²/Re": "5.78",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Fs 37 against 45, Mms 24.9 against 27."
     }
   ],
-  "rejected": [],
-  "note": "Visaton states Fs 45 Hz, but its own Vas, Sd, Mms and Bl only fit about 37 Hz, as in VituixCAD, so that dataset is the default."
+  "rejected": []
 }

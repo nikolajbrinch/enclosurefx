@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
       "id": "datasheet",
@@ -50,87 +52,12 @@
         "mms": {
           "value": "10.34",
           "unit": "g"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Vifa",
-          "model": "NE149W-08-HS"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "53.94",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "8.19"
         },
         "qes": {
-          "value": "0.4"
-        },
-        "qts": {
-          "value": "0.38"
-        },
-        "vas": {
-          "value": "8.54",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.33",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.08",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "7.42",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "10.3",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.8425",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.43",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "85",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "85",
-          "unit": "W"
+          "value": "0.403"
         }
       },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "5.25",
-        "USPL [dB]": "88.3",
-        "BL²/Re": "8.7",
-        "Revision": "2",
-        "Updated": "2016-03-03/Datasheet Import"
-      }
+      "note": "Qes here is Fs divided by the stated energy bandwidth product (134). Vas follows from the stated Fs, Mms and Sd."
     }
   ],
   "rejected": []

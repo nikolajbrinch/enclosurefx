@@ -19,10 +19,63 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://www.visatonshop.at/en/Single-Drivers-Accessories/Fullrange-Systems/R-10-S-8-OHM.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "188",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.5",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.27"
+        },
+        "qes": {
+          "value": "2.92"
+        },
+        "qts": {
+          "value": "1.99"
+        },
+        "vas": {
+          "value": "1.7",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "56",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "0.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "2",
+          "unit": "g"
+        }
+      },
+      "note": "Xmax here is (winding height 4 mm - pole plate 3 mm) / 2. The stated Bl (2.0 Tm) does not fit Fs, Mms, Re and Qes, which give about 2.4 Tm, and is left out. Visaton's own page now states Fs 160 Hz, which does not fit its Vas, Sd and Mms."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -70,82 +123,7 @@
         }
       },
       "note": "Visaton states no Xmax. Xmax here is (winding height 4 mm - pole plate 3 mm) / 2."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Visaton",
-          "model": "R10S-8"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "188",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.27"
-        },
-        "qes": {
-          "value": "2.92"
-        },
-        "qts": {
-          "value": "1.99"
-        },
-        "vas": {
-          "value": "1.7",
-          "unit": "l"
-        },
-        "re": {
-          "value": "7.2",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "2.32",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "1.9",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.387",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.349",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "56",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "0.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "20",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "8",
-        "Z10k [ohm]": "14",
-        "USPL [dB]": "88.3",
-        "BL²/Re": "0.75",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Fs 188 against 160, Mms 1.9 against 2, Bl 2.32 against 2."
     }
   ],
-  "rejected": [],
-  "note": "Visaton states Fs 160 Hz, but its own Vas, Sd and Mms give about 180 Hz, as in VituixCAD, so that dataset is the default."
+  "rejected": []
 }

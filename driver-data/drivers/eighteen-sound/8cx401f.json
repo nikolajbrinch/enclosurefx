@@ -9,9 +9,11 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -41,10 +43,6 @@
         "qts": {
           "value": "0.34"
         },
-        "vas": {
-          "value": "23.9",
-          "unit": "l"
-        },
         "sd": {
           "value": "227.0",
           "unit": "cm2"
@@ -65,88 +63,9 @@
           "value": "0.96",
           "unit": "mH"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Eighteen Sound",
-          "model": "8CX401F"
-        }
       },
-      "parameters": {
-        "fs": {
-          "value": "64",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.23"
-        },
-        "qes": {
-          "value": "0.43"
-        },
-        "qts": {
-          "value": "0.38"
-        },
-        "vas": {
-          "value": "23.9",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.96",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "9.3",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "18",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.331",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.33",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "227",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5.8",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "280",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "C",
-        "Status": "Active",
-        "Size [in]": "8",
-        "USPL [dB]": "95.7",
-        "BL²/Re": "17.3",
-        "Updated": "2016-02-28/Datasheet Import"
-      },
-      "note": "Differs from the published values: Fs 64 against 56, Qes 0.43 against 0.38."
+      "note": "The stated Vas (23.9 l) does not fit Fs, Mms and Sd, which give about 33 l. It is left out, because Qes, Bl, Re, Fs and Mms agree with each other."
     }
   ],
-  "rejected": [],
-  "note": "The manufacturer's page says Fs 56 Hz and Qes 0.38, but its own Vas, Mms and Bl fit 64 Hz and 0.42, as in VituixCAD."
+  "rejected": []
 }

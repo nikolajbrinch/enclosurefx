@@ -9,10 +9,63 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hifisound.de/Do-it-yourself-Products/Speaker-Drivers/Low-Midrange/Gradient-MDS-05-4-OHM-Kevlar.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "58",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.3",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.43",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.14"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.39"
+        },
+        "vas": {
+          "value": "6.62",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "85",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.6",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "10.5",
+          "unit": "g"
+        }
+      },
+      "note": "Another dealer states Fs 50 Hz, Qts 0.34 and Vas 9.1 l for this model."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -58,80 +111,6 @@
           "unit": "g"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Gradient",
-          "model": "MDS05"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "50",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.61"
-        },
-        "qes": {
-          "value": "0.39"
-        },
-        "qts": {
-          "value": "0.34"
-        },
-        "vas": {
-          "value": "9.1",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.3",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "5.47",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "11.3",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.899",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.356",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "85",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "7",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "100",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "5",
-        "Z10k [ohm]": "10",
-        "USPL [dB]": "90.5",
-        "BL²/Re": "9.07",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Mms 11.3 against 10.5."
     }
   ],
   "rejected": []

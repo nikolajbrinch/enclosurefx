@@ -9,10 +9,59 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.spectrumaudio.de/breit/gradient/gradientAXIS6.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "54",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.12",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.8"
+        },
+        "qes": {
+          "value": "0.49"
+        },
+        "qts": {
+          "value": "0.46"
+        },
+        "vas": {
+          "value": "28.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "133",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.7",
+          "unit": "mm"
+        }
+      },
+      "note": "The stated Mms (11.7 g) does not fit Fs, Vas and Sd, which give about 7.6 g, and is left out."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -58,80 +107,6 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Gradient",
-          "model": "AX-06"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "54",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.77"
-        },
-        "qes": {
-          "value": "0.49"
-        },
-        "qts": {
-          "value": "0.46"
-        },
-        "vas": {
-          "value": "28.3",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.9",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "5.57",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "7.6",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.142",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.381",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "133",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "2",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "40",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "9",
-        "Z10k [ohm]": "12",
-        "USPL [dB]": "92.9",
-        "BL²/Re": "5.26",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Qes 0.49 against 0.46, Qms 6.77 against 7.31."
     }
   ],
   "rejected": []

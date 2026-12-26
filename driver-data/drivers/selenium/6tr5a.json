@@ -9,10 +9,63 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.lautsprechershop.de/pdf/selenium/selenium_6tr5a.pdf",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "84",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.72",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.51",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.71"
+        },
+        "qes": {
+          "value": "2.58"
+        },
+        "qts": {
+          "value": "1.9"
+        },
+        "sd": {
+          "value": "137",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "13.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "3.4",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax is the peak excursion with 10 % distortion. The stated Vas (5.79 l) does not fit Fs, Mms and Sd, which give about 6.9 l, and is left out."
+    },
     {
       "id": "dealer",
       "kind": "dealer",

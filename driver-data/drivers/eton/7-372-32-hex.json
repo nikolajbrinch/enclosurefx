@@ -11,10 +11,67 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "datasheet",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
+    {
+      "id": "transcription",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hifitest.de/test/ausstattungsliste/lautsprecherchassis-tiefmitteltoener/eton-7-37232-hex-13901",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "42",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.9",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.62",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.43"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.42"
+        },
+        "vas": {
+          "value": "27.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "137",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.25",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "13.34",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.39",
+          "unit": "Tm"
+        }
+      },
+      "note": "Xmax here is (winding height 18.5 mm - gap 8 mm) / 2. An older Eton sheet states Fs 32 Hz, Qts 0.27 and Vas 44 l."
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -71,6 +128,5 @@
       "note": "The stated Bl does not follow from Fs, Mms, Re and Qes, which give about 8.7 Tm."
     }
   ],
-  "rejected": [],
-  "note": "Eton has published two sets. A later sheet gives Fs 42 Hz, Qts 0.42 and Vas 27.5 l for the same driver. The stated Qes does not fit its own Bl, Re and Mms."
+  "rejected": []
 }

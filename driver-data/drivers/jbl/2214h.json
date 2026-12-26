@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
   "default": "datasheet",
   "datasets": [
     {
@@ -60,14 +62,10 @@
         "mms": {
           "value": "90",
           "unit": "g"
-        },
-        "bl": {
-          "value": "16",
-          "unit": "Tm"
         }
-      }
+      },
+      "note": "The stated Bl (16 Tm) does not fit Fs, Mms, Re and Qes, which give about 17 Tm. It is left out."
     }
   ],
-  "rejected": [],
-  "note": "The stated Qes does not fit its own Bl, Re and Mms."
+  "rejected": []
 }
