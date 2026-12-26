@@ -67,11 +67,19 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873 og HDS-P835022.
   https://manualzz.com/doc/68929436/electro-voice-evm-15b-engineering-data og
   https://manualzz.com/doc/22851167/electro-voice-evm-18b-pro-line-data-sheet (jeg kan kun se dele af teksten)
 
-### Dayton Audio: 1 datablad hos producenten
+### Aurum Cantus AC200/50C2C: 1 datablad (nemt)
 
-**Hvorfor:** siden afviser automatisk hentning. Kopiér tabellen med Thiele-Small-værdier.
+**Hvorfor:** databladet åbner, men er et scannet billede uden tekst. Jeg mangler Sd og Mms fra bladet; resten kan bekræftes samtidig.
 
-- https://daytonaudio.com/product/1415/es180tia-8-7-esoteric-series-woofer-8-ohm (ES180TiA-8)
+- https://www.parts-express.com/pedocs/specs/296-452-aurum-cantus-ac20050c2c-specifications.pdf
+
+### Selenium på Scribd: 2 dokumenter
+
+**Hvorfor:** Scribd viser mig kun forsiden. Dokumenterne ser ud til at have tabeller for de ældre Selenium-modeller, som jeg mangler
+(blandt andet MB, SW, TR og MR). Tag skærmbilleder af de sider, der har Thiele-Small-værdier.
+
+- https://pt.scribd.com/document/132378655 (Selenium BASS Man)
+- https://www.scribd.com/document/523726079 (JBL Selenium-katalog)
 
 ### Rockford Fosgate PCH: 4 drivere i 2 datablade
 
@@ -152,7 +160,7 @@ Notér "XMAX" fra tabellen, hvis du har adgang til bladet.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 852 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 849 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -400,7 +408,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (47)
+### Xmax mangler (46)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -422,7 +430,6 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | gorlich | 1 | tt-130-g |
 | grs | 1 | 6as-4 |
 | jbl | 1 | gto960c |
-| omnes-audio | 1 | bb3-01 |
 | peerless | 1 | 250-wf-33-102-ppb-8-ohm |
 | sica | 1 | lp-208-38-1100-er-8w |
 | stereo-integrity | 1 | hst-18-d1 |
@@ -430,7 +437,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | tectonic-elements | 1 | tebm28c10-4a |
 | wavecor | 1 | wf165tu01 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (193)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (192)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -464,7 +471,6 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | blaupunkt | 1 | tsw1200 |
 | cerwin-vega | 1 | stroker-18d |
 | ciare | 1 | cw454 |
-| dayton-audio | 1 | es180tia-8 |
 | eton | 1 | 4-300-25-hex |
 | image-dynamics | 1 | idq15-d4-v-2 |
 | jl-audio | 1 | 12w5-d4 |
@@ -475,7 +481,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | precision-devices | 1 | pd-808 |
 | selenium | 1 | 10sw2 |
 
-### Kilden passer ikke (22)
+### Kilden passer ikke (21)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
@@ -494,7 +500,6 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | mckenzie | 1 | c12-85-gp |
 | misco | 1 | 6-5-xbl2 |
 | morel | 1 | mw-114-s |
-| p-audio | 1 | sd18-1700el |
 | phl | 1 | 1240 |
 | tectonic-elements | 1 | tebm46c20n-4b |
 | vifa | 1 | tg9fd10-08 |
