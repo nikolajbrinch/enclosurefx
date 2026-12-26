@@ -1,0 +1,80 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Celestion",
+  "model": "FTR12-4080HDX",
+  "aliases": [
+    "FTR12-4080"
+  ],
+  "nominalImpedance": {
+    "value": "8",
+    "unit": "ohm"
+  },
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
+  "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://celestion.com/product/ftr12-4080hdx/",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "61.00",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.00",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.99",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.258"
+        },
+        "qes": {
+          "value": "0.479"
+        },
+        "qts": {
+          "value": "0.395"
+        },
+        "vas": {
+          "value": "21.49",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "530.93",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "8",
+          "unit": "mm"
+        },
+        "cms": {
+          "value": "0.05",
+          "unit": "mm/N"
+        },
+        "mms": {
+          "value": "126.30",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "24.63",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
