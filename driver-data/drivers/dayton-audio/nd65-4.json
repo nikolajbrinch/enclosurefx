@@ -17,8 +17,10 @@
       "retrieved": "2026-12-25"
     }
   ],
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -28,8 +30,8 @@
         "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://www.daytonaudio.com/images/resources/290-204-dayton-audio-nd65-4-specifications.pdf",
-        "retrieved": "2026-12-25"
+        "url": "https://www.parts-express.com/pedocs/specs/290-204-dayton-audio-nd65-4-specifications.pdf",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
@@ -53,10 +55,6 @@
         "qts": {
           "value": "0.61"
         },
-        "vas": {
-          "value": "0.53",
-          "unit": "l"
-        },
         "sd": {
           "value": "15.6",
           "unit": "cm2"
@@ -64,8 +62,21 @@
         "mms": {
           "value": "2.5",
           "unit": "g"
+        },
+        "xmax": {
+          "value": "3.5",
+          "unit": "mm"
+        },
+        "cms": {
+          "value": "1.26",
+          "unit": "mm/N"
+        },
+        "bl": {
+          "value": "2.68",
+          "unit": "Tm"
         }
-      }
+      },
+      "note": "The published Vas (0.53 l) does not fit the published Fs, Mms and Sd, which give about 0.44 l. It is left out."
     }
   ],
   "rejected": []

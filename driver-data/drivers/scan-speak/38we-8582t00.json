@@ -9,10 +9,67 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.soundimports.eu/en/scan-speak-38we-8582t00.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "26",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.80",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.78"
+        },
+        "qes": {
+          "value": "0.26"
+        },
+        "qts": {
+          "value": "0.24"
+        },
+        "vas": {
+          "value": "423",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "825",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "10.2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "85.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18.7",
+          "unit": "Tm"
+        }
+      },
+      "note": "The page also states Cms 3.78 mm/N, which is the Qms value repeated by mistake. It is left out."
+    },
     {
       "id": "dealer",
       "kind": "dealer",

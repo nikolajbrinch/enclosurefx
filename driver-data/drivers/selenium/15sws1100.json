@@ -9,10 +9,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://jblpro.com/pt-BR/site_elements/15sws1100-spec-sheet",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "le": {
+          "value": "7.0",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "13.2"
+        },
+        "qes": {
+          "value": "0.42"
+        },
+        "qts": {
+          "value": "0.41"
+        },
+        "vas": {
+          "value": "140",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "814",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "9.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "120.1",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "19.46",
+          "unit": "Tm"
+        }
+      },
+      "note": "Re could not be read from the sheet. It follows from Qes, Fs, Mms and Bl."
+    },
     {
       "id": "dealer",
       "kind": "dealer",

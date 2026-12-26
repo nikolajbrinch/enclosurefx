@@ -12,10 +12,66 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://speakersandamps.com/products/eminence-sigma-pro-18-4-4ohm-18-woofer-free-shipping-authorized-distributor",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "32",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.35",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.85",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "14.79"
+        },
+        "qes": {
+          "value": "0.3"
+        },
+        "qts": {
+          "value": "0.29"
+        },
+        "vas": {
+          "value": "360.84",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "1140",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "121",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "16.54",
+          "unit": "Tm"
+        }
+      }
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -60,164 +116,6 @@
           "value": "16.54",
           "unit": "Tm"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Eminence",
-          "model": "SIGMA_PRO_18_4"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "32",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "14.79"
-        },
-        "qes": {
-          "value": "0.3"
-        },
-        "qts": {
-          "value": "0.29"
-        },
-        "vas": {
-          "value": "360.84",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.35",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.85",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "16.54",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "121",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.2",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.68",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "1140",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "7",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "700",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Status": "Active",
-        "Size [in]": "18",
-        "USPL [dB]": "101.7",
-        "BL²/Re": "81.66",
-        "Updated": "2016-02-28/Datasheet Import"
-      }
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Eminence Sigma Pro 18-4.wdr",
-        "sidecar": "sources/matt/Eminence Sigma Pro 18-4_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "qms": {
-          "value": "14.79"
-        },
-        "re": {
-          "value": "3.35",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00085",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "16.54",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.121",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0002",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.114",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.007",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "700",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20161122",
-        "DateModified": "20161122",
-        "Znom": "6",
-        "SPL": "98.2090376301245",
-        "Vd": "0.000798",
-        "no": "0.0403140766537198",
-        "Dd": "0.380984655989987",
-        "EBP": "107.41401857545",
-        "numVC": "1",
-        "SPLmax": "123.660018030267",
-        "SPLmaxLF": "98.6045384070206",
-        "USPL": "101.994318270242",
-        "gamma": "136.694214876033",
-        "Rme": "81.6631641791045",
-        "Mpow": "9.03676735227285",
-        "Gloss": "0.03390299",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
       }
     }
   ],

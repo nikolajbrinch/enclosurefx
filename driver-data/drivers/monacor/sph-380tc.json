@@ -9,10 +9,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "manufacturer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.nonsolospeakers.com/15-18-38cm-46cm/12365-monacor-sph-380tc-subwoofer-2-x-250-w-2-x-4-.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.2",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "4.4",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "2.81"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "qts": {
+          "value": "0.28"
+        },
+        "vas": {
+          "value": "275",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "845",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "11.1",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "199.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "25",
+          "unit": "Tm"
+        }
+      },
+      "note": "Both voice coils in series."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -62,82 +119,8 @@
           "unit": "Tm"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Monacor",
-          "model": "SPH-380TC"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "21.5",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.81"
-        },
-        "qes": {
-          "value": "0.31"
-        },
-        "qts": {
-          "value": "0.28"
-        },
-        "vas": {
-          "value": "275",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.6",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "17.68",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "199.3",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.275",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "9.579",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "845",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "11",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "400",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "12",
-        "Z10k [ohm]": "42",
-        "USPL [dB]": "94.9",
-        "BL²/Re": "86.83",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Re 3.6 against 7.2, Bl 17.68 against 25."
     }
   ],
   "rejected": [],
-  "note": "Dual voice coil, 2 x 4 ohm. The manufacturer states both coils in series (Re 7.2 ohm, Bl 25 Tm). Sd and Xmax could not be read from its document."
+  "note": "Dual voice coil, 2 x 4 ohm."
 }

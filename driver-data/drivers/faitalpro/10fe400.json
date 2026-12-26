@@ -9,10 +9,54 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "manufacturer",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer-2",
   "datasets": [
+    {
+      "id": "manufacturer-2",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://faitalpro.com/en/products/LF_Loudspeakers/product_details/datasheet.php?id=401040103",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "60",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "5.2"
+        },
+        "qes": {
+          "value": "0.52"
+        },
+        "qts": {
+          "value": "0.47"
+        },
+        "vas": {
+          "value": "35.3",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "362",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5.42",
+          "unit": "mm"
+        }
+      }
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

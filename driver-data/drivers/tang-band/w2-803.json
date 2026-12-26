@@ -9,10 +9,63 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.opentip.com/Tang-Band-W2-803SM-2-Extended-Range-Speaker-Driver-p-2348351.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "160",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.04",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.56"
+        },
+        "qes": {
+          "value": "0.46"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "0.23",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "13",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "1",
+          "unit": "mm"
+        },
+        "bl": {
+          "value": "2.69",
+          "unit": "Tm"
+        }
+      },
+      "note": "Listed as W2-803SM. Vas is stated as 0.008 cubic feet and is converted to litres here."
+    },
     {
       "id": "dealer",
       "kind": "dealer",

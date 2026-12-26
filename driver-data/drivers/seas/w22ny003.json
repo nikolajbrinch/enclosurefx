@@ -11,10 +11,64 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.audiohobby.eu/en/woofers/18383-woofer-seas-excel-e0097-08-w22ny003-1pcs.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "21",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.4",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.13",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.66"
+        },
+        "qes": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "164",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "220",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "7",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "23.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "8.0",
+          "unit": "Tm"
+        }
+      },
+      "note": "The linear coil travel is stated as 14 mm peak to peak and is halved here."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
