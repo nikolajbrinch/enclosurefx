@@ -6,10 +6,63 @@
   "model": "WP171",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/listen/seas.htm",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.27"
+        },
+        "vas": {
+          "value": "42",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "130",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "9.5",
+          "unit": "g"
+        }
+      },
+      "note": "The stated Bl does not fit the other values and is left out."
+    },
     {
       "id": "transcription",
       "kind": "transcription",
@@ -34,79 +87,6 @@
         }
       },
       "note": "From a table of loudspeaker parameters collected on selfmadehifi.de. Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Seas",
-          "model": "WP171"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "40",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1"
-        },
-        "qes": {
-          "value": "0.36"
-        },
-        "qts": {
-          "value": "0.26"
-        },
-        "vas": {
-          "value": "42",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.7",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "5.96",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "8.9",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.775",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.242",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "130",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "90",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "9",
-        "Z10k [ohm]": "20",
-        "USPL [dB]": "92.2",
-        "BL²/Re": "6.23",
-        "Updated": "2017-07-01/Data import"
-      }
     }
   ],
   "rejected": []

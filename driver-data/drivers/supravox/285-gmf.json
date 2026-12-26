@@ -9,10 +9,67 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "datasheet",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.haut-parleurs.fr/boutique/supravox/haut-parleur-supravox-285-gmf.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "47.8",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.02",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "8.86"
+        },
+        "qes": {
+          "value": "0.345"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "157",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "442.6",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3.4",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "19.7",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.55",
+          "unit": "Tm"
+        }
+      },
+      "note": "Values of the current version, which has had a new basket since 2022. The data set beside this one is the older 285 GMF Classic."
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -61,6 +118,5 @@
       "note": "The sheet states a linear excursion of 8 mm."
     }
   ],
-  "rejected": [],
-  "note": "The current version has Fs 47.8 Hz, Qts 0.33 and Vas 157 l. The stated Qes and Vas do not fit its own Mms and Bl."
+  "rejected": []
 }

@@ -9,8 +9,10 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
   "default": "manufacturer",
   "datasets": [
     {
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://adireaudio.com/product/tumult-15/",
-        "retrieved": "2026-12-25"
+        "retrieved": "2026-12-26"
       },
       "voiceCoils": {
         "count": 2,
@@ -45,9 +47,25 @@
         "vas": {
           "value": "133.93",
           "unit": "l"
+        },
+        "sd": {
+          "value": "791.73",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "368.25",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.67",
+          "unit": "Tm"
+        },
+        "xmax": {
+          "value": "34",
+          "unit": "mm"
         }
       },
-      "note": "Only the values listed here were read from the page."
+      "note": "Values of the D2 version with the coils in series. The page states one Cms (0.21 mm/N) for both versions. It does not fit and is left out."
     }
   ],
   "rejected": []

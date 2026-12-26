@@ -11,10 +11,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "transcription",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription-2",
   "datasets": [
+    {
+      "id": "transcription-2",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://forum.speakerplans.com/x1-data-and-graphs-with-diferent-drivers_topic9161_page11.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "40.1",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "5.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.3",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "7.61"
+        },
+        "qes": {
+          "value": "0.45"
+        },
+        "qts": {
+          "value": "0.43"
+        },
+        "vas": {
+          "value": "208.3",
+          "unit": "l"
+        },
+        "xmax": {
+          "value": "6.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "184.9",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "23.8",
+          "unit": "Tm"
+        }
+      },
+      "note": "Copied from an older data sheet of the dealer Thomann."
+    },
     {
       "id": "transcription",
       "kind": "transcription",

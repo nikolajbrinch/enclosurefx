@@ -9,9 +9,11 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
     {
       "id": "transcription",
@@ -21,7 +23,7 @@
         "variant": null,
         "version": null,
         "url": "https://www.audioheritage.org/vbulletin/printthread.php?t=35892&pp=15&page=1",
-        "retrieved": "2026-12-23"
+        "retrieved": "2026-12-26"
       },
       "voiceCoils": {
         "count": 2,
@@ -49,93 +51,21 @@
         "xmax": {
           "value": "36",
           "unit": "mm"
-        }
-      },
-      "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "matt",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Stereo Integrity HS24-D2.wdr",
-        "sidecar": "sources/matt/Stereo Integrity HS24-D2_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "series"
-      },
-      "parameters": {
-        "qms": {
-          "value": "12.2"
         },
-        "re": {
-          "value": "3.7",
-          "unit": "ohm"
+        "vas": {
+          "value": "595",
+          "unit": "l"
         },
-        "le": {
-          "value": "0.00379",
-          "unit": "H"
+        "mms": {
+          "value": "671",
+          "unit": "g"
         },
         "bl": {
           "value": "23.6",
           "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.671",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "9.23E-5",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.2129",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.036",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "1500",
-          "unit": "W"
         }
       },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20150329",
-        "DateModified": "20150329",
-        "Znom": "6",
-        "SPL": "91.4116716198808",
-        "Vd": "0.0076644",
-        "no": "0.00842791440531285",
-        "Dd": "0.520646424240209",
-        "EBP": "35.7042482396029",
-        "numVC": "1",
-        "SPLmax": "120.172584210438",
-        "SPLmaxLF": "118.254043824118",
-        "USPL": "94.7653830896966",
-        "gamma": "35.1713859910581",
-        "Rme": "150.52972972973",
-        "Mpow": "12.2690557798769",
-        "Gloss": "0.0168710610123611",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      "note": "Re and Bl are for the coils in series."
     }
   ],
   "rejected": []

@@ -9,10 +9,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "transcription",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription-2",
   "datasets": [
+    {
+      "id": "transcription-2",
+      "kind": "transcription",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.diymobileaudio.com/threads/vifa-a16wg09-04-vs-silver-flute-w17rc-38-04.4188/",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37.5",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.53",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "1.524"
+        },
+        "qes": {
+          "value": "0.284"
+        },
+        "qts": {
+          "value": "0.239"
+        },
+        "vas": {
+          "value": "25.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "132",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "17.4",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "7.31",
+          "unit": "Tm"
+        }
+      },
+      "note": "Copied from the maker's list in a forum post. The post also states Cms 0.73 mm/N, which belongs to the other driver in the comparison and is left out."
+    },
     {
       "id": "transcription",
       "kind": "transcription",

@@ -6,86 +6,67 @@
   "model": "SM-115",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "transcription",
+      "kind": "transcription",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Beyma",
-          "model": "SM-115"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.elektroda.pl/rtvforum/topic891035.html",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
-          "value": "42",
+          "value": "35",
           "unit": "Hz"
         },
-        "qms": {
-          "value": "11.2"
-        },
-        "qes": {
-          "value": "0.41"
-        },
-        "qts": {
-          "value": "0.4"
-        },
-        "vas": {
-          "value": "185",
-          "unit": "l"
-        },
         "re": {
-          "value": "6.2",
+          "value": "6.4",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.9",
+          "value": "1.1",
           "unit": "mH"
         },
-        "bl": {
-          "value": "17.85",
-          "unit": "Tm"
+        "qms": {
+          "value": "7.02"
         },
-        "mms": {
-          "value": "80.37",
-          "unit": "g"
+        "qes": {
+          "value": "0.33"
         },
-        "cms": {
-          "value": "0.18",
-          "unit": "mm/N"
+        "qts": {
+          "value": "0.32"
         },
-        "rms": {
-          "value": "1.89",
-          "unit": "kg/s"
+        "vas": {
+          "value": "276",
+          "unit": "l"
         },
         "sd": {
-          "value": "860",
+          "value": "880",
           "unit": "cm2"
         },
         "xmax": {
           "value": "5.5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "250",
-          "unit": "W"
+        "mms": {
+          "value": "77",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "18",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "Size [in]": "15",
-        "USPL [dB]": "98.3",
-        "BL²/Re": "51.39"
-      }
+      "note": "Copied from the data sheet in a forum post."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

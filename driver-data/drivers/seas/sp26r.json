@@ -6,10 +6,49 @@
   "model": "SP26R",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer-2",
   "datasets": [
+    {
+      "id": "dealer-2",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/haut-parleur-passif-seas-sp26r-269-mm.html?___store=tlhp_en&___from_store=v2",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "31",
+          "unit": "Hz"
+        },
+        "qms": {
+          "value": "7.0"
+        },
+        "vas": {
+          "value": "98",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "342",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "40",
+          "unit": "g"
+        },
+        "rms": {
+          "value": "1.11",
+          "unit": "kg/s"
+        }
+      },
+      "note": "The source states no Qms. Qms here is calculated from the stated Fs, Mms and Rms."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -41,61 +80,6 @@
           "value": "42",
           "unit": "g"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Seas",
-          "model": "SP26R"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "22",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "15"
-        },
-        "vas": {
-          "value": "215",
-          "unit": "l"
-        },
-        "mms": {
-          "value": "42",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.25",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.386",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "350",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "12.5",
-          "unit": "mm"
-        }
-      },
-      "extra": {
-        "Type": "PR",
-        "Status": "Active",
-        "Size [in]": "10",
-        "Revision": "Jul 2007-1",
-        "Updated": "2016-02-27/Datasheet Import"
       }
     }
   ],

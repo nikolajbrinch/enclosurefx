@@ -11,61 +11,47 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "PHL",
-          "model": "B25-3000"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/listen/phl.htm",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
-          "value": "60",
+          "value": "55",
           "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.5"
-        },
-        "qes": {
-          "value": "0.29"
-        },
-        "qts": {
-          "value": "0.27"
-        },
-        "vas": {
-          "value": "35",
-          "unit": "l"
         },
         "re": {
           "value": "5.4",
           "unit": "ohm"
         },
-        "bl": {
-          "value": "15.83",
-          "unit": "Tm"
+        "le": {
+          "value": "0.96",
+          "unit": "mH"
         },
-        "mms": {
-          "value": "35.7",
-          "unit": "g"
+        "qms": {
+          "value": "4.2"
         },
-        "cms": {
-          "value": "0.197",
-          "unit": "mm/N"
+        "qes": {
+          "value": "0.27"
         },
-        "rms": {
-          "value": "2.989",
-          "unit": "kg/s"
+        "qts": {
+          "value": "0.25"
+        },
+        "vas": {
+          "value": "41",
+          "unit": "l"
         },
         "sd": {
           "value": "356",
@@ -75,20 +61,16 @@
           "value": "4",
           "unit": "mm"
         },
-        "pe": {
-          "value": "200",
-          "unit": "W"
+        "mms": {
+          "value": "36",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.9",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Z1k [ohm]": "7",
-        "Z10k [ohm]": "59",
-        "USPL [dB]": "97.9",
-        "BL²/Re": "46.41",
-        "Updated": "2017-07-01/Data import"
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

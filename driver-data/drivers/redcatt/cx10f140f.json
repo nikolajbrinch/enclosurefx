@@ -9,10 +9,59 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "manufacturer",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer-2",
   "datasets": [
+    {
+      "id": "manufacturer-2",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.redcatt.net/products/dr-10-020-8r-b2-c0001",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "le": {
+          "value": "0.490",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "5.03"
+        },
+        "qes": {
+          "value": "0.750"
+        },
+        "qts": {
+          "value": "0.650"
+        },
+        "vas": {
+          "value": "24.20",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "346.40",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "31.20",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.36",
+          "unit": "Tm"
+        }
+      },
+      "note": "Values of the woofer in this coaxial driver. The page states no Fs and no Re. They follow from Vas, Sd, Mms, Bl and Qes."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",

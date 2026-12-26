@@ -9,10 +9,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "manufacturer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.hificollective.co.uk/components/scanspeak-15m-4531k00-mid-range.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "35",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.17",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "4.80"
+        },
+        "qes": {
+          "value": "0.24"
+        },
+        "qts": {
+          "value": "0.23"
+        },
+        "vas": {
+          "value": "23.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "95",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "11",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6",
+          "unit": "Tm"
+        }
+      },
+      "note": "Older published values."
+    },
     {
       "id": "manufacturer",
       "kind": "datasheet",
@@ -49,90 +106,8 @@
         }
       },
       "note": "The product page does not state Qms, Qes or Xmax."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Scan-Speak",
-          "model": "15M/4531K00"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "42",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.8"
-        },
-        "qes": {
-          "value": "0.28"
-        },
-        "qts": {
-          "value": "0.27"
-        },
-        "vas": {
-          "value": "16",
-          "unit": "l"
-        },
-        "re": {
-          "value": "3.5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "1.34",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "6",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "11",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.3",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.6",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "95",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "50",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "M",
-        "Status": "Active",
-        "Size [in]": "5.25",
-        "Beta": "0",
-        "Leb [mH]": "0.061",
-        "Ke [sH]": "0.016",
-        "Rss [ohm]": "438",
-        "USPL [dB]": "91.9",
-        "BL²/Re": "10.29",
-        "Revision": "May 18, 2020",
-        "Updated": "2020-11-09/Kimmo Saunisto"
-      }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "Scan-Speak now publishes Fs 42 Hz, Qts 0.27 and Vas 16 l, but without a readable Qms. The older published set is the default because it is complete."
 }

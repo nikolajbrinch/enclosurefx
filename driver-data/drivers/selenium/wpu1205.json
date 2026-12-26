@@ -9,10 +9,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.slideshare.net/slideshow/tabela-de-alto-falantes-selenium/41235764",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "46",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.7",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "11.92"
+        },
+        "qes": {
+          "value": "0.34"
+        },
+        "qts": {
+          "value": "0.33"
+        },
+        "vas": {
+          "value": "57",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "495",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "73.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "20.3",
+          "unit": "Tm"
+        }
+      },
+      "note": "From the maker's wall chart of 8 ohm speakers, revision 9 October 2003."
+    },
     {
       "id": "transcription",
       "kind": "transcription",
@@ -33,99 +86,6 @@
         }
       },
       "note": "Only the values listed here were read from the page. The article quotes them as the factory values."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Selenium WPU1205.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "46",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "11.92"
-        },
-        "qes": {
-          "value": "0.34"
-        },
-        "qts": {
-          "value": "0.331"
-        },
-        "vas": {
-          "value": "0.057",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "6.7",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00132",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "20.38983",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.073",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.000164",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.76993",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0495",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0043",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "450",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040420",
-        "DateModified": "20040420",
-        "Znom": "8",
-        "SPL": "94.16",
-        "Vd": "0.00021",
-        "no": "0.01587",
-        "Dd": "0.250952501905004",
-        "EBP": "135.29",
-        "numVC": "1",
-        "SPLmax": "117.69",
-        "SPLmaxLF": "87.13",
-        "USPL": "94.94",
-        "gamma": "279.33155",
-        "Rme": "62.05151",
-        "Mpow": "7.87728",
-        "Gloss": "0.027301",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Thick": "0.014",
-        "Depth": "0.142",
-        "MagDepth": "0.046",
-        "Magnet": "0.208",
-        "Basket": "0.279",
-        "Outer": "0.311"
-      }
     }
   ],
   "rejected": []

@@ -6,10 +6,45 @@
   "model": "SP22R",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "manufacturer"
+  ],
+  "default": "manufacturer",
   "datasets": [
+    {
+      "id": "manufacturer",
+      "kind": "datasheet",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.seas.no/index.php?option=com_content&view=category&id=54&Itemid=242",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "qms": {
+          "value": "4.8"
+        },
+        "vas": {
+          "value": "122",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "230",
+          "unit": "cm2"
+        },
+        "mms": {
+          "value": "28.9",
+          "unit": "g"
+        },
+        "rms": {
+          "value": "0.876",
+          "unit": "kg/s"
+        }
+      },
+      "note": "The source states no Fs and no Qms. Fs follows from the stated Vas, Sd and Mms. Qms here is calculated from that Fs and the stated Mms and Rms."
+    },
     {
       "id": "dealer",
       "kind": "dealer",
@@ -41,61 +76,6 @@
           "value": "28",
           "unit": "g"
         }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Seas",
-          "model": "SP22R"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "22",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "15"
-        },
-        "vas": {
-          "value": "139",
-          "unit": "l"
-        },
-        "mms": {
-          "value": "28",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.87",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.258",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "230",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "10",
-          "unit": "mm"
-        }
-      },
-      "extra": {
-        "Type": "PR",
-        "Status": "Active",
-        "Size [in]": "8",
-        "Revision": "Jul 2007-1",
-        "Updated": "2016-02-27/Datasheet Import"
       }
     }
   ],

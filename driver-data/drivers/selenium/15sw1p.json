@@ -9,104 +9,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Selenium 15SW1P.wdr"
+        "url": "https://www.slideshare.net/slideshow/tabela-de-alto-falantes-selenium/41235764",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
-          "value": "36",
+          "value": "40",
           "unit": "Hz"
-        },
-        "qms": {
-          "value": "12.78"
-        },
-        "qes": {
-          "value": "0.34"
-        },
-        "qts": {
-          "value": "0.331"
-        },
-        "vas": {
-          "value": "0.155",
-          "unit": "m3"
         },
         "re": {
           "value": "5.5",
           "unit": "ohm"
         },
-        "le": {
-          "value": "0.00218",
-          "unit": "H"
+        "qms": {
+          "value": "12.34"
         },
-        "bl": {
-          "value": "20.82457",
-          "unit": "Tm"
+        "qes": {
+          "value": "0.36"
         },
-        "mms": {
-          "value": "0.1185",
-          "unit": "kg"
+        "qts": {
+          "value": "0.35"
         },
-        "cms": {
-          "value": "0.0001649",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "2.09767",
-          "unit": "kg/s"
+        "vas": {
+          "value": "120",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.0814",
-          "unit": "m2"
+          "value": "814",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.0093",
-          "unit": "m"
+          "value": "9.3",
+          "unit": "mm"
         },
-        "pe": {
-          "value": "800",
-          "unit": "W"
+        "mms": {
+          "value": "121.0",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "21.5",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "DateAdded": "20040422",
-        "DateModified": "20040422",
-        "Znom": "8",
-        "SPL": "95.31",
-        "Vd": "0.00076",
-        "no": "0.020685",
-        "Dd": "0.321818643637287",
-        "EBP": "105.88",
-        "numVC": "1",
-        "SPLmax": "121.34",
-        "SPLmaxLF": "98.15",
-        "USPL": "96.94",
-        "gamma": "175.70744",
-        "Rme": "78.84774",
-        "Mpow": "8.87963",
-        "Gloss": "0.02061",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Thick": "0.014",
-        "Depth": "0.185",
-        "MagDepth": "0.065",
-        "Magnet": "0.22",
-        "Basket": "0.354",
-        "Outer": "0.388"
-      }
+      "note": "From the maker's wall chart of 8 ohm speakers, revision 9 October 2003."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

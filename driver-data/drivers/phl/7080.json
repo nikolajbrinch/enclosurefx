@@ -11,28 +11,34 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "PHL",
-          "model": "B46-7080"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/listen/phl.htm",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
           "value": "33",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "5.6",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.72",
+          "unit": "mH"
         },
         "qms": {
           "value": "4"
@@ -47,26 +53,6 @@
           "value": "315",
           "unit": "l"
         },
-        "re": {
-          "value": "5.6",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "22.75",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "169.4",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.137",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "8.782",
-          "unit": "kg/s"
-        },
         "sd": {
           "value": "1280",
           "unit": "cm2"
@@ -75,20 +61,16 @@
           "value": "8",
           "unit": "mm"
         },
-        "pe": {
-          "value": "750",
-          "unit": "W"
+        "mms": {
+          "value": "170",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "22.7",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Z1k [ohm]": "11.6",
-        "Z10k [ohm]": "80",
-        "USPL [dB]": "98.3",
-        "BL²/Re": "92.42",
-        "Updated": "2017-07-01/Data import"
       }
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

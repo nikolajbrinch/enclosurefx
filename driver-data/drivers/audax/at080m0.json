@@ -9,19 +9,21 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "database",
-      "kind": "database",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://www.subaudio.org/audaxstandards.html",
-        "retrieved": "2026-12-23"
+        "url": "https://elektronikjk.pl/elektroakustyka/glosniki/glosniki/AT080M0.pdf",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
@@ -36,10 +38,6 @@
           "value": "0.26",
           "unit": "mH"
         },
-        "xmax": {
-          "value": "1.5",
-          "unit": "mm"
-        },
         "qms": {
           "value": "2.28"
         },
@@ -50,70 +48,8 @@
           "value": "0.69"
         },
         "vas": {
-          "value": "1.80",
-          "unit": "l"
-        },
-        "bl": {
-          "value": "2.85",
-          "unit": "Tm"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Audax",
-          "model": "AT080M0"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "80.6",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.23"
-        },
-        "qes": {
-          "value": "0.97"
-        },
-        "qts": {
-          "value": "0.68"
-        },
-        "vas": {
           "value": "1.8",
           "unit": "l"
-        },
-        "re": {
-          "value": "6.1",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.26",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "2.85",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "2.55",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.5",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.58",
-          "unit": "kg/s"
         },
         "sd": {
           "value": "29",
@@ -123,16 +59,14 @@
           "value": "1.5",
           "unit": "mm"
         },
-        "pe": {
-          "value": "20",
-          "unit": "W"
+        "mms": {
+          "value": "2.55",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "2.85",
+          "unit": "Tm"
         }
-      },
-      "extra": {
-        "Type": "M",
-        "Size [in]": "3",
-        "USPL [dB]": "83.1",
-        "BL²/Re": "1.33"
       }
     }
   ],

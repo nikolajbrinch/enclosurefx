@@ -9,10 +9,63 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet-2",
   "datasets": [
+    {
+      "id": "datasheet-2",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.slideshare.net/slideshow/tabela-de-alto-falantes-selenium/41235764",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "75",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "10.26"
+        },
+        "qes": {
+          "value": "0.35"
+        },
+        "qts": {
+          "value": "0.34"
+        },
+        "vas": {
+          "value": "27",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "363",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2.0",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "30.5",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "15.9",
+          "unit": "Tm"
+        }
+      },
+      "note": "From the maker's wall chart of 8 ohm speakers, revision 9 October 2003."
+    },
     {
       "id": "datasheet",
       "kind": "datasheet-copy",
@@ -37,100 +90,6 @@
         }
       },
       "note": "Only the values listed here were read from the sheet."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Selenium 10MB1P.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "75",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "10.26"
-        },
-        "qes": {
-          "value": "0.35"
-        },
-        "qts": {
-          "value": "0.338"
-        },
-        "vas": {
-          "value": "0.027",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "6.1",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00083",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "16.00117",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0312",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0001444",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.43184",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.0363",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.002",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "300",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "Pro midbass",
-        "DateAdded": "20040420",
-        "DateModified": "20040420",
-        "Znom": "8",
-        "SPL": "97.16",
-        "Vd": "0.0001",
-        "no": "0.03165",
-        "Dd": "0.21488442976886",
-        "EBP": "214.29",
-        "numVC": "1",
-        "SPLmax": "118.93",
-        "SPLmaxLF": "77.78",
-        "USPL": "98.34",
-        "gamma": "513.2762",
-        "Rme": "41.97336",
-        "Mpow": "6.47869",
-        "Gloss": "0.02208",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Thick": "0.01",
-        "Depth": "0.106",
-        "MagDepth": "0.035",
-        "Magnet": "0.208",
-        "Basket": "0.227",
-        "Outer": "0.26"
-      }
     }
   ],
   "rejected": []

@@ -6,28 +6,34 @@
   "model": "WT171",
   "aliases": [],
   "nominalImpedance": null,
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Seas",
-          "model": "WT171"
-        }
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "http://lsv-achenbach.de/listen/seas.htm",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
           "value": "42",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "5.7",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "1.1",
+          "unit": "mH"
         },
         "qms": {
           "value": "1.3"
@@ -36,31 +42,11 @@
           "value": "0.38"
         },
         "qts": {
-          "value": "0.29"
+          "value": "0.3"
         },
         "vas": {
           "value": "36",
           "unit": "l"
-        },
-        "re": {
-          "value": "5.7",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "6.11",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "9.4",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.521",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.916",
-          "unit": "kg/s"
         },
         "sd": {
           "value": "130",
@@ -70,20 +56,13 @@
           "value": "3",
           "unit": "mm"
         },
-        "pe": {
-          "value": "90",
-          "unit": "W"
+        "mms": {
+          "value": "9.5",
+          "unit": "g"
         }
       },
-      "extra": {
-        "Z1k [ohm]": "9",
-        "Z10k [ohm]": "20",
-        "USPL [dB]": "91.9",
-        "BL²/Re": "6.55",
-        "Updated": "2017-07-01/Data import"
-      }
+      "note": "The stated Bl does not fit the other values and is left out."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }
