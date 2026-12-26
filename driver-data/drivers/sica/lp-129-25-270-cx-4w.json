@@ -4,15 +4,67 @@
   "type": "driver",
   "manufacturer": "Sica",
   "model": "LP 129.25/270 Cx 4W",
-  "aliases": [],
+  "aliases": [
+    "5 C 1 CS 4"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
+    {
+      "id": "dealer",
+      "kind": "dealer",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://en.toutlehautparleur.com/speaker-sica-5c1cs-4-ohm-5-inch.html",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "86",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3",
+          "unit": "ohm"
+        },
+        "qes": {
+          "value": "0.427"
+        },
+        "qts": {
+          "value": "0.4"
+        },
+        "vas": {
+          "value": "4.8",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "78.5",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "2",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "6.3",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "4.888",
+          "unit": "Tm"
+        }
+      },
+      "note": "The dealer lists it under the later Sica name 5 C 1 CS. The driver is identified by its values. The page states only Qts. Qes here is calculated from the stated Fs, Mms, Re and Bl."
+    },
     {
       "id": "transcription",
       "kind": "transcription",
@@ -41,94 +93,6 @@
         }
       },
       "note": "From a list of drivers shared on the Parts Express forum. The list gives only these values."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "cp1252",
-        "file": "sources/winisd/Sica LP 129.25_270 Cx 4W.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "86",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "5.917"
-        },
-        "qes": {
-          "value": "0.429"
-        },
-        "qts": {
-          "value": "0.4"
-        },
-        "vas": {
-          "value": "0.0048",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "4.88",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0063",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00055",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "0.56864",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.00785",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.002",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "35",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "Coaxial Car Unit¤Ref. # Z002320",
-        "DateAdded": "20040420",
-        "DateModified": "20040420",
-        "Znom": "4",
-        "SPL": "90.56",
-        "Vd": "2E-5",
-        "no": "0.006924",
-        "Dd": "0.1000762001524",
-        "EBP": "200.54",
-        "numVC": "1",
-        "SPLmax": "103",
-        "SPLmaxLF": "64.48",
-        "USPL": "94.82",
-        "gamma": "774.60317",
-        "Rme": "7.93813",
-        "Mpow": "2.81747",
-        "Gloss": "0.016793",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Depth": "0.0501",
-        "MagDepth": "0.0208",
-        "Magnet": "0.086",
-        "Outer": "0.129"
-      }
     }
   ],
   "rejected": []

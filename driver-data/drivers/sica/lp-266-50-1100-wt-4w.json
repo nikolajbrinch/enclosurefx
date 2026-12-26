@@ -4,29 +4,41 @@
   "type": "driver",
   "manufacturer": "Sica",
   "model": "LP 266.50/1100 WT 4W",
-  "aliases": [],
+  "aliases": [
+    "10 E 2 CS 4"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "cp1252",
-        "file": "sources/winisd/Sica LP 266.50_1100 WT 4W.wdr"
+        "url": "https://en.toutlehautparleur.com/speaker-sica-10e2cs-4-ohm-10-inch.html",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
           "value": "60",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.02",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.62",
+          "unit": "mH"
         },
         "qms": {
           "value": "8.02"
@@ -35,71 +47,31 @@
           "value": "0.3"
         },
         "qts": {
-          "value": "0.289"
+          "value": "0.29"
         },
         "vas": {
-          "value": "0.0393",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.02",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00062",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "10.24499",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0277",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0002544",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.30006",
-          "unit": "kg/s"
+          "value": "39.3",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.033",
-          "unit": "m2"
+          "value": "330",
+          "unit": "cm2"
         },
-        "pe": {
-          "value": "110",
-          "unit": "W"
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "27",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "10.14",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "Professional-Audio Woofer¤Ref. # Z006840",
-        "DateAdded": "20040420",
-        "DateModified": "20040420",
-        "Znom": "4",
-        "SPL": "96.55",
-        "no": "0.027518",
-        "Dd": "0.20497840995682",
-        "EBP": "200",
-        "numVC": "1",
-        "SPLmax": "113.96",
-        "USPL": "100.79",
-        "gamma": "370.42913",
-        "Rme": "34.75493",
-        "Mpow": "5.89533",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Depth": "0.1022",
-        "MagDepth": "0.035",
-        "Magnet": "0.134",
-        "Basket": "0.235",
-        "Outer": "0.266"
-      }
+      "note": "The dealer lists it under the later Sica name 10 E 2 CS. The driver is identified by its values."
     }
   ],
-  "rejected": [],
-  "note": "The model name is from an older Sica range that is not in the 2023 catalogue. No data sheet was found."
+  "rejected": []
 }

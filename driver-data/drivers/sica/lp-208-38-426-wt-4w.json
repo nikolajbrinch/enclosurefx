@@ -4,29 +4,41 @@
   "type": "driver",
   "manufacturer": "Sica",
   "model": "LP 208.38/426 WT 4W",
-  "aliases": [],
+  "aliases": [
+    "8 E 1,5 CS 4"
+  ],
   "nominalImpedance": {
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "winisd",
-      "kind": "database",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
-        "format": "wdr",
-        "variant": "plain",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "cp1252",
-        "file": "sources/winisd/Sica LP 208.38_426 WT 4W.wdr"
+        "url": "https://en.toutlehautparleur.com/speaker-sica-8e1-5cs-4-ohm-8-inch.html",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
           "value": "83",
           "unit": "Hz"
+        },
+        "re": {
+          "value": "3.5",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.44",
+          "unit": "mH"
         },
         "qms": {
           "value": "2.72"
@@ -35,74 +47,31 @@
           "value": "0.61"
         },
         "qts": {
-          "value": "0.498"
+          "value": "0.5"
         },
         "vas": {
-          "value": "0.0159",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "3.5",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00044",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "6.69832",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.015",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.0002452",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "2.87491",
-          "unit": "kg/s"
+          "value": "15.9",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.02138",
-          "unit": "m2"
+          "value": "213.8",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.0015",
-          "unit": "m"
+          "value": "1.5",
+          "unit": "mm"
         },
-        "pe": {
-          "value": "70",
-          "unit": "W"
+        "mms": {
+          "value": "15",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "6.88",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "Professional-Audio Woofer¤Ref. # Z004640",
-        "DateAdded": "20040420",
-        "DateModified": "20040420",
-        "Znom": "4",
-        "SPL": "93.77",
-        "Vd": "3E-5",
-        "no": "0.014494",
-        "Dd": "0.16510033020066",
-        "EBP": "136.07",
-        "numVC": "1",
-        "SPLmax": "109.22",
-        "SPLmaxLF": "70.69",
-        "USPL": "97.36",
-        "gamma": "446.71464",
-        "Rme": "12.81929",
-        "Mpow": "3.5804",
-        "Gloss": "0.024039",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Outer": "0.208"
-      }
+      "note": "The dealer lists it under the later Sica name 8 E 1,5 CS. The driver is identified by its values."
     }
   ],
-  "rejected": [],
-  "note": "The model name is from an older Sica range that is not in the 2023 catalogue. No data sheet was found."
+  "rejected": []
 }
