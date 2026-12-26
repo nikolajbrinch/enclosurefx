@@ -27,7 +27,7 @@ and database schema 1.1. Continue from there. Check the code before you rely on 
 `driver-data/` is on the branch `data/driver-data` and is not in `feature/driver-data-integration`. Agree with the owner how
 the generator gets it. Until then, use `--master-data` with a checkout of that branch.
 
-The data has 4,808 files: 3,917 `verified`, 882 `unverified`, 0 `unreviewed` and 9 `conflict`. Numbers in this document are
+The data has 4,803 files: 3,917 `verified`, 877 `unverified`, 0 `unreviewed` and 9 `conflict`. Numbers in this document are
 from 2026-12-26, and the data still grows. Do not hard-code them.
 
 ## Step 1: strict reading
@@ -59,12 +59,12 @@ Add a test that reads the whole `driver-data/`.
 
 ## Step 2: same driver in several files
 
-`driver-data/same-driver.json` lists files that describe the same driver: 43 groups with 96 files. `MasterCatalogReader` does not
+`driver-data/same-driver.json` lists files that describe the same driver: 38 groups with 86 files. `MasterCatalogReader` does not
 read it yet. Join the groups when the data is read, as one separate stage between reading and mapping:
 
 - `primary` gives name, impedance, status, default dataset and driver id.
 - `model` and `aliases` of the files in `same` become aliases. Search must find the driver by all of them.
-- All datasets and product codes are kept. In 36 of the 43 groups the files use the same dataset ids, and `DriverCatalogData`
+- All datasets and product codes are kept. In 33 of the 38 groups the files use the same dataset ids, and `DriverCatalogData`
   rejects duplicate ids, so an id must include the file it comes from.
 - An unknown path, a file in more than one group, or a `primary` without a default dataset must stop the import.
 - Do not find duplicates automatically. Different models can have equal values, for example JBL 2226G, 2226H and 2226J.

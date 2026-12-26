@@ -1,6 +1,6 @@
 # Ubekræftede drivere, delt efter sværhed
 
-Midlertidig arbejdsliste. 882 drivere er ubekræftede. Den lette gruppe tages først. Opdelingen er et skøn ud fra mærke, alder og
+Midlertidig arbejdsliste. 877 drivere er ubekræftede. Den lette gruppe tages først. Opdelingen er et skøn ud fra mærke, alder og
 hvad der hidtil er fundet, så en driver kan skifte gruppe. Ting, der skal slås op i en browser, står i `manglende-opslag.md`.
 
 ## Burde være lettere (316)
@@ -156,7 +156,7 @@ Ophørte mærker, gamle serier og bilsubwoofere, hvor der som regel kun er datab
 | sinuslive | 1 | sw250d-reihe |
 | usher | 1 | 8133 |
 
-## Skal ikke slås op (31)
+## Skal ikke slås op (26)
 
 Navne, der ikke peger på en bestemt model, eller poster, som sandsynligvis er en anden driver i basen under et andet navn. Her mangler en
 beslutning, ikke en kilde.
@@ -164,7 +164,6 @@ beslutning, ikke en kilde.
 | Mappe | Antal | Filer |
 |---|---|---|
 | eminence | 7 | 2510-8, 2512-8, 2515-8, alpha-6a-dats, alpha-6c-dats, alpha-6c, beefy |
-| dynavox | 5 | fe87, fr88, fr88ex, fw146, fw168 |
 | mcm | 4 | 500-watt, 800w, pro-350w, pro |
 | arc-audio | 3 | 12-2-ohm, 12-8-ohm, 12 |
 | soundlevel | 3 | qs-216-by-rew, qs-216-by-speakerbench-com, qs-216-by-vcad |
