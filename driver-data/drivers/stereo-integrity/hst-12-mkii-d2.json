@@ -9,91 +9,63 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
     {
-      "id": "matt",
-      "kind": "database",
+      "id": "transcription",
+      "kind": "transcription",
       "origin": {
-        "format": "wdr",
-        "variant": "parstate",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Stereo Integrity HST-12 mkII D2.wdr",
-        "sidecar": "sources/matt/Stereo Integrity HST-12 mkII D2_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
+        "url": "https://reverb.com/item/33335786-stereo-integrity-hst-12-mkii-subwoofer-2018-black",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
         "fs": {
           "value": "19",
           "unit": "Hz"
         },
-        "qms": {
-          "value": "5"
-        },
         "re": {
           "value": "3.11",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.0028",
-          "unit": "H"
+          "value": "2.8",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "6.08"
+        },
+        "qes": {
+          "value": "0.37"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "39.5",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "467",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "38",
+          "unit": "mm"
         },
         "bl": {
           "value": "22.9",
           "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.623",
-          "unit": "kg"
-        },
-        "sd": {
-          "value": "0.0467",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.038",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "2000",
-          "unit": "W"
         }
       },
-      "calculatedInSource": [
-        "qes",
-        "qts",
-        "vas",
-        "cms",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20171023",
-        "DateModified": "20171023",
-        "Znom": "4",
-        "SPL": "79.3720684104302",
-        "Vd": "0.0017746",
-        "no": "0.000526938335531096",
-        "Dd": "0.243844800516911",
-        "EBP": "43.0767233058692",
-        "numVC": "1",
-        "SPLmax": "109.38236836707",
-        "SPLmaxLF": "105.546490123664",
-        "USPL": "83.4801932306476",
-        "gamma": "36.7576243980738",
-        "Rme": "168.620578778135",
-        "Mpow": "12.9853986761337",
-        "Gloss": "0.0181079855949506",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CEECEENNEEECECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      "note": "Specification of the manufacturer, quoted in a listing. The listed moving mass of 623 g does not fit Qes and Vas and is left out."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

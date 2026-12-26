@@ -9,91 +9,67 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "measurement",
   "datasets": [
     {
-      "id": "matt",
-      "kind": "database",
+      "id": "measurement",
+      "kind": "measurement",
       "origin": {
-        "format": "wdr",
-        "variant": "parstate",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Stereo Integrity SHS-24.wdr",
-        "sidecar": "sources/matt/Stereo Integrity SHS-24_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
+        "url": "https://www.diymobileaudio.com/threads/need-help-calculating-the-sqft-for-a-t-line-box.443958/",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
-        "qms": {
-          "value": "5.66"
+        "fs": {
+          "value": "23.3",
+          "unit": "Hz"
         },
         "re": {
-          "value": "2",
+          "value": "3.153",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.0023",
-          "unit": "H"
+          "value": "4.08",
+          "unit": "mH"
         },
-        "bl": {
-          "value": "29.46",
-          "unit": "Tm"
+        "qms": {
+          "value": "3.926"
         },
-        "mms": {
-          "value": "1.0847",
-          "unit": "kg"
+        "qes": {
+          "value": "0.382"
         },
-        "cms": {
-          "value": "3.14E-5",
-          "unit": "m/N"
+        "qts": {
+          "value": "0.348"
+        },
+        "vas": {
+          "value": "237.9",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.21294",
-          "unit": "m2"
+          "value": "2125",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.047",
-          "unit": "m"
+          "value": "47",
+          "unit": "mm"
         },
-        "pe": {
-          "value": "5000",
-          "unit": "W"
+        "mms": {
+          "value": "1257.56",
+          "unit": "g"
+        },
+        "bl": {
+          "value": "38.99",
+          "unit": "Tm"
         }
       },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20171023",
-        "DateModified": "20171023",
-        "Znom": "4",
-        "SPL": "91.8396930607431",
-        "Vd": "0.01000818",
-        "no": "0.00930084186165716",
-        "Dd": "0.520695331893715",
-        "EBP": "63.6716318834397",
-        "numVC": "1",
-        "SPLmax": "125.829393104103",
-        "SPLmaxLF": "120.571582733345",
-        "USPL": "97.8651218145891",
-        "gamma": "27.1595832949203",
-        "Rme": "433.9458",
-        "Mpow": "20.8313657737557",
-        "Gloss": "0.00710660383419149",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      "note": "Measured values quoted in a forum post. Xmax is the specified value in the same post. Sd is calculated from Fs, Mms and Vas."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

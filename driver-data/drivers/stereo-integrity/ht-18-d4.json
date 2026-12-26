@@ -5,356 +5,62 @@
   "manufacturer": "Stereo Integrity",
   "model": "HT-18 D4",
   "aliases": [
-    "HT 18 D4",
-    "HT 18 D4 series #1 Test3",
-    "HT 18 D4 series #2 Test1",
-    "HT 18 D4 series"
+    "HT 18 D4"
   ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "matt",
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
+  "default": "transcription",
   "datasets": [
     {
-      "id": "matt",
-      "kind": "database",
+      "id": "transcription",
+      "kind": "transcription",
       "origin": {
-        "format": "wdr",
-        "variant": "parstate",
+        "format": "web-page",
+        "variant": null,
         "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Stereo Integrity HT 18 D4 series.wdr",
-        "sidecar": "sources/matt/Stereo Integrity HT 18 D4 series_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "series"
+        "url": "https://www.avsforum.com/threads/anyone-have-an-accurate-si-18-4ohm-vc-winisd-file.1730106/",
+        "retrieved": "2026-12-26"
       },
       "parameters": {
-        "qms": {
-          "value": "3.246"
+        "fs": {
+          "value": "18.14",
+          "unit": "Hz"
         },
         "re": {
-          "value": "7.02",
+          "value": "6.63",
           "unit": "ohm"
         },
         "le": {
-          "value": "0.00672",
-          "unit": "H"
+          "value": "5.12",
+          "unit": "mH"
         },
-        "bl": {
-          "value": "20.6",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.3142",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00021",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.1178",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0235",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "1000",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20130125",
-        "DateModified": "20130125",
-        "Znom": "10",
-        "SPL": "88.8991414567895",
-        "Vd": "0.0027683",
-        "no": "0.00472571035806425",
-        "Dd": "0.387282349675017",
-        "EBP": "30.6204296039128",
-        "numVC": "1",
-        "SPLmax": "115.89914145679",
-        "SPLmaxLF": "109.408743634462",
-        "USPL": "89.4714990459773",
-        "gamma": "65.5633354551241",
-        "Rme": "60.4501424501425",
-        "Mpow": "7.77496896779289",
-        "Gloss": "0.0275345693744681",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
-    },
-    {
-      "id": "matt-2",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/Stereo Integrity HT 18 D4.wdr",
-        "sidecar": "sources/matt/Stereo Integrity HT 18 D4_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "parallel"
-      },
-      "parameters": {
         "qms": {
-          "value": "3.554"
+          "value": "4.33"
         },
-        "re": {
-          "value": "1.81",
-          "unit": "ohm"
+        "qes": {
+          "value": "0.58"
         },
-        "le": {
-          "value": "0.00167",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "9.6",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.2879",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00023",
-          "unit": "m/N"
+        "vas": {
+          "value": "325",
+          "unit": "l"
         },
         "sd": {
-          "value": "0.1178",
-          "unit": "m2"
+          "value": "1179.2",
+          "unit": "cm2"
         },
         "xmax": {
-          "value": "0.0235",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "1000",
-          "unit": "W"
+          "value": "23",
+          "unit": "mm"
         }
       },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20130125",
-        "DateModified": "20130125",
-        "Znom": "2",
-        "SPL": "88.9130973993215",
-        "Vd": "0.0027683",
-        "no": "0.00474092073389283",
-        "Dd": "0.387282349675017",
-        "EBP": "28.1476639858243",
-        "numVC": "1",
-        "SPLmax": "115.913097399322",
-        "SPLmaxLF": "109.408743634462",
-        "USPL": "95.3720403611155",
-        "gamma": "33.344911427579",
-        "Rme": "50.9171270718232",
-        "Mpow": "7.1356238039728",
-        "Gloss": "0.0276326358744681",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
-    },
-    {
-      "id": "matt-measurement",
-      "kind": "measurement",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/WT3 Stereo Integrity HT 18 D4 series #1.wdr",
-        "sidecar": "sources/matt/WT3 Stereo Integrity HT 18 D4 series #1_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "series"
-      },
-      "parameters": {
-        "qms": {
-          "value": "2.661"
-        },
-        "re": {
-          "value": "7.21",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.0066",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "26.14",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.4991",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00015",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.1178",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0235",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "600",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20130125",
-        "DateModified": "20130125",
-        "Znom": "10",
-        "SPL": "86.8322994051574",
-        "Vd": "0.0027683",
-        "no": "0.00293618147817827",
-        "Dd": "0.387282349675017",
-        "EBP": "30.2209744399044",
-        "numVC": "1",
-        "SPLmax": "111.613811908994",
-        "SPLmaxLF": "109.408743634462",
-        "USPL": "87.2886754684489",
-        "gamma": "52.3742736926468",
-        "Rme": "94.7710957004161",
-        "Mpow": "9.73504472000083",
-        "Gloss": "0.0312414830744681",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
-    },
-    {
-      "id": "matt-measurement-2",
-      "kind": "measurement",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/WT3 Stereo Integrity HT 18 D4 series #2.wdr",
-        "sidecar": "sources/matt/WT3 Stereo Integrity HT 18 D4 series #2_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "voiceCoils": {
-        "count": 2,
-        "wiring": "series"
-      },
-      "parameters": {
-        "qms": {
-          "value": "2.737"
-        },
-        "re": {
-          "value": "6.94",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00625",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "27.04",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.5761",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00015",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.1178",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0235",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "600",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20130125",
-        "DateModified": "20130125",
-        "Znom": "10",
-        "SPL": "86.0458733210965",
-        "Vd": "0.0027683",
-        "no": "0.00244985446908922",
-        "Dd": "0.387282349675017",
-        "EBP": "29.1055734597638",
-        "numVC": "1",
-        "SPLmax": "110.827385824933",
-        "SPLmaxLF": "109.408743634462",
-        "USPL": "86.6680073270337",
-        "gamma": "46.9362957819823",
-        "Rme": "105.35469740634",
-        "Mpow": "10.2642436353752",
-        "Gloss": "0.0360613472234043",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      "note": "Values for the dual 4 ohm version, quoted by a user in the thread. The thread also holds a WinISD record; nothing is taken from it."
     }
   ],
-  "rejected": [],
-  "note": "No usable source for the values was found."
+  "rejected": []
 }

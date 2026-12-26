@@ -9,8 +9,10 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "transcription"
+  ],
   "default": "measurement",
   "datasets": [
     {
@@ -53,6 +55,10 @@
           "value": "1240",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "9",
+          "unit": "mm"
+        },
         "mms": {
           "value": "167.2",
           "unit": "g"
@@ -62,87 +68,7 @@
           "unit": "Tm"
         }
       },
-      "note": "Measured by Data-Bass. The page also gives the Xmax of the manufacturer, 9 mm."
-    },
-    {
-      "id": "matt-measurement",
-      "kind": "measurement",
-      "origin": {
-        "format": "wdr",
-        "variant": "parstate",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/matt/WT3 JBL 2242HPL.wdr",
-        "sidecar": "sources/matt/WT3 JBL 2242HPL_meta.yml",
-        "url": "https://www.avsforum.com/posts/55004700/"
-      },
-      "parameters": {
-        "qms": {
-          "value": "5.615"
-        },
-        "re": {
-          "value": "5.2",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00167",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "23.96",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1916",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00014",
-          "unit": "m/N"
-        },
-        "sd": {
-          "value": "0.1114",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.009",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "800",
-          "unit": "W"
-        }
-      },
-      "calculatedInSource": [
-        "fs",
-        "qes",
-        "qts",
-        "vas",
-        "rms"
-      ],
-      "extra": {
-        "ProvidedBy": "Matt",
-        "DateAdded": "20130721",
-        "DateModified": "20130721",
-        "Znom": "8",
-        "SPL": "95.3258825356632",
-        "Vd": "0.0010026",
-        "no": "0.0207558827070541",
-        "Dd": "0.376615035923285",
-        "EBP": "91.705400251028",
-        "numVC": "1",
-        "SPLmax": "121.356782405583",
-        "SPLmaxLF": "100.587034585547",
-        "USPL": "97.201577809801",
-        "gamma": "125.052192066806",
-        "Rme": "110.400307692308",
-        "Mpow": "10.5071550712982",
-        "Gloss": "0.0292281755111111",
-        "VCCon": "1",
-        "c": "343.68275625794",
-        "roo": "1.20096171470853",
-        "ParState": "CCECEENNEENEECCCEECCNCCENNCCCNNNCCCCNCNNNNNNNNNCC"
-      }
+      "note": "Measured by Data-Bass on one unit. Xmax is the rating of the manufacturer, as given on the same page."
     }
   ],
   "rejected": []

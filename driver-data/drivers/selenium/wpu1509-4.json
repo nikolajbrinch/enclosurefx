@@ -9,8 +9,10 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
   "default": "dealer",
   "datasets": [
     {
@@ -49,12 +51,16 @@
           "value": "814",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "4",
+          "unit": "mm"
+        },
         "bl": {
           "value": "15.8",
           "unit": "Tm"
         }
       },
-      "note": "The page gives the excursion partly as damage limit, partly as linear excursion, so Xmax is left out."
+      "note": "The page gives the excursion of some models as the damage limit. For this model it gives +/- 4 mm, which is a linear value: the 8 ohm version has 3.75 mm linear and 13 mm as damage limit."
     }
   ],
   "rejected": []

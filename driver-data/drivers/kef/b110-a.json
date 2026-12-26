@@ -9,10 +9,59 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "transcription",
+  "status": "verified",
+  "verifiedBy": [
+    "archived-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "web-page",
+        "variant": null,
+        "version": null,
+        "url": "https://www.scribd.com/document/469759908/Kef-Driver-Spec-Sheets-pdf",
+        "retrieved": "2026-12-26"
+      },
+      "parameters": {
+        "fs": {
+          "value": "37",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "7.1",
+          "unit": "ohm"
+        },
+        "qms": {
+          "value": "6.7"
+        },
+        "qes": {
+          "value": "0.33"
+        },
+        "qts": {
+          "value": "0.31"
+        },
+        "vas": {
+          "value": "23.6",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "92",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "3",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "9.8",
+          "unit": "g"
+        }
+      },
+      "note": "Data sheet from KEF for the B110:A, read as recognised text. Nominal values; the sheet gives 38 Hz and 6.7 ohm as typical production values. Xmax is half of the 6 mm peak-peak on the sheet. The force factor could not be read with certainty and is left out."
+    },
     {
       "id": "transcription",
       "kind": "transcription",
@@ -51,82 +100,6 @@
         }
       },
       "note": "Only the values listed here were read from the page. These are the advertised values quoted there for the B110; old samples were measured with about half that Vas."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "KEF",
-          "model": "B110-A"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "35",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.7"
-        },
-        "qes": {
-          "value": "0.32"
-        },
-        "qts": {
-          "value": "0.31"
-        },
-        "vas": {
-          "value": "23.6",
-          "unit": "l"
-        },
-        "re": {
-          "value": "7.1",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.45",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "7.1",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "10.38",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "2",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.34",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "92",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "30",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Size [in]": "5.25",
-        "USPL [dB]": "87.5",
-        "BL²/Re": "7.1"
-      },
-      "note": "Differs from the published values: Fs 35 against 38, Re 7.1 against 6.7."
     }
   ],
   "rejected": []
