@@ -46,6 +46,8 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873 og HDS-P835022.
 "Engineering Data Sheet" og modellen: EVM-12L Series II, EVM-12S Series II, EVM-15B Series II og EVM-18B Series II. For EVM-12L mangler kun Re.
 
 - https://www.electrovoice.com/tools-resources/resource-center
+- https://manualzz.com/doc/22869863/electro-voice-evm-12l-series-ii-data-sheet og
+  https://manualzz.com/doc/22851167/electro-voice-evm-18b-pro-line-data-sheet (jeg kan kun se dele af teksten)
 
 ### Dayton Audio: 1 datablad hos producenten
 
@@ -60,13 +62,12 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873 og HDS-P835022.
 - PCH-104 og PCH-108: http://www.rockfordfosgate.com/rftech/library/1992/5_subwoofers/pch-104_108-ts.pdf
 - PCH-124 og PCH-128: http://www.rockfordfosgate.com/rftech/library/1992/5_subwoofers/pch-124_128-ts.pdf
 
-### Selenium hos Lautsprechershop: 5 datablade
+### Selenium hos Lautsprechershop: 4 datablade
 
 **Hvorfor:** jeg mangler kun Xmax. Siden svarer ikke på mine hentninger eller afviser dem, men linkene står på dealerens egen side. Hent
 PDF'erne, eller notér "Xmax" (ikke "Xlim") for hver. Adressen er `https://www.lautsprechershop.de/pdf/selenium/` plus filnavnet.
 
-selenium_wpu1509_4.pdf, selenium_12g1.pdf, selenium_4tr5a.pdf, selenium_5tr5a.pdf og
-selenium_6tr5a.pdf
+selenium_wpu1509_4.pdf, selenium_12g1.pdf, selenium_4tr5a.pdf og selenium_5tr5a.pdf
 
 ### Mark Audio: Xmax for 3 drivere
 
@@ -80,12 +81,22 @@ modeller det dækker.
 
 - https://sites.google.com/view/servicemanuals/fane-cat-final-indd (linket "Fane Cat FINAL.indd")
 
-### KEF: 4 drivere i én tråd
+### KEF: 2 drivere i én tråd
 
-**Hvorfor:** B110 A mangler kun Xmax. B110 B og B200 A har ingen kilde, og B139 B har kun en måling. Tråden har KEFs egne datablade som vedhæftede filer.
+**Hvorfor:** B110 A mangler kun Xmax, og B200 A mangler Q-værdierne. Tråden har KEFs egne datablade som vedhæftede filer.
 
-- https://www.diyaudio.com/community/threads/kef-loudspeaker-systems-guide-september-1990.396109/ (filerne `Datasheet_B110A_SP1003`,
-  `Datasheet_B110B_SP1057`, `Datasheet_B139B_SP1044` og `Datasheet_B200A_SP1014`)
+- https://www.diyaudio.com/community/threads/kef-loudspeaker-systems-guide-september-1990.396109/ (filerne `Datasheet_B110A_SP1003`
+  og `Datasheet_B200A_SP1014`)
+- http://p10hifi.net/TLS/drivers/images/B200_SP1014.gif og http://p10hifi.net/TLS/drivers/images/B110/B110_SP1003.gif (samme blade som billeder)
+
+### Sica LP 208.38/1100 8 ohm: Xmax
+
+**Hvorfor:** kilderne angiver 1,5, 2,5 og 4 mm, og de øvrige værdier er heller ikke ens. Et datablad fra Sica afgør det. Søg efter
+"LP208.38/1100" eller "8 D 1,5 CS".
+
+### Rockford Fosgate RFP2412 og RFP2812: Sd
+
+**Hvorfor:** manualen fra 1998 har alle andre værdier. Jeg mangler et datablad eller en brochure, der angiver "SD (cone area)".
 
 ### Supravox 400 GMF Pro: er Xmax halvt eller helt udsving?
 
@@ -94,7 +105,7 @@ modeller det dækker.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 933 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 913 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -329,7 +340,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (59)
+### Xmax mangler (53)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -340,7 +351,6 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | infinity | 9 | kappa-20mx, kappa-463xf, kappa-53xf, kappa-63xf, kappa-683xf, kappa-90csx, kappa-perfect-300m, kappa-perfect-600, kappa-perfect-900 |
 | mckenzie | 9 | 10-60-gp, 12-100-gp, 12-50-gp, 12-70-gp, 12-85-gp, c12-100-bass, c12-100-gp, c12-85-bass, studio-mk-c15-200bs |
 | ampere-audio | 4 | aa-2-5-rve-15-d2, aa-2-5-rve-15-d4, aa-2-5-rve-6-5-d2, aa-2-5-rve-6-5-d4 |
-| gradient | 4 | ax-05, ax-06, ax-08, tpc80nv-4 |
 | mark-audio | 3 | maop-10, maop-11, maop-5 |
 | selenium | 3 | 12g1, 69qd4ta, wpu1509-4 |
 | visaton | 3 | bgs40, dsm38ffl, ws32aw |
@@ -351,7 +361,6 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | ciare | 1 | pm200 |
 | crunch | 1 | cmx10 |
 | davis | 1 | 17klv6a |
-| dayton-audio | 1 | pc68-8 |
 | eminence | 1 | legend-1058 |
 | gorlich | 1 | tt-130-g |
 | grs | 1 | 6as-4 |
@@ -363,10 +372,9 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | stereo-integrity | 1 | hst-18-d1 |
 | supravox | 1 | 400-gmf-pro |
 | tectonic-elements | 1 | tebm28c10-4a |
-| vifa | 1 | ne123w-08 |
 | wavecor | 1 | wf165tu01 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (222)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (215)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -377,19 +385,18 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | gold-sound | 17 | 1240-dvc, 405, 410, 505, 512-4, 512-8, 612-4, 612-8, 620-4, 620-8, 6x9w, 820-4, 820-8, 840-4, 840-8, 8ac-4, 8ac-8 |
 | focal | 16 | 10v01, 12v726, 4-v-211, 4k211, 5k013l, 5n313, 5n411l, 5n412dbl, 5v412dbl, 6v415, 7k011dbl, 7n515, 7v313, 8k415s, 8k516j, 8v416j |
 | peerless | 16 | 140-wr-26-72-sadn-can-8-6ohm, 830237-100-wr-26-72-cd-4ohm, 831735, 831759, 831858, csc-165-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, resolution-15-p822009, wf-165, wr-180 |
-| tang-band | 15 | w3-926s, w4-639sa, w4-792sc, w4-992s, w5-610s, w5-753sa, w6-1139sa, w6-623, w6-658a, w6-789, w7-337s, w8-750a, w8-754sb, w8-933, w8-997 |
-| gradient | 11 | mds05, mds06, mds12dvc, mpc125, w115-4, w115-8, w148-4, w176-4, w176-8, w218-4, w218-8 |
+| tang-band | 14 | w4-639sa, w4-792sc, w4-992s, w5-610s, w5-753sa, w6-1139sa, w6-623, w6-658a, w6-789, w7-337s, w8-750a, w8-754sb, w8-933, w8-997 |
+| gradient | 9 | mds12dvc, mpc125, w115-4, w115-8, w148-4, w176-4, w176-8, w218-4, w218-8 |
 | ample-audio | 8 | acwd-1000, acwd-1200, acwd-1500, exonic-1000, exonic-10x, exonic-1200, exonic-12x, exonic-1500 |
-| vifa | 8 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m26wr-19-04, ne149w-08-hs, p11wh-00-08, pl11mg-09-08 |
+| vifa | 7 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m26wr-19-04, p11wh-00-08, pl11mg-09-08 |
 | ampere-audio | 6 | aa-2-5-rve-10-d2, aa-2-5-rve-10-d4, aa-2-5-rve-12-d2, aa-2-5-rve-12-d4, aa-2-5-rve-8-d2, aa-2-5-rve-8-d4 |
 | dynaudio | 6 | 15-w-75-4, 15-w-75-8, 17-w-75-ext, 19-w-38, 20-w-75, 30-w-54 |
-| electro-voice | 6 | 10bx, dl18w, evm-12l, evm-12s, evm-15b, evm-18b |
 | sinus | 6 | 10ws-7-3-bp-8, 16ws-10-3-bp-8, 16ws-7-34-bp-8, 20wba-10-3-bp-8, 30wba-12-5-bp-8, 30wba-15-6-bp-8 |
 | altec-lansing | 5 | 405-8h, 409-8e, 515-8hhp, er-15b, er-15l |
 | audiobahn | 5 | awt10x, awt12x, awt15x, awt18x, awt34x |
+| electro-voice | 5 | dl18w, evm-12l, evm-12s, evm-15b, evm-18b |
 | infinity | 5 | beta-10, beta-12, beta-8, kappa-303s, reference-1262w |
 | seas | 5 | 25f-wb, 25f-wbx, l22roy2-4, mt14-h696, sl26r |
-| ravemaster | 4 | axx1212, bsw104ii, bsw124ii, vxt104 |
 | dls | 3 | mw110, mw112, mw12 |
 | aci | 2 | sv10, sv12 |
 | audax | 2 | hm170g0, pr240z2 |
@@ -397,6 +404,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | crunch | 2 | ds-12e, ds-15e |
 | dayton-audio | 2 | dvc385-88, es180tia-8 |
 | peavey | 2 | black-widow-1205-8, black-widow-1501-4dt |
+| ravemaster | 2 | axx1212, vxt104 |
 | rockford-fosgate | 2 | rfp2412, rfp2812 |
 | visaton | 2 | dsm25ffl, dsm50ffl |
 | audiotechnology | 1 | 12-b-77-25-10 |
@@ -418,40 +426,31 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | selenium | 1 | 10sw2 |
 | tc-sounds | 1 | lms-r |
 
-### Kilden passer ikke (35)
+### Kilden passer ikke (22)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
 | Mappe | Antal | Filer |
 |---|---|---|
-| selenium | 4 | 10b1, 4tr5a, 5tr5a, 6tr5a |
-| visaton | 4 | r10s-4, r10s-8, w250, ws33ng |
+| selenium | 3 | 10b1, 4tr5a, 5tr5a |
 | dls | 2 | w510c, w512c |
 | monacor | 2 | sp-382pa, sph-250ctc |
-| accuton | 1 | c90-6-724 |
 | ae-speakers | 1 | ib15ht-8 |
 | alpine | 1 | sws-15d4 |
 | ase | 1 | 18wn225-08 |
 | audax | 1 | hd38s100 |
 | audiomobile | 1 | mass-2012-s4 |
 | dynaudio | 1 | 17-w-75-xl |
-| eighteen-sound | 1 | 8cx401f |
-| eton | 1 | 7-372-32-hex |
-| gradient | 1 | mds08 |
-| jbl | 1 | 2214h |
 | kicker | 1 | s15l72 |
 | mckenzie | 1 | c12-85-gp |
 | misco | 1 | 6-5-xbl2 |
-| mivoc | 1 | awm104 |
 | morel | 1 | mw-114-s |
 | p-audio | 1 | sd18-1700el |
 | phl | 1 | 1240 |
-| precision-devices | 1 | pd-158 |
-| redcatt | 1 | 8fr |
-| stereo-integrity | 1 | ib-24 |
 | tectonic-elements | 1 | tebm46c20n-4b |
 | vifa | 1 | tg9fd10-08 |
+| visaton | 1 | ws33ng |
 
-### Kun bekræftet af en anden database (4)
+### Kun bekræftet af en anden database (3)
 
-aurum-cantus/ac200-50c2c, jbl/2242hpl, kef/b139-b, vifa/pl11mh-09-08
+aurum-cantus/ac200-50c2c, jbl/2242hpl, vifa/pl11mh-09-08

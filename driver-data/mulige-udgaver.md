@@ -100,7 +100,7 @@ Her er kun værdien fra WinISD, VituixCAD eller en lignende samling anderledes. 
 | Gradient W218-8 (8 Ω) | 64 % | dealer: 38 Hz, 0.5, 44.9 l; vituixcad: 38 Hz, 0.82, 44.9 l |
 | Hertz HX 250 (4 Ω) | 43 % | manufacturer: 37 Hz, 0.44, 24.04 l; vituixcad: 44.7 Hz, 0.63, 20.61 l |
 | JBL 2123H (8 Ω) | 19 % | datasheet: 85 Hz, 0.32, 19.8 l; vituixcad: 75 Hz, 0.27, 25 l |
-| mivoc AWM 104 (4 Ω) | 31 % | dealer: 36 Hz, 0.34, 21.8 l; vituixcad: 31 Hz, 0.26, 37 l |
+| mivoc AWM 104 (4 Ω) | 31 % | dealer: 36 Hz, 0.34, 21.8 l; datasheet: 31 Hz, 0.26, 37 l |
 | Monacor SP-382PA (8 Ω) | 30 % | manufacturer: 25 Hz, 0.75, 270 l; vituixcad: 32.5 Hz, 0.75, 270 l |
 | Monacor SPH-176 (8 Ω) | 36 % | manufacturer: 39 Hz, 0.37, 27 l; vituixcad: 53 Hz, 0.39, 19.44 l |
 | Morel CAW 938 (8 Ω) | 17 % | dealer: 31 Hz, 0.61, 51 l; vituixcad: 29 Hz, 0.52, 70 l |
