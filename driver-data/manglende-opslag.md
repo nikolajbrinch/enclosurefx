@@ -80,6 +80,18 @@ HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873 og HDS-P835022.
 - PCH-104 og PCH-108: http://www.rockfordfosgate.com/rftech/library/1992/5_subwoofers/pch-104_108-ts.pdf
 - PCH-124 og PCH-128: http://www.rockfordfosgate.com/rftech/library/1992/5_subwoofers/pch-124_128-ts.pdf
 
+### Phoenix Gold QX og XMAX: 5 drivere i 6 scannede datablade (nemt)
+
+**Hvorfor:** databladene ligger frit hos Phoenix Gold-forummet, men er scannede billeder uden tekst. Jeg mangler skærmbilleder af
+tabellerne med Fs, Re, Q, Vas, Sd og Xmax. QX8, QX10 og QX12 er ikke åbnet endnu, men er sandsynligvis af samme type som QX15.
+
+- https://download.phoenixphorum.com/Manuals/Speakers/QX/QX8_Specs_and_Boxes.pdf
+- https://download.phoenixphorum.com/Manuals/Speakers/QX/QX10_Specs_and_Boxes.pdf
+- https://download.phoenixphorum.com/Manuals/Speakers/QX/QX12_Specs_and_Boxes.pdf
+- https://download.phoenixphorum.com/Manuals/Speakers/QX/QX15_Specs_and_Boxes.pdf
+- https://download.phoenixphorum.com/Manuals/Speakers/XMax/XMAX12v.1_specs.pdf
+- https://download.phoenixphorum.com/Manuals/Speakers/XMax/XMAX12v.2_specs&boxes.pdf
+
 ### Selenium hos Lautsprechershop: 3 datablade
 
 **Hvorfor:** jeg mangler kun Xmax. Siden svarer ikke på mine hentninger eller afviser dem, men linkene står på dealerens egen side. Hent
@@ -133,10 +145,6 @@ Notér "XMAX" fra tabellen, hvis du har adgang til bladet.
 **Hvorfor:** kilderne angiver 1,5, 2,5 og 4 mm, og de øvrige værdier er heller ikke ens. Et datablad fra Sica afgør det. Søg efter
 "LP208.38/1100" eller "8 D 1,5 CS".
 
-### Rockford Fosgate RFP2412 og RFP2812: Sd
-
-**Hvorfor:** manualen fra 1998 har alle andre værdier. Jeg mangler et datablad eller en brochure, der angiver "SD (cone area)".
-
 ### Supravox 400 GMF Pro: er Xmax halvt eller helt udsving?
 
 **Hvorfor:** databladet skriver "excursion linéaire" 10 mm, men ikke om det er én vej eller fra top til bund. 400 GMF er bekræftet med
@@ -144,7 +152,7 @@ Notér "XMAX" fra tabellen, hvis du har adgang til bladet.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 860 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 852 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -292,6 +300,11 @@ Manualerne ligger på ManualsLib, men tabellerne er billeder. Et skærmbillede a
   billeder: IDQ10 D4 V.2, IDQ12 D2 V.2, IDQ12 D4 V.2
 - https://www.caraudioforums.com/threads/image-dynamics-v-2-spec-sheets-idq10-d2-d4-amp-idq12-d2-d4.524874/ (selve tråden)
 
+### Soundstream: 5 drivere
+
+**Hvorfor:** manualerne ligger på ManualsLib, men værdierne kan ikke læses automatisk. Jeg mangler skærmbilleder af siderne med Fs, Re, Q,
+Vas, Sd og Xmax. Søg på manualslib.com efter "Soundstream USA-10" (dækker USA-serien) og "Soundstream SPL-Mule".
+
 ### Gauss: 12 drivere
 
 **Hvorfor:** Gauss findes ikke mere, og ingen af driverne er i basen. Tabellen er et billede fra producentens eget materiale.
@@ -417,7 +430,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | tectonic-elements | 1 | tebm28c10-4a |
 | wavecor | 1 | wf165tu01 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (196)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (193)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -442,11 +455,9 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | infinity | 3 | beta-10, beta-8, kappa-303s |
 | crunch | 2 | ds-12e, ds-15e |
 | peavey | 2 | black-widow-1205-8, black-widow-1501-4dt |
-| rockford-fosgate | 2 | rfp2412, rfp2812 |
 | visaton | 2 | dsm25ffl, dsm50ffl |
 | aci | 1 | sv10 |
 | audax | 1 | hm170g0 |
-| audiomobile | 1 | encore-4412 |
 | audiotechnology | 1 | 12-b-77-25-10 |
 | aurasound | 1 | nsf8-495-8b |
 | beyma | 1 | 12g250-r |
