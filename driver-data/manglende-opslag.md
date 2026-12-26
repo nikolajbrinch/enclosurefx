@@ -123,13 +123,12 @@ PDF'erne, eller notér "Xmax" (ikke "Xlim") for hver. Adressen er `https://www.l
 
 selenium_12g1.pdf, selenium_4tr5a.pdf og selenium_5tr5a.pdf
 
-### Sica: 3 datablade hos Toutlehautparleur
+### Sica: 2 datablade hos Toutlehautparleur
 
 **Hvorfor:** Sicas gamle LP-modeller sælges under nye navne. Databladene kan ikke hentes automatisk, og siderne viser ikke alle værdier.
 
 - https://www.toutlehautparleur.com/media/catalog/product/datasheet/sica/Z007902C.pdf (12 L 2,5 SL, 8 ohm)
 - https://www.toutlehautparleur.com/media/catalog/product/datasheet/sica/Z002310C.pdf (5 D 1 CS, 4 ohm, måske LP 129.25/280 W Car)
-- https://www.toutlehautparleur.com/media/catalog/product/datasheet/sica/Z008210C.pdf (15 E 2,5 CS, 8 ohm, måske LP 385.65/1450 WT)
 
 ### Mark Audio: Xmax for 3 drivere
 
@@ -164,11 +163,6 @@ måske en anden udgave.
 **Hvorfor:** alle andre værdier er på plads. Voice Coil Magazine testede driveren i december 2025, og artiklen har normalt producentens Xmax.
 Notér "XMAX" fra tabellen, hvis du har adgang til bladet.
 
-### Sica LP 208.38/1100 8 ohm: Xmax
-
-**Hvorfor:** kilderne angiver 1,5, 2,5 og 4 mm, og de øvrige værdier er heller ikke ens. Et datablad fra Sica afgør det. Søg efter
-"LP208.38/1100" eller "8 D 1,5 CS".
-
 ### Supravox 400 GMF Pro: er Xmax halvt eller helt udsving?
 
 **Hvorfor:** databladet skriver "excursion linéaire" 10 mm, men ikke om det er én vej eller fra top til bund. 400 GMF er bekræftet med
@@ -176,7 +170,7 @@ Notér "XMAX" fra tabellen, hvis du har adgang til bladet.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 836 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 833 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -425,7 +419,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (45)
+### Xmax mangler (44)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -448,7 +442,6 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | jbl | 1 | gto960c |
 | peerless | 1 | 250-wf-33-102-ppb-8-ohm |
 | scan-speak | 1 | 15m-4831g00 |
-| sica | 1 | lp-208-38-1100-er-8w |
 | stereo-integrity | 1 | hst-18-d1 |
 | supravox | 1 | 400-gmf-pro |
 | tectonic-elements | 1 | tebm28c10-4a |
