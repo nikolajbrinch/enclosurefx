@@ -1,0 +1,86 @@
+{
+  "format": "enclosurefx-driver",
+  "version": 1,
+  "type": "driver",
+  "manufacturer": "Sica",
+  "model": "15 L 3 SL",
+  "aliases": [],
+  "nominalImpedance": {
+    "value": "4",
+    "unit": "ohm"
+  },
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "Z008293",
+      "url": "https://www.topservicepro.it/pdf/Sica/Datasheet/z008293.pdf",
+      "retrieved": "2026-12-27"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
+  "datasets": [
+    {
+      "id": "datasheet",
+      "kind": "datasheet-copy",
+      "origin": {
+        "format": "datasheet-pdf",
+        "variant": null,
+        "version": null,
+        "url": "https://www.topservicepro.it/pdf/Sica/Datasheet/z008293.pdf",
+        "retrieved": "2026-12-27"
+      },
+      "parameters": {
+        "fs": {
+          "value": "43.6",
+          "unit": "Hz"
+        },
+        "re": {
+          "value": "3.10",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.61",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "11.81"
+        },
+        "qes": {
+          "value": "0.36"
+        },
+        "qts": {
+          "value": "0.35"
+        },
+        "vas": {
+          "value": "137.0",
+          "unit": "l"
+        },
+        "sd": {
+          "value": "754.8",
+          "unit": "cm2"
+        },
+        "xmax": {
+          "value": "4.5",
+          "unit": "mm"
+        },
+        "mms": {
+          "value": "78.7",
+          "unit": "g"
+        },
+        "cms": {
+          "value": "0.169",
+          "unit": "mm/N"
+        },
+        "bl": {
+          "value": "13.67",
+          "unit": "Tm"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -4,135 +4,85 @@
   "type": "driver",
   "manufacturer": "Sica",
   "model": "LP 129.25/380 WP 8W",
-  "aliases": [],
+  "aliases": [
+    "5 H 1 CS"
+  ],
   "nominalImpedance": {
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "winisd",
+  "productCodes": [
+    {
+      "type": "mpn",
+      "value": "Z002410",
+      "url": "https://en.toutlehautparleur.com/speaker-sica-5h1cs-8-ohm-5-inch.html",
+      "retrieved": "2026-12-27"
+    }
+  ],
+  "status": "verified",
+  "verifiedBy": [
+    "dealer"
+  ],
+  "default": "dealer",
   "datasets": [
     {
-      "id": "transcription",
-      "kind": "transcription",
+      "id": "dealer",
+      "kind": "dealer",
       "origin": {
         "format": "web-page",
         "variant": null,
         "version": null,
-        "url": "https://techtalk.parts-express.com/filedata/fetch?id=1167307&d=1436191210",
-        "retrieved": "2026-12-25"
+        "url": "https://en.toutlehautparleur.com/speaker-sica-5h1cs-8-ohm-5-inch.html",
+        "retrieved": "2026-12-27"
       },
       "parameters": {
         "fs": {
-          "value": "60",
+          "value": "61.5",
           "unit": "Hz"
         },
+        "re": {
+          "value": "6.1",
+          "unit": "ohm"
+        },
+        "le": {
+          "value": "0.64",
+          "unit": "mH"
+        },
+        "qms": {
+          "value": "3.71"
+        },
+        "qes": {
+          "value": "0.36"
+        },
         "qts": {
-          "value": "0.42"
+          "value": "0.33"
         },
         "vas": {
-          "value": "8.2",
+          "value": "10",
           "unit": "l"
+        },
+        "sd": {
+          "value": "78.5",
+          "unit": "cm2"
         },
         "xmax": {
           "value": "3.5",
           "unit": "mm"
-        }
-      },
-      "note": "From a list of drivers shared on the Parts Express forum. The list gives only these values."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "cp1252",
-        "file": "sources/winisd/Sica LP 129.25_380 WP 8W.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "60",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.93"
-        },
-        "qes": {
-          "value": "0.45"
-        },
-        "qts": {
-          "value": "0.423"
-        },
-        "vas": {
-          "value": "0.0082",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "6.13",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00064",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "6.20637",
-          "unit": "Tm"
         },
         "mms": {
-          "value": "0.0075",
-          "unit": "kg"
+          "value": "5.8",
+          "unit": "g"
         },
         "cms": {
-          "value": "0.0009381",
-          "unit": "m/N"
+          "value": "1.152",
+          "unit": "mm/N"
         },
-        "rms": {
-          "value": "0.40803",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.00785",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0035",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "40",
-          "unit": "W"
+        "bl": {
+          "value": "6.13",
+          "unit": "Tm"
         }
       },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "HI-FI Woofer¤Ref. # Z002410",
-        "DateAdded": "20040420",
-        "DateModified": "20040420",
-        "Znom": "8",
-        "SPL": "87.98",
-        "Vd": "3E-5",
-        "no": "0.003828",
-        "Dd": "0.1000762001524",
-        "EBP": "133.33",
-        "numVC": "1",
-        "SPLmax": "101",
-        "SPLmaxLF": "69.34",
-        "USPL": "89.15",
-        "gamma": "827.44894",
-        "Rme": "6.2837",
-        "Mpow": "2.50673",
-        "Gloss": "0.019715",
-        "c": "343.68",
-        "roo": "1.20095",
-        "Depth": "0.0565",
-        "MagDepth": "0.027",
-        "Magnet": "0.086",
-        "Outer": "0.129"
-      }
+      "note": "The driver is sold today as 5 H 1 CS. It is identified by the code from Sica, Z002410, which is the same for both names, and size, voice coil and impedance agree. The values are from a later edition than the LP name."
     }
   ],
   "rejected": []
