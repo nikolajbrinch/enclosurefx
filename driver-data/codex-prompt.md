@@ -127,13 +127,17 @@ that a missing Le is not treated as 0 without the user being told.
 
 About 70 `unverified` drivers have all their Thiele/Small values from a source of their own, but no Xmax from it. For about
 20 of them Xmax is found in a collected record (`kind` `database`). Nobody has confirmed that value. Leave Xmax empty by default.
-If the user chooses to use it, show it as unconfirmed with its source. A `verified` driver never has a collected record, so a file that breaks this must stop the import.
+If the user chooses to use it, show it as unconfirmed with its source. A `verified` driver never has a collected record, so a file
+that breaks this must stop the import.
 
 ## Step 5: what the user sees
 
 - `verified`, `unverified` and `unreviewed` must look different, with a short explanation of each. `unverified` means that no
   source was found, or that the source only has some of the values. It does not mean that the values are wrong. When an `unverified`
   driver has a dataset that is not of the kind `database`, show which values that source confirms.
+- `unverified` drivers are in the catalogue and can be found, chosen and simulated like the others when they have the values
+  that are needed. The status must be visible in the driver list, in the details and on a driver that is used in a project.
+  Let the user filter the list by status, with all shown by default.
 - `conflict` drivers have `default: null` and are left out by `catalog-rules.json`.
 - Show the nominal impedance next to the name. Several drivers have the same `model` and differ only in impedance or edition. 265 drivers
   in the catalogue have no stated impedance. Show that as unknown, do not guess it from Re.
@@ -148,7 +152,30 @@ If the user chooses to use it, show it as unconfirmed with its source. A `verifi
   parameters and an added mass. Do not build it now, but do not make choices that prevent it, for example a passive radiator
   stored as a driver with empty fields.
 
-## Step 6: price lookup
+## Step 6: rebuilding the bundle
+
+`unverified` drivers will be verified a few at a time after the first bundle is made. Each time, only `driver-data/` changes, and
+a new bundle is built from it. This must be an ordinary, repeatable task that needs no code changes:
+
+- One command validates all of `driver-data/`, builds the candidate and writes a report. Add the command to the generator's README.
+- The same data must always give the same bundle, byte for byte.
+- The report compares the candidate with the shipped bundle: the number of drivers per status, new drivers, removed drivers, drivers
+  with a new status, and drivers with changed values. It must be easy to see what the owner approves before the bundle is replaced.
+- The bundle states which version of the data it was built from, for example the commit, and the application can show it.
+- An update must keep the driver ids. `DriverService.synchronize` already finds the existing driver by manufacturer, model and
+  impedance, so a new status or new values are safe. But an impedance that goes from unknown to known, a corrected name or a new
+  `edition` gives another identity. The old driver is then deleted and a new one is added with another id. Verification will often
+  do exactly this. Propose a solution, for example an id based on the file's path in `driver-data/`, which does not change.
+- `CatalogIdentityResolver.driverKey` only accepts a whole number of ohms. Seven drivers have another value, for example 7.2, 2.5
+  and 0.75, and will stop the import. The new solution must accept them.
+- Drivers that share manufacturer, model and impedance, see step 3, overwrite each other in `synchronize` today without an error.
+- USER drivers are never changed by an update.
+- A project keeps the values it was saved with, because `DriverSelection` holds a copy. When the catalogue has other values or
+  a new status for the driver, tell the user and offer to update the project. Never do it silently.
+
+Test it with two small sets of data, where a driver goes from `unverified` to `verified` with new values and a known impedance.
+
+## Step 7: price lookup
 
 `productCodes` holds EAN and the manufacturer's part number (`mpn`) for 518 files so far.
 
@@ -167,7 +194,7 @@ redistribute them. This is a decision for the owner.
 Read the code and the data, and answer with:
 
 1. What already works, and where this document is wrong.
-2. A proposed design for steps 1 and 2.
+2. A proposed design for steps 1 and 2, and for the driver ids in step 6, because they are hard to change after the first release.
 3. Questions that must be settled first.
 
 Do not change any files yet.
