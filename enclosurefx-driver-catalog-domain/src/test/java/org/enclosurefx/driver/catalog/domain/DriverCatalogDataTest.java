@@ -15,13 +15,15 @@ final class DriverCatalogDataTest {
     var input = new LinkedHashMap<String, Object>();
     input.put("variants", values);
     input.put("version", null);
-    var dataset = new DriverCatalogData.Dataset("source", "database", input, Map.of(),
+    input.put("format", "web-page");
+    var dataset = new DriverCatalogData.Dataset("source", DriverCatalogData.DatasetKind.DATASHEET,
+        DriverCatalogData.Origin.fromFields(input), Map.of(),
         null, List.of(), Map.of(), null, Map.of());
     values.add("second");
     input.put("new", "value");
-    assertEquals(List.of("first"), dataset.origin().get("variants"));
-    assertTrue(dataset.origin().containsKey("version"));
-    assertFalse(dataset.origin().containsKey("new"));
-    assertThrows(UnsupportedOperationException.class, () -> dataset.origin().put("new", "value"));
+    assertEquals(List.of("first"), dataset.origin().attributes().get("variants"));
+    assertTrue(dataset.origin().attributes().containsKey("version"));
+    assertFalse(dataset.origin().attributes().containsKey("new"));
+    assertThrows(UnsupportedOperationException.class, () -> dataset.origin().attributes().put("new", "value"));
   }
 }

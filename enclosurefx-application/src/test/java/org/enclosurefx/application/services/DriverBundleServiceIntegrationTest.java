@@ -19,7 +19,18 @@ import org.enclosurefx.driver.catalog.DriverService;
 import org.enclosurefx.driver.catalog.DriverBundleService;
 import org.enclosurefx.driver.catalog.DriverFileImportService;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogEntry;
+import org.enclosurefx.driver.catalog.domain.CatalogDriverType;
+import org.enclosurefx.driver.catalog.domain.CatalogParameter;
+import org.enclosurefx.driver.catalog.domain.CatalogUnit;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.CoilWiring;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.DatasetKind;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.Origin;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.OriginFormat;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.OriginVariant;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.ProductCodeType;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.SourceEncoding;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.VerificationSource;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData.Dataset;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData.ProductCode;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData.SourceQuantity;
@@ -83,34 +94,35 @@ class DriverBundleServiceIntegrationTest {
   }
 
   private static DriverCatalogData catalogData() {
-    var original = new Dataset("import", "database",
-        Map.of("file", "sources/winisd/driver.wdr", "record", 4),
-        Map.of("fs", new SourceQuantity("51.00", "Hz")), null, List.of(),
+    var original = new Dataset("import", DatasetKind.MEASUREMENT,
+        new Origin(OriginFormat.WDR, OriginVariant.PLAIN, SourceEncoding.ASCII,
+            Map.of("file", "sources/winisd/driver.wdr", "record", 4)),
+        Map.of(CatalogParameter.FS, new SourceQuantity("51.00", CatalogUnit.HERTZ)), null, List.of(),
         Map.of("sourceFields", List.of("Fs", "Re")), null, Map.of());
-    var source = new Dataset("manufacturer", "datasheet",
-        Map.of("url", "https://example.test/driver.pdf", "pages", List.of(1, 2),
-            "version", "2026-01"),
-        Map.of("fs", new SourceQuantity("50.0", "Hz"),
-            "le", new SourceQuantity("0.000", "mH", Map.of("frequencyHz", 1000))),
-        new VoiceCoils(2, "series", Map.of("variant", "8 ohm")),
-        List.of("qts"), Map.of("curve", List.of(Map.of("x", 1, "y", 1.25))),
+    var source = new Dataset("manufacturer", DatasetKind.DATASHEET,
+        new Origin(OriginFormat.DATASHEET_PDF, null, null,
+            Map.of("url", "https://example.test/driver.pdf", "pages", List.of(1, 2), "version", "2026-01")),
+        Map.of(CatalogParameter.FS, new SourceQuantity("50.0", CatalogUnit.HERTZ),
+            CatalogParameter.LE, new SourceQuantity("0.500", CatalogUnit.MILLIHENRY, Map.of("frequencyHz", 1000))),
+        new VoiceCoils(2, CoilWiring.SERIES, Map.of("variant", "8 ohm")),
+        List.of(CatalogParameter.QTS), Map.of("curve", List.of(Map.of("x", 1, "y", 1.25))),
         "Original data as published", Map.of("sourceNote", "Keep"));
     var attributes = new LinkedHashMap<String, Object>();
     attributes.put("unavailable", null);
     attributes.put("flags", List.of(true, false));
-    return new DriverCatalogData(VerificationStatus.VERIFIED, List.of("10 NW 650", "Alias"),
-        List.of("manufacturer", "datasheet comparison"), List.of(
-            new ProductCode("EAN", "0012345678905", "https://example.test/product",
+    return new DriverCatalogData(CatalogDriverType.DRIVER, VerificationStatus.VERIFIED, List.of("10 NW 650", "Alias"),
+        List.of(VerificationSource.MANUFACTURER, VerificationSource.DEALER_DATASHEET), List.of(
+            new ProductCode(ProductCodeType.EAN, "0012345678905", "https://example.test/product",
                 "2026-12-24", Map.of("region", "EU")),
-            new ProductCode("MPN", "10NW650-8", null, null, Map.of())),
-        new SourceQuantity("8.0", "ohm", Map.of("asPublished", true)),
+            new ProductCode(ProductCodeType.MPN, "10NW650-8", null, null, Map.of())),
+        new SourceQuantity("8.0", CatalogUnit.OHM, Map.of("asPublished", true)),
         "manufacturer", List.of(original, source),
         List.of(Map.of("origin", Map.of("file", "sources/old.txt"), "reason", "wrong variant")),
         "Review note", attributes);
   }
 
   private static DriverCatalogData revisedData(DriverCatalogData data) {
-    return new DriverCatalogData(VerificationStatus.VERIFIED, List.of("Revised alias"),
+    return new DriverCatalogData(CatalogDriverType.DRIVER, VerificationStatus.VERIFIED, List.of("Revised alias"),
         data.verifiedBy(), List.of(data.productCodes().getLast()), data.nominalImpedance(),
         "manufacturer", List.of(data.datasets().getLast()), data.rejected(),
         "Revised review", data.attributes());
@@ -139,8 +151,19 @@ class DriverBundleServiceIntegrationTest {
     assertEquals(2, rows("DRIVER_PRODUCT_CODES"));
     try (var connection = dataSource.getConnection();
          var statement = connection.prepareStatement(
+             "SELECT VERIFICATION_STATUS, VERIFIED_BY_JSON, ATTRIBUTES_JSON FROM DRIVER_CATALOG_METADATA WHERE DRIVER_ID = ?")) {
+      statement.setObject(1, id.value());
+      try (var result = statement.executeQuery()) {
+        assertTrue(result.next());
+        assertEquals("verified", result.getString(1));
+        assertTrue(result.getString(2).contains("\"dealer-datasheet\""));
+        assertTrue(result.getString(3).contains("\"driver\""));
+      }
+    }
+    try (var connection = dataSource.getConnection();
+         var statement = connection.prepareStatement(
              "SELECT DRIVER_ID FROM DRIVER_PRODUCT_CODES WHERE CODE_TYPE = ? AND CODE_VALUE = ?")) {
-      statement.setString(1, "EAN");
+      statement.setString(1, "ean");
       statement.setString(2, "0012345678905");
       try (var result = statement.executeQuery()) {
         assertTrue(result.next());

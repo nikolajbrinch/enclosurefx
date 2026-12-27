@@ -10,12 +10,24 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import org.enclosurefx.driver.catalog.domain.CatalogDriverType;
+import org.enclosurefx.driver.catalog.domain.CatalogParameter;
+import org.enclosurefx.driver.catalog.domain.CatalogToken;
+import org.enclosurefx.driver.catalog.domain.CatalogUnit;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.CoilWiring;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.DatasetKind;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.Origin;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.ProductCodeType;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.VerificationSource;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData.VerificationStatus;
 import tools.jackson.databind.ObjectMapper;
 
 /** Reads the offline masterdata format; no application or workspace I/O. */
 public final class MasterCatalogReader {
+  private static final Set<CatalogParameter> RADIATOR_PARAMETERS = Set.of(
+      CatalogParameter.FS, CatalogParameter.QMS, CatalogParameter.VAS, CatalogParameter.SD,
+      CatalogParameter.XMAX, CatalogParameter.MMS, CatalogParameter.CMS, CatalogParameter.RMS);
   private final ObjectMapper json = new ObjectMapper();
 
   public record MasterDriver(Path relativePath, String manufacturer, String model,
@@ -51,20 +63,55 @@ public final class MasterCatalogReader {
     var total = new EnumMap<VerificationStatus, Integer>(VerificationStatus.class);
     var included = new EnumMap<VerificationStatus, Integer>(VerificationStatus.class);
     var selected = new ArrayList<MasterDriver>();
+    var manufacturerByFolder = new LinkedHashMap<Path, String>();
+    var folderByManufacturer = new LinkedHashMap<String, Path>();
+    var failures = new ArrayList<IOException>();
     Path directory = root.resolve("drivers");
     try (var paths = Files.walk(directory)) {
       for (Path file : paths.filter(Files::isRegularFile)
           .filter(path -> path.getFileName().toString().endsWith(".json")).sorted().toList()) {
-        MasterDriver driver = readDriver(file, directory.relativize(file));
-        var metadata = driver.catalogData();
-        total.merge(metadata.verificationStatus(), 1, Integer::sum);
-        if (statuses.contains(metadata.verificationStatus()) && metadata.defaultDatasetId() != null) {
-          selected.add(driver);
-          included.merge(metadata.verificationStatus(), 1, Integer::sum);
+        try {
+          MasterDriver driver = readDriver(file, directory.relativize(file));
+          checkManufacturerFolder(driver, manufacturerByFolder, folderByManufacturer);
+          var metadata = driver.catalogData();
+          total.merge(metadata.verificationStatus(), 1, Integer::sum);
+          if (statuses.contains(metadata.verificationStatus()) && metadata.defaultDatasetId() != null) {
+            selected.add(driver);
+            included.merge(metadata.verificationStatus(), 1, Integer::sum);
+          }
+        } catch (IOException e) {
+          failures.add(e);
+        } catch (IllegalArgumentException e) {
+          failures.add(invalid(file, e));
         }
       }
     }
+    if (!failures.isEmpty()) {
+      var failure = new IOException("Master catalog validation failed (" + failures.size() + " files):"
+          + System.lineSeparator() + String.join(System.lineSeparator(),
+              failures.stream().map(Throwable::getMessage).toList()));
+      failures.forEach(failure::addSuppressed);
+      throw failure;
+    }
     return new Selection(selected, total, included);
+  }
+
+  private static void checkManufacturerFolder(MasterDriver driver, Map<Path, String> byFolder,
+                                              Map<String, Path> byManufacturer) {
+    var folder = driver.relativePath().getParent();
+    if (folder == null) {
+      throw new IllegalArgumentException("Driver must be in a manufacturer folder");
+    }
+    var knownName = byFolder.putIfAbsent(folder, driver.manufacturer());
+    if (knownName != null && !knownName.equals(driver.manufacturer())) {
+      throw new IllegalArgumentException("Manufacturer " + driver.manufacturer()
+          + " conflicts with " + knownName + " in " + folder);
+    }
+    var knownFolder = byManufacturer.putIfAbsent(driver.manufacturer(), folder);
+    if (knownFolder != null && !knownFolder.equals(folder)) {
+      throw new IllegalArgumentException("Manufacturer " + driver.manufacturer()
+          + " already has a folder " + knownFolder + ", not " + folder);
+    }
   }
 
   public MasterDriver readDriver(Path file, Path relativePath) throws IOException {
@@ -73,17 +120,26 @@ public final class MasterCatalogReader {
       envelope(root, "enclosurefx-driver");
       var manufacturer = requiredText(root.get("manufacturer"), "manufacturer");
       var model = requiredText(root.get("model"), "model");
+      if (!(root.get("verifiedBy") instanceof List<?>)) {
+        throw new IllegalArgumentException("verifiedBy must be an array");
+      }
+      if (!(root.get("datasets") instanceof List<?>)) {
+        throw new IllegalArgumentException("datasets must be an array");
+      }
       var datasets = objects(root.get("datasets"), "datasets").stream().map(this::dataset).toList();
       var productCodes = objects(root.get("productCodes"), "productCodes").stream()
           .map(this::productCode).toList();
       var data = new DriverCatalogData(
+          CatalogToken.read(CatalogDriverType.class, root.get("type"), "type"),
           status(requiredText(root.get("status"), "status")),
-          strings(root.get("aliases"), "aliases"), strings(root.get("verifiedBy"), "verifiedBy"),
+          strings(root.get("aliases"), "aliases"),
+          tokens(VerificationSource.class, root.get("verifiedBy"), "verifiedBy"),
           productCodes, quantityOrNull(root.get("nominalImpedance"), "nominalImpedance"),
           optionalText(root.get("default"), "default"), datasets,
           objects(root.get("rejected"), "rejected"), optionalText(root.get("note"), "note"),
-          remainder(root, "format", "version", "manufacturer", "model", "status", "aliases",
+          remainder(root, "format", "version", "type", "manufacturer", "model", "status", "aliases",
               "verifiedBy", "productCodes", "nominalImpedance", "default", "datasets", "rejected", "note"));
+      validateFile(data);
       return new MasterDriver(relativePath, manufacturer, model, data);
     } catch (RuntimeException e) {
       throw invalid(file, e);
@@ -98,34 +154,79 @@ public final class MasterCatalogReader {
     }
   }
 
-  private DriverCatalogData.Dataset dataset(Map<String, Object> input) {
-    var parameters = new LinkedHashMap<String, DriverCatalogData.SourceQuantity>();
-    object(input.get("parameters"), "parameters").forEach((key, value) ->
-        parameters.put(key, quantityOrNull(value, key)));
-    if (parameters.containsValue(null)) {
-      throw new IllegalArgumentException("Dataset parameter cannot be null; omit it instead");
+  // These rules apply to one source file, before any future same-driver merge.
+  private static void validateFile(DriverCatalogData data) {
+    boolean verified = data.verificationStatus() == VerificationStatus.VERIFIED;
+    if (verified == data.verifiedBy().isEmpty()) {
+      throw new IllegalArgumentException("verifiedBy must be nonempty only for verified files");
     }
-    DriverCatalogData.VoiceCoils coils = null;
-    if (input.get("voiceCoils") != null) {
-      var coilData = object(input.get("voiceCoils"), "voiceCoils");
-      if (!(coilData.get("count") instanceof Integer count)) {
-        throw new IllegalArgumentException("voiceCoils.count must be an integer");
+    if (verified && data.verifiedBy().stream().allMatch(source -> source == VerificationSource.DATABASE)) {
+      throw new IllegalArgumentException("verifiedBy database alone cannot verify a file");
+    }
+    if ((data.verificationStatus() == VerificationStatus.CONFLICT) != (data.defaultDatasetId() == null)) {
+      throw new IllegalArgumentException("default must be null only for conflict files");
+    }
+    if (data.type() == CatalogDriverType.PASSIVE_RADIATOR && data.nominalImpedance() != null) {
+      throw new IllegalArgumentException("Passive radiator cannot have nominalImpedance");
+    }
+    for (var dataset : data.datasets()) {
+      if (verified && dataset.kind() == DatasetKind.DATABASE) {
+        throw new IllegalArgumentException("Dataset " + dataset.id() + ": verified file cannot have kind database");
       }
-      coils = new DriverCatalogData.VoiceCoils(count, optionalText(coilData.get("wiring"), "wiring"),
-          remainder(coilData, "count", "wiring"));
+      if (data.type() == CatalogDriverType.PASSIVE_RADIATOR) {
+        if (dataset.voiceCoils() != null) {
+          throw new IllegalArgumentException("Dataset " + dataset.id() + ": passive radiator cannot have voiceCoils");
+        }
+        var names = new LinkedHashSet<>(dataset.parameters().keySet());
+        names.addAll(dataset.calculatedInSource());
+        for (var name : names) {
+          if (!RADIATOR_PARAMETERS.contains(name)) {
+            throw new IllegalArgumentException("Dataset " + dataset.id()
+                + ": passive radiator cannot have parameter " + name.token());
+          }
+        }
+      }
     }
-    return new DriverCatalogData.Dataset(
-        requiredText(input.get("id"), "dataset.id"), requiredText(input.get("kind"), "dataset.kind"),
-        object(input.get("origin"), "origin"), parameters, coils,
-        strings(input.get("calculatedInSource"), "calculatedInSource"),
-        optionalObject(input.get("extra"), "extra"), optionalText(input.get("note"), "note"),
-        remainder(input, "id", "kind", "origin", "parameters", "voiceCoils",
-            "calculatedInSource", "extra", "note"));
+  }
+
+  private DriverCatalogData.Dataset dataset(Map<String, Object> input) {
+    var id = requiredText(input.get("id"), "dataset.id");
+    try {
+      var parameters = new LinkedHashMap<CatalogParameter, DriverCatalogData.SourceQuantity>();
+      object(input.get("parameters"), "parameters").forEach((key, value) -> {
+        var parameter = CatalogToken.read(CatalogParameter.class, key, "parameter name");
+        var quantity = quantityOrNull(value, key);
+        if (quantity == null) {
+          throw new IllegalArgumentException("Parameter " + key + " cannot be null; omit it instead");
+        }
+        parameter.validateUnit(quantity.unit());
+        parameters.put(parameter, quantity);
+      });
+      DriverCatalogData.VoiceCoils coils = null;
+      if (input.get("voiceCoils") != null) {
+        var coilData = object(input.get("voiceCoils"), "voiceCoils");
+        if (!(coilData.get("count") instanceof Integer count)) {
+          throw new IllegalArgumentException("voiceCoils.count must be an integer");
+        }
+        coils = new DriverCatalogData.VoiceCoils(count,
+            CatalogToken.optional(CoilWiring.class, coilData.get("wiring"), "voiceCoils.wiring"),
+            remainder(coilData, "count", "wiring"));
+      }
+      return new DriverCatalogData.Dataset(id,
+          CatalogToken.read(DatasetKind.class, input.get("kind"), "dataset.kind"),
+          Origin.fromFields(object(input.get("origin"), "origin")), parameters, coils,
+          tokens(CatalogParameter.class, input.get("calculatedInSource"), "calculatedInSource"),
+          optionalObject(input.get("extra"), "extra"), optionalText(input.get("note"), "note"),
+          remainder(input, "id", "kind", "origin", "parameters", "voiceCoils",
+              "calculatedInSource", "extra", "note"));
+    } catch (IllegalArgumentException e) {
+      throw new IllegalArgumentException("Dataset " + id + ": " + e.getMessage(), e);
+    }
   }
 
   private DriverCatalogData.ProductCode productCode(Map<String, Object> input) {
     return new DriverCatalogData.ProductCode(
-        requiredText(input.get("type"), "productCode.type"),
+        CatalogToken.read(ProductCodeType.class, input.get("type"), "productCodes.type"),
         requiredText(input.get("value"), "productCode.value"),
         optionalText(input.get("url"), "productCode.url"),
         optionalText(input.get("retrieved"), "productCode.retrieved"),
@@ -137,8 +238,13 @@ public final class MasterCatalogReader {
       return null;
     }
     var input = object(value, field);
-    return new DriverCatalogData.SourceQuantity(requiredText(input.get("value"), field + ".value"),
-        optionalText(input.get("unit"), field + ".unit"), remainder(input, "value", "unit"));
+    try {
+      return new DriverCatalogData.SourceQuantity(requiredText(input.get("value"), field + ".value"),
+          CatalogToken.optional(CatalogUnit.class, input.get("unit"), field + ".unit"),
+          remainder(input, "value", "unit"));
+    } catch (IllegalArgumentException e) {
+      throw new IllegalArgumentException(field + ": " + e.getMessage(), e);
+    }
   }
 
   private static void envelope(Map<String, Object> document, String format) {
@@ -149,13 +255,16 @@ public final class MasterCatalogReader {
   }
 
   private static VerificationStatus status(String value) {
-    return switch (value) {
-      case "unreviewed" -> VerificationStatus.UNREVIEWED;
-      case "verified" -> VerificationStatus.VERIFIED;
-      case "unverified" -> VerificationStatus.UNVERIFIED;
-      case "conflict" -> VerificationStatus.CONFLICT;
-      default -> throw new IllegalArgumentException("Unsupported verification status: " + value);
-    };
+    var status = CatalogToken.read(VerificationStatus.class, value, "status");
+    if (status == VerificationStatus.UNKNOWN) {
+      throw new IllegalArgumentException("Invalid master data status: " + value);
+    }
+    return status;
+  }
+
+  private static <E extends Enum<E> & CatalogToken> List<E> tokens(
+      Class<E> type, Object value, String field) {
+    return list(value, field).stream().map(item -> CatalogToken.read(type, item, field)).toList();
   }
 
   private static Map<String, Object> object(Object value, String name) {

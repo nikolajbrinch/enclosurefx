@@ -8,7 +8,15 @@ import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 import org.enclosurefx.domain.loudspeaker.DriverId;
+import org.enclosurefx.driver.catalog.domain.CatalogParameter;
+import org.enclosurefx.driver.catalog.domain.CatalogToken;
+import org.enclosurefx.driver.catalog.domain.CatalogUnit;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.CoilWiring;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.DatasetKind;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.Origin;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.ProductCodeType;
+import org.enclosurefx.driver.catalog.domain.DriverCatalogData.VerificationSource;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData.Dataset;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData.ProductCode;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData.SourceQuantity;
@@ -83,10 +91,12 @@ final class CatalogMetadataRepository {
     var result = new LinkedHashMap<DriverId, DriverCatalogData>();
     for (var header : headers) {
       result.put(header.id(), new DriverCatalogData(
-          header.status(), header.aliases(), header.verifiedBy(),
+          DriverCatalogData.storedType(header.attributes()),
+          header.status(), header.aliases(), header.verifiedBy().stream()
+              .map(value -> CatalogToken.read(VerificationSource.class, value, "verifiedBy")).toList(),
           codes.getOrDefault(header.id(), List.of()), header.nominalImpedance(),
           header.defaultDatasetId(), datasets.getOrDefault(header.id(), List.of()),
-          header.rejected(), header.note(), header.attributes()));
+          header.rejected(), header.note(), DriverCatalogData.supplementalAttributes(header.attributes())));
     }
     return result;
   }
@@ -111,7 +121,7 @@ final class CatalogMetadataRepository {
   }
 
   private Header readHeader(ResultSet rs) throws SQLException {
-    return new Header(id(rs), VerificationStatus.valueOf(rs.getString("VERIFICATION_STATUS")),
+    return new Header(id(rs), VerificationStatus.fromStoredToken(rs.getString("VERIFICATION_STATUS")),
         readJson(rs, "ALIASES_JSON", STRINGS), readJson(rs, "VERIFIED_BY_JSON", STRINGS),
         toDomain(readNullable(rs, "NOMINAL_IMPEDANCE_SOURCE_JSON", SourceQuantityDocument.class)),
         rs.getString("DEFAULT_DATASET_ID"), readJson(rs, "REJECTED_JSON", OBJECTS),
@@ -119,20 +129,23 @@ final class CatalogMetadataRepository {
   }
 
   private Owned<Dataset> readDataset(ResultSet rs) throws SQLException {
-    var parameters = new LinkedHashMap<String, SourceQuantity>();
+    var parameters = new LinkedHashMap<CatalogParameter, SourceQuantity>();
     readJson(rs, "PARAMETERS_JSON", PARAMETERS)
-        .forEach((name, value) -> parameters.put(name, toDomain(value)));
+        .forEach((name, value) -> parameters.put(CatalogToken.read(CatalogParameter.class, name, "parameter name"), toDomain(value)));
     var coils = readNullable(rs, "VOICE_COILS_JSON", VoiceCoilsDocument.class);
     return new Owned<>(id(rs), new Dataset(
-        rs.getString("DATASET_ID"), rs.getString("KIND"), readJson(rs, "ORIGIN_JSON", OBJECT),
-        parameters, coils == null ? null : new VoiceCoils(coils.count(), coils.wiring(), coils.attributes()),
-        readJson(rs, "CALCULATED_IN_SOURCE_JSON", STRINGS), readJson(rs, "EXTRA_JSON", OBJECT),
+        rs.getString("DATASET_ID"), CatalogToken.read(DatasetKind.class, rs.getString("KIND"), "dataset.kind"),
+        Origin.fromFields(readJson(rs, "ORIGIN_JSON", OBJECT)),
+        parameters, coils == null ? null : new VoiceCoils(coils.count(), CatalogToken.optional(CoilWiring.class, coils.wiring(), "voiceCoils.wiring"), coils.attributes()),
+        readJson(rs, "CALCULATED_IN_SOURCE_JSON", STRINGS).stream()
+            .map(value -> CatalogToken.read(CatalogParameter.class, value, "calculatedInSource")).toList(),
+        readJson(rs, "EXTRA_JSON", OBJECT),
         rs.getString("NOTE"), readJson(rs, "ATTRIBUTES_JSON", OBJECT)));
   }
 
   private Owned<ProductCode> readProductCode(ResultSet rs) throws SQLException {
     return new Owned<>(id(rs), new ProductCode(
-        rs.getString("CODE_TYPE"), rs.getString("CODE_VALUE"),
+        CatalogToken.read(ProductCodeType.class, rs.getString("CODE_TYPE"), "productCodes.type"), rs.getString("CODE_VALUE"),
         rs.getString("SOURCE_URL"), rs.getString("RETRIEVED"), readJson(rs, "ATTRIBUTES_JSON", OBJECT)));
   }
 
@@ -170,14 +183,14 @@ final class CatalogMetadataRepository {
     }
     sql.update(INSERT_METADATA, statement -> {
       statement.setObject(1, id.value());
-      statement.setString(2, data.verificationStatus().name());
+      statement.setString(2, data.verificationStatus().token());
       statement.setString(3, json.writeValueAsString(data.aliases()));
-      statement.setString(4, json.writeValueAsString(data.verifiedBy()));
+      statement.setString(4, json.writeValueAsString(CatalogToken.texts(data.verifiedBy())));
       statement.setString(5, nullableJson(toDocument(data.nominalImpedance())));
       statement.setString(6, data.defaultDatasetId());
       statement.setString(7, json.writeValueAsString(data.rejected()));
       statement.setString(8, data.note());
-      statement.setString(9, json.writeValueAsString(data.attributes()));
+      statement.setString(9, json.writeValueAsString(data.storedAttributes()));
     });
     for (int i = 0; i < data.datasets().size(); i++) {
       insertDataset(id, i, data.datasets().get(i));
@@ -196,18 +209,18 @@ final class CatalogMetadataRepository {
 
   private void insertDataset(DriverId id, int position, Dataset dataset) {
     var parameters = new LinkedHashMap<String, SourceQuantityDocument>();
-    dataset.parameters().forEach((name, value) -> parameters.put(name, toDocument(value)));
+    dataset.parameters().forEach((name, value) -> parameters.put(name.token(), toDocument(value)));
     var coils = dataset.voiceCoils();
     sql.update(INSERT_DATASET, statement -> {
       statement.setObject(1, id.value());
       statement.setString(2, dataset.id());
       statement.setInt(3, position);
-      statement.setString(4, dataset.kind());
-      statement.setString(5, json.writeValueAsString(dataset.origin()));
+      statement.setString(4, dataset.kind().token());
+      statement.setString(5, json.writeValueAsString(dataset.origin().fields()));
       statement.setString(6, json.writeValueAsString(parameters));
       statement.setString(7, nullableJson(coils == null ? null
-          : new VoiceCoilsDocument(coils.count(), coils.wiring(), coils.attributes())));
-      statement.setString(8, json.writeValueAsString(dataset.calculatedInSource()));
+          : new VoiceCoilsDocument(coils.count(), CatalogToken.text(coils.wiring()), coils.attributes())));
+      statement.setString(8, json.writeValueAsString(CatalogToken.texts(dataset.calculatedInSource())));
       statement.setString(9, json.writeValueAsString(dataset.extra()));
       statement.setString(10, dataset.note());
       statement.setString(11, json.writeValueAsString(dataset.attributes()));
@@ -218,7 +231,7 @@ final class CatalogMetadataRepository {
     sql.update(INSERT_PRODUCT_CODE, statement -> {
       statement.setObject(1, id.value());
       statement.setInt(2, position);
-      statement.setString(3, code.type());
+      statement.setString(3, code.type().token());
       statement.setString(4, code.value());
       statement.setString(5, code.url());
       statement.setString(6, code.retrieved());
@@ -232,12 +245,12 @@ final class CatalogMetadataRepository {
 
   private static SourceQuantityDocument toDocument(SourceQuantity quantity) {
     return quantity == null ? null
-        : new SourceQuantityDocument(quantity.value(), quantity.unit(), quantity.attributes());
+        : new SourceQuantityDocument(quantity.value(), CatalogToken.text(quantity.unit()), quantity.attributes());
   }
 
   private static SourceQuantity toDomain(SourceQuantityDocument quantity) {
     return quantity == null ? null
-        : new SourceQuantity(quantity.value(), quantity.unit(), quantity.attributes());
+        : new SourceQuantity(quantity.value(), CatalogToken.optional(CatalogUnit.class, quantity.unit(), "unit"), quantity.attributes());
   }
 
   private record Owned<T>(DriverId id, T value) {}
