@@ -11,17 +11,17 @@
   },
   "status": "unverified",
   "verifiedBy": [],
-  "default": "dealer",
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "dealer",
-      "kind": "dealer",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://www.lautsprechershop.de/chassis/selenium_alt_en.htm",
-        "retrieved": "2026-12-23"
+        "url": "https://www.lautsprechershop.de/pdf/selenium/selenium_5tr5a.pdf",
+        "retrieved": "2026-12-27"
       },
       "parameters": {
         "fs": {
@@ -33,7 +33,7 @@
           "unit": "ohm"
         },
         "le": {
-          "value": "0.385",
+          "value": "0.213",
           "unit": "mH"
         },
         "qms": {
@@ -53,6 +53,10 @@
           "value": "82",
           "unit": "cm2"
         },
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
+        },
         "mms": {
           "value": "8.5",
           "unit": "g"
@@ -61,9 +65,9 @@
           "value": "3.35",
           "unit": "Tm"
         }
-      },
-      "note": "The page gives the excursion partly as damage limit, partly as linear excursion, so Xmax is left out."
+      }
     }
   ],
-  "rejected": []
+  "rejected": [],
+  "note": "The data sheet contradicts itself: Fs, Mms and Sd give Vas 3.4 l, not 4.45 l. The values are not confirmed."
 }

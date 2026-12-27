@@ -9,19 +9,21 @@
     "value": "4",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "dealer",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "dealer",
-      "kind": "dealer",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://www.lautsprechershop.de/chassis/selenium_alt_en.htm",
-        "retrieved": "2026-12-23"
+        "url": "https://www.lautsprechershop.de/pdf/selenium/selenium_4tr5a.pdf",
+        "retrieved": "2026-12-27"
       },
       "parameters": {
         "fs": {
@@ -33,7 +35,7 @@
           "unit": "ohm"
         },
         "le": {
-          "value": "0.298",
+          "value": "0.191",
           "unit": "mH"
         },
         "qms": {
@@ -43,26 +45,26 @@
           "value": "1.85"
         },
         "qts": {
-          "value": "1.4"
+          "value": "1.40"
         },
         "vas": {
-          "value": "1.5",
+          "value": "1.50",
           "unit": "l"
         },
         "sd": {
           "value": "63",
           "unit": "cm2"
         },
-        "mms": {
-          "value": "6",
-          "unit": "g"
+        "xmax": {
+          "value": "1.5",
+          "unit": "mm"
         },
         "bl": {
-          "value": "3.2",
+          "value": "3.20",
           "unit": "Tm"
         }
       },
-      "note": "The page gives the excursion partly as damage limit, partly as linear excursion, so Xmax is left out."
+      "note": "The stated Mms of 6.0 g does not fit the other values, which give 6.9 g, and is left out."
     }
   ],
   "rejected": []
