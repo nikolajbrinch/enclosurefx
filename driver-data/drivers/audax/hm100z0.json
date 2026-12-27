@@ -14,82 +14,6 @@
   "default": null,
   "datasets": [
     {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Audax",
-          "model": "HM100Z0"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "213.7",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "3.65"
-        },
-        "qes": {
-          "value": "0.97"
-        },
-        "qts": {
-          "value": "0.77"
-        },
-        "vas": {
-          "value": "0.84",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.4",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.19",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "4.7",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "2.5",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.22",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.92",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "52",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "1.25",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "40",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "M",
-        "Size [in]": "4",
-        "USPL [dB]": "92.2",
-        "BL²/Re": "3.45"
-      }
-    },
-    {
       "id": "dealer-price-list",
       "kind": "dealer",
       "origin": {
@@ -120,5 +44,5 @@
     }
   ],
   "rejected": [],
-  "note": "Two lists give Fs 250 Hz, Qts 0.81 and Vas 0.84 l: the dealer price list, and the Madisound catalogue for the almost identical HM100Z10. The moving mass (2.5 g) and Vas give 214 Hz, which is the vituixcad value. The published values therefore contradict each other. A measurement is needed."
+  "note": "Two lists give Fs 250 Hz, Qts 0.81 and Vas 0.84 l: the dealer price list, and the Madisound catalogue for the almost identical HM100Z10. The moving mass (2.5 g) and Vas give 214 Hz. The published values therefore contradict each other. A measurement is needed."
 }

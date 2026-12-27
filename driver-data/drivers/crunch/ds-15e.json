@@ -11,7 +11,7 @@
   },
   "status": "unverified",
   "verifiedBy": [],
-  "default": "winisd",
+  "default": "transcription",
   "datasets": [
     {
       "id": "transcription",
@@ -37,86 +37,6 @@
         }
       },
       "note": "Only the values listed here were read from the page. From a copy of the 2004 catalogue."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "ascii",
-        "file": "sources/winisd/Crunch DS-15E.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "32.69",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "4.5"
-        },
-        "qes": {
-          "value": "0.54"
-        },
-        "qts": {
-          "value": "0.482"
-        },
-        "vas": {
-          "value": "0.1514",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "2.4",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.00122",
-          "unit": "H"
-        },
-        "bl": {
-          "value": "12.00977",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.158",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "0.00015",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "7.21276",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.08435",
-          "unit": "m2"
-        },
-        "pe": {
-          "value": "450",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Janne Ahonen",
-        "DateAdded": "20020422",
-        "DateModified": "20020422",
-        "Znom": "4",
-        "SPL": "91.94",
-        "no": "0.009525",
-        "Dd": "0.3277",
-        "EBP": "60.54",
-        "numVC": "1",
-        "SPLmax": "115.47",
-        "USPL": "97.17",
-        "gamma": "76.0112",
-        "Rme": "60.09774",
-        "Mpow": "7.75227",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
     }
   ],
   "rejected": []

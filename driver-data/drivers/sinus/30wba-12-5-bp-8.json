@@ -11,7 +11,7 @@
   },
   "status": "unverified",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": "dealer",
   "datasets": [
     {
       "id": "dealer",
@@ -47,78 +47,6 @@
         }
       },
       "note": "Only the values listed here were read from the page."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Sinus",
-          "model": "30WBA 12.5 BP-8"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "32.2",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "6.3"
-        },
-        "qes": {
-          "value": "0.81"
-        },
-        "qts": {
-          "value": "0.72"
-        },
-        "vas": {
-          "value": "254",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.6",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "7",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "35",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.7",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.12",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "510",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Size [in]": "12",
-        "USPL [dB]": "93.7",
-        "BL²/Re": "8.75"
-      },
-      "note": "Differs from the published values: Qes 0.81 against 0.6."
     }
   ],
   "rejected": [],

@@ -11,7 +11,7 @@
   },
   "status": "unverified",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": "transcription",
   "datasets": [
     {
       "id": "transcription",
@@ -41,82 +41,6 @@
         }
       },
       "note": "Bill McFadden's list of low frequency drivers, last changed 12 May 1999, where it is listed as 19W38, 8 ohm. Vas is converted from 0.812 cubic feet and Xmax from 0.197 inch. The list gives the travel of this make peak to peak, so half of it is used."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Dynaudio",
-          "model": "19 W-38"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "44.2",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.5"
-        },
-        "qes": {
-          "value": "0.5"
-        },
-        "qts": {
-          "value": "0.42"
-        },
-        "vas": {
-          "value": "23",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.2",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.27",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "6.59",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "15",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.86",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.67",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "138",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "2.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "75",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Type": "W",
-        "Size [in]": "6.5",
-        "USPL [dB]": "89.9",
-        "BL²/Re": "8.35"
-      }
     }
   ],
   "rejected": []

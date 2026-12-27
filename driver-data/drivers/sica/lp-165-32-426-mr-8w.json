@@ -11,7 +11,7 @@
   },
   "status": "unverified",
   "verifiedBy": [],
-  "default": "winisd",
+  "default": "transcription",
   "datasets": [
     {
       "id": "transcription",
@@ -41,90 +41,6 @@
         }
       },
       "note": "From a list of drivers shared on the Parts Express forum. The list gives only these values."
-    },
-    {
-      "id": "winisd",
-      "kind": "database",
-      "origin": {
-        "format": "wdr",
-        "variant": "plain",
-        "version": null,
-        "encoding": "cp1252",
-        "file": "sources/winisd/Sica LP 165.32_426 MR 8W.wdr"
-      },
-      "parameters": {
-        "fs": {
-          "value": "500",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "14.73"
-        },
-        "qes": {
-          "value": "2.94"
-        },
-        "qts": {
-          "value": "2.451"
-        },
-        "vas": {
-          "value": "0.0003",
-          "unit": "m3"
-        },
-        "re": {
-          "value": "5.5",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "6.51079",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.0072",
-          "unit": "kg"
-        },
-        "cms": {
-          "value": "1.4E-5",
-          "unit": "m/N"
-        },
-        "rms": {
-          "value": "1.53833",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "0.01227",
-          "unit": "m2"
-        },
-        "xmax": {
-          "value": "0.0005",
-          "unit": "m"
-        },
-        "pe": {
-          "value": "60",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "ProvidedBy": "Choong Keat Yian",
-        "Comment": "Professional-Audio Midrange¤Ref. # Z003190",
-        "DateAdded": "20040420",
-        "DateModified": "20040420",
-        "Znom": "8",
-        "SPL": "93.09",
-        "Vd": "1E-5",
-        "no": "0.012405",
-        "Dd": "0.1249682499365",
-        "EBP": "170.07",
-        "numVC": "1",
-        "SPLmax": "107.87",
-        "SPLmaxLF": "56.32",
-        "USPL": "94.72",
-        "gamma": "902.67586",
-        "Rme": "7.70733",
-        "Mpow": "2.77621",
-        "Gloss": "0.001987",
-        "c": "343.68",
-        "roo": "1.20095"
-      }
     }
   ],
   "rejected": []

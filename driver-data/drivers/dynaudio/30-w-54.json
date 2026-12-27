@@ -11,7 +11,7 @@
   },
   "status": "unverified",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": "hifi-wiki",
   "datasets": [
     {
       "id": "hifi-wiki",
@@ -59,81 +59,6 @@
         }
       },
       "note": "Reference wiki that names no source. Xmax here is half of the stated diaphragm stroke of 7.0 mm. It states Sd 220 cm2, the value of the 21 W-54. Left out."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Dynaudio",
-          "model": "30 W-54"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "23",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.41"
-        },
-        "qes": {
-          "value": "0.42"
-        },
-        "qts": {
-          "value": "0.36"
-        },
-        "vas": {
-          "value": "257",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.25",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.25",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "9.44",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "41.6",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "1.1",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.5",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "400",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "3.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "210",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Size [in]": "12",
-        "USPL [dB]": "91.8",
-        "BL²/Re": "14.26"
-      }
     }
   ],
   "rejected": []

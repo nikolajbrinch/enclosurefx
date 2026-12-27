@@ -13,7 +13,7 @@
   },
   "status": "unverified",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -56,82 +56,8 @@
           "unit": "g"
         }
       }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Visaton",
-          "model": "DSM38FFL"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "1000",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.2"
-        },
-        "qes": {
-          "value": "0.8"
-        },
-        "qts": {
-          "value": "0.48"
-        },
-        "vas": {
-          "value": "0.007",
-          "unit": "l"
-        },
-        "re": {
-          "value": "6.2",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "5.71",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.7",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.038",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "3.509",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "11.5",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "0.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "20",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "8",
-        "Z10k [ohm]": "10",
-        "USPL [dB]": "92.5",
-        "BL²/Re": "5.26",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Re 6.2 against 5.8, Qes 0.8 against 0.7, Qms 1.2 against 0.95, Sd 11.5 against 13."
     }
   ],
   "rejected": [],
-  "note": "Fs and Mms agree with Visaton's old table, which ends in 1994. Visaton gives neither Vas nor Xmax, so the complete VituixCAD dataset is the default."
+  "note": "Fs and Mms agree with Visaton's old table, which ends in 1994. Visaton gives neither Vas nor Xmax."
 }

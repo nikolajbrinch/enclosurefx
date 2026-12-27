@@ -13,7 +13,7 @@
   },
   "status": "unverified",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": "manufacturer",
   "datasets": [
     {
       "id": "manufacturer",
@@ -53,82 +53,8 @@
         }
       },
       "note": "Visaton states no Xmax. The coil is shorter than the gap, so Xmax here is (pole plate 2.5 mm - winding height 2 mm) / 2."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Visaton",
-          "model": "DSM25FFL"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "1330",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.83"
-        },
-        "qes": {
-          "value": "1.87"
-        },
-        "qts": {
-          "value": "0.92"
-        },
-        "vas": {
-          "value": "0.00381",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.9",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "1.83",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "0.1",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.113",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "0.577",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "4.9",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "0.25",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "30",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Z1k [ohm]": "6.4",
-        "Z10k [ohm]": "7.2",
-        "USPL [dB]": "90.1",
-        "BL²/Re": "0.57",
-        "Updated": "2017-07-01/Data import"
-      },
-      "note": "Differs from the published values: Fs 1330 against 1450."
     }
   ],
   "rejected": [],
-  "note": "Visaton now states Fs 1450 Hz, but gives neither Mms nor Vas, so the complete VituixCAD dataset is the default."
+  "note": "Visaton gives neither Mms nor Vas."
 }

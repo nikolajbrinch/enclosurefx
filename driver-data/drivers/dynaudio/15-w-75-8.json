@@ -13,7 +13,7 @@
   },
   "status": "unverified",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": "transcription",
   "datasets": [
     {
       "id": "transcription",
@@ -43,81 +43,6 @@
         }
       },
       "note": "Bill McFadden's list of low frequency drivers, last changed 12 May 1999, where it is listed as Esotec 15W75, 8 ohm. Vas is converted from 0.265 cubic feet and Xmax from 0.217 inch. The list gives the travel of this make peak to peak, so half of it is used."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Dynaudio",
-          "model": "15 W-75 8 ohm"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "55",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.6"
-        },
-        "qes": {
-          "value": "0.6"
-        },
-        "qts": {
-          "value": "0.44"
-        },
-        "vas": {
-          "value": "7.39",
-          "unit": "l"
-        },
-        "re": {
-          "value": "4.9",
-          "unit": "ohm"
-        },
-        "le": {
-          "value": "0.19",
-          "unit": "mH"
-        },
-        "bl": {
-          "value": "5.82",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "12",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.7",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "2.59",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "87",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "2.75",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "130",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Size [in]": "5",
-        "USPL [dB]": "87.2",
-        "BL²/Re": "6.91"
-      }
     }
   ],
   "rejected": []

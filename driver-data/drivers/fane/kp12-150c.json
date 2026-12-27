@@ -11,7 +11,7 @@
   },
   "status": "unverified",
   "verifiedBy": [],
-  "default": "vituixcad",
+  "default": "transcription",
   "datasets": [
     {
       "id": "transcription",
@@ -37,78 +37,6 @@
         }
       },
       "note": "Reader-supplied driver list from 1995, where it is listed as Classic 12/150C. Vas is converted from 2.61 cubic feet."
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Fane",
-          "model": "KP12-150C"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "60",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "2.4"
-        },
-        "qes": {
-          "value": "0.55"
-        },
-        "qts": {
-          "value": "0.45"
-        },
-        "vas": {
-          "value": "74",
-          "unit": "l"
-        },
-        "re": {
-          "value": "5.6",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "23",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "37",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.19",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "5.81",
-          "unit": "kg/s"
-        },
-        "sd": {
-          "value": "527.4",
-          "unit": "cm2"
-        },
-        "xmax": {
-          "value": "2.5",
-          "unit": "mm"
-        },
-        "pe": {
-          "value": "150",
-          "unit": "W"
-        }
-      },
-      "extra": {
-        "Size [in]": "12",
-        "USPL [dB]": "98.2",
-        "BL²/Re": "94.46"
-      },
-      "note": "Differs from the published values: Fs 60 against 57."
     }
   ],
   "rejected": []
