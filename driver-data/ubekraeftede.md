@@ -1,9 +1,9 @@
 # Ubekræftede drivere, delt efter sværhed
 
-Midlertidig arbejdsliste. 856 drivere er ubekræftede. Den lette gruppe tages først. Opdelingen er et skøn ud fra mærke, alder og
+Midlertidig arbejdsliste. 855 drivere er ubekræftede. Den lette gruppe tages først. Opdelingen er et skøn ud fra mærke, alder og
 hvad der hidtil er fundet, så en driver kan skifte gruppe. Ting, der skal slås op i en browser, står i `manglende-opslag.md`.
 
-## Burde være lettere (293)
+## Burde være lettere (292)
 
 Mærker, der stadig findes, eller nyere modeller, hvor der bør ligge et datablad, en manual eller en forhandlerside.
 
@@ -40,7 +40,6 @@ Mærker, der stadig findes, eller nyere modeller, hvor der bør ligge et databla
 | audiotechnology | 2 | 10-a-77-25-10, 12-b-77-25-10 |
 | dls | 2 | w510c, w512c |
 | eminence | 2 | delta-12lf-c-16-ohm, legend-1058 |
-| eton | 2 | 4-203-25-hex, 4-300-25-hex |
 | peerless-india | 2 | w5-ka538a-sh, w8-12t-12p |
 | rcf | 2 | l10cx1ak, l5-090 |
 | scan-speak | 2 | 15m-4831g00, 15w-8530k00-90mm-magnet |
@@ -50,6 +49,7 @@ Mærker, der stadig findes, eller nyere modeller, hvor der bør ligge et databla
 | b-c-speakers | 1 | 15hpl76w |
 | bms | 1 | 15m830v2 |
 | eclipse | 1 | w0838r |
+| eton | 1 | 4-203-25-hex |
 | focal | 1 | audiom-6wm |
 | grs | 1 | 6as-4 |
 | jbl | 1 | gto960c |

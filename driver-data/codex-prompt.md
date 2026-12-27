@@ -30,7 +30,7 @@ the generator gets it. Until then, use `--master-data` with a checkout of that b
 Only `drivers/`, `same-driver.json` and `catalog-rules.json` are data. The files `manglende-*.md`, `mulige-udgaver.md`,
 `ubekraeftede.md` and this one are work lists and must not be read by the generator.
 
-The data has 4,829 files: 3,964 `verified`, 856 `unverified`, 0 `unreviewed` and 9 `conflict`. Numbers in this document are
+The data has 4,829 files: 3,965 `verified`, 855 `unverified`, 0 `unreviewed` and 9 `conflict`. Numbers in this document are
 from 2026-12-27, and the data still grows. Do not hard-code them.
 
 ## Step 1: strict reading

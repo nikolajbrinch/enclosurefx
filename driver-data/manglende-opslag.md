@@ -168,7 +168,7 @@ Notér "XMAX" fra tabellen, hvis du har adgang til bladet.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 821 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 819 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -417,7 +417,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (43)
+### Xmax mangler (42)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -429,8 +429,8 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | mckenzie | 9 | 10-60-gp, 12-100-gp, 12-50-gp, 12-70-gp, 12-85-gp, c12-100-bass, c12-100-gp, c12-85-bass, studio-mk-c15-200bs |
 | ampere-audio | 4 | aa-2-5-rve-15-d2, aa-2-5-rve-15-d4, aa-2-5-rve-6-5-d2, aa-2-5-rve-6-5-d4 |
 | mark-audio | 3 | maop-10, maop-11, maop-5 |
-| visaton | 3 | bgs40, dsm38ffl, ws32aw |
 | fostex | 2 | fe108ns, fe206nv |
+| visaton | 2 | dsm38ffl, ws32aw |
 | adire-audio | 1 | brahma-10-d2-m2-5 |
 | crunch | 1 | cmx10 |
 | eminence | 1 | legend-1058 |
@@ -496,12 +496,12 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 |---|---|---|
 | dls | 2 | w510c, w512c |
 | monacor | 2 | sp-382pa, sph-250ctc |
+| visaton | 2 | bgs40, ws33ng |
 | alpine | 1 | sws-15d4 |
 | ase | 1 | 18wn225-08 |
 | audax | 1 | hd38s100 |
 | audiomobile | 1 | mass-2012-s4 |
 | dynaudio | 1 | 17-w-75-xl |
-| eton | 1 | 4-300-25-hex |
 | kicker | 1 | s15l72 |
 | mckenzie | 1 | c12-85-gp |
 | misco | 1 | 6-5-xbl2 |
@@ -509,7 +509,6 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | phl | 1 | 1240 |
 | selenium | 1 | 5tr5a |
 | tectonic-elements | 1 | tebm46c20n-4b |
-| visaton | 1 | ws33ng |
 
 ### Kun bekræftet af en anden database (2)
 
