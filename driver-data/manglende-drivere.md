@@ -20,7 +20,7 @@ Læst: side 9-38 af omkring 60 på https://www.soundimports.eu/en/audio-componen
 | FaitalPRO | 5FE125-8F |
 | GRS | 4SMP-4, 5SBM-8 (lukket mellemtone), begge uden værdier hos forhandleren, 5AS-4 (prøv docs.soundimports.eu/5AS-4.pdf), A25-10 (forhandleren viser ikke værdierne) |
 | HiVi | D10.8 (forhandleren viser ikke Q-værdierne) |
-| Markaudio | CHN-50P (siden hos SoundImports åbner ikke) |
+| Markaudio | CHN-50P (siden hos SoundImports åbner ikke), MAOP 11 MS (https://kjfaudio.com/product/maop-11-ms/) |
 | Monacor | SPM-200X/4, MSH-115, SP-310CX |
 | Morel | TiCW954Ft og UW1254 (forhandleren viser ikke værdierne), MW1258, UW1054 (forhandleren mangler Fs), PowerSlim 6 Integra, PowerSlim 6 Carbon |
 | Peerless | SDF-250F75PR01-06, GBS-135F25AL02-04 |
@@ -45,7 +45,7 @@ Fundet ved søgning 2026-12-25, men ikke lagt ind endnu:
 | Mærke | Mangler |
 |---|---|
 | Fane | Studio 5FRK (datablad hos Thomann: https://images.static-thomann.de/pics/atg/atgdata/document/specs/315245.pdf), Colossus 18-1500 og AXA 15B-300 (datablade hos toutlehautparleur.com: `COL_18-1500-8.pdf` og `AX_15-300B-8.pdf`) |
-| Sica | 8 E1 2 CS, 8 ohm (Z005161: forhandleren skriver Re 3 ohm, men Qes og BL kræver ca. 6,4 ohm, så der skal et datablad til). Desuden 5 E 1,25 CS (Z002601), 6 M 1,5 CS (Z004040), 6 M 1,5 CP, 6 H 1,5 CP (Z004037), 10 L 2,5 SL (Z006900) og 12 S 2,5 CS, 4 ohm (Z007930). Siderne hos en.toutlehautparleur.com har værdierne |
+| Sica | 8 E1 2 CS, 8 ohm (Z005161: forhandleren skriver Re 3 ohm, men Qes og BL kræver ca. 6,4 ohm, så der skal et datablad til) |
 | Audax | HM100Z10 (næsten ens med HM100Z0, som har modstridende værdier) |
 | Precision Devices | de øvrige udgåede modeller på https://www.precision-devices.com/products/archived-products/ |
 | PHL | 1343NdU, 1752NdU, 3411NdS, 3860NdSM, 5011MNdU, 7081 og de øvrige datablade på phlaudio.com (`<model>_SpecSheet.pdf`) |

@@ -120,13 +120,6 @@ tabellerne med Fs, Re, Q, Vas, Sd og Xmax. QX8, QX10 og QX12 er ikke åbnet endn
 - https://download.phoenixphorum.com/Manuals/Speakers/XMax/XMAX12v.1_specs.pdf
 - https://download.phoenixphorum.com/Manuals/Speakers/XMax/XMAX12v.2_specs&boxes.pdf
 
-### Selenium hos Lautsprechershop: 3 datablade
-
-**Hvorfor:** jeg mangler kun Xmax. Siden svarer ikke på mine hentninger eller afviser dem, men linkene står på dealerens egen side. Hent
-PDF'erne, eller notér "Xmax" (ikke "Xlim") for hver. Adressen er `https://www.lautsprechershop.de/pdf/selenium/` plus filnavnet.
-
-selenium_12g1.pdf, selenium_4tr5a.pdf og selenium_5tr5a.pdf
-
 ### Sica: 2 datablade hos Toutlehautparleur
 
 **Hvorfor:** Sicas gamle LP-modeller sælges under nye navne. Databladene kan ikke hentes automatisk, og siderne viser ikke alle værdier.
@@ -423,7 +416,7 @@ Fundet, men ikke til at læse automatisk:
 
 ## Supplering med værdier, som kun samlingen har
 
-### Xmax mangler (44)
+### Xmax mangler (43)
 
 Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
 datasæt fjernes, og driveren kan blive `verified`.
@@ -437,7 +430,6 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | mark-audio | 3 | maop-10, maop-11, maop-5 |
 | visaton | 3 | bgs40, dsm38ffl, ws32aw |
 | fostex | 2 | fe108ns, fe206nv |
-| selenium | 2 | 12g1, 69qd4ta |
 | adire-audio | 1 | brahma-10-d2-m2-5 |
 | crunch | 1 | cmx10 |
 | eminence | 1 | legend-1058 |
@@ -446,6 +438,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | jbl | 1 | gto960c |
 | peerless | 1 | 250-wf-33-102-ppb-8-ohm |
 | scan-speak | 1 | 15m-4831g00 |
+| selenium | 1 | 69qd4ta |
 | stereo-integrity | 1 | hst-18-d1 |
 | supravox | 1 | 400-gmf-pro |
 | tectonic-elements | 1 | tebm28c10-4a |
@@ -494,13 +487,12 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | precision-devices | 1 | pd-808 |
 | selenium | 1 | 10sw2 |
 
-### Kilden passer ikke (21)
+### Kilden passer ikke (19)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
 | Mappe | Antal | Filer |
 |---|---|---|
-| selenium | 3 | 10b1, 4tr5a, 5tr5a |
 | dls | 2 | w510c, w512c |
 | monacor | 2 | sp-382pa, sph-250ctc |
 | alpine | 1 | sws-15d4 |
@@ -514,6 +506,7 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | misco | 1 | 6-5-xbl2 |
 | morel | 1 | mw-114-s |
 | phl | 1 | 1240 |
+| selenium | 1 | 5tr5a |
 | tectonic-elements | 1 | tebm46c20n-4b |
 | vifa | 1 | tg9fd10-08 |
 | visaton | 1 | ws33ng |
