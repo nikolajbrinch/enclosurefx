@@ -45,7 +45,7 @@ Fundet ved søgning 2026-12-25, men ikke lagt ind endnu:
 | Mærke | Mangler |
 |---|---|
 | Fane | Studio 5FRK (datablad hos Thomann: https://images.static-thomann.de/pics/atg/atgdata/document/specs/315245.pdf), Colossus 18-1500 og AXA 15B-300 (datablade hos toutlehautparleur.com: `COL_18-1500-8.pdf` og `AX_15-300B-8.pdf`) |
-| Sica | 6 E 1,25 CS (4 og 8 ohm), 8 E 1,5 CS (8 ohm), 8 E2 1,5 CS, 8 E 2 CS, 8 E1 2 CS, 10 E 2 CS (8 ohm), 10 SR 2 PL, 10 BP 2 CS, 12 E 2 CS, 12 E 2,5 CS, 12 Fe 2,5 CP, 12 Fe 3 CP, 15 E 2,5 CS, 15 S 2,5 CS, 15 BP 2,5 CS, 15 L 2,5 SL og 15 L 3 SL (siderne hos en.toutlehautparleur.com har værdierne) |
+| Sica | 8 E1 2 CS, 8 ohm (Z005161: forhandleren skriver Re 3 ohm, men Qes og BL kræver ca. 6,4 ohm, så der skal et datablad til). Desuden 5 E 1,25 CS (Z002601), 6 M 1,5 CS (Z004040), 6 M 1,5 CP, 6 H 1,5 CP (Z004037), 10 L 2,5 SL (Z006900) og 12 S 2,5 CS, 4 ohm (Z007930). Siderne hos en.toutlehautparleur.com har værdierne |
 | Audax | HM100Z10 (næsten ens med HM100Z0, som har modstridende værdier) |
 | Precision Devices | de øvrige udgåede modeller på https://www.precision-devices.com/products/archived-products/ |
 | PHL | 1343NdU, 1752NdU, 3411NdS, 3860NdSM, 5011MNdU, 7081 og de øvrige datablade på phlaudio.com (`<model>_SpecSheet.pdf`) |
