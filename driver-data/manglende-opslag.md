@@ -185,14 +185,6 @@ Kilden til tallene er ikke oplyst, så tabellen er kun et spor til rigtige kilde
 - https://pdfcoffee.com/speaker-driver-specs-amp-parameters-pdf-free.html (samme liste efter titlen, prøv denne først)
 - https://www.scribd.com/doc/20580589/speaker-driver-specs-parameters
 
-### Parts Express-forummet: stor liste over ældre drivere
-
-**Hvorfor:** listen har Fs, Qts, Vas og Xmax for mange udgåede modeller og har allerede bekræftet 46 drivere fra blandt andet Tang
-Band og Sica. Jeg kan kun se brudstykker af den via søgning, og de går op til 8 tommer. Gem den som tekst- eller CSV-fil. Se også efter, om
-der ligger flere filer til 10-18 tommer i samme tråd.
-
-- https://techtalk.parts-express.com/filedata/fetch?id=1167307&d=1436191210
-
 ### Focal: 4 scannede datablade (nemmest, start her)
 
 **Hvorfor:** filerne kan hentes, men de er billeder uden tekst, eller serveren svarede med en fejl. Et skærmbillede af tabellen er nok.
@@ -440,28 +432,26 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | tectonic-elements | 1 | tebm28c10-4a |
 | wavecor | 1 | wf165tu01 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (186)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (148)
 
 Disse har status `unverified`, fordi kilden ikke har alle værdier. Find de manglende, så kan de blive `verified`.
 
 | Mappe | Antal | Filer |
 |---|---|---|
 | fane | 22 | colossus-15-bass, colossus-18-bass, kc10-150c, kc12-300c, kc18-300c, kp10-100, kp12-100, kp12-100ct, kp12-150c, kp12-200c, kp12-300c, kp12-85, kp15-150c, kp15-200c, kp15-300c, kp8-50, studio-10m, studio-12b, studio-12l, studio-15b, studio-15l, studio-5m |
-| sica | 18 | lp-101-25-160-f-cx-4w, lp-101-25-270-mr-4w, lp-102-20-160-er-8w, lp-102-25-245-cx-4w, lp-102-25-270-wg-4w, lp-129-25-160-er-8w, lp-129-25-245-wg-4w, lp-129-25-280-w-6w, lp-129-25-280-w-car-4-w, lp-129-32-426-wg-fv-4w, lp-165-25-380-swg-4w, lp-165-25-380-wp-8w, lp-165-32-426-mr-8w, lp-165-32-426x2-wg-4w, lp-209-38-640-hd202-4w, lp-209-50-640-wt-8w, lp-209-50-810-t-8w, lp-9x15-25-160-cx-4w |
 | gold-sound | 17 | 1240-dvc, 405, 410, 505, 512-4, 512-8, 612-4, 612-8, 620-4, 620-8, 6x9w, 820-4, 820-8, 840-4, 840-8, 8ac-4, 8ac-8 |
 | focal | 15 | 10v01, 12v726, 4-v-211, 4k211, 5k013l, 5n313, 5n412dbl, 5v412dbl, 6v415, 7k011dbl, 7n515, 7v313, 8k415s, 8k516j, 8v416j |
-| tang-band | 14 | w4-639sa, w4-792sc, w4-992s, w5-610s, w5-753sa, w6-1139sa, w6-623, w6-658a, w6-789, w7-337s, w8-750a, w8-754sb, w8-933, w8-997 |
-| peerless | 13 | 830237-100-wr-26-72-cd-4ohm, 831735, 831759, 831858, csc-165-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, wf-165 |
+| peerless | 10 | 830237-100-wr-26-72-cd-4ohm, 831735, 831759, 831858, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022 |
 | gradient | 9 | mds12dvc, mpc125, w115-4, w115-8, w148-4, w176-4, w176-8, w218-4, w218-8 |
 | ample-audio | 8 | acwd-1000, acwd-1200, acwd-1500, exonic-1000, exonic-10x, exonic-1200, exonic-12x, exonic-1500 |
-| vifa | 7 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m26wr-19-04, p11wh-00-08, pl11mg-09-08 |
 | ampere-audio | 6 | aa-2-5-rve-10-d2, aa-2-5-rve-10-d4, aa-2-5-rve-12-d2, aa-2-5-rve-12-d4, aa-2-5-rve-8-d2, aa-2-5-rve-8-d4 |
 | dynaudio | 6 | 15-w-75-4, 15-w-75-8, 17-w-75-ext, 19-w-38, 20-w-75, 30-w-54 |
-| sinus | 6 | 10ws-7-3-bp-8, 16ws-10-3-bp-8, 16ws-7-34-bp-8, 20wba-10-3-bp-8, 30wba-12-5-bp-8, 30wba-15-6-bp-8 |
+| vifa | 6 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m26wr-19-04, p11wh-00-08 |
 | altec-lansing | 5 | 405-8h, 409-8e, 515-8hhp, er-15b, er-15l |
 | audiobahn | 5 | awt10x, awt12x, awt15x, awt18x, awt34x |
 | electro-voice | 5 | dl18w, evm-12l, evm-12s, evm-15b, evm-18b |
 | seas | 5 | 25f-wb, 25f-wbx, l22roy2-4, mt14-h696, sl26r |
+| sinus | 4 | 10ws-7-3-bp-8, 16ws-10-3-bp-8, 30wba-12-5-bp-8, 30wba-15-6-bp-8 |
 | infinity | 3 | beta-10, beta-8, kappa-303s |
 | crunch | 2 | ds-12e, ds-15e |
 | peavey | 2 | black-widow-1205-8, black-widow-1501-4dt |

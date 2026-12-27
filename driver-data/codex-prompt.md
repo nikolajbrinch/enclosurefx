@@ -30,11 +30,12 @@ the generator gets it. Until then, use `--master-data` with a checkout of that b
 Only `drivers/`, `same-driver.json` and `catalog-rules.json` are data. The files `manglende-*.md`, `mulige-udgaver.md`,
 `slettede-drivere.md`, `ubekraeftede.md` and this one are work lists and must not be read by the generator.
 
-The data has 4,215 files: 3,965 `verified`, 247 `unverified`, 0 `unreviewed` and 3 `conflict`. Numbers in this document are
+The data has 4,177 files: 3,965 `verified`, 209 `unverified`, 0 `unreviewed` and 3 `conflict`. Numbers in this document are
 from 2026-12-27, and the data still grows. Do not hard-code them.
 
 All values come from data sheets, manuals, dealers, articles and measurements. The records collected from VituixCAD, WinISD and a
-user on AVS Forum have been removed, together with 614 drivers that had nothing else. They must not come back into the bundle.
+user on AVS Forum have been removed, together with 652 drivers that had nothing
+else or only a forum list that is probably copied from WinISD. They must not come back into the bundle.
 
 ## Step 1: strict reading
 
@@ -121,7 +122,7 @@ calculated from Fs, Vas and Sd, and from Qes, Re and Mms. Some drivers also lack
 | Sd | Vas, Cms | `√(Vas / (ρ c² · Cms))` |
 | Re | Fs, Mms, Bl, Qes | `Qes · Bl² / (2π Fs · Mms)` |
 
-`le` is missing in the default dataset of about 850 drivers, and only 20 of them have it in another dataset. Propose how to offer that
+`le` is missing in the default dataset of about 810 drivers, and only 20 of them have it in another dataset. Propose how to offer that
 value. It must be shown with its own source, and a dataset with other values for the driver is not a safe donor. Also check
 that a missing Le is not treated as 0 without the user being told.
 
@@ -137,7 +138,7 @@ excursion. Show Xmax as unknown. Never calculate or guess it. The user may enter
   that are needed. The status must be visible in the driver list, in the details and on a driver that is used in a project.
   Let the user filter the list by status, with all shown by default.
 - `conflict` drivers have `default: null` and are left out by `catalog-rules.json`.
-- Show the nominal impedance next to the name. Several drivers have the same `model` and differ only in impedance or edition. 87 drivers
+- Show the nominal impedance next to the name. Several drivers have the same `model` and differ only in impedance or edition. 86 drivers
   in the catalogue have no stated impedance. Show that as unknown, do not guess it from Re.
 - Show the source of the values: `kind`, the address or file, and the note. About 730 drivers have several datasets.
   Let the user see them and choose another one than the default.

@@ -1,22 +1,23 @@
 # Slettede drivere
 
-Arbejdsliste. 614 drivere er fjernet fra basen 2026-12-27, fordi deres værdier kun kom fra samlingerne hos VituixCAD, WinISD og
-en bruger på AVS Forum. Kun navnene er bevaret. En driver kommer ind igen, når der findes et datablad, en manual eller en
-forhandlerside med værdierne. Fjern den så fra listen. Tal fra samlingerne må ikke bruges, heller ikke til at udfylde huller.
+Arbejdsliste. 652 drivere er fjernet fra basen 2026-12-27, fordi deres værdier kun kom fra samlingerne hos VituixCAD, WinISD og
+en bruger på AVS Forum, eller fra en liste på Parts Express-forummet, som sandsynligvis er kopieret fra WinISD. Kun navnene er
+bevaret. En driver kommer ind igen, når der findes et datablad, en manual eller en forhandlerside med værdierne. Fjern den så
+fra listen. Tal fra samlingerne må ikke bruges, heller ikke til at udfylde huller.
 
 Steder at lede står i `manglende-opslag.md`. Impedansen er vist, når den var kendt.
 
-## Søg disse først (174)
+## Søg disse først (208)
 
 Mærker, der stadig findes, eller nyere modeller.
 
 | Mærke | Antal | Modeller |
 |---|---|---|
+| Sica | 34 | 12E2,5S; 12L2,5SL; LP 101.25/160 F Cx 4W (4 ohm); LP 101.25/270 MR 4W (4 ohm); LP 102.20/160 ER 8W (8 ohm); LP 102.25/245 Cx 4W (4 ohm); LP 102.25/270 WG 4W (4 ohm); LP 105.25/245 WG 4W (4 ohm); LP 129.25/160 ER 8W (8 ohm); LP 129.25/245 WG 4W (4 ohm); LP 129.25/280 W 6W (6 ohm); LP 129.25/280 W Car 4 W (4 ohm); LP 129.32/426 WG FV 4W (4 ohm); LP 165.25/380 SWG 4W (4 ohm); LP 165.25/380 WP 8W (8 ohm); LP 165.32/426 MR 8W (8 ohm); LP 165.32/426x2 WG 4W (4 ohm); LP 209.38/640 HD202 4W (4 ohm); LP 209.50/640 WT 8W (8 ohm); LP 209.50/810 T 8W (8 ohm); LP 259.65/1450 WT 4W (4 ohm); LP 266.38/426 WF 8W (8 ohm); LP 266.38/426 WT 8W (8 ohm); LP 266.50/640 WT 8W (8 ohm); LP 312.75/1800 WT 8W (8 ohm); LP 318.50/810 WT 8W (8 ohm); LP 318.65/1450 SWG 4W (4 ohm); LP 318.65/1450 TA 4W (4 ohm); LP 318.65/1450 TA 8W (8 ohm); LP 385.65/1450 SWT 8W (8 ohm); LP 385.65/1450 T 8W (8 ohm); LP 389.75/1800 8W (8 ohm); LP 390.75/1800 SW 8W (8 ohm); LP 9x15.25/160 Cx 4W (4 ohm) |
+| Tang Band | 32 | W4-639SA (8 ohm); W4-792SC (4 ohm); W4-992S; W5-1126S (8 ohm); W5-1138SA (4 ohm); W5-576S (8 ohm); W5-577S (8 ohm); W5-610S (8 ohm); W5-753SA (4 ohm); W6-1139SA (4 ohm); W6-1674; W6-623 (8 ohm); W6-658A (8 ohm); W6-789 (8 ohm); W6-789S (8 ohm); W7-337S (8 ohm); W8-750A (8 ohm); W8-754SB (6 ohm); W8-933 (8 ohm); W8-997 (8 ohm); WF-1000 (8 ohm); WF-1003; WF-1007 (8 ohm); WP-1001 (8 ohm); WP-1004 (8 ohm); WQ-1002 (8 ohm); WQ-1005 (8 ohm); WQ-1006 (8 ohm); WQ-935 (4 ohm); WQ-999 (8 ohm); WT-934 (4 ohm); WT-998 (8 ohm) |
 | Selenium | 20 | 10SW1 (4 ohm); 12CV3CE (4 ohm); 12MB1P (8 ohm); 12SW1 (8 ohm); 12SW2 (4 ohm); 15CV3CE-4 (4 ohm); 15CV3CE (8 ohm); 15PW3CE (4 ohm); 4MR2 (4 ohm); 5MR1 (4 ohm); 6MB2 (4 ohm); 8SW1 (4 ohm); 8SW2 (4 ohm); MB64 (4 ohm); MR54 (4 ohm); SW104 (4 ohm); SW108 (8 ohm); SW124F (4 ohm); SW128F (8 ohm); SW84F (4 ohm) |
-| Tang Band | 18 | W5-1126S (8 ohm); W5-1138SA (4 ohm); W5-576S (8 ohm); W5-577S (8 ohm); W6-1674; W6-789S (8 ohm); WF-1000 (8 ohm); WF-1003; WF-1007 (8 ohm); WP-1001 (8 ohm); WP-1004 (8 ohm); WQ-1002 (8 ohm); WQ-1005 (8 ohm); WQ-1006 (8 ohm); WQ-935 (4 ohm); WQ-999 (8 ohm); WT-934 (4 ohm); WT-998 (8 ohm) |
-| Sica | 16 | 12E2,5S; 12L2,5SL; LP 105.25/245 WG 4W (4 ohm); LP 259.65/1450 WT 4W (4 ohm); LP 266.38/426 WF 8W (8 ohm); LP 266.38/426 WT 8W (8 ohm); LP 266.50/640 WT 8W (8 ohm); LP 312.75/1800 WT 8W (8 ohm); LP 318.50/810 WT 8W (8 ohm); LP 318.65/1450 SWG 4W (4 ohm); LP 318.65/1450 TA 4W (4 ohm); LP 318.65/1450 TA 8W (8 ohm); LP 385.65/1450 SWT 8W (8 ohm); LP 385.65/1450 T 8W (8 ohm); LP 389.75/1800 8W (8 ohm); LP 390.75/1800 SW 8W (8 ohm) |
-| Peerless | 14 | 130 WR 26 102 PPB 4 ohm; 145 WR 26 90 SD AL 4ohm; 165 WF 33 102 PPB 4 ohm; 165 WF 33 102 PPB 8 ohm; 165 WF 33 102 SP 8 ohm; 210 WF 33 102 PPB 4 ohm; 210 WR 39 115 PPB 8 ohm; 250 WF 33 102 PPB 4 ohm; 265 SWR 55 147 HPX AL+ALP 4L XLS 8; 830238 130 WR 26 81 CD 4ohm; CSC 130 C (4 ohm); CSX 130 C (4 ohm); Resolution 10" 822007; Resolution 12 822008 (4 ohm) |
-| Vifa | 12 | A13WG-01-04 (4 ohm); BC14SG89-08 (8 ohm); BC18SG59-08 (8 ohm); C13MH-09-08 (8 ohm); C17WG-29-08 (8 ohm); C20WJ-09-08 (8 ohm); C20WJ-19-08 (8 ohm); M21WO-39-04 (4 ohm); P13WG-10-04 (4 ohm); P17WH-09-04 (4 ohm); P21WN-29-04 (4 ohm); PL26WR-09-04 (4 ohm) |
+| Peerless | 15 | 130 WR 26 102 PPB 4 ohm; 145 WR 26 90 SD AL 4ohm; 165 WF 33 102 PPB 4 ohm; 165 WF 33 102 PPB 8 ohm; 165 WF 33 102 SP 8 ohm; 210 WF 33 102 PPB 4 ohm; 210 WR 39 115 PPB 8 ohm; 250 WF 33 102 PPB 4 ohm; 265 SWR 55 147 HPX AL+ALP 4L XLS 8; 830238 130 WR 26 81 CD 4ohm; CSC 130 C (4 ohm); CSC 165 C (4 ohm); CSX 130 C (4 ohm); Resolution 10" 822007; Resolution 12 822008 (4 ohm) |
+| Vifa | 13 | A13WG-01-04 (4 ohm); BC14SG89-08 (8 ohm); BC18SG59-08 (8 ohm); C13MH-09-08 (8 ohm); C17WG-29-08 (8 ohm); C20WJ-09-08 (8 ohm); C20WJ-19-08 (8 ohm); M21WO-39-04 (4 ohm); P13WG-10-04 (4 ohm); P17WH-09-04 (4 ohm); P21WN-29-04 (4 ohm); PL11MG-09-08 (8 ohm); PL26WR-09-04 (4 ohm) |
 | Ciare | 11 | CW165C (4 ohm); CW320ND (4 ohm); CW327 (4 ohm); CW329 (4 ohm); CW386 (4 ohm); CX230 (4 ohm); HW251 (8 ohm); PM202 (8 ohm); PW329 (8 ohm); PW454 (8 ohm); PX250 (8 ohm) |
 | Beyma | 8 | 12 XT (8 ohm); 15 XT (8 ohm); 6 M180 (8 ohm); 8 AG-1N (8 ohm); 8 CX-N; SM-110; SM-112; SM-118 |
 | Fane | 7 | Colossus 15B (8 ohm); Crescendo 18MB (8 ohm); DX10; DX12; DX12HE; DX15HE; Elite 300 Bass Guitar |
@@ -53,7 +54,7 @@ Mærker, der stadig findes, eller nyere modeller.
 | Scan-Speak | 1 | 15W/8530K00 (90 mm magnet) (8 ohm) |
 | Voxativ | 1 | AC-X 12V |
 
-## Meget gamle eller ukendte (413)
+## Meget gamle eller ukendte (417)
 
 | Mærke | Antal | Modeller |
 |---|---|---|
@@ -74,18 +75,18 @@ Mærker, der stadig findes, eller nyere modeller.
 | Beyma | 8 | 10B-60; 15G300; 15GT200; 18G480; 18GT200; 8B40; 8M60; T-100 |
 | Dai-Ichi | 8 | SIS8000 (8 ohm); SP65-40 (8 ohm); SSP10-40 (8 ohm); SSP4-24 (4 ohm); SSP65-30 (8 ohm); SSP8-30 (8 ohm); SSQ10-40 (8 ohm); SSQ8-50 (8 ohm) |
 | Ghost | 8 | K 3865; M 6530; P 1250 A; P 2010; P 3030; P 3050; P 3850; P 3865 |
+| Peerless | 8 | 250 WF/831743; 303 PWF/831645; 303 SWF/831573 (8 ohm); 831758; Coral PRF400; MF 114 (8 ohm); SDS 5.25" 830879; WF 165 (8 ohm) |
 | Plus One | 8 | M108 (8 ohm); ML15B-4 (4 ohm); ML15B-8 (8 ohm); ML15D-8 (8 ohm); ML15J-8 (8 ohm); MLF10-4 (4 ohm); MLF12-8 (8 ohm); MLF15-8 (8 ohm) |
 | SPL Dynamics | 8 | PRO-12D2 (2 ohm); PRO-12D4 (2 ohm); PRO-15D2 (2 ohm); PRO-15D4 (2 ohm); SPL-460D1A; V-10S (6 ohm); V-12S (6 ohm); V-12S4 2005 (6 ohm) |
 | Stryke Audio | 8 | SAE1204 (4 ohm); SAE1501 (4 ohm); SAE1502 (4 ohm); SAE1503 (4 ohm); SAL-PB10 (4 ohm); SAL-PB12 (4 ohm); SAL-PB15 (4 ohm); SAL-PC12 (4 ohm) |
 | Bravox | 7 | EXS10D-2 (2 ohm); EXS10D-4 (4 ohm); EXS12D-2 (2 ohm); EXS12D-4 (4 ohm); EXS15D-2 (2 ohm); EXS15D-4 (4 ohm); EXS6 (4 ohm) |
 | Focal | 7 | 12 CV 3 CE (8 ohm); 12 V 2; 12 V 726 S; 5 WS (4 ohm); 6 W 4359; 6V4122 (6 ohm); 7 V 4122 DB |
+| Sinus | 7 | 13MS 10.3 BP-8 (8 ohm); 13WS 7.3 BP-8 (8 ohm); 16WS 7.34 BP-8 (8 ohm); 20WBA 10.3 BP-8 (8 ohm); 22WS 7.34 BP-8 (8 ohm); 25WBA 12.4 BP-8 (8 ohm); FQ 5294 FX (8 ohm) |
 | Fostex | 6 | FE103 MK II; FE108Sigma (8 ohm); FW108 (6 ohm); FW168 (4 ohm); W300A (8 ohm); W400A (8 ohm) |
-| Peerless | 6 | 250 WF/831743; 303 PWF/831645; 303 SWF/831573 (8 ohm); 831758; Coral PRF400; SDS 5.25" 830879 |
 | AuraSound | 5 | MR-10.4 (4 ohm); MR-12.4 (4 ohm); MR-15.4 (4 ohm); MR-18.4 (4 ohm); NSF8-495-4A (4 ohm) |
 | CDT Audio | 5 | CDT-4 (4 ohm); CDT-5 (4 ohm); CDT-6 (4 ohm); MS-100 (4 ohm); MS-80 (4 ohm) |
 | Elemental Designs | 5 | e10a (2 ohm); e10k (4 ohm); e12a (2 ohm); e12k (4 ohm); E15a (2 ohm) |
 | G&S Designs | 5 | GS10S (4 ohm); GS12S (4 ohm); GSD10 (4 ohm); GSD12 (4 ohm); GSD15 (4 ohm) |
-| Sinus | 5 | 13MS 10.3 BP-8 (8 ohm); 13WS 7.3 BP-8 (8 ohm); 22WS 7.34 BP-8 (8 ohm); 25WBA 12.4 BP-8 (8 ohm); FQ 5294 FX (8 ohm) |
 | Vifa | 5 | K10MD-19-08 (8 ohm); M110; P17WH-00-08 (8 ohm); P21WO-12-08 (8 ohm); P22WO-03-08 (8 ohm) |
 | ARC Audio | 4 | KAR10 (4 ohm); KAR10D (2 ohm); KAR12 (4 ohm); KAR12D (2 ohm) |
 | Audes | 4 | 70W81-8 (8 ohm); 75W102-8 (8 ohm); 75W82-8 (8 ohm); 75W83-8 (8 ohm) |
