@@ -27,7 +27,10 @@ and database schema 1.1. Continue from there. Check the code before you rely on 
 `driver-data/` is on the branch `data/driver-data` and is not in `feature/driver-data-integration`. Agree with the owner how
 the generator gets it. Until then, use `--master-data` with a checkout of that branch.
 
-The data has 4,823 files: 3,958 `verified`, 856 `unverified`, 0 `unreviewed` and 9 `conflict`. Numbers in this document are
+Only `drivers/`, `same-driver.json` and `catalog-rules.json` are data. The files `manglende-*.md`, `mulige-udgaver.md`,
+`ubekraeftede.md` and this one are work lists and must not be read by the generator.
+
+The data has 4,829 files: 3,964 `verified`, 856 `unverified`, 0 `unreviewed` and 9 `conflict`. Numbers in this document are
 from 2026-12-27, and the data still grows. Do not hard-code them.
 
 ## Step 1: strict reading
@@ -59,12 +62,12 @@ Add a test that reads the whole `driver-data/`.
 
 ## Step 2: same driver in several files
 
-`driver-data/same-driver.json` lists files that describe the same driver: 40 groups with 90 files. `MasterCatalogReader` does not
+`driver-data/same-driver.json` lists files that describe the same driver: 42 groups with 94 files. `MasterCatalogReader` does not
 read it yet. Join the groups when the data is read, as one separate stage between reading and mapping:
 
 - `primary` gives name, impedance, status, default dataset and driver id.
 - `model` and `aliases` of the files in `same` become aliases. Search must find the driver by all of them.
-- All datasets and product codes are kept. In 33 of the 40 groups the files use the same dataset ids, and `DriverCatalogData`
+- All datasets and product codes are kept. In 32 of the 42 groups the files use the same dataset ids, and `DriverCatalogData`
   rejects duplicate ids, so an id must include the file it comes from.
 - An unknown path, a file in more than one group, or a `primary` without a default dataset must stop the import.
 - Do not find duplicates automatically. Different models can have equal values, for example JBL 2226G, 2226H and 2226J.
@@ -77,8 +80,9 @@ Some manufacturers have changed a driver without changing its name. The optional
 
 - Read, store and show `edition`. A driver is identified by `manufacturer`, `model`, `nominalImpedance` and `edition` together.
   Two files with the same combination must stop the import.
-- Two pairs share the first three today and will get an edition first: `peerless/wf-210` and `peerless/wf-210-8`, and
-  `seas/l26roy` and `seas/l26roy-x1001-04`. They must not stop the import before that. Propose how to handle them until then.
+- Three pairs share the first three today. Two of them will get an edition: `peerless/wf-210` and `peerless/wf-210-8`, and
+  `seas/l26roy` and `seas/l26roy-x1001-04`. A third pair, `seas/w21ex-002` and `seas/w21ex002`, is probably one driver and will be
+  settled in the data. None of the three may stop the import before that. Propose how to handle them until then.
 - `edition` is not a part of the name. Show it next to the name, like the impedance.
 - Recognise a driver, for example in an imported file, by manufacturer and `model` or `aliases`. This can give several drivers.
   Use impedance, product code and edition to narrow them down when the file states them.
@@ -88,20 +92,22 @@ Some manufacturers have changed a driver without changing its name. The optional
 
 ## Step 4: missing values
 
-Some default datasets lack values that follow from the others. `ThieleSmallResolver` fills some of them today. For 99 more
-drivers, Fs, Vas and Qts can be calculated if these relations are added. All are standard Thiele/Small relations in SI units:
+Some default datasets lack values that follow from the others. `ThieleSmallResolver` fills some of them today. For about 95
+more drivers, Fs, Vas and Qts can be calculated if these relations are added. All are standard Thiele/Small relations in SI units:
 
 | Missing | From | Relation |
 |---|---|---|
 | Fs | Mms, Cms | `1 / (2π √(Mms · Cms))` |
 | Vas | Cms, Sd | `ρ c² · Cms · Sd²` |
 | Qes | Fs, Mms, Re, Bl | `2π Fs · Mms · Re / Bl²` |
+| Cms | Fs, Mms | `1 / ((2π Fs)² · Mms)` |
 
 - Use the density and speed of sound that the application already uses.
 - Only fill missing values. Never replace a stated value, also when it does not fit the others.
 - Mark the results as calculated, as the resolver does now. Repeat until nothing more can be filled, and make sure the order
   of the rules cannot change the result.
-- A `verified` driver has every value the simulation needs. Many of the others lack one, mostly Xmax, Sd or Re. Show them, but say
+- A `verified` driver has every value the simulation needs, stated or calculated with these relations. For example, 79 of them
+  lack Sd and 31 lack Re in the file. Test this for all `verified` drivers. Many of the others lack one, mostly Xmax, Sd or Re. Show them, but say
   what is missing instead of simulating.
 
 Some sources state a moving mass or a Bl that contradicts their own other values. These are left out of the data, so they must be
@@ -115,13 +121,13 @@ calculated from Fs, Vas and Sd, and from Qes, Re and Mms. Some drivers also lack
 The collected VituixCAD and WinISD records have been removed from drivers that have a source of their own. Do not add them again
 from the old source files, and do not require that every old record is found in `driver-data/`.
 
-`le` is missing in the default dataset of many drivers, but 234 of them have it in another dataset. Propose how to offer that
+`le` is missing in the default dataset of about 1,070 drivers, and only 27 of them have it in another dataset. Propose how to offer that
 value. It must be shown with its own source, and a dataset with other values for the driver is not a safe donor. Also check
 that a missing Le is not treated as 0 without the user being told.
 
-About 100 `unverified` drivers have all their Thiele/Small values from a source of their own, but no Xmax from it. For some of
-them Xmax is found in a collected record (`kind` `database`). Nobody has confirmed that value. Leave Xmax empty by default. If the user chooses to use it, show it as
-unconfirmed with its source. A `verified` driver never has a collected record, so a file that breaks this must stop the import.
+About 70 `unverified` drivers have all their Thiele/Small values from a source of their own, but no Xmax from it. For about
+20 of them Xmax is found in a collected record (`kind` `database`). Nobody has confirmed that value. Leave Xmax empty by default.
+If the user chooses to use it, show it as unconfirmed with its source. A `verified` driver never has a collected record, so a file that breaks this must stop the import.
 
 ## Step 5: what the user sees
 
@@ -129,13 +135,13 @@ unconfirmed with its source. A `verified` driver never has a collected record, s
   source was found, or that the source only has some of the values. It does not mean that the values are wrong. When an `unverified`
   driver has a dataset that is not of the kind `database`, show which values that source confirms.
 - `conflict` drivers have `default: null` and are left out by `catalog-rules.json`.
-- Show the nominal impedance next to the name. Several drivers have the same `model` and differ only in impedance or edition. 318 drivers
+- Show the nominal impedance next to the name. Several drivers have the same `model` and differ only in impedance or edition. 265 drivers
   in the catalogue have no stated impedance. Show that as unknown, do not guess it from Re.
-- Show the source of the values: `kind`, the address or file, and the note. More than half of the drivers have several datasets.
+- Show the source of the values: `kind`, the address or file, and the note. About 930 drivers have several datasets.
   Let the user see them and choose another one than the default.
 - `kind: measurement` is a measurement of one unit. Never present it as the manufacturer's values.
 - `voiceCoils` says how many coils there are and whether the values are for `series` or `parallel`. `wiring: null` is unknown.
-- About 50 files have `type: passive-radiator`, see "Passive radiators" in the README. They must not be offered as drivers. Read them,
+- 63 files have `type: passive-radiator`, see "Passive radiators" in the README. They must not be offered as drivers. Read them,
   keep them in the database with their type, and leave them out of the driver list for now. Do not report their missing Re,
   Qes, Qts, Bl and impedance as missing values, because a passive radiator does not have them.
 - Simulating an enclosure with a passive radiator comes later. It will be an alternative to the port and not a driver, with its own
@@ -144,7 +150,7 @@ unconfirmed with its source. A `verified` driver never has a collected record, s
 
 ## Step 6: price lookup
 
-`productCodes` holds EAN and the manufacturer's part number (`mpn`) for 436 files so far.
+`productCodes` holds EAN and the manufacturer's part number (`mpn`) for 518 files so far.
 
 - Look prices up by code, never by model name alone, and only when the user asks for it.
 - Never store prices in `driver-data/`, the bundle or a project.
