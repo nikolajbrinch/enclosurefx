@@ -9,19 +9,21 @@
     "value": "8",
     "unit": "ohm"
   },
-  "status": "unverified",
-  "verifiedBy": [],
-  "default": "vituixcad",
+  "status": "verified",
+  "verifiedBy": [
+    "dealer-datasheet"
+  ],
+  "default": "datasheet",
   "datasets": [
     {
-      "id": "dealer",
-      "kind": "dealer",
+      "id": "datasheet",
+      "kind": "datasheet-copy",
       "origin": {
-        "format": "web-page",
+        "format": "datasheet-pdf",
         "variant": null,
         "version": null,
-        "url": "https://www.lautsprechershop.de/chassis/peerless_en.htm",
-        "retrieved": "2026-12-25"
+        "url": "https://www.lautsprechershop.de/pdf/peerless/peerless_tg9fd10_08.pdf",
+        "retrieved": "2026-12-27"
       },
       "parameters": {
         "fs": {
@@ -43,104 +45,27 @@
           "value": "1.23"
         },
         "qts": {
-          "value": "0.73"
-        },
-        "vas": {
-          "value": "0.99",
-          "unit": "l"
-        },
-        "sd": {
-          "value": "36.3",
-          "unit": "cm2"
-        },
-        "mms": {
-          "value": "2.47",
-          "unit": "g"
-        },
-        "bl": {
-          "value": "3.32",
-          "unit": "Tm"
-        },
-        "xmax": {
-          "value": "2.6",
-          "unit": "mm"
-        }
-      }
-    },
-    {
-      "id": "vituixcad",
-      "kind": "database",
-      "origin": {
-        "format": "vituixcad-drivers",
-        "variant": "columns-29",
-        "version": "2025-10-31",
-        "encoding": "utf-8",
-        "file": "sources/vituixcad/2025-10-31/VituixCAD_Drivers.txt",
-        "record": {
-          "manufacturer": "Vifa",
-          "model": "TG9FD10-08"
-        }
-      },
-      "parameters": {
-        "fs": {
-          "value": "105",
-          "unit": "Hz"
-        },
-        "qms": {
-          "value": "1.75"
-        },
-        "qes": {
-          "value": "1.23"
-        },
-        "qts": {
           "value": "0.72"
         },
         "vas": {
-          "value": "0.98",
+          "value": "0.987",
           "unit": "l"
-        },
-        "re": {
-          "value": "6.1",
-          "unit": "ohm"
-        },
-        "bl": {
-          "value": "3.76",
-          "unit": "Tm"
-        },
-        "mms": {
-          "value": "4.3",
-          "unit": "g"
-        },
-        "cms": {
-          "value": "0.531",
-          "unit": "mm/N"
-        },
-        "rms": {
-          "value": "1.631",
-          "unit": "kg/s"
         },
         "sd": {
           "value": "36.3",
           "unit": "cm2"
         },
         "xmax": {
-          "value": "2.3",
+          "value": "2.55",
           "unit": "mm"
         },
-        "pe": {
-          "value": "30",
-          "unit": "W"
+        "cms": {
+          "value": "0.5028",
+          "unit": "mm/N"
         }
       },
-      "extra": {
-        "Z1k [ohm]": "6.8",
-        "Z10k [ohm]": "10",
-        "USPL [dB]": "82.8",
-        "BL²/Re": "2.32",
-        "Updated": "2017-07-01/Data import"
-      }
+      "note": "The stated Mms of 2.47 g and Bl of 3.32 Tm do not fit Fs, Cms and Qes and are left out."
     }
   ],
-  "rejected": [],
-  "note": "No data sheet for this model was found."
+  "rejected": []
 }
