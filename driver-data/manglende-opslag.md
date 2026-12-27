@@ -38,9 +38,10 @@ Sidst opdateret 2026-12-27.
 ### Peerless HDS: 6 datablade
 
 **Hvorfor:** jeg mangler Qms, Qes, Vas og Sd. DigiKey har taget linket til databladene af siderne. Producentens egen database har de samme værdier, men jeg kan ikke søge i den.
-Slå numrene op: HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873 og HDS-P835022. Send linkene eller kopiér tabellen.
+Loudmagnet har også links til databladene, men siden svarer med en serverfejl. Slå numrene op: HDS-P830911, HDS-P831001, HDS-P831735, HDS-P832794, HDS-P832873 og HDS-P835022. Send linkene eller kopiér tabellen.
 
 - https://products.peerless-audio.com/transducer/86 (eksempel: HDS-P830933)
+- https://www.loudmagnet.com/html/peer.htm ("Specificaties pdf" ved hver model)
 
 ### Parts Express: 3 drivere
 
@@ -167,7 +168,7 @@ Notér "XMAX" fra tabellen, hvis du har adgang til bladet.
 
 ### Vilkår for VituixCAD- og WinISD-samlingerne
 
-**Hvorfor:** 824 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
+**Hvorfor:** 821 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
 
 - VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
   producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
@@ -444,7 +445,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 | tectonic-elements | 1 | tebm28c10-4a |
 | wavecor | 1 | wf165tu01 |
 
-### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (187)
+### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (186)
 
 Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
 
@@ -454,8 +455,8 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | sica | 18 | lp-101-25-160-f-cx-4w, lp-101-25-270-mr-4w, lp-102-20-160-er-8w, lp-102-25-245-cx-4w, lp-102-25-270-wg-4w, lp-129-25-160-er-8w, lp-129-25-245-wg-4w, lp-129-25-280-w-6w, lp-129-25-280-w-car-4-w, lp-129-32-426-wg-fv-4w, lp-165-25-380-swg-4w, lp-165-25-380-wp-8w, lp-165-32-426-mr-8w, lp-165-32-426x2-wg-4w, lp-209-38-640-hd202-4w, lp-209-50-640-wt-8w, lp-209-50-810-t-8w, lp-9x15-25-160-cx-4w |
 | gold-sound | 17 | 1240-dvc, 405, 410, 505, 512-4, 512-8, 612-4, 612-8, 620-4, 620-8, 6x9w, 820-4, 820-8, 840-4, 840-8, 8ac-4, 8ac-8 |
 | focal | 15 | 10v01, 12v726, 4-v-211, 4k211, 5k013l, 5n313, 5n412dbl, 5v412dbl, 6v415, 7k011dbl, 7n515, 7v313, 8k415s, 8k516j, 8v416j |
-| peerless | 14 | 830237-100-wr-26-72-cd-4ohm, 831735, 831759, 831858, csc-165-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, resolution-15-p822009, wf-165 |
 | tang-band | 14 | w4-639sa, w4-792sc, w4-992s, w5-610s, w5-753sa, w6-1139sa, w6-623, w6-658a, w6-789, w7-337s, w8-750a, w8-754sb, w8-933, w8-997 |
+| peerless | 13 | 830237-100-wr-26-72-cd-4ohm, 831735, 831759, 831858, csc-165-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, mf-114, wf-165 |
 | gradient | 9 | mds12dvc, mpc125, w115-4, w115-8, w148-4, w176-4, w176-8, w218-4, w218-8 |
 | ample-audio | 8 | acwd-1000, acwd-1200, acwd-1500, exonic-1000, exonic-10x, exonic-1200, exonic-12x, exonic-1500 |
 | vifa | 7 | a13wh-01-04, a17wg-01-04, c13wg-19-08, m10md-39-08, m26wr-19-04, p11wh-00-08, pl11mg-09-08 |
@@ -487,7 +488,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | precision-devices | 1 | pd-808 |
 | selenium | 1 | 10sw2 |
 
-### Kilden passer ikke (19)
+### Kilden passer ikke (18)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
@@ -508,7 +509,6 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | phl | 1 | 1240 |
 | selenium | 1 | 5tr5a |
 | tectonic-elements | 1 | tebm46c20n-4b |
-| vifa | 1 | tg9fd10-08 |
 | visaton | 1 | ws33ng |
 
 ### Kun bekræftet af en anden database (2)

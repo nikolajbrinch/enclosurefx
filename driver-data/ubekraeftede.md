@@ -1,9 +1,9 @@
 # Ubekræftede drivere, delt efter sværhed
 
-Midlertidig arbejdsliste. 859 drivere er ubekræftede. Den lette gruppe tages først. Opdelingen er et skøn ud fra mærke, alder og
+Midlertidig arbejdsliste. 856 drivere er ubekræftede. Den lette gruppe tages først. Opdelingen er et skøn ud fra mærke, alder og
 hvad der hidtil er fundet, så en driver kan skifte gruppe. Ting, der skal slås op i en browser, står i `manglende-opslag.md`.
 
-## Burde være lettere (298)
+## Burde være lettere (295)
 
 Mærker, der stadig findes, eller nyere modeller, hvor der bør ligge et datablad, en manual eller en forhandlerside.
 
@@ -11,9 +11,9 @@ Mærker, der stadig findes, eller nyere modeller, hvor der bør ligge et databla
 |---|---|---|
 | sica | 34 | 12e2-5s, 12l2-5sl, lp-101-25-160-f-cx-4w, lp-101-25-270-mr-4w, lp-102-20-160-er-8w, lp-102-25-245-cx-4w, lp-102-25-270-wg-4w, lp-105-25-245-wg-4w, lp-129-25-160-er-8w, lp-129-25-245-wg-4w, lp-129-25-280-w-6w, lp-129-25-280-w-car-4-w, lp-129-32-426-wg-fv-4w, lp-165-25-380-swg-4w, lp-165-25-380-wp-8w, lp-165-32-426-mr-8w, lp-165-32-426x2-wg-4w, lp-209-38-640-hd202-4w, lp-209-50-640-wt-8w, lp-209-50-810-t-8w, lp-259-65-1450-wt-4w, lp-266-38-426-wf-8w, lp-266-38-426-wt-8w, lp-266-50-640-wt-8w, lp-312-75-1800-wt-8w, lp-318-50-810-wt-8w, lp-318-65-1450-swg-4w, lp-318-65-1450-ta-4w, lp-318-65-1450-ta-8w, lp-385-65-1450-swt-8w, lp-385-65-1450-t-8w, lp-389-75-1800-8w, lp-390-75-1800-sw-8w, lp-9x15-25-160-cx-4w |
 | tang-band | 34 | w4-639sa, w4-792sc, w4-992s, w5-1126s, w5-1138sa, w5-576s, w5-577s, w5-610s, w5-753sa, w6-1139sa, w6-1674, w6-623, w6-658a, w6-789, w6-789s, w7-337s, w8-1880, w8-750a, w8-754sb, w8-933, w8-997, wf-1000, wf-1003, wf-1007, wp-1001, wp-1004, wq-1002, wq-1005, wq-1006, wq-935, wq-999, ws-871s, wt-934, wt-998 |
-| peerless | 25 | 130-wr-26-102-ppb-4-ohm, 145-wr-26-90-sd-al-4ohm, 165-wf-33-102-ppb-4-ohm, 165-wf-33-102-ppb-8-ohm, 165-wf-33-102-sp-8-ohm, 210-wf-33-102-ppb-4-ohm, 210-wr-39-115-ppb-8-ohm, 250-wf-33-102-ppb-4-ohm, 250-wf-33-102-ppb-8-ohm, 265-swr-55-147-hpx-al-plusalp-4l-xls-8, 830237-100-wr-26-72-cd-4ohm, 830238-130-wr-26-81-cd-4ohm, csc-130-c, csc-165-c, csx-130-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, resolution-10-822007, resolution-12-822008, resolution-12-p822008, resolution-15-p822009 |
+| peerless | 23 | 130-wr-26-102-ppb-4-ohm, 145-wr-26-90-sd-al-4ohm, 165-wf-33-102-ppb-4-ohm, 165-wf-33-102-ppb-8-ohm, 165-wf-33-102-sp-8-ohm, 210-wf-33-102-ppb-4-ohm, 210-wr-39-115-ppb-8-ohm, 250-wf-33-102-ppb-4-ohm, 250-wf-33-102-ppb-8-ohm, 265-swr-55-147-hpx-al-plusalp-4l-xls-8, 830237-100-wr-26-72-cd-4ohm, 830238-130-wr-26-81-cd-4ohm, csc-130-c, csc-165-c, csx-130-c, hds-p830911, hds-p831001, hds-p831735, hds-p832794, hds-p832873, hds-p835022, resolution-10-822007, resolution-12-822008 |
 | selenium | 23 | 10sw1, 10sw2, 12cv3ce, 12mb1p, 12sw1, 12sw2, 15cv3ce-4, 15cv3ce, 15pw3ce, 4mr2, 5mr1, 5tr5a, 69qd4ta, 6mb2, 8sw1, 8sw2, mb64, mr54, sw104, sw108, sw124f, sw128f, sw84f |
-| vifa | 19 | a13wg-01-04, a13wh-01-04, a17wg-01-04, bc14sg89-08, bc18sg59-08, c13mh-09-08, c13wg-19-08, c17wg-29-08, c20wj-09-08, c20wj-19-08, m21wo-39-04, m26wr-19-04, p13wg-10-04, p17wh-09-04, p21wn-29-04, pl11mg-09-08, pl11mh-09-08, pl26wr-09-04, tg9fd10-08 |
+| vifa | 18 | a13wg-01-04, a13wh-01-04, a17wg-01-04, bc14sg89-08, bc18sg59-08, c13mh-09-08, c13wg-19-08, c17wg-29-08, c20wj-09-08, c20wj-19-08, m21wo-39-04, m26wr-19-04, p13wg-10-04, p17wh-09-04, p21wn-29-04, pl11mg-09-08, pl11mh-09-08, pl26wr-09-04 |
 | ciare | 12 | cw165c, cw320nd, cw327, cw329, cw386, cw454, cx230, hw251, pm202, pw329, pw454, px250 |
 | infinity | 12 | beta-10, beta-8, kappa-20mx, kappa-303s, kappa-463xf, kappa-53xf, kappa-63xf, kappa-683xf, kappa-90csx, kappa-perfect-300m, kappa-perfect-600, kappa-perfect-900 |
 | ampere-audio | 10 | aa-2-5-rve-10-d2, aa-2-5-rve-10-d4, aa-2-5-rve-12-d2, aa-2-5-rve-12-d4, aa-2-5-rve-15-d2, aa-2-5-rve-15-d4, aa-2-5-rve-6-5-d2, aa-2-5-rve-6-5-d4, aa-2-5-rve-8-d2, aa-2-5-rve-8-d4 |

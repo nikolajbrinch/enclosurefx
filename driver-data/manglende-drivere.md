@@ -20,7 +20,7 @@ Læst: side 9-38 af omkring 60 på https://www.soundimports.eu/en/audio-componen
 | FaitalPRO | 5FE125-8F |
 | GRS | 4SMP-4, 5SBM-8 (lukket mellemtone), begge uden værdier hos forhandleren, 5AS-4 (prøv docs.soundimports.eu/5AS-4.pdf), A25-10 (forhandleren viser ikke værdierne) |
 | HiVi | D10.8 (forhandleren viser ikke Q-værdierne) |
-| Markaudio | CHN-50P (siden hos SoundImports åbner ikke), MAOP 11 MS (https://kjfaudio.com/product/maop-11-ms/) |
+| Markaudio | CHN-50P (siden hos SoundImports åbner ikke) |
 | Monacor | SPM-200X/4, MSH-115, SP-310CX |
 | Morel | TiCW954Ft og UW1254 (forhandleren viser ikke værdierne), MW1258, UW1054 (forhandleren mangler Fs), PowerSlim 6 Integra, PowerSlim 6 Carbon |
 | Peerless | SDF-250F75PR01-06, GBS-135F25AL02-04 |
