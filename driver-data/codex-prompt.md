@@ -28,10 +28,13 @@ and database schema 1.1. Continue from there. Check the code before you rely on 
 the generator gets it. Until then, use `--master-data` with a checkout of that branch.
 
 Only `drivers/`, `same-driver.json` and `catalog-rules.json` are data. The files `manglende-*.md`, `mulige-udgaver.md`,
-`ubekraeftede.md` and this one are work lists and must not be read by the generator.
+`slettede-drivere.md`, `ubekraeftede.md` and this one are work lists and must not be read by the generator.
 
-The data has 4,829 files: 3,965 `verified`, 855 `unverified`, 0 `unreviewed` and 9 `conflict`. Numbers in this document are
+The data has 4,215 files: 3,965 `verified`, 247 `unverified`, 0 `unreviewed` and 3 `conflict`. Numbers in this document are
 from 2026-12-27, and the data still grows. Do not hard-code them.
+
+All values come from data sheets, manuals, dealers, articles and measurements. The records collected from VituixCAD, WinISD and a
+user on AVS Forum have been removed, together with 614 drivers that had nothing else. They must not come back into the bundle.
 
 ## Step 1: strict reading
 
@@ -45,7 +48,7 @@ Many fields have fixed values. "Fixed values" in the README is the complete list
 each parameter and the rules between fields. Read them as enums, so that the rest of the program never compares text:
 
 - Make one enum per field: type, status, verification source, product code type, dataset kind, origin format, origin variant,
-  encoding, coil wiring, parameter and unit. `verifiedBy` and `kind` share some words but are different fields, so do not merge them.
+  coil wiring, parameter and unit. `verifiedBy` and `kind` share some words but are different fields, so do not merge them.
 - Give each enum constant the exact text from the file, and look it up by that text. Do not derive it from the constant's Java
   name, and do not accept other letter cases or spellings.
 - An unknown value must stop the import with the file, the field and the value. Never replace it with a default or "other".
@@ -62,12 +65,12 @@ Add a test that reads the whole `driver-data/`.
 
 ## Step 2: same driver in several files
 
-`driver-data/same-driver.json` lists files that describe the same driver: 42 groups with 94 files. `MasterCatalogReader` does not
+`driver-data/same-driver.json` lists files that describe the same driver: 34 groups with 76 files. `MasterCatalogReader` does not
 read it yet. Join the groups when the data is read, as one separate stage between reading and mapping:
 
 - `primary` gives name, impedance, status, default dataset and driver id.
 - `model` and `aliases` of the files in `same` become aliases. Search must find the driver by all of them.
-- All datasets and product codes are kept. In 32 of the 42 groups the files use the same dataset ids, and `DriverCatalogData`
+- All datasets and product codes are kept. In 30 of the 34 groups the files use the same dataset ids, and `DriverCatalogData`
   rejects duplicate ids, so an id must include the file it comes from.
 - An unknown path, a file in more than one group, or a `primary` without a default dataset must stop the import.
 - Do not find duplicates automatically. Different models can have equal values, for example JBL 2226G, 2226H and 2226J.
@@ -92,7 +95,7 @@ Some manufacturers have changed a driver without changing its name. The optional
 
 ## Step 4: missing values
 
-Some default datasets lack values that follow from the others. `ThieleSmallResolver` fills some of them today. For about 95
+Some default datasets lack values that follow from the others. `ThieleSmallResolver` fills some of them today. For about 61
 more drivers, Fs, Vas and Qts can be calculated if these relations are added. All are standard Thiele/Small relations in SI units:
 
 | Missing | From | Relation |
@@ -118,34 +121,29 @@ calculated from Fs, Vas and Sd, and from Qes, Re and Mms. Some drivers also lack
 | Sd | Vas, Cms | `√(Vas / (ρ c² · Cms))` |
 | Re | Fs, Mms, Bl, Qes | `Qes · Bl² / (2π Fs · Mms)` |
 
-The collected VituixCAD and WinISD records have been removed from drivers that have a source of their own. Do not add them again
-from the old source files, and do not require that every old record is found in `driver-data/`.
-
-`le` is missing in the default dataset of about 1,070 drivers, and only 27 of them have it in another dataset. Propose how to offer that
+`le` is missing in the default dataset of about 850 drivers, and only 20 of them have it in another dataset. Propose how to offer that
 value. It must be shown with its own source, and a dataset with other values for the driver is not a safe donor. Also check
 that a missing Le is not treated as 0 without the user being told.
 
-About 70 `unverified` drivers have all their Thiele/Small values from a source of their own, but no Xmax from it. For about
-20 of them Xmax is found in a collected record (`kind` `database`). Nobody has confirmed that value. Leave Xmax empty by default.
-If the user chooses to use it, show it as unconfirmed with its source. A `verified` driver never has a collected record, so a file
-that breaks this must stop the import.
+About 40 `unverified` drivers have all their Thiele/Small values, but no Xmax. They can be simulated, but not with limits for the
+excursion. Show Xmax as unknown. Never calculate or guess it. The user may enter a value in the project.
 
 ## Step 5: what the user sees
 
-- `verified`, `unverified` and `unreviewed` must look different, with a short explanation of each. `unverified` means that no
-  source was found, or that the source only has some of the values. It does not mean that the values are wrong. When an `unverified`
-  driver has a dataset that is not of the kind `database`, show which values that source confirms.
+- `verified`, `unverified` and `unreviewed` must look different, with a short explanation of each. `unverified` means that the source
+  only has some of the values, or that its values do not fit each other. It does not mean that the values are wrong. Show the note,
+  which says what is missing or does not fit.
 - `unverified` drivers are in the catalogue and can be found, chosen and simulated like the others when they have the values
   that are needed. The status must be visible in the driver list, in the details and on a driver that is used in a project.
   Let the user filter the list by status, with all shown by default.
 - `conflict` drivers have `default: null` and are left out by `catalog-rules.json`.
-- Show the nominal impedance next to the name. Several drivers have the same `model` and differ only in impedance or edition. 265 drivers
+- Show the nominal impedance next to the name. Several drivers have the same `model` and differ only in impedance or edition. 87 drivers
   in the catalogue have no stated impedance. Show that as unknown, do not guess it from Re.
-- Show the source of the values: `kind`, the address or file, and the note. About 930 drivers have several datasets.
+- Show the source of the values: `kind`, the address or file, and the note. About 730 drivers have several datasets.
   Let the user see them and choose another one than the default.
 - `kind: measurement` is a measurement of one unit. Never present it as the manufacturer's values.
 - `voiceCoils` says how many coils there are and whether the values are for `series` or `parallel`. `wiring: null` is unknown.
-- 63 files have `type: passive-radiator`, see "Passive radiators" in the README. They must not be offered as drivers. Read them,
+- 62 files have `type: passive-radiator`, see "Passive radiators" in the README. They must not be offered as drivers. Read them,
   keep them in the database with their type, and leave them out of the driver list for now. Do not report their missing Re,
   Qes, Qts, Bl and impedance as missing values, because a passive radiator does not have them.
 - Simulating an enclosure with a passive radiator comes later. It will be an alternative to the port and not a driver, with its own
@@ -175,9 +173,20 @@ a new bundle is built from it. This must be an ordinary, repeatable task that ne
 
 Test it with two small sets of data, where a driver goes from `unverified` to `verified` with new values and a known impedance.
 
-## Step 7: price lookup
+## Step 7: remove the old sources
 
-`productCodes` holds EAN and the manufacturer's part number (`mpn`) for 518 files so far.
+Do this when the bundle is built from `driver-data/` and the owner has approved it. Make it one change:
+
+- Delete the folders `matt`, `winisd` and `vituixcad` under `enclosurefx-driver-generator/src/main/resources/drivers/`.
+- Delete the part of the generator that reads them, its quality-based duplicate selection, the option `--include-matt`, and the text
+  about them in the README and `scripts/generate-driver-catalog.sh`. Then `--master-data` is the only way to build the bundle.
+- Keep the parsers for WinISD and VituixCAD files. Users import their own files with them.
+- Keep the one WinISD file that the parser tests use, or replace it with one we write ourselves.
+- Do not rewrite the Git history. That is a separate decision for the owner.
+
+## Step 8: price lookup
+
+`productCodes` holds EAN and the manufacturer's part number (`mpn`) for 517 files so far.
 
 - Look prices up by code, never by model name alone, and only when the user asks for it.
 - Never store prices in `driver-data/`, the bundle or a project.
@@ -186,8 +195,7 @@ Test it with two small sets of data, where a driver goes from `unverified` to `v
 
 ## Before a public release
 
-The values come from data sheets, dealers and collections such as VituixCAD and WinISD. List the sources and what is needed to
-redistribute them. This is a decision for the owner.
+List the kinds of sources the values come from and what is needed to publish them. This is a decision for the owner.
 
 ## Start here
 

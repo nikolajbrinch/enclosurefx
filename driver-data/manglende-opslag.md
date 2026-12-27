@@ -3,6 +3,9 @@
 Midlertidig liste over sider, som ikke kan læses automatisk, men som kan åbnes i en browser. Gem filen eller tag et
 skærmbillede af tabellen, og læg det i chatten. Listen udvides løbende. Slet filen, når alt er slået op.
 
+Nogle af de nævnte drivere er slettet fra basen, fordi de kun havde tal fra VituixCAD og WinISD. De står med navn i
+`slettede-drivere.md` og kommer ind igen, når et opslag her giver en rigtig kilde.
+
 Sidst opdateret 2026-12-27.
 
 ## Størst udbytte først
@@ -166,14 +169,6 @@ Notér "XMAX" fra tabellen, hvis du har adgang til bladet.
 **Hvorfor:** databladet skriver "excursion linéaire" 10 mm, men ikke om det er én vej eller fra top til bund. 400 GMF er bekræftet med
 10 mm og en note om usikkerheden. Et svar fra Supravox eller et datablad med spole- og spaltehøjde afgør det.
 
-### Vilkår for VituixCAD- og WinISD-samlingerne
-
-**Hvorfor:** 819 kildeposter i basen kommer fra de to programmers samlinger. Det skal være afklaret, om de må indgå i EnclosureFX, før det udgives.
-
-- VituixCAD beskrives som gratis til privat og ikke-kommerciel brug, mens kommerciel brug kræver betalt licens. Det er læst i en omtale, ikke hos
-  producenten. Læs selv vilkårene på https://kimmosaunisto.net/Software/Software.html, og spørg om samlingen må genbruges.
-- WinISD kaldes freeware på http://www.linearteam.org/, uden vilkår for samlingen. Se efter en licenstekst i installationen, eller spørg Linearteam.
-
 ### selfmadehifi.de: TSP.ZIP må ikke bruges uden tilladelse
 
 Pakken er modtaget, men intet fra den er lagt i basen. Den medfølgende tekst forbyder automatisk import og konvertering til andre formater
@@ -185,7 +180,7 @@ eller databaser, og 2.210 af de 5.601 filer har krypterede værdier. Den kan kun
 
 **Hvorfor:** tabellen dækker mange mærker, blandt andet Alpine, Airborne og Altec, og er formentlig fra omkring 2009. Den kan måske
 bekræfte udgåede drivere, som ikke har andre kilder. Kun forsiden kan læses uden browser. Hent den helst som tekstfil (TXT), ellers PDF.
-Kilden til tallene er ikke oplyst, så værdierne skal først sammenlignes med de gamle WinISD-sæt.
+Kilden til tallene er ikke oplyst, så tabellen er kun et spor til rigtige kilder. Den må ikke bruges, hvis tallene stammer fra WinISD.
 
 - https://pdfcoffee.com/speaker-driver-specs-amp-parameters-pdf-free.html (samme liste efter titlen, prøv denne først)
 - https://www.scribd.com/doc/20580589/speaker-driver-specs-parameters
@@ -381,7 +376,7 @@ formentlig på numrene omkring. Kopiér teksten fra siderne, eller tag skærmbil
 
 ### Axiomedia: Tang Band, side 2-6
 
-**Hvorfor:** 37 Tang Band-drivere er ubekræftede, og hver driver har en side med værdier. Listen kan kun bladres i en browser. Kopiér
+**Hvorfor:** mange Tang Band-drivere er ubekræftede eller slettet, og hver driver har en side med værdier. Listen kan kun bladres i en browser. Kopiér
 teksten eller gem siderne, så jeg får modelnavne og links. Derefter kan jeg selv læse de enkelte drivere.
 
 - https://www.axiomedia.it/en/brand/4/tb-speaker?page=2 (og `page=3` til `page=6`)
@@ -415,12 +410,12 @@ Fundet, men ikke til at læse automatisk:
 - SB Acoustics hos Wagner (`SB-Acoustics-Catalogue.pdf`). Har kun Fs, Re, Q og Vas.
 - Fostex 2010, 2014 og 2024. Har kun Fs, Qts og masse.
 
-## Supplering med værdier, som kun samlingen har
+## Drivere i basen, der mangler værdier
 
 ### Xmax mangler (42)
 
-Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax kendes kun fra samlingen. Find Xmax, så kan samlingens
-datasæt fjernes, og driveren kan blive `verified`.
+Disse har status `unverified`. Deres egen kilde har alle T/S-værdierne, men Xmax mangler. Find Xmax, så kan driveren
+blive `verified`.
 Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læses automatisk.
 
 | Mappe | Antal | Filer |
@@ -447,7 +442,7 @@ Scan-Speaks egne sider viser ikke Xmax, og tallene i deres PDF'er kan ikke læse
 
 ### Kilden mangler en eller flere af Fs, Re, Q, Vas og Sd (186)
 
-Disse har status `unverified`, fordi resten af værdierne kun kendes fra samlingen. Find de manglende værdier, så kan de blive `verified`.
+Disse har status `unverified`, fordi kilden ikke har alle værdier. Find de manglende, så kan de blive `verified`.
 
 | Mappe | Antal | Filer |
 |---|---|---|
@@ -488,7 +483,7 @@ Disse har status `unverified`, fordi resten af værdierne kun kendes fra samling
 | precision-devices | 1 | pd-808 |
 | selenium | 1 | 10sw2 |
 
-### Kilden passer ikke (18)
+### Kilden passer ikke (17)
 
 Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier, der bruges. De har status `unverified`, indtil der findes en bedre kilde.
 
@@ -497,7 +492,6 @@ Kilden modsiger sig selv, gælder en anden udgave eller afviger fra de værdier,
 | dls | 2 | w510c, w512c |
 | monacor | 2 | sp-382pa, sph-250ctc |
 | visaton | 2 | bgs40, ws33ng |
-| alpine | 1 | sws-15d4 |
 | ase | 1 | 18wn225-08 |
 | audax | 1 | hd38s100 |
 | audiomobile | 1 | mass-2012-s4 |

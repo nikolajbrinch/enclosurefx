@@ -104,8 +104,8 @@ Værdierne på listen fra 1999 bruges kun som kontrol. For flere Electro-Voice-d
 
 ## mwisbest/winisddrivers
 
-https://github.com/mwisbest/winisddrivers er lagt ind som 81 drivere med status `unreviewed`. 64 af dem er siden bekræftet.
-Disse 17 mangler stadig en kilde (2 og 4 ohm er hver sin driver):
+https://github.com/mwisbest/winisddrivers blev brugt til at finde navne. 64 af driverne er bekræftet med en rigtig kilde.
+Disse 17 mangler en kilde. Tallene fra samlingen er slettet (2 og 4 ohm er hver sin driver):
 
 | Mærke | Mangler kilde |
 |---|---|
