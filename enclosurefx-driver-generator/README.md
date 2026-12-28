@@ -1,26 +1,33 @@
 # Offline driver bundle generator
 
 This module has its own `DriverBundleGeneratorMain.main()`. It reads the
-WinISD and VituixCAD source collections (optionally Matt .wdr), maps them to
-the existing `org.enclosurefx.domain.driver.Driver` model, applies the
-existing quality-based duplicate policy in memory, and writes one
-`bundled-drivers.json.gz` **candidate**.
+curated masterdata directory specified by `--master-data`, validates the
+source records, and writes a driver bundle **candidate**. The masterdata
+is the only supported source for bundle generation.
 
-It does not depend on `enclosurefx-application` or `enclosurefx-app`,
-start HSQLDB, or change the shipped bundle. Canonical manufacturer-data
-review is a separate project and is not included here.
+The generator does not depend on `enclosurefx-application` or
+`enclosurefx-app`, start HSQLDB, or replace the shipped bundle.
 
-Use JDK 27:
+Use JDK 27, from the repository root:
 
 ```sh
-sh scripts/generate-driver-catalog.sh
-# Or:
-sh scripts/generate-driver-catalog.sh /tmp/bundle-candidate.json.gz --include-matt
+sh scripts/generate-driver-catalog.sh --master-data driver-data
+# Or choose an explicit candidate output:
+sh scripts/generate-driver-catalog.sh --master-data driver-data /tmp/bundle-candidate.json.gz
 ```
 
-The default path is `target/bundled-drivers-candidate.json.gz`. Always
-review the candidate before replacing the shipped bundle. The historical
-catalog is not reproduced exactly by current duplicate selection.
+The default output is `target/bundled-drivers-candidate.json.gz`. The
+masterdata directory must contain `catalog-rules.json` and `drivers/`.
+Use the path to the curated data checkout if it is outside this branch.
+Always review the candidate before replacing the shipped bundle.
+
+Alternatively, run the generator directly through Maven:
+
+```sh
+sh ./mvnw -pl enclosurefx-driver-generator -am -DskipTests install
+sh ./mvnw -pl enclosurefx-driver-generator \
+  -Dexec.args="target/master-candidate.json.gz --master-data driver-data" exec:java
+```
 
 ## Shared I/O
 
@@ -28,6 +35,8 @@ catalog is not reproduced exactly by current duplicate selection.
 `DriverBundleCodec`, which reads and writes the existing versioned
 JSON and GZIP format. The app uses that same library for system bundle
 loading, exporting USER drivers, and individual external-file imports.
+The reusable WinISD/VituixCAD parsers remain available for user imports;
+their raw collections are no longer bundled as generator resources.
 
 The existing driver-value serializers are **reused** from
 `enclosurefx-serialization`; none of its workspace classes are moved,
@@ -37,18 +46,23 @@ this refactor.
 
 ## Curated masterdata candidate (integration work)
 
-The `--master-data <directory>` input reads `catalog-rules.json` and driver JSON files under `drivers/`. Only the explicitly selected default dataset supplies the physical `Driver`; no values are copied from other datasets. Every dataset, its original measurement strings, units, origin and supplemental fields, product codes, verification state, aliases and rejected source records are retained in `DriverCatalogEntry.catalogData()` and in the version 2 bundle. Version 1 bundles remain readable.
+The `--master-data <directory>` input reads `catalog-rules.json` and
+driver JSON files under `drivers/`. Only the explicitly selected default
+dataset supplies the physical `Driver`; no values are copied from other
+datasets. Every dataset, its original measurement strings, units, origin
+and supplemental fields, product codes, verification state, aliases and
+rejected source records are retained in `DriverCatalogEntry.catalogData()`
+and in the version 2 bundle. Version 1 bundles remain readable.
 
-Example, after installing the generator reactor with JDK 27:
-
-```sh
-sh ./mvnw -pl enclosurefx-driver-generator -am -DskipTests install
-sh ./mvnw -pl enclosurefx-driver-generator exec:java \
-  -Dexec.args="target/master-candidate.json.gz --master-data driver-data"
-```
-
-This produces a candidate only. The initial database schema 1.0 supports complete catalog metadata; verify the database roundtrip before installation. Do not install a masterdata bundle until identity reconciliation, full-catalog unit validation and review of physical parameter projection are complete. An older development database must be backed up and explicitly recreated: there is no automatic migration or deletion. The current generator does not alter source files, import or select competing datasets, infer unknown nominal impedance or require workspace serialization changes. Nominal size projection and power-rating semantics require review against the final data.
-
+The initial database schema 1.0 supports complete catalog metadata; verify
+the database roundtrip before installation. Do not install a masterdata
+bundle until identity reconciliation, full-catalog unit validation and
+review of physical parameter projection are complete. An older development
+database must be backed up and explicitly recreated: there is no automatic
+migration or deletion. The current generator does not alter source files,
+import or select competing datasets, infer unknown nominal impedance or
+require workspace serialization changes. Nominal size projection and
+power-rating semantics require review against the final data.
 
 ## Strict masterdata validation
 
@@ -59,7 +73,7 @@ units. Invalid input stops generation before the candidate is written. Source
 text, units and structured supplemental data remain intact; conversion to SI
 happens only when projecting a dataset onto the physical model.
 
-Run the opt-in full-data validation against a separate checkout of the data branch:
+Run the opt-in full-data validation against a checkout of the masterdata:
 
 ```sh
 ./mvnw -pl enclosurefx-driver-generator -am verify \
