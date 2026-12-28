@@ -55,10 +55,10 @@ final class MasterCatalogReaderTest {
            "calculatedInSource":["qts"], "extra":{"size":"10"},
            "note":"Selected dataset"},
           {"id":"measured","kind":"measurement",
-           "origin":{"format":"wdr","variant":"plain","encoding":"ascii","file":"sources/matt/reference.wdr","duplicates":["copy.wdr"]},
+           "origin":{"format":"web-page","url":"https://example.test/measurement","version":null},
            "parameters":{"qts":{"value":"0.5"},"fs":{"value":"42","unit":"Hz"}}}
         ],
-        "rejected":[{"reason":"Different variant","file":"sources/winisd/incorrect.wdr"}],
+        "rejected":[{"reason":"Different variant","url":"https://example.test/incorrect.pdf"}],
         "note":"Two sources, never mix them", "futureField":{"a":[1,2]}
       }
       """;
@@ -173,12 +173,59 @@ final class MasterCatalogReaderTest {
     invalid(DRIVER.replace("\"kind\":\"measurement\"", "\"kind\":\"database\""), "measured", "database");
     invalid(DRIVER.replace("\"kind\":\"measurement\"", "\"kind\":\"MEASUREMENT\""), "measured", "kind");
     invalid(DRIVER.replace("\"format\":\"datasheet-pdf\"", "\"format\":\"pdf\""), "published", "origin.format", "pdf");
-    invalid(DRIVER.replace("\"variant\":\"plain\"", "\"variant\":\"columns-29\""), "measured", "origin.variant");
-    invalid(DRIVER.replace("\"encoding\":\"ascii\"", "\"encoding\":\"ASCII\""), "measured", "origin.encoding");
+    invalid(DRIVER.replace("\"format\":\"web-page\"", "\"format\":\"web-page\",\"variant\":\"coaxial\""),
+        "measured", "origin.variant", "coaxial");
+    invalid(DRIVER.replace("\"format\":\"web-page\"", "\"format\":\"comparison-table\""),
+        "measured", "origin.variant");
     invalid(DRIVER.replace("\"wiring\":\"series\"", "\"wiring\":\"unknown\""), "published", "voiceCoils.wiring");
     invalid(DRIVER.replace("\"type\":\"ean\"", "\"type\":\"EAN\""), "productCodes.type", "EAN");
     invalid(DRIVER.replace("0123456789012", "0123456789013"), "EAN");
     invalid(DRIVER.replace("\"default\":\"published\"", "\"default\":null"), "default");
+  }
+
+  @Test
+  void rejectsRetiredOriginVocabularyEvenForExcludedDrivers() throws Exception {
+    var excluded = DRIVER.replace("\"status\":\"verified\"", "\"status\":\"unverified\"")
+        .replace("\"verifiedBy\":[\"manufacturer\"]", "\"verifiedBy\":[]");
+    for (String format : List.of("wdr", "vituixcad-drivers")) {
+      invalid(excluded.replace("\"format\":\"web-page\"", "\"format\":\"" + format + "\""),
+          "measured", "origin.format", format);
+    }
+    for (String variant : List.of("plain", "parstate", "legacy-main", "columns-29")) {
+      invalid(excluded.replace("\"format\":\"web-page\"",
+          "\"format\":\"comparison-table\",\"variant\":\"" + variant + "\""),
+          "measured", "origin.variant", variant);
+    }
+    for (String encoding : List.of("ascii", "utf-8", "cp1252")) {
+      invalid(excluded.replace("\"format\":\"web-page\"",
+          "\"format\":\"web-page\",\"encoding\":\"" + encoding + "\""),
+          "measured", "origin.encoding", encoding);
+    }
+    invalid(excluded.replace("\"format\":\"web-page\"", "\"format\":\"web-page\",\"encoding\":null"),
+        "measured", "origin.encoding");
+  }
+
+  @Test
+  void acceptsCurrentOriginFormatsAndComparisonVariants() throws Exception {
+    Files.writeString(temp.resolve("catalog-rules.json"), RULES);
+    for (String format : List.of("datasheet-pdf", "web-page", "datasheet-database")) {
+      writeDriver("reference", DRIVER.replace("\"format\":\"web-page\"", "\"format\":\"" + format + "\""));
+      var origin = new MasterCatalogReader().read(temp).drivers().getFirst().catalogData()
+          .datasets().getLast().origin();
+      assertEquals(format, origin.format().token());
+      assertNull(origin.variant());
+      assertFalse(origin.fields().containsKey("encoding"));
+    }
+    for (String variant : List.of("low-frequency", "coaxial")) {
+      writeDriver("reference", DRIVER.replace("\"format\":\"web-page\"",
+          "\"format\":\"comparison-table\",\"variant\":\"" + variant + "\""));
+      var origin = new MasterCatalogReader().read(temp).drivers().getFirst().catalogData()
+          .datasets().getLast().origin();
+      assertEquals(OriginFormat.COMPARISON_TABLE, origin.format());
+      assertEquals(variant, origin.variant().token());
+      assertEquals(variant, origin.fields().get("variant"));
+      assertFalse(origin.fields().containsKey("encoding"));
+    }
   }
 
   @Test

@@ -27,9 +27,7 @@ import org.enclosurefx.driver.catalog.domain.DriverCatalogData.CoilWiring;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData.DatasetKind;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData.Origin;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData.OriginFormat;
-import org.enclosurefx.driver.catalog.domain.DriverCatalogData.OriginVariant;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData.ProductCodeType;
-import org.enclosurefx.driver.catalog.domain.DriverCatalogData.SourceEncoding;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData.VerificationSource;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData.Dataset;
 import org.enclosurefx.driver.catalog.domain.DriverCatalogData.ProductCode;
@@ -95,12 +93,12 @@ class DriverBundleServiceIntegrationTest {
 
   private static DriverCatalogData catalogData() {
     var original = new Dataset("import", DatasetKind.MEASUREMENT,
-        new Origin(OriginFormat.WDR, OriginVariant.PLAIN, SourceEncoding.ASCII,
-            Map.of("file", "sources/winisd/driver.wdr", "record", 4)),
+        new Origin(OriginFormat.WEB_PAGE, null,
+            Map.of("url", "https://example.test/measurement", "record", 4)),
         Map.of(CatalogParameter.FS, new SourceQuantity("51.00", CatalogUnit.HERTZ)), null, List.of(),
         Map.of("sourceFields", List.of("Fs", "Re")), null, Map.of());
     var source = new Dataset("manufacturer", DatasetKind.DATASHEET,
-        new Origin(OriginFormat.DATASHEET_PDF, null, null,
+        new Origin(OriginFormat.DATASHEET_PDF, null,
             Map.of("url", "https://example.test/driver.pdf", "pages", List.of(1, 2), "version", "2026-01")),
         Map.of(CatalogParameter.FS, new SourceQuantity("50.0", CatalogUnit.HERTZ),
             CatalogParameter.LE, new SourceQuantity("0.500", CatalogUnit.MILLIHENRY, Map.of("frequencyHz", 1000))),
@@ -347,6 +345,7 @@ class DriverBundleServiceIntegrationTest {
       var entry = repository.findById(id).orElseThrow();
       assertEquals(DriverSource.USER, entry.source());
       assertEquals("AV3", entry.driver().model());
+      assertEquals(DriverCatalogData.empty(), entry.catalogData());
     }
 
     var tsv = """
@@ -359,6 +358,7 @@ class DriverBundleServiceIntegrationTest {
     var entry = repository.findById(ids.getFirst()).orElseThrow();
     assertEquals(DriverSource.USER, entry.source());
     assertEquals("10NW650", entry.driver().model());
+    assertEquals(DriverCatalogData.empty(), entry.catalogData());
     assertEquals(2, repository.findBySource(DriverSource.USER).size());
   }
 

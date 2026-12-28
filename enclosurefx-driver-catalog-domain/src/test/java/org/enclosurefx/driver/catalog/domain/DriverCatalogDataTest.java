@@ -26,4 +26,12 @@ final class DriverCatalogDataTest {
     assertFalse(dataset.origin().attributes().containsKey("new"));
     assertThrows(UnsupportedOperationException.class, () -> dataset.origin().attributes().put("new", "value"));
   }
+
+  @Test
+  void rejectsRetiredEncodingInSupplementalOriginData() {
+    var error = assertThrows(IllegalArgumentException.class, () -> new DriverCatalogData.Origin(
+        DriverCatalogData.OriginFormat.WEB_PAGE, null, Map.of("encoding", "utf-8")));
+    assertTrue(error.getMessage().contains("origin.encoding"));
+    assertTrue(error.getMessage().contains("utf-8"));
+  }
 }

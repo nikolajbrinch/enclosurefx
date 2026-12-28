@@ -167,8 +167,6 @@ public record DriverCatalogData(
   }
 
   public enum OriginFormat implements CatalogToken {
-    WDR("wdr"),
-    VITUIXCAD_DRIVERS("vituixcad-drivers"),
     DATASHEET_PDF("datasheet-pdf"),
     WEB_PAGE("web-page"),
     DATASHEET_DATABASE("datasheet-database"),
@@ -187,33 +185,12 @@ public record DriverCatalogData(
   }
 
   public enum OriginVariant implements CatalogToken {
-    PLAIN("plain"),
-    PARSTATE("parstate"),
-    LEGACY_MAIN("legacy-main"),
-    COLUMNS_29("columns-29"),
     LOW_FREQUENCY("low-frequency"),
     COAXIAL("coaxial");
 
     private final String token;
 
     OriginVariant(String token) {
-      this.token = token;
-    }
-
-    @Override
-    public String token() {
-      return token;
-    }
-  }
-
-  public enum SourceEncoding implements CatalogToken {
-    ASCII("ascii"),
-    UTF_8("utf-8"),
-    CP1252("cp1252");
-
-    private final String token;
-
-    SourceEncoding(String token) {
       this.token = token;
     }
 
@@ -303,19 +280,15 @@ public record DriverCatalogData(
   }
 
   /** Fixed origin vocabulary, plus source-specific structured provenance. */
-  public record Origin(OriginFormat format, OriginVariant variant, SourceEncoding encoding,
-                       Map<String, Object> attributes) {
+  public record Origin(OriginFormat format, OriginVariant variant, Map<String, Object> attributes) {
     public Origin {
       Objects.requireNonNull(format);
       attributes = immutableObject(attributes);
-      if (attributes.containsKey("format") || attributes.containsKey("variant")
-          || attributes.containsKey("encoding")) {
+      if (attributes.containsKey("format") || attributes.containsKey("variant")) {
         throw new IllegalArgumentException("Fixed origin fields must not also be supplemental attributes");
       }
+      rejectEncoding(attributes);
       boolean allowed = switch (format) {
-        case WDR -> variant == OriginVariant.PLAIN || variant == OriginVariant.PARSTATE
-            || variant == OriginVariant.LEGACY_MAIN;
-        case VITUIXCAD_DRIVERS -> variant == OriginVariant.COLUMNS_29;
         case COMPARISON_TABLE -> variant == OriginVariant.LOW_FREQUENCY || variant == OriginVariant.COAXIAL;
         default -> variant == null;
       };
@@ -323,28 +296,29 @@ public record DriverCatalogData(
         throw new IllegalArgumentException("Invalid origin.variant " + CatalogToken.text(variant)
             + " for origin.format " + format.token());
       }
-      if ((format == OriginFormat.WDR || format == OriginFormat.VITUIXCAD_DRIVERS) && encoding == null) {
-        throw new IllegalArgumentException("Missing origin.encoding for " + format.token());
-      }
     }
 
     public static Origin fromFields(Map<String, Object> fields) {
+      var format = CatalogToken.read(OriginFormat.class, fields.get("format"), "origin.format");
+      var variant = CatalogToken.optional(OriginVariant.class, fields.get("variant"), "origin.variant");
+      rejectEncoding(fields);
       var extra = new LinkedHashMap<>(fields);
       extra.remove("format");
       extra.remove("variant");
-      extra.remove("encoding");
-      return new Origin(CatalogToken.read(OriginFormat.class, fields.get("format"), "origin.format"),
-          CatalogToken.optional(OriginVariant.class, fields.get("variant"), "origin.variant"),
-          CatalogToken.optional(SourceEncoding.class, fields.get("encoding"), "origin.encoding"), extra);
+      return new Origin(format, variant, extra);
+    }
+
+    private static void rejectEncoding(Map<String, Object> fields) {
+      // The retired collection formats must not be hidden in supplemental metadata.
+      if (fields.containsKey("encoding")) {
+        throw new IllegalArgumentException("Unsupported origin.encoding: " + fields.get("encoding"));
+      }
     }
 
     public Map<String, Object> fields() {
       var fields = new LinkedHashMap<String, Object>();
       fields.put("format", format.token());
       fields.put("variant", CatalogToken.text(variant));
-      if (encoding != null) {
-        fields.put("encoding", encoding.token());
-      }
       fields.putAll(attributes);
       return immutableObject(fields);
     }
